@@ -369,7 +369,7 @@ def fig_bond(R, out: Out, name="fig_bond_region.pdf", size=(FULL_W, 8.6 * CM), f
             ax.set_xlabel("$q$" if i >= 2 else "", labelpad=0)
             if i % 2 == 0:
                 ax.set_ylabel("$k$", labelpad=1)
-        note = (r"Numbers: min. $B/C_{job}$; $\emptyset$: empty interval" "\n"
+        note = (r"Numbers: min. $B/C_{\mathrm{job}}$; $\emptyset$: empty interval" "\n"
                 r"L: loss budget ($L_H/(q f_U)<P$)" "\n"
                 f"$f_U$ = {100 * num(b['f_U']):.2f}% (Bonferroni)")
         if any(not c["feasible"] and c["reason"] == "p_le_f"
@@ -378,7 +378,7 @@ def fig_bond(R, out: Out, name="fig_bond_region.pdf", size=(FULL_W, 8.6 * CM), f
         fig.text(0.02, 0.005, note, fontsize=6.5, color=INK2, ha="left", va="bottom", linespacing=1.1)
     else:
         fig.tight_layout(h_pad=0.6, w_pad=0.6)
-        note = (f"numbers: smallest feasible bond $B$ (units of $C_{{job}}$); "
+        note = (f"numbers: smallest feasible bond $B$ (units of $C_{{\\mathrm{{job}}}}$); "
                 f"$S_U/(q\\,p_L - q\\,f_U) - P \\leq B \\leq L_H/(q\\,f_U) - P$; "
                 f"$f_U$ = {100 * num(b['f_U']):.2f}% (at $\\alpha/K$)\n"
                 f"$\\times$ some saving strategy has $p_{{a,L}} \\leq f_U$;   $\\emptyset$ empty interval;   "
