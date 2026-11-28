@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:36+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 418,
+  "text": "Three-quarters front view of a red 1997 Ford F-150 coming around a curve in a mountain road and looking over a green valley on a cloudy day."
+ },
+ "seed": 2677321243,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8775,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02925
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "d642312ff664852f2ac1a56323a2a64d58f01f116a0cae4584bc9134da906b2f",
+  "e121b25aa980030d31faf39dec264c7d029f92eb9ead33ff6400f8d2615a75c9",
+  "f80d78bdcd0195ab9152561fa1dfc1a36b47fb996f830e2f3eda6481ae6ed425",
+  "d678f7664fc51cecdb5b6f754aad5545af786a70fe2b59cfad2dbc601ee22dd7",
+  "fddfb6c494e9a7f1138d5134de860655364772f891a061a646d5ff776e25acc2",
+  "d760e0f989d7357238aabc24e324456f5328ac1bd341d5472d2df1f108d7f164",
+  "8c53c6dc0d5a9a6504c3c6a75c414ecb8526cae5d3a623a0564c2cc6b981def2",
+  "ae18555fd4e3575d3a046b60c0ab37d2c6da19122d1df4645d762113d1cb7c2e",
+  "31821b83e57d9736dcbf460e5a7ec8d327ce6f73b173684bab5306d784310289",
+  "951b87344b39e37f65e8660c455078a3124b2dd04f38e61af878fdf6c725f531",
+  "33ee33c604f4b4eb61f34a414ae5d8505df15cb9567d4a79c0068e9fd39eb201",
+  "daf8989224b5b1eb39ff2eba5b8e98e0adf64dc8705df207035c412d25df38a4",
+  "3544cba241881fd70e1354e250789565594c1fa02dadd9a07648abb5f70bb5e5",
+  "2e156d9fedfad4780a2b1a999b867df99d4d62e7a56c17af7d091d9564726bfb",
+  "4f7257009e54c296d77446b413d224c32961ad628109a8120d22bd1132f4828a",
+  "6222fb06fb47a129ad20f2f3b15a6828dd26ed1efef60f7c7974b6fa4e0b9f51",
+  "29bc5fd42c17ef3d5ce1cb7c02386cf837406d04148a82ea4959f0879e475680",
+  "6370cd03acbb6cc79dfcf51a28fda9d90767487df025ebc47ccfaf0eff42f33b",
+  "43be3167457a25e3a1f5340b042ab4685d11bcb4c6ff9f96222e10a064ba3bd9",
+  "eac7e8a6e678ec271e2f1b00b3dc86174639faa434a28a942a909dd840e1bcac",
+  "89669014fc2a17b54bf1dda86bb159e8873fd2fad9ff3e65e7a0d236b461e6fb",
+  "53bad32bf6a1904e953eab5492574a4e8d10fbf25330a66a999fe9f7b216687d",
+  "856ac89ca1b3b9f7920858bbe1573171a0f739f7383105c8aad28ab7c71d6a2e",
+  "94bba3b96a011d38fd94e7c603ffba05fe95e9084f919a3117dd2ad37041d2c4",
+  "388d645f2ac95c88ef24babab5ffbe9b97fac56036e6a21b7129904dd2c8539c",
+  "88388cc178d72e2d678b86cb8854a803bbfa920ec7208f620e5656b25b03f0aa",
+  "2ec66a63b8b8968c9eac430d6f3fc0fb76762bd0c0d9168b763bfb160f718433",
+  "16c2ce4b12c6b02099ccb23e50345a3644cc3840d3b80b6cc3af139936bd76f8",
+  "b71b452b0bd4e2f30e8dd2c66dc61f2bad0256580bb40a8e583a02562a1a3cf7",
+  "527365f644ad54a5aeacae4559b6ed9cb697add05b12525266dcf58a84ad7730",
+  "35e118394694925136797ca96dcc54f326620daa98f7ca2c6017d9cf9ed6d6d0"
+ ],
+ "image_digest": "add35d028af0a9de6388e2a4582890027fb183671adb64c0d313e464e7bea95a",
+ "files": {
+  "states.npy": {
+   "sha256": "6ac423e61b381aa13ee354031a0080e0344cec9f0253e3749a2969317233986d",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "0a1622c9b1a544893b7d72db4bfcc362d7a91274f6ddb07299f16b980c958d25",
+   "bytes": 470215
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "Three-quarters front view of a red 1997 Ford F-150 coming around a curve in a mountain road and looking over a green valley on a cloudy day.",
+  "negative": "",
+  "seed": 2677321243,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "6c6d091470248116394c9f025476d3018e3d565db15ddfd5e75be0af7af8f9af"
+}

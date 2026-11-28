@@ -1,0 +1,13 @@
+# Pinned packages for the VGEN cloud runs. Installed by deploy/setup_env.sh AFTER torch==2.6.0
+# (torch comes from the default PyPI mirror; its Linux wheel is built for CUDA 12.4).
+# The first three pins are frozen by GATE.md section 3. The rest match the local CPU pilot
+# environment (.venv: Python 3.12.11), except peft, which the pilot does not use (LoRA loading).
+diffusers==0.36.0
+transformers==4.57.1
+accelerate==1.12.0
+safetensors==0.8.0
+peft==0.18.1
+huggingface_hub==0.36.2
+tokenizers==0.22.2
+numpy==2.3.5
+pillow==13.0.0

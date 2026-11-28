@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:58+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 230,
+  "text": "a coffee mug with an ankh symbol on it"
+ },
+ "seed": 1974867510,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.859,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02863
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "d478fb5b18e4c015b4928b0d552f9a0c0bbeb08b6c433f7214440f6ecd077c0a",
+  "df82ed880491ac06de889f18dc11a565ce936f8598f68f7ba4995ede4cb6f38b",
+  "3f12890a8e05dc30a165255920b86007f0d48b080e3543fd38f6359655e1ebef",
+  "017c573220aa62d5bbf09ab3786d35e9a59f65aa6ff9e40251eebcf879deabcb",
+  "cec5233974c96950eed288c848e12f6b941cb707859feeadc93c1197386bb21d",
+  "d206dd402a609eee67d84c1e1a6efb98b5b58979acdc1801faf3566e02d3e4f9",
+  "cce8f774cb0aa286bff50ac47f50c98b5902f5da443a759dbc8c8fd855cebd55",
+  "dede11404a941a1ff8efd1bf2e5435a398806b1b2613e752ffc884aeee004bae",
+  "1a2b0f0fedca77140ccddbbf9cd49736485cd243a592a950636d43aeaaa0b1ac",
+  "f7e22e9247f8063c5c32c283e916db7d6d9d06cbc5500c8f9fd9ca36c8159cfb",
+  "768a5426a4b839150160295897bc4527837f6af2d6a921d703e195058250fddb",
+  "ec92655538a0395f7a2d7366a2cc4af1fdc3f61ebad2bb82d31d80a43a925dfb",
+  "72299dfc65c628404d4162bf6c3265d0b35829d7b841863e255ee5a0fd7e9bb3",
+  "dd881c69b7104b9cfc7609c4b7bdaef352b2a901d55622a3bda54272a8299f15",
+  "6f14c93ee42c80d365de0f1d291c7f8ad695f180fcb7fceed0fecc2cc3365d54",
+  "30c5bb977a8d648cdc5ba870e4f2490ba3bb2a0e0aa6bf901fb6f1cb10233479",
+  "523bcd435a0a2e139661b26e8fdeb5c701043174fb1e5290f0bca1e98b727961",
+  "fa5cc82ba48e55e5ccddd7b76daa9e6c8677ea71449121f7060a841eccc8b6db",
+  "14683205302d41d432044f1871715537decbf92030db294926f0cf45f55534aa",
+  "a4c2f2e8295536880d5e3aa15365a02f59e177251563cebbbdf2e50c13388acc",
+  "57bcbe9345d1fb0d76ecb0143282c927002536eba58558a4d35cba8ce46aa3c9",
+  "bd9eae993457aa93780b7d8212ba91c4b5a2b38fd549578c979094616ebaebe2",
+  "3c1e87ac3a0e1e9f5079a05fee3a615452758c2c1736d6447249f04eed6f48dd",
+  "6e9acdb07abf07ebece26cb093169acd73808fd4b35e3f3c6c7215c8c625b3a2",
+  "1a6976703fc7f8a9e64aaf2c1c5c20a53f047a33c4a80056196aed125c8b30e5",
+  "f77838f090fffbb9ff262c3945774eaf32f1af7b89d35998722dfb732ad3ba9d",
+  "ad9d10ab006f57b021ef3265d70d9d2f0e4e5b29eaedd33144f0405d456b5b94",
+  "a5e37f5d56e91403965eb23368ed894e1c5741db2f4c09321237ab98baa01879",
+  "3b3756bb9c8bca71069533b0480f9485880d5eda8c1b12aa0797b5624b13132b",
+  "5344d41f2f32fab1ce222cfc5c7c812209203e1d2e8e4061ca34182cddfe9ced",
+  "afbbb50d0ea3b86970f4f85a037a92212ec7b6002229267f4dfc72fe1400c775"
+ ],
+ "image_digest": "29bebe7e6098637dcfe75585ca6a95c88f4422d30db1ba1636a7edb75a4acb9e",
+ "files": {
+  "states.npy": {
+   "sha256": "13ea1e97c52c4749aedca7c7c9e5bd3ca46b8b7d08cdea1a453e2543fd10b385",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "bc5aa57885d0259e29c5fce49390ecc61bbf33af84d8ccdaa2d4e637fe87c7dc",
+   "bytes": 283686
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a coffee mug with an ankh symbol on it",
+  "negative": "",
+  "seed": 1974867510,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "bae8c85d6cfb7017b70805512af4d687a146bb5775718cc72fbc38ebe6e91dcb"
+}

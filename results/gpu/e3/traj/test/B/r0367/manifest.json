@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:57:38+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 367,
+  "text": "a pile of toy cars"
+ },
+ "seed": 1415046167,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8552,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02851
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "1a767d0f4eaed073becdcc79a3d7ef00488cd51999c46b0f94e9b09e6dc37e12",
+  "ad1d9a51b115f436607ef93e6b33b73c67125e9468b6d72904c1a2a82ddf1bc7",
+  "64b0263e14511b291253444fbffca1e26b56501fa11c8333da98cf11ea5b5905",
+  "f69cac059ff549a1c92a65c0797fc3f05b371bd42da8a07160ca22e867063ebc",
+  "af2ee053a040b7f7b4cb459f502351cac83ba37f1fd374fc14f5c5a952b550bd",
+  "74315221d8e767844159ede5b76d8dcdd54ccaa2c20a2dbb92c392a4e44235ee",
+  "beba6d40b26ba747ba1ef284d52a478c90d7f8f5f4848df3fa03b4c1d39f3963",
+  "8388a7be3c4facfd1b90d30a2262ef9f55f168b6afa0a9b60d66636ace28d0ec",
+  "7b1bfdfa7b6cf968ece5ccae01220f6b1c9fa4c8c42117e51fbb9305f79889e3",
+  "5228ef9428f9d6e09636d2bbca686af599ebcfea7a34ab8b5bc7db9c138597f8",
+  "acb7ea9dfe62a02cb726e08f1bbcb22883b0e49c34de78b70b66d78039f8cd57",
+  "6bd23f9faee2e62d0329de35348688a4c40ca0e6c4851ac579f555154be9dd85",
+  "ed06aef8540c5959f2bcfee3c5894f7aa5df31fbcdd6a151551b47c956ace5a8",
+  "3dbe0967f06b679d02c169165917cfd36b00c309962120b66beb864b161e2e21",
+  "040ee6adaeb4908b2c71fc03aeedbca992a8e20f028abbe776336c0865a288ab",
+  "54600284c39e7e0d8a493fc0fb12ab495a5845a35ec3625a5fbe83243917a8c9",
+  "216a0c548e465dd087dc3e0bf33b30934d635eec600e210d09c025ba8684282e",
+  "85fba444b8de0044ccb87c3f5ba640b3d7257224542379a90f4659b220fa91fd",
+  "ef317d611dfbf6e98c1904bb45a0e79ae649e707aa2e8d69fd04c9f184f5698a",
+  "d06f0e3b033f4fa7504334baf4549f02d0a519b5142df2cda281ea25effda462",
+  "1b7ae68f5cd9ec4be68fadfbebdf3296070f3be8b81c007f5ef684300a3ae753",
+  "d621ac31e9a5690df214000fd6dfa4d978ddfd21919403027b5c4b9399843e6d",
+  "c8e0db480f330a798426fb9195f971342cd95e7641c7fd55ce96770fbd5d1c36",
+  "4ec5eed26168abd440ada52420921921b418c9849f28adcf1845381c9ca0308d",
+  "2350e88b4a0f9fcf395977df3b87fe863ea94fceafb48d5c87d9eab76620ae40",
+  "9add86f5dc5a47d319ce72c70cd8972369f6ff09302e93041c7de742a73ad472",
+  "b7e0f28f0ed8a7aa67b54b5342a8dc552e4dab345cd00b4e49b97f6d559a5839",
+  "7797704e6b38c0cfddee587dd6d9587fd2fbf2b11d34a6afa2bfc9ddd9da50aa",
+  "109d8921c48e46818363662bf59ac0a18dbe343f198c8b8dee8bf04ec77d4358",
+  "fb267ce05580f2a76e9f8b6aaa003588619857f564dcfab37886d3088c3e5ac6",
+  "b301a3d07031c59de4b69c78c9e1952eb5e9fa1bd6918c500f5f5c5d05b9586e"
+ ],
+ "image_digest": "ab573da588ee48dc2b3f868ca3206357c85f7e1649e1bd065c4bc96851a6465f",
+ "files": {
+  "states.npy": {
+   "sha256": "190745e92e53805b216b5ff2bbdfa64d054a5a417f752746688dd60415e634cb",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "17f6e3e8fe51e3b1e590d58406c8a55bba1716e6f39b226a0cd5abde47b7cbaf",
+   "bytes": 501295
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a pile of toy cars",
+  "negative": "",
+  "seed": 1415046167,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "552d59acb5d674e53fdaf7c380b7f4e226d0f53f2d4af7f2ed7861af8c557c34"
+}

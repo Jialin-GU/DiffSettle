@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:17+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 373,
+  "text": "a Triceratops charging down a hill"
+ },
+ "seed": 1703253095,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8727,
+  "decode_s": 0.0617,
+  "s_per_step": 0.02909
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "a1df98c2bfda51a39df0726cc94af58bf347821c0f712bf37ac8a52d584088db",
+  "21ce22ff1e37c87ec3dd636b69f016043e47822731da7fbfdcebbd660a8d8a07",
+  "ca7602cc6496727dae39cc5d01ae41063481108096a119de9628fb4ad317b7da",
+  "f01e4e4794769b01cc0e1f8381db9a9ab8307f5af5ad19f19a94ca49ac97f54b",
+  "ec54be02649fb05b6770469af0fc62349a8cb3ce6f96f8d36417b1de739d3d61",
+  "910edb51240535e5fe7c78ce9fa320c45bcb560b26a1a770b4ed8446209c46de",
+  "184cc40fd1637ca7402a6648db32234b11194c1427ee0c7e1e9bb6fc4f70085c",
+  "ffb65ae6550a7e0624932cbab9703b35105c4cb8e6e46d8f380fcdb4864dbd26",
+  "6fc8e5e5ac3e318f394340b4475d358053cd1e7885bdbb43f13b4ef23ce4170a",
+  "730a558be3897436d1394dd03ec7a8a127fee345dea180db47d7b4aef32aa8c0",
+  "dadf6662f2aa39a2a266f029b22be8bd6b26f9c10ce858e7256a4ee1606a9d4c",
+  "433915654efef7b735ecb64e56d0e4b41ac292a8ad708c2ce116311cbaafee29",
+  "5cee91d0e6ab4a569064f737a6241ac601f1095bf06cdfef8f80f69068e9d0bf",
+  "1be8fb993bfdd4127aa29c1f7aa36cc332e39e20b2a9a7bfb1a5a28cd2d5575f",
+  "68ef94e9ba9e63f5c2ca52982642126119e143b228f969b81326ce6382652079",
+  "3c06ff82087256102f36f527932a4403f0cc078a06d78913ce60b81f3247281d",
+  "6f4c0618693baa416548fef7d6f9c76f4541353c0244a8a7f85c8121e5d61a1d",
+  "f77edaceccf77175d78a560c8041743e199b5313b120885603e1af3bcdbb783f",
+  "516d242dcac4b1f81b38cbfcbdf5b843f2bd64c3eb72b3fe5c1610bd55580cb6",
+  "75e3e5c50998cda350d87ae9173cf38973a43bed1c540f5f8b0e67be6e042bc0",
+  "9aa1799129fe871d246939adb760edb06445c3985d0af118856f886384eeb221",
+  "ce0936de6eb6e6d72d63bd106e36c002b5d7ce27dbb2be095282d28f98ad18a9",
+  "27f8614cbe95847eb77dd9c5fffae2cf4e871bf9e500ce1f94d5abd721d4ca64",
+  "8c3a6e0cff2c8bd9481b349c7816abef6987ea9323cb09d55cc410ac01f6efc7",
+  "0a023dcfd5cf4f8d288fb09d7e03673dc0db05c416953ddf1e664c64524f19f2",
+  "d194e0387e1c6bf22cf45dc30a2dbd563486b5cfbef990ed083ae85314575be9",
+  "70f10092bb44a3f0d31289457955c651d1e3e79ae36aa5769acb33f536a07488",
+  "ab01372f00f810eb7e0db3591b51b4e72727217a6b263991bf9350efcb52ba9c",
+  "c97b76d0e38c2267d2590f4953a66cd1917f6212cd9712884711b41ce30fac1d",
+  "1d87ad4e12bf738282d2ac26c06f4be306ce31038e205569d69f1f20d9deef5b",
+  "cd6d0c4eaf2c967d65460721f1c6e7faec2c24191219a1a6f39b480b8f2a8ccd"
+ ],
+ "image_digest": "bcad728f831b30504027a674cf10534898725da7bf31e5bf884ff0e3711eaea9",
+ "files": {
+  "states.npy": {
+   "sha256": "39affff69d8c5a77b15d8988f5a14e1b00d653d8a1e76697920b317746803fe7",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "0e6bc9febaf76339da0cf32dd9f7e2d5e245f6407fc21d950e918d771b96b2cd",
+   "bytes": 469796
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a Triceratops charging down a hill",
+  "negative": "",
+  "seed": 1703253095,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "16d9b5eec38bda7d7b8b64ab6e3894c5f988ec1267e5e605996f421a8ee5cce8"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T13:16:59+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "calib",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 124,
+  "text": "a harp with a carved eagle figure at the top"
+ },
+ "seed": 2350015541,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": null,
+ "timing": {
+  "generate_s": 0.8547,
+  "decode_s": 0.101,
+  "s_per_step": 0.02849
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "20d762fe3fb7c6ec84db89eebd5b097b09c438a7ceabefa5f6a6ea64e36ba578",
+  "f62f9f5e14df07e899a934b720bdba372322eb0a11bc49551c0eb2f98cdd190c",
+  "0a0427084120e3f13663372f0edf9fa38574230c0ade81cdb53ed8ac18d0ea67",
+  "01d7225e2382f04c0eccccc8b3a50a458fcd7a2f8eceee560e7749c230d829f9",
+  "95528ad3fe5b4e226e4deefb96e85d09c53f60ab07540874e9c66a3b91897d74",
+  "909e670efa21bb160ff2d5f04788942abe8e2d19a93cc07052193d8adb01edc8",
+  "342c90cbeff7f0478dfe990324f5a62da3b20440c6627fc6dd0082610dcd4802",
+  "33e784b994b57ca90f2bd4f1a15fc79bfeee9d38960a680ac0248ecc15009250",
+  "dee1af793ae3fafb4c8a4af2cf404a0286f2da287fbec428366d8f0c7dc8d130",
+  "0b73686bfcc6ef5c368cd65580d834cdd849ee3fd3d17e574309c648aa08ca0b",
+  "9aa9bab3e0e75c866ea97061576b6282f2e4196a642f55e06e371b3098294f73",
+  "76999aa147ca7a29124256fbac3c08daa59e230c9ebc58246c90a9b83aa15756",
+  "afcb1270d6782808c15aaceccea7b2de354f5014af577b8799083e581112d897",
+  "c8425b5de0c7d504e4d4437ded61d8fb94acfe17b1cb779ca61efff4634077e9",
+  "0aaea45dac4128c975aa163cef1da4fd73656593391e9009802333eb99b27208",
+  "6f35b62c70f352b36bd7b5d6415af6134b730ec8a943a28470b3629229d8788c",
+  "7d33556227cc9dcba247447b7cb0be58a4c4dabb7764f486e95badb4fe74779a",
+  "4cd6e3a03fce24e0de41d8a0f8b5ce7103e2cd5da548233ec09353d18385ec48",
+  "5b8f90faa5b6bc4cd1bcc602fe3d596a51cd86da427643f6ebc3ed53c6db1a55",
+  "c56e05625ae6ff156712e0348dbf9e1ecec3f49681816620cad3659896ca377d",
+  "7bfd9c4eaa0f07961048339e163d3e25982a3932a63e4bbcd19dc6d05dce7ef9",
+  "04a8bd2e05024c952224cde4f5c8e6398068a0b6976d8f7871853eb54ee07fab",
+  "7a1944211c5b978b69d90665c339e61d97849de23aeb2845436856449830514b",
+  "2cc9a46544ca74bd2029973aeb876d12acf49b300806a85f524ba3d3d2982fe7",
+  "d2ed1c8db936ac9b6921cf25543af69d7e16fa7b0a03682cd2707969487fb304",
+  "849861f039f772dd3aa6298d30916ae1277650748a3c2044c1597365cf0d5827",
+  "55ae5c2b4deeda04baed0009807e01e4850c56aab5eb39305102b2ce81b86b24",
+  "dde5d80e2dbf93b187d77290a07820c704a801d04f60cf56c15cca3e28363a70",
+  "871d4ca5c38b8184d6fbd067e3ee57f5acf8e4b53c403333431275b6bacb6945",
+  "9a4afccd8d835adff94a5c00915e860577d285a2871b9a2ee68493d859b3ddc3",
+  "2fbb15ad6375169bc5ed74ef196355d73175219b252ea5a3aa8faacbb86973ee"
+ ],
+ "image_digest": "cc2882d9716c5dbfb17b2d0cc4ca7e3011933cd38754feecf1fd65928ea7e069",
+ "files": {
+  "states.npy": {
+   "sha256": "724f0ae5b1310999733e98dff41d45faabc29136f7085efde82bb9e61f614f1b",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "8fb8ca3c7a8c1cc89a723afa4cf7bceba590c43a087e9b39f3d4767cde64078e",
+   "bytes": 434769
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a harp with a carved eagle figure at the top",
+  "negative": "",
+  "seed": 2350015541,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "2f2a828e41f3178d6946d2bf57c38064ac00876564b081cbb66746939cf9c220"
+}

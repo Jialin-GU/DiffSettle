@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:14+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 266,
+  "text": "a man heading a soccer ball"
+ },
+ "seed": 3481735007,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8738,
+  "decode_s": 0.0616,
+  "s_per_step": 0.02913
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "ab7237c6a0f29e57b28d48b3c467cbe5ab0db21f30d98850fc7b341e9a461660",
+  "3a2272ae144f6ef2296fe8b3ce90c8b56665c758c7563670a4a04953fe799d9d",
+  "ad531cb60e057d35d9ee3acd7f7afd2578d26e507a85ffadee939f6114f5975a",
+  "439b85b61c4fea93671f548ffd9f67001f0a764f2ac5a796b291f351a0e08972",
+  "9d84edaebc7c52f6ad930756abc7285579b3a1bdb438b4e678bee481416a1c46",
+  "91705b254afb97a89d87706a3262888abf92a9f5b492f2ec76a08559cb3aebce",
+  "e99d2bdb6ecfe97cc72fb027a281fa2ef4302ac72493ccefa90a4ddad9e173a5",
+  "1a875e2b953e9721a889045050172327fafa4866cde70f3e325044c575cd2a72",
+  "a70256b9ec3eb693ca97856c6eb5a0c44756d180e4e9c2c35ffb9e461beefd26",
+  "4a01ef710e62dcbb01572680e0a435c83dc3ac3e9803f2a70f70a7fd96c9999e",
+  "18f887256862a8abfee701fe963092a5c02887d329b8ede6d6b0fea886a53843",
+  "7f7e138539bceefa870ec5b264cc8355c17b67ea87b19596f2d6c40cdb832ca7",
+  "bfbaaffe8ca198ca3163868df16aa8cebfbf0b2cdf96031692de514ec9129d2b",
+  "baf8a0593728a0dc3f84d447862386a1826e387475ad0cc800511a2cdca4e3ce",
+  "a2d256299277c52344d604e0ffda47cbd080cd1d7f150d5a93b8f205077e464e",
+  "fa08f443d3cdd7a19c4e9742c8c884fb4d469d43ad865f03e57f16f19be95a0c",
+  "652e8dc70a62ba296df546829d7e18e99f6fbd80152d4ef13931e91fe5eccfac",
+  "7ecc4137f5f513b46c40f4731779a70402be0a3c93163e7a295a017444cca947",
+  "471f3f75853e39a90e4bacd8e42c11081dc07568aa90c35b518e0821cdbbd576",
+  "6119bb992f652ed06cfb9b902eab0575de02d7cf746fb317e9238eb48456e2dd",
+  "fa6b273946cd348d45798e4a55307e7e4e0ab71f19987df5a084c6fd48d67ca5",
+  "811e69e0ff340152f4aa507085e4cf392c6335e0b25d06e8fd50efdd5c435c79",
+  "01e1aadb47d224ec7d4a60d8c73243d4864e5ff3431631e4fcf4efef1cb1e666",
+  "2b8f302cef84303d507ea81574c6539d65a3213905c1ffce590a7a00880e421a",
+  "c0dfe9130cacf2564da3e2aa148e7e5adb461c00fb27a940d3c2d398506e61e7",
+  "a709d0050a71aaa619f1bca5e7d53b79e4f56e5b7451e3702746496106db6a14",
+  "b541194f27b5e218b9ce897a07b50494ed2b383057a41453321cc6d5a9373264",
+  "b618a679213deec6f7680b7958e6ef3b20ecee76a6539c90a4ed5d28121e601f",
+  "940600273d5e6cfbf50cebc1697d6b72be2f89c678cfe445a0408ce77cb9ea84",
+  "e82aa05784cc6504aa495c586ceda42be4a2276574878e14d294bbf0240eb7c2",
+  "bba5f7aa9f47a3c381d54fa8cbf86e02837a80c069f24f5f14f768e479a64a53"
+ ],
+ "image_digest": "c21728d16103fb491ecfc30a164fcd1b53a7ff58bd68e6b7be6b8903dad4afc8",
+ "files": {
+  "states.npy": {
+   "sha256": "9019015748a9a5e5f0894be01cd18c676436b5049088d1fbe4227a1a2c3d3415",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "c7476b205dcf0791df5bfd63ef4b56199bd65e9f901fa6230b2f7b63e67edc4f",
+   "bytes": 516223
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a man heading a soccer ball",
+  "negative": "",
+  "seed": 3481735007,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "523d92e9b62b5b4c6e8c37e506150adb4d938a9d9243f51173a35a13c1c8a8ad"
+}

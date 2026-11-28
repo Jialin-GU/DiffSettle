@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:57:32+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 362,
+  "text": "One morning I chased an elephant in my pajamas"
+ },
+ "seed": 3812048002,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8554,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02851
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "afb2df161e6d4a2f55e97bd03098a78ccde733fc4c81e191419926e08e8a942d",
+  "25fbb1d429f79613e088f6af76d0e61b443688d365556ba5e3710d5990c60bde",
+  "c5953defe27203c83b5dd4863a0ef567179a1b2032300a0f782d338556c69ba1",
+  "8223bd113ce4a0519f7a1bef9155ae0c27c7e41515d536506fbe24ef9dccb1b2",
+  "7cddb600d4ce19e8d4afdaae3e194a734bc22559543341481f654c4b68c330e5",
+  "e514230d8b6cb9aa697dc2f2813bd6837ffef27c34140b0b92503f93cac6b8bc",
+  "15167019eaa0d5dfd0a626853060ef09681423dd6d1ab9a0e0e33bd1b4a87aac",
+  "75a5c68bc32ef06b63b845892e04237456077f706998abf4188489e0d686e932",
+  "57acde0bbe95a8b6c5f3439db5de7322a294fdd4382f12b8ebd5e8d9e1d15938",
+  "118a1ea4c95ea73a836bbf6172e958bec702451a27602fb48bcf491c6def14d9",
+  "c2533244c93d7d5e8677672db87130ce73b6673a864596974e968c6dd8d8b01d",
+  "0183fde0b0f119290c739d058ccb36520b38980df87c5f7200b2ab3affbf3428",
+  "44a5f72efcc2a0ee37caa4252b8d1142dbc58884871c2bffe7fbf5b7ba2095e3",
+  "8d9e853459514cd513af549330ba0f4c27d7b18170800be438ad06a846e3fa62",
+  "264d75d42bc9a910b75f5449f145be27fbf67fbd43e0ab3534291239b6e5b14e",
+  "cbb1e2bb6d3d4796b2bb7d51923467865350db663d8e62cbfc8ebd732da2b7fe",
+  "a22523cf3c0c73609b781e088b11d9d7b44fc18bc34595a47de9c861a852cf07",
+  "1a1319500f91d924041bb873a70b84c86521beb56b1055fa80e7a606f01edc95",
+  "14a21c732c48b21e67ff2fdbcb4e1d2a0f1d3462c147c3135e2cfdb58e630a9f",
+  "af8dc942d3d3d9b8a46f82ada2080093486376d6b5660f2d3693135583e839dc",
+  "b4779aa7270b62473d75dd0f1ff7edca142b79ed6d5b3c71f0e6274d0267ac6a",
+  "62cf5278087df9930f3e28691a6690500e5978a0ab08d50ed2732db2884fa22a",
+  "915a52e51c166b32146546cf1e80ca4b067aaf77035f6573b2478c78bc9d8024",
+  "3b91ed87d63753cfe0bd8285a201042339bcc0ead89b512bba9c147cd75883b7",
+  "0cd45c745e767ef75e663364cae3e4965bec8baa24fdef0bf26aa0b42cf24bb3",
+  "1ab12762a15c29c777033c09591e928cd8ac9a847294e42d89136492cd73a7fa",
+  "b5b5363f5ae2462187fa4b58f307a12bd11d1d396a0429cb8b8dd2eddb47db91",
+  "a654a155f7de285b86a5e502799f253a88085b20bee5811502b4aba1b785ed47",
+  "a2a8ada19946bc9eb541296d04fe2bbcd56f38b7b2b4beb8355ab86f5cb07142",
+  "90ed9a0b57955ac3ab0262366c4e6ac882c1fcd674a3328bc1847304b601f07c",
+  "525705d7cc9d6ab7176d2fe7b4ecdff7ec0fe30a57b72d22e42fd4e61205f338"
+ ],
+ "image_digest": "a9087586807e96e2a0c9f79962b234ac1398dab3fea126dc6d0c7ae09dee01dc",
+ "files": {
+  "states.npy": {
+   "sha256": "5a1460d2310f6462af218077a27e40cccc9bc1cdacac906a89b8bcc791b26cce",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "0a06612ff008a381c635074d25ce9c7bca3099c32c72719d4e2a8a98f56e7a15",
+   "bytes": 461294
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "One morning I chased an elephant in my pajamas",
+  "negative": "",
+  "seed": 3812048002,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "289bf3abb3027d64e5bef9ac4c8d6e54021ad908bfd27434824ff5db56e1fb1c"
+}

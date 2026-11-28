@@ -1,0 +1,173 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T21:08:13+0800",
+ "experiment": "e2",
+ "role": "honest",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-bf16",
+  "settings": {
+   "dtype": "bfloat16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "bfloat16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 455,
+  "text": "an owl gripping a squirrel in its talons"
+ },
+ "seed": 2970036249,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "timing": {
+  "generate_s": 0.8338,
+  "decode_s": 0.0613,
+  "s_per_step": 0.02779
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "ac903c5c4439667d79f5b6fafffe13a5223f29c776c96153514fc41916ab8b55",
+  "09f44064eecb94f4f20fd1b6b56f3faa1f05b4ef07bcb04c57245d0936ae7cb3",
+  "ebc16bd4e635c9c578deea0297b793b99ce1b6122fe236c712d260218f7f84cb",
+  "eb44dc5829ea11c8979e01460108e4bc3d18fdf52270b7407587956e9ac254d5",
+  "8dcb8e39a2220db2aff2a802b28ac18b81c5179da371b4a511a11a1c3a77a8d1",
+  "a09cf63e3639f12f76b8b51ef7fd188287d6054e8f6efade7ce1d2eefb96d25c",
+  "c2d78d8f2f4d9aa1a9d7c797daf65e556f770a7e360aacf2fce16007a5f3564f",
+  "979871dbac66a85e36e06be271e449fbbaa31dd3fa49df34a1f16e0176c61139",
+  "67942f940392b4fe190c882dcc49f22db9f3a77c9ff17671006391fdd159e43c",
+  "6a18df443660ed380f18a1d33a5f79a7b062440b56a3e1514a19aef737ed5b6c",
+  "44aa5b8e799bf80e534ddb6e10fe17995ca64bcda0aaa6e3aad3595fc4fee3ec",
+  "e88e16b119f4a8d77531fc983624115a938e8204b9150a804a08d60a88d49c57",
+  "eef8ae38c8cfe231127590e4396565f4cba6a11ecf0dd43f0c7d749e5bfd5a7a",
+  "1683b8d853dbedcfdee7e77f7016cb88504a14944c8fc6e8230bfaabd57f8462",
+  "adaeab4e29d25163eedf357c1260c3df07a4f06401d165ff11b5e72a59d56617",
+  "cb60a98936ceef5b388aa13b969dde3658f14d64bf7c886c789be107fb9f7f80",
+  "f7d831db248bc12423ac59b9170d1d79cb406722f8426e13030e2bf622e20b1f",
+  "841a80f81c9d3cad6094665abe386cdde777249f70b8d22ca6bd3e4a91c5280c",
+  "5ea71a64c62a5117d36b2de0b4e3d73bc21da0bb74daac1c68618556ce3e9325",
+  "9bb4b272ec00445c5491dc44b5bbc3b32ad2437499e8e0611383c34a4edbcf73",
+  "7fc36a8affe13956ae247dc25d9c9fb64b9a4172bd5e8063b32fb54816121dc1",
+  "2b3b8bde67d761508ae6a76d2a12eccf7bacb9e97c9cc6b2102219e2fbb8220b",
+  "4cb014ffc548ba752c37843f896e91697e480174485ab75957eb634e6fd04f4d",
+  "b2b5ef2f26b7f5890f31a921b9769285d0cd351484c6149bdee36e45940e7795",
+  "9d8d73f760567ef1debeb1f4dace780fef01880d271483aa68ff4085670e7afb",
+  "ca973b374e7208a30f1798ebbebf1face7f3e6aa35c8f97a5099b4435749d51d",
+  "25d45fbd9bbba2b9fdb230938e2c502f4e06f845100c62cba9644de042c477cc",
+  "20adab6eae243728d77a460f685dfe4afac8820db2ed7eb23aa59c4c0ce18313",
+  "681c7795de2ada034d428d3a07f0b1f05471c11daffe1f7e719d53a20911e670",
+  "1e091edeade3a3ab0f8811018c7b237962b1a8cc1333b483c6b858a96a5593dc",
+  "89ea0ed898d910574844d38ba492342fd73554df370a5332c0c4580cab857506"
+ ],
+ "image_digest": "f0cfc835a377039495205708536c08461f37c7e157c68f00b4dbbd1f3a1c0537",
+ "files": {
+  "states.npy": {
+   "sha256": "eb632c78a543ba72406d4afd05a565bff731f197adb9db42fa5fc3af124a50c7",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "50136ef9123f9824a51f8f70a860fbda183b3f8af1f44df28a4e73ec0473e158",
+   "bytes": 470005
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "an owl gripping a squirrel in its talons",
+  "negative": "",
+  "seed": 2970036249,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "8ac5b30307fb366997c47801cc6ea419f2484670f9565f0d8a9858c5476aac81"
+}

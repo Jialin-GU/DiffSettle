@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:53:39+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 161,
+  "text": "a series of musical notes on a black t-shirt"
+ },
+ "seed": 3853036263,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8528,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02843
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "5d0d03693b24878954ccded054dceedcd9e8ed8b162a1de8296831bfd0ef1db7",
+  "ce3a21c9ba409dffdd0cf882356c19fa6e3232ec887e11cf508bad4e5503649d",
+  "b594f024474a9fbdbea5aa07065668b8b44360044c36879b62cd7aa2a0631bd9",
+  "138b34b83e47caf4f6832618a8187d4f75695d39759594f6d615739a4e3be318",
+  "f0f6493d9e8037b6ed5b02e97d54b1f665cb211b6c7782478ce8fdeea3b06610",
+  "3083ee4374de92f0e7925b89d93d80ddf9ce2342088890fb3d416d7c1c94f6c4",
+  "d4db477507e5f3f7c3eba6afff37bf0d299561ffbf9d2123741b4cb812c1c2ff",
+  "72063d4726c106b843b1a72e31124d93ad23fc23728583c527a5548ab6078e3c",
+  "653684f739d28db774aa7ec90afd5813ac884ad817019bdac573288de23e40a9",
+  "634c80926f470170168fd3d950ff059a6873ad4450a7a8a57b33fda8be7ab44d",
+  "95da3ff19d3ca2e1fd96f8cf7be40276589e7886c94fb5fb54128c877111a3a9",
+  "bfea448fa795d4820e8a0a534cea6d9cfe1d93741e1aab22922de75612b83fed",
+  "f0e080fbaf2c893e5c5330032bf2b668fd22f4e63f9986fc8d20e8d9f8d0d6c6",
+  "8b41b7fbdb416eb56c3a5756ae481147faa3319a47b7070796c113e28b036466",
+  "2ea893afe492042eb8924b603145d606f101952b2cb462ed811f92f22e9546d8",
+  "adafd228ed8ed11e4bac216c4bc48bd0a506e5a1c944c7e96d570d206c470f28",
+  "c4cf580a22ce98fb2101b08408a5d68bbc0f4e5cbf0e9d1e49dd63bf4de9ecd5",
+  "ed8e70b731e744d3672503170836154eb428e6041cdb87bfb337c68353da0830",
+  "230e6f9faa5995cfe97eb8719692f9913de9edc38207619be9d9fe8749d93cf7",
+  "d9158d9c81bc624820a3c7dbc352ae45e0f34c538cf621259e1282633619e6a7",
+  "bbc4cb590e3b513f46529443d7a3ff7586d720d1d51fe6f718b28d7d239738bf",
+  "975bf87f645924f434c73d681efe9e9fe2169069c5c0138f6dfa3491adaa222f",
+  "b325bf96d677f76483b2c0485bb3fcee8d1b293eeb2c1f7d8c60814e782b6188",
+  "75f3bfd5a9796fbc338608eeffae47175d1bd77b8a9b9b6a21c614f6f01b0165",
+  "94ebe66789f41b6c23c704a406b5f9d1abc49f522d40438ca86f99bfc3ff1223",
+  "27836e072c5188eebdd9cc5e844761123ac2870f8216f9cd7e1dfe61ac82daa7",
+  "9330b5c1a044e0bcceebb5f60820c04facaacb3c701cd9db8080bf079597121a",
+  "a41d3f1fea2508fa615cd20f8c72b4a4f8a8538693a6db38bf06a987928e7822",
+  "a95e866a890876b5bb5abc2c32fd07362c7ffba2a2d081d07eb6e61a23e3cfbe",
+  "52eadcf779c40c95dfce2f7549919c4375fbb64e0b49f20f1e28eaf6a1d19752",
+  "3254958285621a329cd0db05238f6136ed47c6c2e7566c51966b014de0f0a896"
+ ],
+ "image_digest": "2b1c18417ae7057c49543cc3a8213c31ad18d314a18c8777c63dcba621716048",
+ "files": {
+  "states.npy": {
+   "sha256": "62dd51d87c85feb47fe593ec61f2d361198895c780a0ec508e37132619c772e9",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "d097b9393b15f35ab8ca4f3c3857e371d75fb10132f61cf19d04b234aed7f8b8",
+   "bytes": 351999
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a series of musical notes on a black t-shirt",
+  "negative": "",
+  "seed": 3853036263,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "ede564530ae01bf5e38b11ce19ae0a3d307075e7b546954cc856b6c88cffff3a"
+}

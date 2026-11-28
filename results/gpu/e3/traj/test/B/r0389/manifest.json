@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:03+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 389,
+  "text": "overhead view of three people looking down at the street from the top of a tall building"
+ },
+ "seed": 2494579386,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8639,
+  "decode_s": 0.1012,
+  "s_per_step": 0.0288
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "1812416dbe53a6123d87e510f1bd38e4fb5d4772ac3e43548971ffad3a68c0af",
+  "25cf43cdb22f6ff2c83d038d7f547d8433abf612070d98938d852fb06b9ca6b1",
+  "2aff25b6b6d0d2d749e7da581cb9418de16727f26a9dd88ad8e01da32cea5ab4",
+  "2908238e2a875260ffbfa52e81cc69333a8fe506ff8ea8089bc807677aa3b2e3",
+  "9e7edda5580e19de7427c36de0ea5bf631e56d5c64c7b24d7fac88bde0947d3d",
+  "496b2c321cfe260f38c5c43f40b780fd847c09eb926a2583df831f755dcdead6",
+  "3a2e4abf2b5b1c49d4065938b22bc8028316fc0dae56f947004e5ee8519de716",
+  "06ff1eb563f485a4c186bf53bf59a66eb6d64067b352e8b69355e09389219197",
+  "edc0a2fb46fbdf8342bf2f79844d21b72b5cb6339aa29c54ce43bdc035bfda65",
+  "45dfe7104f190bbc2c7af0f1012c99b673003a8c8c21213a97a97f7cedebac4d",
+  "661b6725c002b87852b3fe4770ea0a3025b22daca70941170ffaee0b76a02b5f",
+  "74dba03db347143522d4586034dbb67f05b23a50b1af66a9fb6822298e3d6f80",
+  "5fded9b25e91ed02af11dedfc619e1bd622c578aa85438a5e0a081448dff1f5c",
+  "2b703bc0e6a95ef63595c79cb7f56f7ba2a08edf55fab4d0253135f6a852d72b",
+  "1187e3d483a27cadf24b57bfb220be5deefea06ec78381d16a4ae4eab1d79ae8",
+  "9a393630b3d8d3b9e3769cfaf59068031e0939076e5ec19e73c5957e55b2ffd8",
+  "15fba408f1438a15a83a12904e175b1a9d7722bd7fc14a235fb56108feffac5c",
+  "106fbd6da99604c1b50fcba9410e239798d5cbf89ca2888d5de3249271e95b59",
+  "15afb979939d5e9a77b8de0f177bd4adddadcc54b204a69ac1f58e9e2eea7b24",
+  "eb20538ddd7070155a41cca301a5dd46f55f2607c318400047e76ee66fcbebb2",
+  "a9afc1637ffda3e949f443cfada63f2fd43abff02b1125b3b66a135647a17703",
+  "21dd8369d1aa21e9e6c23c67188d4568274f1fcc06a6b0ec58c4a52ceb865b4e",
+  "b1ba40a6f603fea75fe9685f6e3ed775c0ac700b1f8c8697ec7d891113f16b09",
+  "7aedea08d7ab3dca40f4a9f5a25b611989a36711bc36587fc4e316b3f04ddf90",
+  "648bc83336cf6ba7aaee4499e9fef5508d9b24cb13b588580583e16f96a0f9e8",
+  "9bd4c0616d05f065752fe23faa40046480fd7abdd0adb37e1aa2888377d2ffae",
+  "5df4783850b1332793c92656cc867d0aba60bdcba9573ea882ce4189a443a70c",
+  "f294b677fe58ac9f6d2adcdf055356a3e704e63497aa18ccc0f92b7c0ce541a4",
+  "7154712bebbb9f5529685defbac26b153436b33a6c029e70a32eb82db2373ac1",
+  "c9f60340377bfe525e773b10cd7da62d2c69f70ebc894a1f7f6daeb05c8761ae",
+  "671b4334d9763273adb310263604e427a1473b402bf6842de6b712449fbb4352"
+ ],
+ "image_digest": "6f42985c1a8cf45fb43938ffa01236e635aa9681b61a9a49a1985a2d807d3818",
+ "files": {
+  "states.npy": {
+   "sha256": "1cfa2501c3e62b97f0913249f7b5b86110ef636f018ece028a6dcb81a644783e",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "5b2b8d3423242c5199c57506fc47c68132a255c879a4252827588b5f13ce6c90",
+   "bytes": 534978
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "overhead view of three people looking down at the street from the top of a tall building",
+  "negative": "",
+  "seed": 2494579386,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "f658e8f77d526ac2b7b8d066ac12c4212b88b7fc803f1410a79b6fae262311de"
+}

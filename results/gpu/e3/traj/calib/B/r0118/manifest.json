@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T13:16:51+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "calib",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 118,
+  "text": "The Statue of Liberty with the Manhattan skyline in the background."
+ },
+ "seed": 1133800705,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": null,
+ "timing": {
+  "generate_s": 0.8309,
+  "decode_s": 0.1013,
+  "s_per_step": 0.0277
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "c7024291e63271cffe074fb2f5d8d7514378b70284af522b013c6d39786768c0",
+  "b765cfde770f0b0bab8a472de175871784ae54b4f0872378606fe27755c345b0",
+  "ac0caa6a68761e83bd03e2bdd8e67785ea8262ceefc7642d1f457778b4e27f98",
+  "0928ca208d0c29f5a19d00a6bb0a2a9ef9f10258f8e50062cc9800e7ca52d8c5",
+  "814c759a74cb9b24d70078a07a4a2ea44f2ba20af9f7372a3c8089d1ed276308",
+  "9f6a769aba0e24c2b0a2742f853dcc00e144178a9a3484c220c9d24b5546bd84",
+  "32c938dac13ddb357b398901604f2b936532f4aa3fb8132db4b78178099b9f45",
+  "fa039dcd845277d067c370314dbdb9c53739f164894eeeea80d614fbc405e1f3",
+  "493f45d55d31e7a78636aab54a11114c2b4562d5226d437759990152193f3ac6",
+  "4046e156b3607e64876fdf5956a67799e2033b7c54f055198717bf097d08e3c9",
+  "41377187c87ff0cba14ea65cb866b7ab72a5cb8d24820c97cbef95e9e898cc9f",
+  "4fdc1cce04ea0db1f3980f05bc55714efbb3807f91a879c07b447a55e259c23f",
+  "363678c60040a4addba4491087c9db5f36fbc3e44e41a6b2b12626eb09e0b005",
+  "64d916a202b1ddd5ff0db25c07e4633917a5343dd4220ceab1166ded4eef1ce3",
+  "39227b135f93e3c02cc4db41aa7478519abdd2d302aeaa644339cd9155516f58",
+  "4b6625fac27700f3002d839b01953ba78147fe50b135972fb652caea6a03bea6",
+  "0b46f20c1efd91a914e6830e954ea1a94fdf9caf850ee31d0d8b128caadb8bea",
+  "80e0a239efd7a9955e42dd9303ba45b537b060e6531312e5ffa31027de3c1b39",
+  "34e2410464da61c579dd87894deeaa55c545046716df15d8094cd5bb6a541a5d",
+  "086513f75cb8f8870372e252d312c423a737755d3ee7ade0fa0e4a0d6651b885",
+  "0f0fde942dd81cd0d22a91bdf734cc5cc1e268d71ba489a1ef2565fe52f92e7d",
+  "950ad29b6169f50651fdaeb44a08a520de0ed05aea0b913b40564e4540c3e65d",
+  "7cb983031627c07337e9e000914376ce6658cbccb25c613402c748eeae902244",
+  "a845ce29111d4f099d352adb87e16cc865e97111335ee09157505f84b9f1d49d",
+  "b4a2bf6bc0c2dd67f355609efb6224d8fd7ef6d5695b76727a06af1f4413de56",
+  "79a09778d7365b1d06e3abba3c6050b38aca5533c40b1245743ba7dd034fd4f0",
+  "b3c4949d6cb74e18dcbcd21974cfbecfc4aa4b35f1e325aa557440b87737dec9",
+  "da314ed176621b64cef5e7b60861806ddcd153a04765f6daa2eda2dc6b4379b4",
+  "f141bd508d93df133c98036dd5fa798fd3093a952bc6ae7a38a687979869ab54",
+  "b4fb0c0d3c99f40437a0d9098a4ce39e361ed8c7584aa4f4baff503cfe65045f",
+  "131e6519cd9ac0488b2321a2516078996b9561fb1a6eae00511dfb4b91995a63"
+ ],
+ "image_digest": "e26d7ca9989899bb98f0daf2b4b499992257c233358604dc8bf25fb614860b45",
+ "files": {
+  "states.npy": {
+   "sha256": "84694f4dac43af78c224a48886f66e4d645e196ad8def5b1207ff455d59ed779",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "38553b0711f6bf62488fda6ccff5003df3b9b0aa22e10772880cd4f92599dbf2",
+   "bytes": 334275
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "The Statue of Liberty with the Manhattan skyline in the background.",
+  "negative": "",
+  "seed": 1133800705,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "423d37edd16d0ff92862fb82858223c89002d7681c257042c087e6ee9fd4c3a9"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:54+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 277,
+  "text": "a boat with 'BLUE GROOVE' written on its hull"
+ },
+ "seed": 1029743257,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8941,
+  "decode_s": 0.1013,
+  "s_per_step": 0.0298
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "92c80c8db89a746c9513afc0ec844ec0f015b01ee7d0d82b4b6eb56c8a46d7d7",
+  "a43e434b0a512622abd4a9cd82177193cd95d554b8ee6fb934beec5a4b4be753",
+  "ea74b22a1d2a619c5569b4192f0cbb2be8aebc645dd1bd8582b29c0945ed2200",
+  "13c063bd27ea6f7e858ee2de884e055e3748f1abd15610ffa5d70e69b5b79eed",
+  "ecd7966e1c35b0b8a75182112a967cbc3f64094598afdb36380cc25cfcb0d63b",
+  "148ad7945cde222c077d1724af9ae573d11dd622ff9e06a7e8de7ea686b8b03d",
+  "d83b62cab771f585552f9ce50d37e1d086cbf38024ee58eeffb052cb1923660b",
+  "6dd262985970d4e75c0be6da78ba72a33f02ae52fcf9bf301c8b65667566890e",
+  "5703e7cddcb02cdd18b21e7ae7cc485434f04463ae9913f712a9eb94b7145e8e",
+  "26819723fc6504e2ed6e6d3de80b26bd95dbd36b3c73d5a2b78627d4871c94c5",
+  "ece7d8ce1f09adacacf6d158e7ae5491d3ce9db41d943b805add56ff40283a6b",
+  "918e5949ba60e3e62f89bb92edf24f3d85d66f77b078e5ab470918fe7fc04022",
+  "3cd859a82a77c642db9c69c0fd2c6872c2e8d2c897cc9d20accbd58a0f351201",
+  "5b8c41ff6325b710a11ad5ad1cf45f196b96279f6a127397909eefbcff567f37",
+  "f0eb4dc42342730561e0d5accb6451c451dfd957588bd7545893d0eb940b8e56",
+  "61cf4c86e4cc4c3b82f6fdea1bd751f6ad656f77a809b43bbc5ad8421aa6fc6d",
+  "3234289ed2a162c9bab33d75d64e856c763813ec94b50c2a0c4ca4dce2db281e",
+  "104b50702173112e17120b2470d028f38c64d30f5772404fc044ff50b2529c44",
+  "d19bc0325f7dc62335df1a9017fd72b2a8bffe04bfd4f6ceca3cd7b6d4abc99f",
+  "dfafcaa24dcef69d4d2d0125bf767124d185b3c0955b6befe79cdb127222e95f",
+  "97a003b6c962d3f0f803ca94c45765f8fe240cfc3dfd0ed40015e40f8ab46e81",
+  "325b154a46dfb472cb4fef9a8d33a7b72f8abcdbccaa1df4a6ff9c4f0a628730",
+  "3a2b6a4f428c264f65ba8c0d39fbbad2dbe488daef8859c96da13e9fe4a9277a",
+  "ddd5cb2ba012ba8553cf6d053a230f7cf08568956b3e14627fe6905cd86cb84f",
+  "3ff26d3ebb5c333ed29aa03118669576e3819ea7611074eec3140fa19807d8c6",
+  "359ac55314264757704a204f891349f425fcf9f623a51d0d975917f50d35570c",
+  "4b4025aa43c991af83265f2ab825dc9eccb87495315c07ec4a841c71f4e87255",
+  "8a18cdf74b7fdd54987f88c760c1cebfec9b4faec7f480f0d48090694c595d04",
+  "5244b259a0327bd6c406df545e032ede2fd2c9a2048f6367ff8cee18d14b351b",
+  "b8a9a5d896715911092c8d4bef99912cef02f2222ee15c20238e30b2f8ed4db4",
+  "0d5386ad8deb1f8d9b7ba2cfdb62b1331628e4ccc4a6df1beef83e4ee900934a"
+ ],
+ "image_digest": "10d7680482b9402d55d7e5efddb9a53ee00dfbd752b158087932f6b9274629eb",
+ "files": {
+  "states.npy": {
+   "sha256": "f625acd8bd3edc28b46f04bed01128e62ef9a2ff427a2e14efecb96f0fc508a6",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "7dbf5b0fee77ade720f0e996eb5d0e98f2f9ac9e42582f3a4dce2656ffb17138",
+   "bytes": 342566
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a boat with 'BLUE GROOVE' written on its hull",
+  "negative": "",
+  "seed": 1029743257,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "fdbd912c805443a11818ab0c682216fc9aec7bd1ec95f52139d024de210fbf08"
+}

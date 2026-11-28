@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:57:10+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 343,
+  "text": "a macro photograph of brain coral"
+ },
+ "seed": 958648823,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8594,
+  "decode_s": 0.1013,
+  "s_per_step": 0.02865
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "8f268c70b91db77923efdebf1b710cb3bc62ced7995554d1f550e88506da78b0",
+  "21724f3eb6989998e0d3d2b8907d4e088e0dc7f60a9f92bcfb006a9915fe34d0",
+  "3a1560c7daf9d0b1911d8a15f47530d0662da10f155e427d0c5192382a706f28",
+  "2f742ff733e20469681f8543cce29a7e611b8ae62c6e6d739a5200c3975d95fd",
+  "a4566a7e8d860dd9ffcd0af9d785e9b9144bd18cd85b22486b16dc4a00e3699e",
+  "2cb3fc591eb3637c32228c752b998f7994f19d4340ff672c38f7f202e270b41e",
+  "789b0d13ee8fe3b6da6f5d5298e05a3fc0a2554ab3da8083f47754c780466168",
+  "a243a2b103714f62398a11495d941691c1c53e2adfcb12cdd04ff1140f3428cf",
+  "8c6ab613750c177e40af2e0210d40a840cc8e961151b2cb96d5446fad284fbda",
+  "f89ebc71c0cf2cf2ee5d45b489ff37e7e2fe491cb07fc436a7f0e03d20469fed",
+  "309a69e5843c0d616e28819005661dc523605c034200d0cdc51dc6b857380a85",
+  "c2c50e5fac64ce66a1c958be056cd7ca9cec94940ba43548ab7c6dc3e3ad15b5",
+  "a478b878eebd7f843c59509167e9eb92915e075b4fc30acd88479698e42de0ba",
+  "240c54504eae34edd91dbff0de7764f8a111d1b21813c3c7ff7c62da9d9fdb87",
+  "40874d0d6f154b12fc2b3f9c62543ca2675212c89a37578d12925e3ac6d1dc3c",
+  "f7c5ae2f414b29778daa3b30d61ce85b343e2d789632e389ab739a1da4b6b1a9",
+  "51f27842f0a50f7422b978ad2ece579305d9105ade1ae61d0951ead07aab57d9",
+  "4a9dfe413026ae0c43cdf3160d8adcccc6dd90bdd05913c90b21e8b879053134",
+  "a0db80d5b49c0aff437cb6a1af6ab7d78f314c9ff19b248949486898efd809c5",
+  "b665100121b2c6d5ae7eed7b1f5fb83ab5a1694b05c5b4500038a2b8b4855659",
+  "adfa8d00d621689928b8b7c6ba4a6f2a9c497cb09c7092fe73920d1765edd5d1",
+  "699adb3fbd4f8e85e1149601f250db2271d89a92f9178ac913f545eb1d93d38a",
+  "39e11461ee5ef73f2fe28b6d6ed34de8909548b915d1c33f960a2a015ba3c806",
+  "ccfbcd410151f04bc5b2ca7c1b0cc38d0282212bf92c5702b2645cc40384a97b",
+  "c00d1c50f14c8592cc31011fb3d5bf2c602827c300db9685bbb637877844a8ec",
+  "565e7cd591e65d2e345ecf175924ca3321e2299c0239702de9713d785769ebc0",
+  "8910f16b1f666897eee5495b2ead46c779432360538dc1bb5a15e2b15050567d",
+  "0e202c3be8b2f183c184e56b98a8ba61b3d3ae1e1c261989fb43d9206bb00886",
+  "3defa2572d7cd00ec551ad37b2083bac7bac9a2b2aaa898ded443546af8f71c6",
+  "0214f53d91083135a9a9a2438198dd537720b2ad2937465a442572a85c134513",
+  "320df3268f38d52e8574ba25e635f89ed2fe8173d14c408a44cc20194e68cfb8"
+ ],
+ "image_digest": "b8c58d3af61de4e4a83606c215c3feccc4a9a9d480061ecbb17b15a79ff34e3c",
+ "files": {
+  "states.npy": {
+   "sha256": "1145dfc685d66d87e1f949b391f3396462b5f8336d5a16e757244badb00729a7",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "1f41f4c7b3fb2cabb8053044a10f7b5e0cccf7d24194459a5a5301bfbfe446b6",
+   "bytes": 691959
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a macro photograph of brain coral",
+  "negative": "",
+  "seed": 958648823,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "d46223b3b0718538f9f892651fd76e5f11d1f8467c79cf4449f52d5b5567094d"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:26+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 224,
+  "text": "the eyes of an owl"
+ },
+ "seed": 2884927693,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8669,
+  "decode_s": 0.0616,
+  "s_per_step": 0.0289
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "e9dcb810e63cfd94a2293192acc01c7b23afcd1328ab0ecd8219273f65214612",
+  "942a61ced6783e484dc266d70b1079a81749e476d094d7abf0d30010fcf1e28c",
+  "fce9aae4b4acaa97c6cbb7312ff457b211f470979a0a33a3962214a0800949ba",
+  "2eae56005159f30eb13ad0faa6b163d656c9905d4361920ffea5649e14d6d149",
+  "aa94eb6e0a6950d7fe1cb42dbf9fc9f3cc884578fc260396098449093b2260c0",
+  "cc9522132717f35051aa5772e67b6f2304094e98cdba1b2ad161722903f932c9",
+  "b47d56131cfd5ba6574f49c97c2cf5397a29d70e684dbbcf36649f34f63846b3",
+  "7b0f4e21c3c90c20082dc83dccc69b5f4caa7bda6ed92fb926d22b50c02f4c37",
+  "47b13a6edab96d348d653440703958eb6adba1b1b529c1f1b4aa81de1963f740",
+  "ef1a4b6a44596323f21c6f1f15f6c79ba2994ea75d01da7c24b9d701dfdd838c",
+  "4f6862aab96b102120fd77a7456c26ccaed57204dc787ef1d69046a43d095245",
+  "ac839c348d21c252853ec2e2a9c489c5a2d54b76fd82655b25f84336ac175cb3",
+  "d2870d87e94727f62d37bf5b04d97ac623c77e8291e4fcff92d1dbfc57dbe8e1",
+  "6b5c5f5e5ba8b26d32e028a479cf89265d6c9cd4811ee48d5b1385ea5981bae0",
+  "7aa4358c3ffd1e56fe6d1fc5df1bbd52842363704b8594e597e9a27bf2dc327b",
+  "f0123e3c0ef5f92b1fbaabf3ed26b8e5b3b98e60fd354b4eaf59680d37cedd15",
+  "0cb27ecac937b2a062010be26f1c7731dd1bb4620ca19aa8881b8e07798bbff8",
+  "1e49ce442757116c417008cc050d0dbf7eb041452b1334c3b111db5b258c5c4f",
+  "7aafacde5f139a14430a1e43d868f10776ff0f64c42ca686e382d88c76fdb263",
+  "e57ca520ea5e2d8d9607d1e09d32ce2cbece73d91b658901e272aedb8c12ba2f",
+  "7f9b1264560011eb12b2d0af861e4dc3761e61613e04fc247a3150f9c9a85d2c",
+  "6f2824d6f69f1d7ad42a4ff5abf1592f5c6af28f05b2bae05a4681c7cb7b13cb",
+  "29be5c1e51352185b5a06799725113d5655989987ed125f38c9d91600fb523aa",
+  "a47fa3a760c1a663b6e8f3ce234a4ff986a532be22b7c45e97f6b5e546e67582",
+  "2dcca46c083b2aec822f10f69f7d2da15fc675860e4f5b2022b0a1ca124a494a",
+  "4cc96ca0bef67b62fdf6ace5b953eaa87a87cde34b895cc6904ac691702c57d1",
+  "53a6c4d0fd08a2d00ad0b2cde4034dc7d35f6a48963ecc0c34b77eea5c2f26f9",
+  "cc6f9e375c68ed9b051b49f713c18596a6e80803ce4338a2fe54496ff0b94c6a",
+  "10f15d410ed206f575293c7e74d8daa90a2b06237427287e9b6de0787a0625ce",
+  "fff81dbf81915e209b54855e829194ab43cc77a2d5aa669fdd937f249b42909a",
+  "2800ca06f931c516027dbe6a624eea89a725b2845b11003d1a938a3b5969cb95"
+ ],
+ "image_digest": "12c7b0d8fd0fdb696232578b50467992c292acdce8fe48564965ab27f8ff207e",
+ "files": {
+  "states.npy": {
+   "sha256": "53a60e2946b22da390edc12241ca863c35df8801c6efceecfc045a4e4f5fe04e",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "a7d06e9b3e135bc8048b5190ab8c447ea2617dd83ea51a4b3a16689da4938e2f",
+   "bytes": 450734
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "the eyes of an owl",
+  "negative": "",
+  "seed": 2884927693,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "72c9d119095185d2d7692426162687ea9e5425248145a54cf90f15abe4b33c78"
+}

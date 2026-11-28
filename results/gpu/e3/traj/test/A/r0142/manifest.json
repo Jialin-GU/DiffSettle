@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:53:51+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 142,
+  "text": "A shiny robot wearing a race car suit and black visor stands proudly in front of an F1 race car. The sun is setting on a cityscape in the background. comic book illustration."
+ },
+ "seed": 2850840119,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8432,
+  "decode_s": 0.0614,
+  "s_per_step": 0.02811
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "a95bfef0eee459299b11291e7d1557c8bda0a1335165cb159685e957e6b88909",
+  "98fe8dcc3a8a04249fabff0e38551b1e984f2c8489323eee2cff82e775cba0f4",
+  "671c5cc6eddd5788f53b3857d42fcb8700cdbf99c417d6c486851923f625cc3b",
+  "3a794aabf26c2dc5341d158b9987bb56aec8a06afa3e19fd62d7d582ad766488",
+  "00e34e2ffca8c90201177d74e6c5844515ebff517d69b24bdf7afd52f8eccc98",
+  "34ff5c4818fb359c6ddd8c181e0d37e5f5cee9eb9d5bbefc282e69e541266f3a",
+  "8dcbf251e53c7c43b39f37afc435d678b6ed88c8864d5ba691c8692cc40d2e95",
+  "b4c29c53b718a10ecf3015b700361dfa362daf3361620bac7210316066913ff5",
+  "6dc9b08284aac2682c3919ba4ee42aeb08336fd28ab54e64dfb7d40851228e54",
+  "36c97cfed9748822a69abebc85fcc8f1f71637d6d6b8e640ff874cceb8fd1e4e",
+  "1a0942462230e70c97f62b3eba632f715af73bcc55f0715a96ed808c1258ce4b",
+  "dc6b739288cf7e1ce158d0514f75beb335ebbb9277a46fb9e842d0e336444cd4",
+  "96114e5787c44d9ecd23c079daafdb67b0681812dd0dac0c7ed66c2002d9c3c7",
+  "18e4f8ba6358078a4cb0edc96c2c0cdeff8be7db20dd11031cdc8055cfdd73ba",
+  "0900886b22aacbc200915ad5aa9deb0d6aeb2335283b8f204b1bac41be6dedd5",
+  "8bdf6e84d8bd643a55f4079468546fe0a174aedf460795493da508894b59e844",
+  "9132561198f2d33e8c02deaf8998a8184067be1cd58c2645633e4c3e76be7a8e",
+  "76dd5cdfdbad88eeb585d0d6477a3225a9752ab720062deb7f84a2864ea78b4d",
+  "ebdb87587e76223c8996d53e04522578db619f368fa3a9cec7e6df31109b5093",
+  "37174d99bd1a6dc8b510a351d2096aa0ad253efc39a4cee55f6ecf543f2864c0",
+  "75b0c9fd62abefe488a13b46c1176d040fe3d71c63759549c7677ffec81adf8e",
+  "2b5103943fcd76f6bd248227bffecbf7eb0d49c123c70dac0cfb7fab17dc10d8",
+  "c8839ddf3c6adfe2ecbcb765577f7cefbf6a0e7b16104629c46d6328a87abfe6",
+  "4a55886891e3f307b6f0a3dedb042353fb902fce3f716a328ca113c6304c8561",
+  "698512728fccef886bdc3ca79f4e0df72ac37536845184418e5eebd5f73787ed",
+  "574c04515da5a6ff537051c56ca3e0fe990bbcae45db042a019eda4007d00c76",
+  "d131d3c321a55bf52a8eee110a77a29ffa9b209ff46549ea5ccd71cdc9a06122",
+  "f3b9a6ef9e2e54e817c3722e209095fc6ea97f316af2ee85c907d9fdffebffb8",
+  "b9ed51145e2cfdbd5d42d486babd5f030b7f1c2c72d31ba9fd892b2fa9828731",
+  "a1b3b8a83210057dd1e8fad491aecac99b92943c4c5ce9ddc816163e101ca50d",
+  "6f739a4264ac1ba72ca69a4d099345ab1b1b9b73ce3730a020855991b0e07b3d"
+ ],
+ "image_digest": "bde7021dd4154adaa6bf3d53fa1ca21cc862faed435a8f5f7f96afb0904d140b",
+ "files": {
+  "states.npy": {
+   "sha256": "77651f6358db3305bfe8618fd78c042e1600520e230608ba1634b92776f670ff",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "c19f061bc3ac6e225cd063c4665553cb34f6f187cf00886045eda79abc686b97",
+   "bytes": 274575
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A shiny robot wearing a race car suit and black visor stands proudly in front of an F1 race car. The sun is setting on a cityscape in the background. comic book illustration.",
+  "negative": "",
+  "seed": 2850840119,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "5d93ef1fcb8ab5c0c9bda182cd282454bc40e218ad636d0bb5623f63ead8842e"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:43+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 396,
+  "text": "A heart made of water"
+ },
+ "seed": 2342673491,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8375,
+  "decode_s": 0.0619,
+  "s_per_step": 0.02792
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "e2826bfb5712906ffcd6a8d41723ab68dc22ced9e2cdd84aa264c69be7dcb5c9",
+  "f56c95bf83ed76623d6185983e0722418ce6c38679b5a8a574de2de9b8d6fe39",
+  "0b27dc8028ef719b832fc07ce9cdf239e8c9e231ed9ab41d912a737d89f060b6",
+  "d0e5a1325a0f267e0e2084496b1de9150b5546cf66a488f9f163937bfc5945df",
+  "3aa16ac2fbc44b8d83c9d2806339df8fb9258505fe0d5b4649604b175d3de8a0",
+  "9923ea07793f48d8db1ba68f8ebf945f37ea1e2c6b01d54de8dd3ae15aafe146",
+  "6450fc6d9982697d2dd244679e0aed8012f371fc9b6273a22772941fa67d9278",
+  "af264cd498df724bbc3b1b28ba786f309df0e1c4b9c748c5190c21640b80cb69",
+  "1b37c45aa26d80874ee9af9730a0e4cea9ef62e81c6a02073ce121f65c428bd5",
+  "34fd9d444b94ef128a1168c097852dcb36f02d9de4077b639579148e243ead2d",
+  "80ab9a512702137de942a05005d017966be6cf2de60ea7438915e63420c31938",
+  "43a3d54d5dc22627ab2f9641bc383f648a47fd03dc7c9eb938fa8a545f0f6629",
+  "774d1a5acbd159272c1bbf1ca13caebb3a062614d29f1325fc5da1adb4ab630b",
+  "bebbd198fb736458116b0f7a49fd7c8205fe7d3c0512674e9a1f68771215558b",
+  "5280091c79bb993f58366b24e2e503fd6b9fc9c65452a1e8bdb1dddce3f89196",
+  "36487041cc6916ea686a5f65ee49078addce98389bb0009cd605283c2448d769",
+  "2b0f23e4d4ecd8dfbb27be436819b2f4b54df41daeb88c34865b2b50351687a7",
+  "12a320674aecb6dc276520d813bfa4f9c9f6f367cd6ed14bd9c91f31c548c318",
+  "5ae3104ef865382aa8fbe637ea5f804b499c512ae9483cd0dd37fd650ee3dfde",
+  "29d3931dea38f068f672f0b3e7fd74548697ced7fcedf3c766853420e3c7fd08",
+  "43be11f5e5583f6fdfa6438ff42df5c6dbbe1dffc74f888ffd6001a34556d26e",
+  "052d806aeffa1200b92877c690077f2b1df9ebc654cbd6453d0a61a3b5a3c04d",
+  "7196b94d0907901d192ae18212946936ec3e7d3092b95baf2b9d76b44780b766",
+  "83d8b36f1e317f8ac74e5ec987e2f1fa20d9738c25a53d2bcc66610353aeea32",
+  "417a5d43077127e3fa009372444647e9274797e3229d4d4adacbc675acb9679d",
+  "cb8f806d41bad63230783340c5be58ace50f28430a25f92bed840877d841d5e4",
+  "fbc8fd871c8b1e269c3998f5d1a5ee30ecea0047e20a3f8f78df8c707f3bb00f",
+  "b05c240e00474b50243094723f77418a101de6a3d8bce829c214491e6f23880e",
+  "53404e94b4f00512f853828985cb8d0cd48629c0fc4da8259bc02a7dacd27409",
+  "19bd14640ba9cb096a34497cd894db2d4c781c8ce7da43a06d31887ad36dfa34",
+  "e9c68c627c15f4829ec538c1e1d1f93a5ac2e99e9819a4124ffc7795153eb877"
+ ],
+ "image_digest": "99e1ece4bf5959b5349a1df99f35f1dd050e656a33d6395bbb78518a4b058a28",
+ "files": {
+  "states.npy": {
+   "sha256": "1d12ec05838fc3331796e3c7dbbbdc33cd34263fbca75f39e2ec212133077458",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "3fad5ec6427ea46832b71bb5030a3e35f0259f92e2790771adc0edeae2ba1800",
+   "bytes": 549686
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A heart made of water",
+  "negative": "",
+  "seed": 2342673491,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "9e075ca8bb68499e003e48bd9b046af03e73011bc579fc9581bf784b7549cc74"
+}

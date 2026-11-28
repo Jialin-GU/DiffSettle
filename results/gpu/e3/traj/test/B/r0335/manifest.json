@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:57:01+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 335,
+  "text": "a cat sitting on a stairway railing"
+ },
+ "seed": 4259271311,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8634,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02878
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "2d5ebfb65b350dbd4ae3945f9547f0d5e3847d4046c8fdf495f11302f2ecdeb9",
+  "ae24623758e7c796317d968aa264d48c824f5cf8082ba720b4c2aa3b30c5f587",
+  "7c16418fd5275df9e56361dd53d951641630db4de26918c0fdaa5ffca491dc1b",
+  "c7daf281cf4aca3596a5a5d6846a5c77716840b9eedf9f7e9fd600cf8f300201",
+  "551e13fc2b586d02bb3206bb886ce6d02b7d5b6656bf6b9e2a432bf058ddb521",
+  "8100b09f9bdbb407c54abcc554d0cfd7e2183f8fbb30c951822869a2cd302a9a",
+  "6b90228b752331c70067df3ceb519e71c5a2c1a21b973f78c99c7cdb89a1ca41",
+  "0436409df343e03427887fd2851f6c165a789f952e313399f13c50ef7d8e526d",
+  "5f40fa245944255299bb6d112be8174a77cc2312f84626dda92d27e14395df82",
+  "45ba768321192d556d4461f7b488dd03aea623a84edc841c7a788844df0d0496",
+  "a703c59a3ddf002cd646549fec700d660e2819c673a14efa19708cd198c5733e",
+  "51de333359459a84981239a72cdca69dd2c50b3edf2879e993e188bfcbf97893",
+  "31ad1116932c3929fe83b5f2634bd460e78f119a42e8464243ea71730b70da7c",
+  "c20bf6f74890ff7c6a7df846d64dc2083545180e79751bf3c675ab3305676016",
+  "3d4bee3cf2b623c847ea540b0e3868dff6c421e72e27a10922efe1c263445da0",
+  "b3722f967e02efe5fbfb880fbaa445ae6caccb1c84cd3e11d0e611fa5b1a6507",
+  "917515c8c6252e657d0d6d11349b0eb377bb891294277552df6215ace447b268",
+  "77c7a3e3b207147416914b4a0ad1ab645c3dc4b2084c359cee3d9f90eb2bf2ea",
+  "ae62615f20d8de0d44a2c81d20d97f626eaca5e8ac105661ab3a7ff4176f4d78",
+  "643a5687005312f2511b30b91a4040a7e69359f08a16978df56cd6ffec5cb8e0",
+  "6096f00b97804c61383e92ace64c4d5cb278015d8c2d29d73e428b429c90260b",
+  "393bd13694ada8182a318de4a2fc0bd8db8dd14985a039687c67f129613bf4b0",
+  "159fda6060304b1de9e6d4e8a7d85221660c98d43d571911e1cd99b55bd8ea87",
+  "6adad510d6e3d9c9621585d3dfd29d32e1d490918ad316a4f83c62851bcf1825",
+  "bfb1ae49c15db29af14f49b481d19d83347ddcbf861fabfe4d8e00e05a9e6529",
+  "82e88c5fcdf97d27a7ae624024d368bd59c70b5634f9e0393cf0b82fe969b772",
+  "3536e5ec4d66b80116fb52a8a385422e7525e817d005e57b1c1fc66947f1ef59",
+  "a974f13e8aef05ef885d8123d3b1ab71215d0764e32a7ac22254c65ff58efe2d",
+  "de971e71fb90592699ab4182a506ef16709bd339d31b3510f8f4f11ebcae1cac",
+  "32c958be9907e45910d8480909f8ed34ec0ad8f2d8f6b38701b6d59d75e35ff1",
+  "5e84a9407ebe3863ca5e3fcefc3e70b7b220ab981b99c1f906195007549217c1"
+ ],
+ "image_digest": "7ae0b06b11bd345db4c6d9e77bd7606212f7f8038b367fb927300a154a9525a8",
+ "files": {
+  "states.npy": {
+   "sha256": "94ff3fe795928b7442a32ca54b8da640ac1caba4da8c9db1bd6b5be1c378f3f8",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "84872ebd7453bbb10c97d47f56ed67cb12928aea909199dcff3ea9fa397f511c",
+   "bytes": 428561
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a cat sitting on a stairway railing",
+  "negative": "",
+  "seed": 4259271311,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "988ff78f8eaf5f0b4fa88ecbc3323edcad608bad82c6276ed26b6488069a43e1"
+}

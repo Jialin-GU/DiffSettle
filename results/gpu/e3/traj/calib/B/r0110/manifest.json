@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T13:16:41+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "calib",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 110,
+  "text": "a cat jumping down from a wall"
+ },
+ "seed": 3088028098,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": null,
+ "timing": {
+  "generate_s": 0.8746,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02915
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "b3ad697731bcceed3d5607b5f47cfff0d7ec48d331797a0edbc3275895a19743",
+  "003062c131f37f83bb1222b3e82abd0eeea35359a377d77913b4c8cf72da7288",
+  "9968b20fdfcb85c0936794899a7244077a33bef639287817abae3a0570070b3e",
+  "d42b26c3f8654a34d4232fa3c219892599c64924ace41abf3881d8187879786e",
+  "1be05d1538d5febad6d0a8114e415badf2123d44564dff575bf2844faf5f354c",
+  "3640d4054a51207f795107155d0e0ffcdd286ede718da71b3aac028b12a7e3f3",
+  "a49be55db34acadab93de8eff6cdea1290d475ab527a5e7556ff54c1d68eda44",
+  "122007ae8723ea2eb30ac6efa2fddebe8ddd76af1a849f57c41d8e1fe94da748",
+  "91fbc8049e55ed53dff9bbb6a40acaba121926d645a04f2418ca7665b8dc7e11",
+  "50fe25fa7e01513974c6d4c6cd3c1483b7b4f1cdd6885688ab96463b8a5d0aab",
+  "3a06626f6bd15ce76a0463c986136de2b7f654ba4b4587c182e46da19e07c5c1",
+  "71902ba0650e797d369e05ca27ec04de461ea1846be5daba47626faa463f3c81",
+  "ca7b442440287473efe5e481aa83bbf06e30404bc214696dd502d8d89ed356b7",
+  "3e3b8d8520ccad43576518d3ea13e587c8219597b6e663a3e40c7086874860fe",
+  "4472f76e94c5e9a35310ee7f97e72cdb2e77249c19110bedbb513ff39a70c242",
+  "5d689bfa9236c2f8d90f90ee07a38abd070086b7596d25f117bd5a04c3e234f6",
+  "37cb268d1e28c7c96aacdd4da6e21ac7c95a1fb33f9f4568e2fc62d86b2a1cf7",
+  "abed0573c9faae74a58cd9e197f5fa58f55f44f6e7f028a0ad5c71e66974825b",
+  "d77b8ea9342f15487dc15467fc950dc5c74cb73e280c2dd7d12a5a36263d1297",
+  "92ca192c15f3d3a7f1b18136bfc68638de7e1c5fa6a4f5917465ce4a11acb921",
+  "63cc2dd3647112e8d5e216a75d71e88a6d59a12a72fdf26a40851f60802f3c3f",
+  "ca09cd3e6c806677db23ab709bce7758c506afd0efe7fffd82fb6e008a397ffa",
+  "811c0a8f56d2eea791863866d7d4d5ad4214da30e77a171256c28ac59d6c07fd",
+  "3ec5eab9437640fc0eb90e9455a519fe0e97c47ad22e296d339108c183218f47",
+  "8eec93f119a05e87e4a4050b523d5dba7ae21a7f1aede8bbd32ce4a0015df072",
+  "0463b2fe12c8f2fe6dc5f44210f1e3688329f3937be3ed7b4a65e0bb406bc3d8",
+  "e012bb4214a8e892972a9a954cf35b625868f2af354b9da7e462c61478a17f7a",
+  "233f37bbda8f08d963d522694150a98a767ef224690285021ee176171472b591",
+  "693b53cd1a13d94ce8053e386734747a0f6502d5ab43f0958bad3b53dfbbf373",
+  "ec2efc351dcffc0a4fdb6556b197be4d2c0e3ac9bd10825419ba485130ad1e97",
+  "a5dd26ef8dc0e17db27ff3e7d924a74aaf9125ed090830590e464334a5c272dd"
+ ],
+ "image_digest": "0dfc5ac0d36592c183d8c808fb55a892711990fbcdd67473b13cfb384b08315d",
+ "files": {
+  "states.npy": {
+   "sha256": "8f9d8bc39aa403d622d43436554cd38014e208e09fe5f0140ad30ac751bf3f8d",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "d36da1ef1d1dd7b834ffb8324c56ed90e6044edc47f81ad40e10b5a0a072dc4e",
+   "bytes": 444224
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a cat jumping down from a wall",
+  "negative": "",
+  "seed": 3088028098,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "1423c6a5067e45872d4a156defde5aec9ecfced8367ecb5936e49ad76bd223a8"
+}

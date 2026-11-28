@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:26+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 276,
+  "text": "an abstract drawing of the Great Wall"
+ },
+ "seed": 1113988596,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8627,
+  "decode_s": 0.0618,
+  "s_per_step": 0.02876
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "06ee2ab93c1ec7c8f406782e7ce4e502388a5f95d9c483f4e8d42f8276a5388c",
+  "a698ca9fd7c2e3638a868c3e0391c882e73dd22bb79b80083f5822c6d2e467f0",
+  "d7e1c087146771c22cc4261fedd6795d693dfde4754648a985b59dcbd2c99184",
+  "b2acb0e3ed69e7afe69704e497e8bef5328b0d0ac9539bf4182c76b89e61eb9a",
+  "4bbf6e24f1788c5d96da0e27552e32a767fb552ecb957a2787b8ee034b7b40d5",
+  "9351540c250183b47c78c848e27d705b80bb9f85d353ad870dfd8e88a433babf",
+  "d6cdf6d27ab555be1e0b3996adf11ffafb711e3fe50e21492a0d4f45b1e9097f",
+  "d92f74ca86e9188cf85cfcb028a15e4bef8c5d9a2d31eac8e5ea83bda474c5f1",
+  "61f2e974cbdf3aaade219a288e34de52da30656d7f10a62faac3ef243caf391e",
+  "ee6f72c86a178c209c3c3c4fe0242d53f46f2959f9226147a6e13b83c72b01fe",
+  "a0c7b26829a359febc04c0794948105457d443b6702b01d933e7260bc879cc57",
+  "99b21826d4bb0529adeabcb16534b61414f339584b6ee344b516ccb4907ed48c",
+  "3d8e0c1947f8bbc668c85d3748d2967a3fe6bae5d62cfed7e3b8b43e93aa6af2",
+  "37bdba142b15da37ae7e92d30155367bad161195eaa09f3cfae8f53165714c22",
+  "2cd3601be324e358f34b235286ce862158d6bc45e70a7fb9a5f3e8538bb4e91f",
+  "235ffa671026d11aea35b4ae37a9519de205fd4c4785af52c2572d0290c2ef45",
+  "3abbf4b9766fd1754357b5405e903a81175a0e88b210ca5b82a828299ee7d8d4",
+  "66d7475c55828ed3a1b4b22602fac60605a55c9ab0e8cfe666418b1e05f526f4",
+  "2150a8f1543fda833dfa2ce74745fc1e0878954afebfaf722716543a764d72d9",
+  "a75335e88e23a83a8a05ac8d63a2706437efda1cb0995ce66e7d8544dc45eece",
+  "c32ebc570dd252ce4b64a4e1aaf1ff326ac3ec5d1fda50722b4467605f7c04c6",
+  "66eeb29e87ead7cb2dc2497955cbea26035e1404eff092237c2985614b7bc33b",
+  "487938ccfa5fd967c236f8e72c426cb02622882e1044510bc6b1c40221493ea3",
+  "2e681794b8a06ff56f515d260011ecbacbd5a7125c9c46f28cc124937b6d0a42",
+  "bc09f50948c7bc1a0b249feed1ddaf404fa6519880a7a4b7515d3eba66ea1c9c",
+  "12d2f4bfdd142aa2cd549210dcce8fbcae74baf210d9063ff2bcd936817c5b4f",
+  "4f0e3efa9ddb3fa686600cfba72907b552c55bb42aba5149d8dc22df445729da",
+  "cc0091ee96b5c8c95841997ffa37544da87277c196daee3406b390430aebe6e6",
+  "321ccca57bb7f32ff7fea866d77e0cc4e2445a609e0b2fdfa677f3cd15dcee36",
+  "559b3a880b8983bc8fc34fbd80ab0ca50636679a7c287246c20cdd05199f8090",
+  "acc316dba9957615040304fcb72e78bc78d8d39d9a62585c4cb11387db8615ad"
+ ],
+ "image_digest": "82ec079a9f3709b9af8c082313b2595406c8448733990bc807cb2dbc374ae989",
+ "files": {
+  "states.npy": {
+   "sha256": "e0cf9e4acffab2849476eb04421f0f369e0341d49d9b9c6d3ecfb7ff5b6324f3",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "622088918f25ba130560942285a7bc97c6364c243e8f35f2a027fefd20efa809",
+   "bytes": 524578
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "an abstract drawing of the Great Wall",
+  "negative": "",
+  "seed": 1113988596,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "34e3e468f21065b648ef1c5f002d8be7825c82135ddbf72c7a3e96fe5982f879"
+}

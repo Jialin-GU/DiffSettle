@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:46+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 426,
+  "text": "A tourist is looking at a whale using a binocular"
+ },
+ "seed": 3117227769,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8741,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02914
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "6fc421074982bbf8e03697e2020add91e758aa8be7c8342e2003c81ced9e9bee",
+  "b6a64e506da2f058a8d5fc288364cb6baa82c8c74879fd5ed23713100a3b79a6",
+  "8b043756724b1e96dd7e0c659a7e392413e64a4bc8c0b13f7145145147a14cdb",
+  "a2aa4db90c3333ae90838fd927fa10819eec41d4279540f977fc3dacd6159f0b",
+  "afc961ce7bf497ffdf05c2e51348ded4230e3625747a63fde8acccf3065eeb3a",
+  "df1d4aa098623b9485b7ed27acf9b2128db92570dc24a09fa7a6d8ede126cc7a",
+  "0b7dd963a06edffcea9fccba99686a133d6d8cd0c545a060f00daf7471ad22ac",
+  "6ef25bdce3701b81f09d2161d31ec2a132a828d4e65a78edc77fdfa001c27edf",
+  "5aa24b96375cdb46d7784a6051f4e9761da88b9feebd26475ba24c95282bbf70",
+  "13d7d2ac62b0f379f22055c4d7c6ce4bad0e9215e749f039075ff3f4dd30f79f",
+  "5b064000133f54a01fbbe94ba39c0cb8c18168e85f61ddc67741da3c7160cc84",
+  "ddba985afc976cfa9eb1660c2d9234a1f61590916d7ae83ec23fbedeee26a65c",
+  "0d280c63dd8b67de6f21125e269245e7f1134c2c741756042443e8fab617443d",
+  "2e14480183c47ad5045cd1c10ddf71f3a70c333fecb1e83d59161123602ad714",
+  "2488d7f7ba658bfc2346319316e5e64f8ea393c082992b4c74eb771f7dfa1bf0",
+  "06bb6a3b324a2c7994973e0c5d5589e80636a5f3e50317e1b0300fab4e5470da",
+  "66585e1290e5f196cd04411bb56495590a2af7370938f99427c8edfe3f756c97",
+  "8ab408179b237c4314c70001adb688ae7f24b0c45a1f47294525ece7baeb254f",
+  "91e0188803b2a725a124de31b0aeb44f2dea951032b4452d31e50350fe048213",
+  "cb87b4eaef1eae55026e9aebb6b571bd9c4ac7035f8a32f97b3590e914ea5f75",
+  "eb25ca26f29cfbdaaa91d276380c9fa1cd251128cfc4ab174023298d98fdddba",
+  "af5590d0ed523a149e2b50b7077d6a6a0732830e279728d1c5c84f3699e18485",
+  "1648f13fdc14be872af88771f25fa1118d5c7b88e61fc958dc6d2b128461ec7b",
+  "c14424b1f0e6b1fcec3599ac8fcda77615da5bab851c58a296fa872b2fec9b46",
+  "28a93561d338add87c449c4d79471c71d50624b6b511562a7ce7f242bb93f14c",
+  "83e0ac598f9f12ea0bbbd8993fe576db293ea270b204cbe8426639637ad1f25e",
+  "672d06905bdc9e66fbd036abd5ae3f7427696033bcfbd6d878c14e101fef9ec9",
+  "ce7146e333605759bb9cd13bd955d714bcf07af8a2f51af4d87a7d9217114be6",
+  "3e8a55549876ee5c6cf51a5dc710764807e6c2cb3d2e38482f7a5385731bd6ff",
+  "404ce06a6dfecab728ecaca21bee5b21c3131616ed274b6571dd0ae1aa5d57af",
+  "e6fb8283c2c527b6c49da30ef345dec3aaa96b602b766b93ed6f936d71f9f335"
+ ],
+ "image_digest": "86b893466f87ad4d119bb586ab4ab7b5180a65a57c1e9f5f25b1b068470b6e04",
+ "files": {
+  "states.npy": {
+   "sha256": "92ab275cad56078340018381cf7e8ad320311acb8587f539c3dde8b7d4e7a286",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "fadd9a724e0929b0dd77eaa2f1d02eb9b1a1d00faac5783a1ca19098da07374f",
+   "bytes": 403359
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A tourist is looking at a whale using a binocular",
+  "negative": "",
+  "seed": 3117227769,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "8503df0b4b41796d29b31e3c2db06ee25242c7e3cf403c33a90d45ab36fbfe32"
+}

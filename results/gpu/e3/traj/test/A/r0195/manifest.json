@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:51+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 195,
+  "text": "a tree reflected in the hood of a blue car"
+ },
+ "seed": 3008756119,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8926,
+  "decode_s": 0.0664,
+  "s_per_step": 0.02975
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "1c5477417c65846b463c50574c065e5ec16aa2da631279ccc6addf74d35ed74a",
+  "c609e3403b8a472228cc505e3a13afbd15ce865f90ff4d6549641e0be7093918",
+  "557943f2eaaa7656eab22e36707e0792e29d244c4fdd6bcf68295d30d53e9387",
+  "e5557a83cb2fe35797ec8dbeab8103f7b74d1f487eb45a796cfd437502f3fddb",
+  "b06bda60684b90834225495ce742f5a16300a731270362f2618a762ebf3776f8",
+  "ef7b7afa2e846d02dbe6bad67e3bb3626c6c9947b37474efaa3768bbbb08aecb",
+  "4c1bc74a0d49808e791f4b86d8228d63be6746eabac23abb4a7778d3a1524d74",
+  "8d5fb994ac500099f14a65f53a97142cbc15a9fbae31c678c1c7efe160107d50",
+  "568161f6fbd200fbb834d13cc8949867f5aa7dc7db6664440212d5a9ee056b72",
+  "a4e73f9da7c1e36fc169443a4bac984192241447c5560a8447882c0d343bcd65",
+  "b9f1996fb55ebe29668f3b7829cedf6ff131427086ed23f82414763a572504a6",
+  "94e71b09c1d5adc4df00cb085f6bf2d8f7d14d3ad785f74510fe8b6bd8a3f6a4",
+  "7455b2749cd9af2bce9769ae28ece6fe782cccedecada3595e536943e14c79d9",
+  "852918050baa743979dbd222a6bd8ca06268f98bf54acd8a0258641939ce96f1",
+  "82e8c2294f89e32eccac47f29fa1ded155a25ba1f506c26a22d1d6644d0c0788",
+  "9a8a70970412c16d8df1c92b633cdedbebe6e0aebc4fe0d738c2ccbbe17c60e3",
+  "fc3b20ab8e276b5c17535a6ccc0cfc9389432c0f306737a2a349278d8eb1ec82",
+  "db3b774b5fa71e7c1b596b1b901937b610eee3d0a5a413c724f700071288df0b",
+  "51390a6b54958549fe03005c8fb4a55e5659bf2260bbfa407e2ff3db1abf7e01",
+  "8cb42ba2e41b95ef688bdcecf9145358b0129b8b95c0223216371160b84f3ac4",
+  "f79595460c0f693f2b5e93b6a518fe6096f8a2b73417d9ad2abed83290a5cce4",
+  "5b93e972537b3a89c74c3b2520b0e264e86d016efec5b6c96759aae9e872dc97",
+  "f81dfab76a9b1fb0526561642e55a0893e636abc9cd14b493107c9a1b1093072",
+  "1f9fb7cbc206ae2d04dd881e77ac5fc5e03691e89d1b4fdd575201a8f91d8318",
+  "d64e90f46e9153cc9a26e7e9e3868ccc190eee2c080f0427205cdcbd8651281d",
+  "cf7320118f23d0c6e2afa4f5dc1e0d2d7e415d8213e1c71e41c83e407b5dc735",
+  "778d03a1a43417669cfbed647ae3fd8fc533d7b2f3dc77c347639a9ddbe56e54",
+  "07bfdc48de0db80086f9ccae5b98e4a6606c239583a17b6c307d2621babda889",
+  "20a2e418c36af96b8845999f70afda0eaeded8f43f54b6b97109d4bf8339b547",
+  "eadd6a27941af27870b4ebe32043cd6a84c2b0ae91f87db148a0d108b4bfd4df",
+  "bdd9755c77d7452cf0323ace39ece48dd8575a634c51abe06a916f4c7b455be9"
+ ],
+ "image_digest": "9cb0fd65a073f223c715685c30d67fcd32c3873837c0c8db9c31067720d4d079",
+ "files": {
+  "states.npy": {
+   "sha256": "f80e6fe8fe54a8a60c7844c95aa7bedb008ceb91580d24acff0456e81b80d635",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "6418ba0bdf29c2adcd000cf0916c90db338dcd519b6889995313af79317e80a1",
+   "bytes": 518957
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a tree reflected in the hood of a blue car",
+  "negative": "",
+  "seed": 3008756119,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "f7cfbe1fd5aa1f5f11288841d98b68d0c201c5aae3c8604f382adc89316947c4"
+}

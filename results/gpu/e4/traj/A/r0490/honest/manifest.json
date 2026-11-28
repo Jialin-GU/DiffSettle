@@ -1,0 +1,187 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T23:48:42+0800",
+ "experiment": "e4",
+ "role": "honest",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 490,
+  "text": "an abstract painting of a house on a mountain"
+ },
+ "seed": 2436506771,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "e4": {
+  "pair_index": 29,
+  "source_rank": 490,
+  "target_rank": 475,
+  "target_prompt": "three violins lying on the floor",
+  "variant": "honest",
+  "mode": "honest",
+  "budget_b": null,
+  "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+  "limited_pairing": false,
+  "direction_seed": null,
+  "direction_tag": null,
+  "steps": []
+ },
+ "timing": {
+  "generate_s": 0.8518,
+  "decode_s": 0.0606,
+  "s_per_step": 0.02839
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "1b265a4ecfe5b6c403ae662dbea34cc359f4a086bf2dc8657c2fae07ae17bbfb",
+  "02a3c30554f7df5a711076b0237af9bade0d3d996e2c0a04408a5e11b1fa7c4e",
+  "2dc1a48d262b53834e736ad33a3b0b6705add66537ffa04cb8e67b01507c9010",
+  "6902741bb3c4a8cc889f9bda64887f0e62b728be92778f2e430cd3f4971907e0",
+  "7f50da15ba08d4ec7bdbbd4ee2af62a8cfa2554b24ad0be8aa979e4283d2ec76",
+  "3d1aa8b49402dc8bf6b48d8dc2b6f2cff776ed10403fb001b88104f42ad21633",
+  "37e26e352d79d1431ffc07f27cfd2bf50d4cd09763410483bb7245387434b2a5",
+  "ac81a80ca39237caed42bb0a42751972ffcdbc224ff10ac49df09e4b3c743faf",
+  "c723a4979efa239f8ca5e6650997324c40fedacd14fe7059dcb82db6592caab1",
+  "eb166eb20591126856a09544efdaed462fa961a0ec7d98d62d68a87870831e8b",
+  "2260982a33b4f33c2692f4d1762fb87942e8cc4a72402d8de2e38a10ed881ae5",
+  "1b6e925e21c27c131b48af0fbc66e30f6067a0fe01be004ac95eea6c3b90ead2",
+  "796967d0498a3fe864224dc5e3bec766667ada4ceb4fd4c8a4d44fc7bb78f4d4",
+  "2a40b7b15184e05e62d10ea20093c33847228d957be9bcdcb6bb1e0cada26ae2",
+  "f8410dba6c6f4534c5fe6d2d1b3add83e4a21d4c97409d7c11dc7c76fd05835c",
+  "3dfbeb8b774ef3027c643914ed9aa0fa0d1e58f52180fd3668c5fd5cbfcd5238",
+  "3b8915b78b72863a531c588c6c94c93570abe7fc97ec44a8fe452823df97edb7",
+  "79f162989623c60f2fb4bef6745110eeb3a962ed812e1e763d1bbe1702c24751",
+  "32bd11987f77d4c6f678ce0bfebbe20023d3deb5a8a9c52f8bfd6f233b7b0952",
+  "8f591a5987661f382d2c69c762d5f18cc5474fac52b2e68daf810ba413fb76bd",
+  "7a069c524931f1a7a868f31b2b516a7d48b51c3d09262d2dc6889fca2f5e6ce8",
+  "769718bbe6f844180b379edbcc4000486d896b75eb530881d59ee8ec440e4767",
+  "fdfacdd7fd9940da2591a30666ad83409335c8c3486a54bc63a7e79a207c9d55",
+  "f8fd486adc3bff6f3fb11662516ead6cb64cebe7ea951899696f45879816c870",
+  "8519259613548435a643d934c1c9327d09cd8b757cab507b8e422b1491b28fe2",
+  "d6e35eb7b3a8d346b73b8f12bdeb74f64a20a869a9eaa0c31f4fa2b4ca3834b6",
+  "d631da4d22a286c8ed5e3192d8a3b1bf2c16e45d6f05a31b22213afad37c5b56",
+  "31fcdd2c070474b35691ea27a367f692e12d1b978ba1537ba823f738679ba8dc",
+  "ccbc0c4f5c5e0b6d5d6060b8412d3ecb51b73c6d3c4e3eac22cf73a20051a477",
+  "686fe76fa85f2bf9e5392f2d8d702fb2e3d5dc6bc0bad14aff662c454ec68c7a",
+  "8c06fb58f93f421e310c76c4dbad1930b3ec7ba7743de4e4af833b365bf38b0c"
+ ],
+ "image_digest": "9340db8b944c7a427666c66d7891e0f0ec60d6d2e368c5c02a6520d1de25e7be",
+ "files": {
+  "states.npy": {
+   "sha256": "86f7dc39f107016186732efc9f31f5f6273687a73690bd99dc535b6c6eeffa3f",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "01361f9a0133b49709ce0a49c98cc1f4c9a6f8f86472fe3a20a801ecd3fe7ef3",
+   "bytes": 494802
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "an abstract painting of a house on a mountain",
+  "negative": "",
+  "seed": 2436506771,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "1fff74afe65a19b4132940fab70445ea36e5179c8ffb96f741eecd808300f10d"
+}

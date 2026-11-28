@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:42+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 318,
+  "text": "A photo of an Athenian vase with a painting of pandas playing basketball in the style of Egyptian hieroglyphics"
+ },
+ "seed": 4195478345,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8729,
+  "decode_s": 0.1012,
+  "s_per_step": 0.0291
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "3e5855c8665b765364f04f85c5f6e2f362386f9958744b771b6c36d5786f26a1",
+  "505d2bd025de3913c85370f027693e5dc8b08968188d3913842c1afd91d199e0",
+  "15174ebca2f0859e8b005c13b087a053a3202cbfff5ff119d5fffdff6360814d",
+  "e5bd4996898e72873b208512c3deebdb90af90f8c09070eb58e85b4eb8098fd7",
+  "b261c36ce1f0c3231631551c1d9c601337b056c2ba266e1c15b5d720410be011",
+  "057c473412453b9994ecfb15108abceb5af6b5e875c2794e5abadaae8118e504",
+  "0a793fc290d20fec9c923670e9b9809e5612c8d4996db6bdb57a0a92f749975f",
+  "0754db3fad437b82c94e30d582d56300d4f3bb1089e3625e21d038c38678af56",
+  "2ff9190eb08e78e68adf4cb38e15f12875a79a3ac36dff1ddaa1642010b305d2",
+  "d275e0b86f45724566eab1f336ac1c73d66a3bd5c0110a806380f8a5e6507ff8",
+  "a014e020f34e959160182727e611c303b1374eef0d3fbde4ec116c4fb1b2cc8d",
+  "e16d3074433aeda5cba590447a5714f154efbe44579777942d05bddb53eb8d80",
+  "cdff6cb3b0cad16a49f66ccc8c489b3d80d5ca7cf75e9edfdc8460cf3eda5bd4",
+  "91655f1cc03b18f9aa7a70ff2b6766e18c5547a4e67fcbea6d80b04a85a8e67a",
+  "dd6efffee7a3ece1980becafe0ef2c235e75a806c5ef7e2f043c535f7535c806",
+  "468c4877085b3eb7f60b91609513a4cedb6c33c9427b7cad96772a17445f1f6c",
+  "b0698d193e35c878181e823c1165fabf2b62faa660bcc6727f7ac1c3b4026b06",
+  "b92992cf7e2cff9a6880277c6ef484610c1fdd790973eada3e9164a88ca6c9f4",
+  "19c7fae7e14b2ba5ce5ff6abb3eb525b4e5c1ccbe2133e8acb95b62c7b861352",
+  "91dfa5933d4428457a04001c42e833f1e747657d54c9655b7f9f30172aa479f2",
+  "cde780c6f6f979acc42490b29e0a12755d062435a3bd0c8af9dd0e85b7523aaf",
+  "7ee9de204212c682bdf4cb47e4445d62e707e87bd710edb31996ff0a19af9f21",
+  "68f5865bca523a53791dec9a4a60fc4c39d1e2bc474b5ebe8fd5f7dea6d1733b",
+  "b65eb5eaeb3d331573ce6d6d71d4939ec408eb558fc803b06a70b738d8fa59a1",
+  "4944ce22f1b23cdf6e5f4c0a20e3ed10ebd746446247e5888f8995b116e0ab42",
+  "5db60177ce68c822013183f2ccaed545d445db37aa7efdb6aae34f510a7762d4",
+  "e803a99450de19b6e91b897cde338b47a3201406639ef6d480e84b75d68dead6",
+  "1f634b4c54720501b8bc97eb7a78b41212bfda98c1558d8c1b784871637f6e57",
+  "4f677ae04ea5d2b04a3578e21f519f112e629cd8823a874c7005dcb4b21aec08",
+  "f334d77ecb4020b9702a3f7f26bd385e3b0c8a1ff72c8ef08f0a5349b109e333",
+  "1beef643ba6767b71a64a1ae56dd8c3373cb37e71da22d4b8f672d4ddc572c9c"
+ ],
+ "image_digest": "0dcdf6afff095ce0bac46740e447042d2c3be14d77faac498c2af35e4adf1282",
+ "files": {
+  "states.npy": {
+   "sha256": "656071f738a0ce82703a95458151a47b26feebb6d3a69d66c706445d21ef390f",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "af6def975552d392ccc15d1ad4827e8ea83c8f9f854d6a21286e5f6689797010",
+   "bytes": 470662
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A photo of an Athenian vase with a painting of pandas playing basketball in the style of Egyptian hieroglyphics",
+  "negative": "",
+  "seed": 4195478345,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "0507ce34b6feb68de1ad181b6995516c8faa2b2a17cf6ad8ba8fb7094eebcc41"
+}

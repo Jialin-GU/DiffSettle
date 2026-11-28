@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:53:18+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 143,
+  "text": "blue apples on a tree with yellow leaves"
+ },
+ "seed": 1455836389,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8583,
+  "decode_s": 0.101,
+  "s_per_step": 0.02861
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "d3ff93fffdec71647a0c484ff35856953cb01599ec322d81ab5530bcaf1682de",
+  "cdb9b2429af8a17e3c74068dcbe6ec52f0daac8e825da2b449f22804eebb3884",
+  "6ebbaafc0f37a17628dadda5bceef2d2c22905a6e4b157331f04e5aa62306da9",
+  "7529d208390f2e41513746133003380c7b7b6d006c5cc87371d1aed0ff0f710e",
+  "54deace188d2d7ca6d4f8cc2d74614b09d6b6497ab60a37ea56e936cc3fc8b04",
+  "3e9ba03a04439a4c264b43b7e4ff1089887bcb22c64f3328b240be10a0428852",
+  "96f70a821d3cfe9edb32ceb4beebd032a5d56934276c2c01b3f34ed4d1a308b6",
+  "d50edcef51a3838cd860bfe4bda74e0f4aff267654d0db1474a50f44e2151eeb",
+  "70fcf5244d3cbce75ae91b8b07a6cab3b1ec9c489fc92734637974424a7e2cb1",
+  "bc7dc3ee2e7410614274ee78951edca42f88471967c7bd49b1881b110931cb42",
+  "69077f7b5528e5183cf96fc0f626cd3a460a6ea5ab1aab348ee41a57eef3e99e",
+  "6c61d53041731f4e6b14b0c2714dc60d3ae61c2fb71a8eb50fc82edecc80cd81",
+  "20b6bcfdc085050c3ce3049ed4cc04a746a4c5370231a3de79c5fb6f30ea97b0",
+  "7cd5f07a67b960140b29633a13ded0a9a082dd1fa9005f05d6e6b209a4814662",
+  "8c424b370a6d7509b3485bb42d072ef1a823bbb553f17cdab1b27089cc2949b2",
+  "de01d42dfcc9d4e1709520bd1bb6a9628c43f21d2d6e958b21cc5e5ad82dfecb",
+  "3398073545fc22d9cf670fb92ec69ea365683a9f72f31d13ca7f398038774169",
+  "650740cd46960d56630e97fdf33955a2e96f2eba55cf901a8523ecada826432a",
+  "19fc74004a227545a8d07cee22e382b0b042917d99556ff0113c61b3647ca5f5",
+  "d74a2823f28a5c3d3aba161a2429b6e40be421586ccbfdc070c15b89dcf1e03a",
+  "79a1fa92a1578d0fc2229df0f24b0e98aaa35527a89a2f0a991365f12e5804ad",
+  "029fa70f23f57abcdf224fff80071c5275efb530fa2f6b6984df44078a4ea3a7",
+  "a18cd5c41de7238d695c6efae9993f42280d4fa6f2b503e1b5e616ef2f57ded9",
+  "d5a1c5fadb9519cdd6d0d3c750f283a73e3b8bccb19e64038f447c69bcc9ddfe",
+  "03af6f826bd15a68c3cfdc2130a1b0b375a97fde86cc4d0dbdf9c2cdbacedb0f",
+  "1f24b470ddac89a80822e94b3df082f35df9193741af1cd9344d5658636cb61f",
+  "e6fbf0c78e8e0e0e7c556ca22bd1b246c61b25e2e19ceaf31f5a5a281e557f99",
+  "5d8cbe43acd5cbb51fa93ce95398f9c5d1fb57044bbd496fcd29f813861a3908",
+  "44118bd0bafcd399ba7efacbad23d581bc84d67a4e174a260da3d8590bcb5f12",
+  "1a8d4fa0cd028448d4ba4df43351b1024b6c068c814de6226f73975c7ec8c6e4",
+  "a58bea0d2315464f2bc349cd2a758a843253df0c275eb7d68d8374ebbbb588f5"
+ ],
+ "image_digest": "e01397c021a8210a61508dc99cbb431bd306d050da04ab075da9371d0d43c3af",
+ "files": {
+  "states.npy": {
+   "sha256": "063cbe1d3b5c999a93aa42c7a455e04570685164ff0f85914e87ddd8be61bc5c",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "cc5d1234f7b77e4448e2cdc0741e2a83de600a28a6bce937dcda06e9615fda11",
+   "bytes": 407664
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "blue apples on a tree with yellow leaves",
+  "negative": "",
+  "seed": 1455836389,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "0bd63cce0dabeeec6d3c503fbbc33699d82b012ef749d1d504ce3186b365c89f"
+}

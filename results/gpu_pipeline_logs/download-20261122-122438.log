@@ -1,0 +1,54 @@
+[job download] machine=B host=autodl-container-bp79n9ktxr-f2f7f16d start=2026-11-22 12:24:38 +0800
+[job download] cmd: bash deploy/download_models.sh --machine B --verify-only  && bash deploy/fetch_prompts.sh --verify-only
+设置成功!
+注意：
+1. 仅限学术用途和加速访问github/huggingface，不承诺稳定性
+2. 开启加速后对访问其他资源如pip源等会*更慢*
+academic acceleration: on (http_proxy=http://172.32.52.144:12798)
++ /root/venvs/vgen/bin/python /root/vgen/deploy/download_models.py --machine B --verify-only
+[12:24:38] metadata stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113
+[12:25:16] metadata stabilityai/stable-diffusion-xl-base-1.0@462165984030
+[12:25:28] mode verify-only; HF_HOME /root/autodl-fs/hf; endpoint https://huggingface.co; expected hashes from live+plan
+[12:25:28] 31 files, 11.21 GB (10.44 GiB) for items ['sd15_base', 'sdxl_base']
+[12:25:58] [progress] 0.00 / 11.21 GB (0%), 0.0 MB/s
+[12:26:28] [progress] 0.00 / 11.21 GB (0%), 0.0 MB/s
+[12:26:58] [progress] 0.00 / 11.21 GB (0%), 0.0 MB/s
+[12:27:22] ok       stable-diffusion-v1-5/stable-diffusion-v1-5/unet/diffusion_pytorch_model.safetensors (3438.2 MB)
+[12:27:28] [progress] 3.44 / 11.21 GB (31%), 28.6 MB/s
+[12:27:58] [progress] 3.44 / 11.21 GB (31%), 22.9 MB/s
+[12:28:03] ok       stabilityai/stable-diffusion-xl-base-1.0/unet/diffusion_pytorch_model.fp16.safetensors (5135.1 MB)
+[12:28:03] ok       stabilityai/stable-diffusion-xl-base-1.0/text_encoder_2/model.fp16.safetensors (1389.4 MB)
+[12:28:13] ok       stable-diffusion-v1-5/stable-diffusion-v1-5/vae/diffusion_pytorch_model.safetensors (334.6 MB)
+[12:28:15] ok       stable-diffusion-v1-5/stable-diffusion-v1-5/text_encoder/model.safetensors (492.3 MB)
+[12:28:20] ok       stabilityai/stable-diffusion-xl-base-1.0/text_encoder/model.fp16.safetensors (246.1 MB)
+[12:28:20] ok       stable-diffusion-v1-5/stable-diffusion-v1-5/tokenizer/vocab.json (1.1 MB)
+[12:28:20] ok       stabilityai/stable-diffusion-xl-base-1.0/tokenizer/vocab.json (1.1 MB)
+[12:28:20] ok       stabilityai/stable-diffusion-xl-base-1.0/tokenizer_2/vocab.json (1.1 MB)
+[12:28:20] ok       stable-diffusion-v1-5/stable-diffusion-v1-5/tokenizer/merges.txt (0.5 MB)
+[12:28:20] ok       stabilityai/stable-diffusion-xl-base-1.0/tokenizer/merges.txt (0.5 MB)
+[12:28:20] ok       stabilityai/stable-diffusion-xl-base-1.0/tokenizer_2/merges.txt (0.5 MB)
+[12:28:20] ok       stabilityai/stable-diffusion-xl-base-1.0/unet/config.json (0.0 MB)
+[12:28:20] ok       stable-diffusion-v1-5/stable-diffusion-v1-5/tokenizer/tokenizer_config.json (0.0 MB)
+[12:28:20] ok       stable-diffusion-v1-5/stable-diffusion-v1-5/unet/config.json (0.0 MB)
+[12:28:20] ok       stabilityai/stable-diffusion-xl-base-1.0/tokenizer/tokenizer_config.json (0.0 MB)
+[12:28:20] ok       stabilityai/stable-diffusion-xl-base-1.0/tokenizer_2/tokenizer_config.json (0.0 MB)
+[12:28:20] ok       stabilityai/stable-diffusion-xl-base-1.0/vae/config.json (0.0 MB)
+[12:28:21] ok       stable-diffusion-v1-5/stable-diffusion-v1-5/text_encoder/config.json (0.0 MB)
+[12:28:21] ok       stabilityai/stable-diffusion-xl-base-1.0/model_index.json (0.0 MB)
+[12:28:21] ok       stabilityai/stable-diffusion-xl-base-1.0/text_encoder_2/config.json (0.0 MB)
+[12:28:21] ok       stabilityai/stable-diffusion-xl-base-1.0/text_encoder/config.json (0.0 MB)
+[12:28:21] ok       stabilityai/stable-diffusion-xl-base-1.0/vae/diffusion_pytorch_model.fp16.safetensors (167.3 MB)
+[12:28:21] ok       stable-diffusion-v1-5/stable-diffusion-v1-5/model_index.json (0.0 MB)
+[12:28:21] ok       stable-diffusion-v1-5/stable-diffusion-v1-5/vae/config.json (0.0 MB)
+[12:28:21] ok       stable-diffusion-v1-5/stable-diffusion-v1-5/tokenizer/special_tokens_map.json (0.0 MB)
+[12:28:21] ok       stabilityai/stable-diffusion-xl-base-1.0/scheduler/scheduler_config.json (0.0 MB)
+[12:28:21] ok       stabilityai/stable-diffusion-xl-base-1.0/tokenizer/special_tokens_map.json (0.0 MB)
+[12:28:21] ok       stable-diffusion-v1-5/stable-diffusion-v1-5/feature_extractor/preprocessor_config.json (0.0 MB)
+[12:28:21] ok       stable-diffusion-v1-5/stable-diffusion-v1-5/scheduler/scheduler_config.json (0.0 MB)
+[12:28:22] ok       stabilityai/stable-diffusion-xl-base-1.0/tokenizer_2/special_tokens_map.json (0.0 MB)
+[12:28:22] manifests: /root/autodl-fs/hf/models_manifest.json and /root/vgen/env/models_manifest.json
+[12:28:22] all 31 files verified
+academic acceleration: off
+PartiPrompts.tsv already present and verified: /root/autodl-fs/vgen/data/PartiPrompts.tsv
+PartiPrompts.tsv OK: sha256 fab29e41bb512a169b56acab4cf2a41dcb675e285df2efcde6640c7dd3c440eb, 1632 rows; manifest /root/autodl-fs/vgen/data/prompts_manifest.json
+[job download] end=2026-11-22 12:28:22 +0800 exit=0

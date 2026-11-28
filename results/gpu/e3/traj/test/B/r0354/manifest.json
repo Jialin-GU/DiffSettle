@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:57:23+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 354,
+  "text": "a ceiling fan with five brown blades"
+ },
+ "seed": 1864929040,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8554,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02851
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "2c91ed2aaf19cf07f8f2563bdc17ea2d77246eae3e602db984b67274fea35f90",
+  "e7be473e00ffaedd584e5cbcf717c05ff18b57059e89701458ec82375c3609f0",
+  "962a7b2b6261b1389f9acf49a5d075b645bbaec8a960a3abd4d1d17af7d1bf42",
+  "01a3f28bb032d13bd909742c15069eae3797a620d127d8486e76379c57a0c42e",
+  "e6fcad4127671ea0cc045c9a4c9f39a628598a413d22ae0c289a81891564349c",
+  "9a992ee01265291c78c917ccf98871dace419a1814a0a704598fa1dc8538f7c2",
+  "3a02fd0266d8c767b0e418799294d7d930345a1bbedc4eb316cdd4e2d6a82557",
+  "5d2d1dae55f4bd3c0c46dd75128db28194f68b7137cd9699310537588d23b79f",
+  "f54e1948dc0d23991bc7f62b3b3a2491bc87ed19a67f01d28800126bb28424ec",
+  "e270b03af015260dc9a14d193f3469e08e9daff9b2ddf5f28bc02fc616ef0987",
+  "fdce5044430658eb2979b09c575b27ac2e99c15606c4f9bad90d5362b25f658a",
+  "5995e08416a18212401c75bf8a3d6425fff4f0521134ebeefb578e9e981024bf",
+  "aa80f4de8610eb122075bb0288b89f6d15604709697d6eddb8a3904aa5626f40",
+  "baba90ec32c2e221af5ebd19989b7a5a699dbf1b5dd4de2862296dd50f2b9022",
+  "2d4e2228a8409c99095e3ba5651373c713f7b8f77dd872d6ebae18a0d6740bce",
+  "b5f170c34a751e4c1f1f870928b46dfb618fbf6a3887a677e3cf03fc69b8f885",
+  "7036a2e6db20105092e438179b482664a18304eb2f9fbdd08901b26921097088",
+  "57da2542168cf49c396ef6e18d069943cd2f98f167bf50145bd90c9c5467b094",
+  "9f65f9880e370dd3dfc4fbe0c104f11c8bfb429a6fd877f9b9754730100678f5",
+  "18a17cfc91e8f22af2fdd2c1dc99078ed136baf626655606dcfeee8b295fb609",
+  "0b4c1db8516b565ad4339678ebbe03f74df445b0bee1144033597615e88a2f39",
+  "8f6169a65e0a2181bf7fd5a1d5276e6c7042f4ce09415d68b22ce8d6d6c5af8d",
+  "cb404b378e2199c06370b42f8b14687de4088014b32abb0d0278d0472bbb7a5e",
+  "2fd5353e9743c3bc85aa834b3499bb3eec6b379b95d6f30ee4ff5c434560d6d5",
+  "d9174c512b56114820eb61237842f2f0d0e35b23053f4fabeca90289c08ace6c",
+  "ba875fc444d68d26203178e21a9f0a59e464834cc6e9503449d778d4d2b439fb",
+  "f62a03237f4a6a93cc4b4e7e6acc41d46f7807d041304a471f662adf2fc3bbe8",
+  "1f4cb183e03eaa9950191733898b3ac464792255734e6eb3b69cb3b906d39ee6",
+  "3002b2786461e7fabbf651273ec946af0cc3e0846468d4dc65c934f2226d5ec7",
+  "6a7685a6302bf05856df30c4cd5d215a41878b83bd293ffd7206d813521ddc86",
+  "dead8d06c5b41328c13685732359946721872ed5eb653a7e1d26489655a3b20b"
+ ],
+ "image_digest": "62b4cfb920bd5b5fde0d8a9160a0f42dcd0b40b904667678bfb4ec63dd9ddd81",
+ "files": {
+  "states.npy": {
+   "sha256": "1fe3d913ee2630ef1c387735c81ec429dd57cc6ec3978f32fc653a5e38b41ac9",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "b55784eb0f21fd98b20fd4c6b3663aa6812bffe7db0442eccecc4ce82b47ad78",
+   "bytes": 241920
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a ceiling fan with five brown blades",
+  "negative": "",
+  "seed": 1864929040,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "81d65ce820970f0b128358d83f68238fcc92ba06362ebbdf0c6cd091cb76bae3"
+}

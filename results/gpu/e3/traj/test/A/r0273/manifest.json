@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:23+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 273,
+  "text": "a yellow wall with the word KA-BOOM on it"
+ },
+ "seed": 1361554573,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8672,
+  "decode_s": 0.0618,
+  "s_per_step": 0.02891
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "63e6ed4a4ebdc60f6384fbd45ba001e19a15166de40273841b3d4877e782eb3d",
+  "2e6787434892bea94a7e3113e16957a836cd4043e14c81c72329b4b85abcd6f3",
+  "a6b2046a1f4fd0651603a0149b346403115e6d33b11580e2ff78858673776e51",
+  "d8e314e929fd1a0f28f7ba49ca30b394bbd352d76452acee907be7ad4fab5053",
+  "08604d8d918a438e0cbf796022f74fca30607cdc6ea9f2ff714baffa7266513c",
+  "ab01d2d2a858dc3c863ce02dc8ae3f4d314d61f91e76e8cbe763c58754464651",
+  "37f5e2736b358a206391d4cb21a743155fda224535950eb6584b4aec4fcf283a",
+  "5ef63318c0448f036d7a773dbade1ba6d9c8144b5384ba66d19e3bc09b932d65",
+  "ad22cb302d566726965f803342fa4c9f182b6ab0de01b76f2e3ddfe74a66dd3f",
+  "33e9c5d60af52af50ef33918739f1d4998050112f41feda24dbfaf11062cbdcf",
+  "26af44acfa3981dbd1bd1484487406da2868c9bdc5506923ab208d33fe9f8a58",
+  "13398fb08b9d931debb193a42ecc750af931ad43b6a0a6ff1bb1754af0258776",
+  "3511d94969fdfbf1092b780049a63bb13fc773395646fdec8206e389cbebb965",
+  "0af23d1789d22e52cd0f9ba04f9f970845ddd3d2990f3338886bda3573761d82",
+  "e994d4d72bf0e1a32176a14219ffdd95daeac55259138438bc9667bb53d5730d",
+  "26cc9d18664e8252797f594d45567e7b0c090dd46a3527db341358daaba03231",
+  "ae6928387c3ee12b99d1b2bead0e5945abccb0c03dd04946b17d3827802fd3d7",
+  "2e0c2d10c16cde50c70806d3a64a523347475b948156448666d7b883b9d0115f",
+  "5d03f718e64490d71e83826cdb1a4e7bc8f1076f019aec176b6fd285981e7e5e",
+  "355cc4ac75292c1c93c2ee18142df2d83f5ab839abe116b71f12907fc8681cc5",
+  "60946e75ea882ef0dc6427863d310b2697842b8d70dd92d85ec1c09687db8c9e",
+  "451c9405fb61884e187dfc3ac3bc64eca3cce60fbe2d258deb4e9fafb7db3458",
+  "0011bae694496db344e5b6b418ed85f949181d7b105c3994805179cbc827963d",
+  "e2bdf62cc89681ba2c2732204c78294e2b4a43453d1981ce026b8c233b827726",
+  "2dec3ae9b48597fdf169ca57aedc66ddf2ffd854c03cc81871c0e78049b5ba1b",
+  "99bfc2d95b4fd296338cd21c320299bbce3dc346e939cc77c96b020423edb391",
+  "7edaa4204b554100c1a6d7887ab4c38b4645eac193cba8fd57e878332b89c0c7",
+  "069d432624727c4f3edd73a49e46e26fbeaec37a9e88d1a9103f35d253359a4f",
+  "268e912e146d7f0312bfb415b53eb1adccd88cea4cecfe70bb0ffbdcb6cb555b",
+  "5bd1848572d848f4ea2ce8972c8cb675e6b180e0a4af0466534eb70a2680362b",
+  "2f1aff7e7c325345ca993c4d577ea5f5877d0f09e651cd52b63b4ce81217c7e0"
+ ],
+ "image_digest": "5bc24b1380aa0bc8b6c98b3ca34de3bc5161a7bce2e3810f2a28dcfd2246c3ce",
+ "files": {
+  "states.npy": {
+   "sha256": "25ff4212291dcb81112eeeab4770bd6d970bbd3d6414e9630b3577762610a67c",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "cdaed5bd997d4e22201b4d022e401d4ba59886099133fd9bc5a4c9a82cca9559",
+   "bytes": 448785
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a yellow wall with the word KA-BOOM on it",
+  "negative": "",
+  "seed": 1361554573,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "0dbbbb8ae73b5c2def76bf5af80cc88d821a3ef03ef51141f1c13c14cbd9e553"
+}

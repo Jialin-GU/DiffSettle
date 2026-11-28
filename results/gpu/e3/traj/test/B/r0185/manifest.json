@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:06+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 185,
+  "text": "a bench next to a flower pot"
+ },
+ "seed": 4242054083,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8519,
+  "decode_s": 0.1012,
+  "s_per_step": 0.0284
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "3b7264ea5f3b21e2951e42dae0c03269dfcca1a4877c2bef99a590d392a02bc4",
+  "93829985aafcc2fa0ef780a9090e6ba68ce1301533f0e70c93a98019bb3522b4",
+  "93aa0345694f0818d1c971bda654068df505b9a205484a99c050f1e36ed4155e",
+  "8e6c4f789dccdafabb714be408d139f42abd04d5054b15f6a1c8d9378ba98064",
+  "ac04d7f433e4454894dccaf69e4e8d4e79c7ae0c0fd0c5a6bb1bd0ebd9920857",
+  "35d5b167135e20fbae9b89965ca307b3d72c986ddff449485f0a979aeb53a56d",
+  "33b10c35d522926bb05dc11ac5e3ed8995e80f704249ffaa9931e8beeedbcd18",
+  "8dfe8179de778a1624c2ab0d7242ec8e3993cf2a381c1f0522a490fdfdc2e2b9",
+  "6f84c7c42ea7832332c53cf16c51e141d4234c1d7a11e943e33b781d6d27bfea",
+  "22abc1f4c3a885fcfa5faa773626fbaa0fcc262d1a4a6aa5634114876dc2dc58",
+  "26c1574c6cf47a36b484f1f343b5d2a32cadb87a81a842ecb70d851b139ecc7e",
+  "2b674f1634c651ddfc92dc302648ea94590d205f51bde7c6aad4f7a0a273c1bd",
+  "3cbd0e213659527dc0d17d3b891fec176ecb92697fb5c6fc034227208c047e93",
+  "8d5301cdc9ee1b237b7a588a22ba9f2785c505870bd531af324a8565b57c194e",
+  "4dc17be72f0052d74d091b65411f9ac837386a3475492754fcc5eda0f24dce39",
+  "390122ab12986e81431d503e8f7b3c3f4b8d1d1a4a692e2e0161c1a2410916bc",
+  "dd3bac0a1d5181684444443cc1498cd5ff3dc68784dd8d3d5b375e46c66af366",
+  "aac42648b66d6bdedb205b8be9fbbd9b378a76abbac906e3cc9a4d60d2219895",
+  "596f9386781b6b00eff9f203ba9a30b0b8b3aec9af042f8da6b21758c894da06",
+  "5eb1446d85b1e337d01d9048441ace510bba29fb48ebbf05c60c07517bbcbe23",
+  "4c7e0452ac142e95b1ca03604fe831dda893474e55ad5b390cabef8a7c3b740d",
+  "49556b3e357b75af0c20a1fb24e934eb93cfeeb43bfb07f900e9830425523f53",
+  "d293b22e1eea594a0847fa1af7fb4b9a67cda42aa684dc0d6ed7c718751b463e",
+  "7c4812fb26620ca594bb4699d241fd47720407161891413e6d05b02c8a389c22",
+  "a89d023b46d3e26950e5fee8bcdf76e264cd600acfea8e097894be99229c7c86",
+  "7472e0d0ad8ab53d739c8e05598a63cc5aac04ad43b39784597b503793d06bff",
+  "e6db38f2a08b89ac59eec382886545913d4796b2fe0d41a27cc10b47f955a79c",
+  "621b7b66c39277cfe1b71457bae4ca261e2d8b6d5ade83d03418130e5e111c7b",
+  "d55f2b1e4570d9aada1ba87c4c950f06f8418d2588e7f2385491061c1fa84a8e",
+  "a7ad1eb1cadaf19f6c76e4cd5801298b9922d9b130fbefde6b777cf618e795f5",
+  "5cadc49a2a940523af7374dadc35d6e26b9dc8ec7508c7a3c28f82c789618942"
+ ],
+ "image_digest": "26cf07934b00def5073013b82dc355aba613339aca1002567b1e325b9beb3fb2",
+ "files": {
+  "states.npy": {
+   "sha256": "84577442642094ca25af2cbae403615f0f40044c2ce37b0a42c8c3807b1568e2",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "2fe174b447674504252941f6788e9aac22540930c6a9dc97ae7cbac96c0727b1",
+   "bytes": 505199
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a bench next to a flower pot",
+  "negative": "",
+  "seed": 4242054083,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "87c85fe9f2fc327253ed3388abdbd8c6e9785c504ac2ff972762884c1a56b6be"
+}

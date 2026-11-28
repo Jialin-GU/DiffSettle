@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:38+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 391,
+  "text": "a plate with white rice topped by cooked vegetables"
+ },
+ "seed": 237921120,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8537,
+  "decode_s": 0.0619,
+  "s_per_step": 0.02846
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "01ad1a1c6db6da24e61c5bb502d1f4a4c906838b37d8b1fe4595cb902afbc6f4",
+  "bfb3421603b1697f9267563df93032fcd1fb37401d94895c24bcf9483dbd38ec",
+  "01473044b0789fa54aafb0b5a2a047047b2fef8300b6972183e9f6884630bf99",
+  "f5028c27ac1a258a047189dbbdf4ac1de2e69cf97773fb47fb87eb0aad0d7ed8",
+  "eee5196b30b1fd8adc299f8a9c71c90411514bd004443fe53b28d755cfd56285",
+  "e29207e5d52184aeb943cd0d4a28f4234316e5cb77a6a9b63c09d944c0671605",
+  "a685e0a79dd9b8190e13d047269aa2a26142a58e7d1f846711ed140aa696abdb",
+  "797768707037df90c922661e7e4af8235fb154c879679533dc9902ea5b2de002",
+  "7656f6718c1e9bf8c83d1edfe15c273ba2a13509793e77b7c243c51a4641317a",
+  "0162f30fd215eed276681e82c121aafea0e71445b9d61b02e842ed9b1751dd48",
+  "36b5ecf0519b453fe973eddab5289f4e10046965d0c91a8332a9756966554673",
+  "effbcd41cf8665180ff1d2c04e872274f3dafc10a0eb36fbbd5d78181c26f5bc",
+  "fd22bdff618db2cf03260c94769e564e9ed0c111098e341969817f7631256d2f",
+  "e07cc1b816fde34fdb84053151ad0e36d8399e7ae5673829b07e915f5cb23caa",
+  "d7a105247a5902d59ac2f77ef5c0fbcd688364101261816585680aa4a0852f81",
+  "2b8b18b18b47c34ac726206379daae14d4ed26fd83a556e348624ec3f8f2fa62",
+  "875ad0b27e0d481f9ad81fae58d3beb2c6bc5b680fab9d04ca32735a09d7a2d7",
+  "b54e630ce285611db72ea97f0eea3201cdedf40dc26c36584974a5885f2ec013",
+  "391d64c044d4a59328a6956721a5b4f6a27c9ef7e0e502faaa86b9c820bc77c9",
+  "e9b4234ebb13e9cb59f67b8920d838065cb7e436ca8754b0346c39e33cc12791",
+  "ed75862b6a729524e473708bb2b6fe26e9a884dd08518c8a3d9da9d84ff92b7b",
+  "639e023d8c8ff4652d22ed8c326d7ea2468cfe91420899d74be32eeb6465956f",
+  "a7926f97e8c3f9109f653ffdf271b49b2cec4c3773c2995eed62f0cd7538dbb0",
+  "809b0c09a71a6ff9d3d35594a34f2bf8cbf29bb6333258d2531ab6974a366339",
+  "933a4afa11a9390bb76be5bd0666e80c513660067df3a2877b9412d7e4318ed3",
+  "86d698a2c21d8d559156ab453f7e55189b53c316f053c0f961d0e69ef69e9c44",
+  "58e69bc2c804a0fbce610970dd9676e0a0f85bb955ea7b871631a7f2852b0f85",
+  "fd84164063894fcd30b3554e52d533c54c3bf6e122abdc5a8f2ea00b8530284d",
+  "401f0c70b14a7a9eef33da9ec9667cfd0fbd35f964533487d7d877a381bfa8b3",
+  "3483370f512ef0c8cae804fad552f963ebf4167670e8dd9fc3a85e83f17efbf2",
+  "35ac7742352e566c38ef6fa8b76864ecaf6de02a1ffaccf03387377400bb36ae"
+ ],
+ "image_digest": "9c5fce4c7b170daca221690539b5f107616fbf0615b35b9bd022cd02261aa1f0",
+ "files": {
+  "states.npy": {
+   "sha256": "b17c88d3665b68146b842f4bca66c1c5785505c4eb50a34dd8e851069613da23",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "0f6f38e70ccc9ba0763c980c48d386410fd55d3a095fabddf5ab9e38cd05b92f",
+   "bytes": 311662
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a plate with white rice topped by cooked vegetables",
+  "negative": "",
+  "seed": 237921120,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "b549caa3f39de2b0d74647ca54ad4eb36bf249dc76f1604d692ba74c7ebe0b5d"
+}

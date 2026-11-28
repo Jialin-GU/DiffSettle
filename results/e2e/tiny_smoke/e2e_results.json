@@ -1,0 +1,841 @@
+{
+ "config": {
+  "model": "vgen.models.tiny_unet(seed=0) + tiny_vae(seed=0)",
+  "tiny_fallback": true,
+  "memory_note": "\u8fd0\u884c\u65f6\u6307\u5b9a\u4e86 --tiny",
+  "resolution": 128,
+  "latent_shape": [
+   1,
+   4,
+   8,
+   8
+  ],
+  "steps": 8,
+  "k": 4,
+  "sampler": "euler_a (eta=1)",
+  "guidance": 7.5,
+  "prover_and_arbiter_settings": {
+   "dtype": "float32",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 4,
+   "tf32": false,
+   "device": "cpu"
+  },
+  "verifier_settings": {
+   "dtype": "float32",
+   "attn": "classic",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 4,
+   "tf32": false,
+   "device": "cpu"
+  },
+  "skip_cheat_network_steps": [
+   1,
+   4,
+   7
+  ],
+  "grey_perturbation_relative": {
+   "1": 3.927695326778797e-05,
+   "2": 2.6044156964662917e-05,
+   "3": 1.855165351121026e-05,
+   "4": 1.7059658202906645e-05,
+   "5": 1.4884597743976825e-05,
+   "6": 1.4751661669113754e-05,
+   "7": 1.4985006906905315e-05,
+   "8": 8.349799714963228e-05
+  },
+  "chain_params": {
+   "minProverBond": 1000000000000000000,
+   "challengeBond": 100000000000000000,
+   "disputeBond": 200000000000000000,
+   "bounty": 300000000000000000,
+   "arbiterFee": 50000000000000000,
+   "acceptWindow": 50,
+   "commitWindow": 50,
+   "challengeWindow": 20,
+   "revealWindow": 20,
+   "responseWindow": 50,
+   "disputeWindow": 20,
+   "appealWindow": 20,
+   "arbiterWindow": 20,
+   "retentionMargin": 13108
+  },
+  "escrow_wei": 5000000000000000000,
+  "threads": 4
+ },
+ "calibration": {
+  "tau_pass": [
+   0,
+   27773,
+   18416,
+   13118,
+   12063,
+   10525,
+   10431,
+   10596,
+   59042,
+   1000000000
+  ],
+  "tau_fail": [
+   0,
+   55546,
+   36832,
+   26236,
+   24126,
+   21050,
+   20862,
+   21192,
+   118084,
+   2000000000
+  ],
+  "max_rel_eps_per_step": [
+   9.257640595681265e-06,
+   6.138706671321834e-06,
+   4.372582540657328e-06,
+   4.02098365158738e-06,
+   3.5082553468221716e-06,
+   3.477001526714022e-06,
+   3.5321590460234854e-06,
+   1.9680752460299986e-05
+  ],
+  "image_local_max": 0.0
+ },
+ "jobs": {
+  "A_honest": {
+   "prompt": "a lighthouse on a cliff at sunset, oil painting",
+   "seed": 380233723,
+   "generation": {
+    "seconds": 0.08955812454223633,
+    "network_steps": 8
+   },
+   "kzg_commit_seconds": 6.202652931213379,
+   "root": "6dcd34c1dc05f3b0193252599e782e2dfc5e5a385fd46b1298ec63baa0377c46",
+   "image_digest": "9d2131124e389733e657611abc87038739a0cc12698840aadc723b813a7977b8",
+   "delivered_state_shape": [
+    1,
+    4,
+    8,
+    8
+   ],
+   "id": 1,
+   "blocks": {
+    "posted": 6,
+    "revealed": 13,
+    "evidence_complete": 15,
+    "settled": 37,
+    "latency_post_to_settle": 31
+   },
+   "challenged_steps": [
+    2,
+    6,
+    5,
+    3
+   ],
+   "delivery": {
+    "objects": 9,
+    "txs": 2,
+    "blobs": 9
+   },
+   "verify_seconds": 0.15032291412353516,
+   "malformed": {},
+   "verifier": {
+    "residuals": {
+     "0": 0.0,
+     "2": 5.0901521587853565e-06,
+     "3": 4.251619098039001e-06,
+     "5": 3.239826004820918e-06,
+     "6": 3.4428678174540983e-06,
+     "9": 0.0
+    },
+    "verdicts": {
+     "0": "pass",
+     "2": "pass",
+     "3": "pass",
+     "5": "pass",
+     "6": "pass",
+     "9": "pass"
+    }
+   },
+   "outcome": "AUDIT_PASSED",
+   "attestation": {
+    "raw": "(2, 1, 37)",
+    "status": "AUDIT_PASSED"
+   },
+   "credits_wei": {
+    "client": 50000000000000000,
+    "prover_honest": 6000000000000000000,
+    "verifier": 100000000000000000,
+    "arbiter": 0,
+    "treasury": 0,
+    "prover_cheat": 0
+   },
+   "txs": [
+    {
+     "name": "postJob",
+     "block": 6,
+     "gas": 217121,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+    },
+    {
+     "name": "accept",
+     "block": 7,
+     "gas": 61492,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+    },
+    {
+     "name": "commit",
+     "block": 8,
+     "gas": 110876,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+    },
+    {
+     "name": "challenge",
+     "block": 9,
+     "gas": 49330,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+    },
+    {
+     "name": "reveal",
+     "block": 13,
+     "gas": 114218,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+    },
+    {
+     "name": "deliver[1/2]",
+     "block": 14,
+     "gas": 161230,
+     "blob_gas": 786432,
+     "blobs": 6,
+     "from": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+    },
+    {
+     "name": "deliver[2/2]",
+     "block": 15,
+     "gas": 102265,
+     "blob_gas": 393216,
+     "blobs": 3,
+     "from": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+    },
+    {
+     "name": "finalize",
+     "block": 37,
+     "gas": 135435,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+    },
+    {
+     "name": "withdraw",
+     "block": 38,
+     "gas": 36063,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+    },
+    {
+     "name": "withdraw",
+     "block": 39,
+     "gas": 36063,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+    },
+    {
+     "name": "withdraw",
+     "block": 40,
+     "gas": 32691,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+    }
+   ],
+   "gas_total": 1056784,
+   "blob_gas_total": 1179648
+  },
+  "B_skip_cheat": {
+   "prompt": "a red bicycle leaning against a brick wall",
+   "seed": 723367295,
+   "generation": {
+    "seconds": 0.04063868522644043,
+    "network_steps": 3
+   },
+   "kzg_commit_seconds": 5.921649217605591,
+   "root": "dbaa19f5997c5e761a0f9d5464e9ba4426f606fb496cab1a0fe91f6e127ef388",
+   "image_digest": "47f10c434cd1b3e9d231fafea4fa78952885cd399ef4bbd42df226c6dd63a66a",
+   "delivered_state_shape": [
+    1,
+    4,
+    8,
+    8
+   ],
+   "id": 2,
+   "blocks": {
+    "posted": 41,
+    "revealed": 48,
+    "evidence_complete": 50,
+    "reported": 51,
+    "settled": 73,
+    "latency_post_to_settle": 32
+   },
+   "challenged_steps": [
+    2,
+    5,
+    7,
+    1
+   ],
+   "delivery": {
+    "objects": 9,
+    "txs": 2,
+    "blobs": 9
+   },
+   "verify_seconds": 0.14908766746520996,
+   "malformed": {},
+   "verifier": {
+    "residuals": {
+     "0": 0.0,
+     "1": 8.675631142108478e-06,
+     "2": 0.8220585062627269,
+     "5": 0.14265677465096802,
+     "7": 3.081799204083378e-06,
+     "9": 0.0
+    },
+    "verdicts": {
+     "0": "pass",
+     "1": "pass",
+     "2": "fail",
+     "5": "fail",
+     "7": "pass",
+     "9": "pass"
+    }
+   },
+   "report": {
+    "check": 2,
+    "residual_scaled": 822058506,
+    "verdict": "fail"
+   },
+   "outcome": "SLASHED",
+   "attestation": {
+    "raw": "(4, 2, 73)",
+    "status": "SLASHED"
+   },
+   "credits_wei": {
+    "client": 5050000000000000000,
+    "prover_honest": 0,
+    "verifier": 600000000000000000,
+    "arbiter": 0,
+    "treasury": 700000000000000000,
+    "prover_cheat": 0
+   },
+   "txs": [
+    {
+     "name": "postJob",
+     "block": 41,
+     "gas": 217121,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+    },
+    {
+     "name": "accept",
+     "block": 42,
+     "gas": 61492,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0x976ea74026e726554db657fa54763abd0c3a0aa9"
+    },
+    {
+     "name": "commit",
+     "block": 43,
+     "gas": 110864,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0x976ea74026e726554db657fa54763abd0c3a0aa9"
+    },
+    {
+     "name": "challenge",
+     "block": 44,
+     "gas": 49330,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+    },
+    {
+     "name": "reveal",
+     "block": 48,
+     "gas": 114218,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+    },
+    {
+     "name": "deliver[1/2]",
+     "block": 49,
+     "gas": 161216,
+     "blob_gas": 786432,
+     "blobs": 6,
+     "from": "0x976ea74026e726554db657fa54763abd0c3a0aa9"
+    },
+    {
+     "name": "deliver[2/2]",
+     "block": 50,
+     "gas": 102219,
+     "blob_gas": 393216,
+     "blobs": 3,
+     "from": "0x976ea74026e726554db657fa54763abd0c3a0aa9"
+    },
+    {
+     "name": "report",
+     "block": 51,
+     "gas": 98979,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+    },
+    {
+     "name": "timeout",
+     "block": 73,
+     "gas": 134880,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+    },
+    {
+     "name": "withdraw",
+     "block": 74,
+     "gas": 36063,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+    },
+    {
+     "name": "withdraw",
+     "block": 75,
+     "gas": 36063,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+    },
+    {
+     "name": "withdraw",
+     "block": 76,
+     "gas": 32691,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0x9965507d1a55bcc2695c58ba16fb37d819b0a4dc"
+    }
+   ],
+   "gas_total": 1155136,
+   "blob_gas_total": 1179648
+  },
+  "C_grey_appeal": {
+   "prompt": "a snowy mountain village at night, warm windows",
+   "seed": 461929276,
+   "generation": {
+    "seconds": 0.0903007984161377,
+    "network_steps": 8
+   },
+   "kzg_commit_seconds": 5.66397500038147,
+   "root": "a06a5bdd6e009eca3cbd83b77a565ecd9f028e3275c78e8ed99e6ea6c10c4501",
+   "image_digest": "32f0f7aa76fb799fdb2a9c47d503092440d5587388bc9b712d858120c4812eb7",
+   "delivered_state_shape": [
+    1,
+    4,
+    8,
+    8
+   ],
+   "id": 3,
+   "blocks": {
+    "posted": 77,
+    "revealed": 84,
+    "evidence_complete": 86,
+    "reported": 87,
+    "settled": 88,
+    "latency_post_to_settle": 11
+   },
+   "challenged_steps": [
+    7,
+    1,
+    4,
+    5
+   ],
+   "delivery": {
+    "objects": 9,
+    "txs": 2,
+    "blobs": 9
+   },
+   "verify_seconds": 0.1668105125427246,
+   "malformed": {},
+   "verifier": {
+    "residuals": {
+     "0": 0.0,
+     "1": 4.016118872543445e-05,
+     "4": 1.738712411597576e-05,
+     "5": 1.5232608943086696e-05,
+     "7": 1.5389643165493623e-05,
+     "9": 0.0
+    },
+    "verdicts": {
+     "0": "pass",
+     "1": "grey",
+     "4": "grey",
+     "5": "grey",
+     "7": "grey",
+     "9": "pass"
+    }
+   },
+   "report": {
+    "check": 1,
+    "residual_scaled": 40161,
+    "verdict": "grey"
+   },
+   "arbiter_seconds": 0.15694379806518555,
+   "arbiter": {
+    "residuals": {
+     "0": 0.0,
+     "1": 1.2541567691078798e-07,
+     "4": 7.761675700133852e-07,
+     "5": 1.3549481817375333e-06,
+     "7": 1.896736016700485e-06,
+     "9": 0.0
+    },
+    "pass": true
+   },
+   "outcome": "APPEAL_PASSED",
+   "attestation": {
+    "raw": "(3, 3, 88)",
+    "status": "APPEAL_PASSED"
+   },
+   "credits_wei": {
+    "client": 50000000000000000,
+    "prover_honest": 6000000000000000000,
+    "verifier": 250000000000000000,
+    "arbiter": 50000000000000000,
+    "treasury": 0,
+    "prover_cheat": 0
+   },
+   "txs": [
+    {
+     "name": "postJob",
+     "block": 77,
+     "gas": 217121,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+    },
+    {
+     "name": "accept",
+     "block": 78,
+     "gas": 61492,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+    },
+    {
+     "name": "commit",
+     "block": 79,
+     "gas": 110864,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+    },
+    {
+     "name": "challenge",
+     "block": 80,
+     "gas": 49330,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+    },
+    {
+     "name": "reveal",
+     "block": 84,
+     "gas": 114218,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+    },
+    {
+     "name": "deliver[1/2]",
+     "block": 85,
+     "gas": 161247,
+     "blob_gas": 786432,
+     "blobs": 6,
+     "from": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+    },
+    {
+     "name": "deliver[2/2]",
+     "block": 86,
+     "gas": 102231,
+     "blob_gas": 393216,
+     "blobs": 3,
+     "from": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+    },
+    {
+     "name": "report",
+     "block": 87,
+     "gas": 100777,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+    },
+    {
+     "name": "arbitrate",
+     "block": 88,
+     "gas": 188122,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0x15d34aaf54267db7d7c367839aaf71a00a2c6a65"
+    },
+    {
+     "name": "withdraw",
+     "block": 89,
+     "gas": 36063,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+    },
+    {
+     "name": "withdraw",
+     "block": 90,
+     "gas": 36063,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+    },
+    {
+     "name": "withdraw",
+     "block": 91,
+     "gas": 36063,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+    },
+    {
+     "name": "withdraw",
+     "block": 92,
+     "gas": 32691,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0x15d34aaf54267db7d7c367839aaf71a00a2c6a65"
+    }
+   ],
+   "gas_total": 1246282,
+   "blob_gas_total": 1179648
+  },
+  "D_lowres_cheat": {
+   "prompt": "a paper boat on a puddle, macro photograph",
+   "seed": 3915969178,
+   "generation": {
+    "seconds": 0.08436107635498047,
+    "network_steps": 8
+   },
+   "kzg_commit_seconds": 5.7500550746917725,
+   "root": "ce5b802f00c781468acbacb15daf422500d391af03fb08d52e37b0d50e056892",
+   "image_digest": "45717eeae0365abc9aee1978b9a5b632f2f8d7314bec6fdbe33e7a0f859e9dc6",
+   "delivered_state_shape": [
+    1,
+    4,
+    4,
+    4
+   ],
+   "id": 4,
+   "blocks": {
+    "posted": 93,
+    "revealed": 100,
+    "settled": 152,
+    "latency_post_to_settle": 59
+   },
+   "challenged_steps": [
+    4,
+    1,
+    6,
+    7
+   ],
+   "delivery_rejected": "blob tx reverted: deliver[1/2]",
+   "rejected_tx_gas": [
+    96820
+   ],
+   "verifier_layout_check": "rejected: descriptor does not match the job's layout",
+   "delivery": {
+    "objects": 9,
+    "txs": 0,
+    "blobs": 0
+   },
+   "outcome": "SLASHED",
+   "attestation": {
+    "raw": "(4, 4, 152)",
+    "status": "SLASHED"
+   },
+   "credits_wei": {
+    "client": 5050000000000000000,
+    "prover_honest": 0,
+    "verifier": 400000000000000000,
+    "arbiter": 0,
+    "treasury": 700000000000000000,
+    "prover_cheat": 0
+   },
+   "txs": [
+    {
+     "name": "postJob",
+     "block": 93,
+     "gas": 217121,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+    },
+    {
+     "name": "accept",
+     "block": 94,
+     "gas": 61492,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0x976ea74026e726554db657fa54763abd0c3a0aa9"
+    },
+    {
+     "name": "commit",
+     "block": 95,
+     "gas": 110840,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0x976ea74026e726554db657fa54763abd0c3a0aa9"
+    },
+    {
+     "name": "challenge",
+     "block": 96,
+     "gas": 49330,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+    },
+    {
+     "name": "reveal",
+     "block": 100,
+     "gas": 114218,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+    },
+    {
+     "name": "deliver[1/2] (reverted)",
+     "block": 101,
+     "gas": 96820,
+     "blob_gas": 786432,
+     "blobs": 6,
+     "from": "0x976ea74026e726554db657fa54763abd0c3a0aa9"
+    },
+    {
+     "name": "timeout",
+     "block": 152,
+     "gas": 136152,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+    },
+    {
+     "name": "withdraw",
+     "block": 153,
+     "gas": 36063,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+    },
+    {
+     "name": "withdraw",
+     "block": 154,
+     "gas": 36063,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc"
+    },
+    {
+     "name": "withdraw",
+     "block": 155,
+     "gas": 32691,
+     "blob_gas": 0,
+     "blobs": 0,
+     "from": "0x9965507d1a55bcc2695c58ba16fb37d819b0a4dc"
+    }
+   ],
+   "gas_total": 890790,
+   "blob_gas_total": 786432
+  }
+ },
+ "timing_s": {
+  "model_load": 3.3111929893493652,
+  "calibration": 0.5641012191772461,
+  "total": 55.242042779922485
+ },
+ "balances_wei": {
+  "client": {
+   "before": 9999995935809995935810,
+   "after": 9989995360322617342337,
+   "delta": -10000575487378593473,
+   "fees_paid": 575487378593473,
+   "protocol_delta": -10000000000000000000
+  },
+  "prover_honest": {
+   "before": 10000000000000000000000,
+   "after": 10009999351904787458159,
+   "delta": 9999351904787458159,
+   "fees_paid": 648095212541841,
+   "protocol_delta": 10000000000000000000
+  },
+  "verifier": {
+   "before": 10000000000000000000000,
+   "after": 10000549956212669179135,
+   "delta": 549956212669179135,
+   "fees_paid": 43787330820865,
+   "protocol_delta": 550000000000000000
+  },
+  "arbiter": {
+   "before": 10000000000000000000000,
+   "after": 10000049999997989344193,
+   "delta": 49999997989344193,
+   "fees_paid": 2010655807,
+   "protocol_delta": 50000000000000000
+  },
+  "treasury": {
+   "before": 10000000000000000000000,
+   "after": 10001399999998440606609,
+   "delta": 1399999998440606609,
+   "fees_paid": 1559393391,
+   "protocol_delta": 1400000000000000000
+  },
+  "prover_cheat": {
+   "before": 10000000000000000000000,
+   "after": 9997999638604064806901,
+   "delta": -2000361395935193099,
+   "fees_paid": 361395935193099,
+   "protocol_delta": -2000000000000000000
+  }
+ },
+ "roles": {
+  "client": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+  "prover_honest": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+  "verifier": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+  "arbiter": "0x15d34aaf54267db7d7c367839aaf71a00a2c6a65",
+  "treasury": "0x9965507d1a55bcc2695c58ba16fb37d819b0a4dc",
+  "prover_cheat": "0x976ea74026e726554db657fa54763abd0c3a0aa9"
+ },
+ "deploy_gas": 4064190,
+ "env": {
+  "forge": "forge Version: 1.8.5",
+  "hardfork": "prague",
+  "torch": "2.6.0+cpu",
+  "date": "2026-11-21 20:40"
+ },
+ "all_outcomes_as_expected": true
+}

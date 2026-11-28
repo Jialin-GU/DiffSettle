@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:57+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 280,
+  "text": "A giraffe walking through a green grass covered field"
+ },
+ "seed": 3949362874,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8751,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02917
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "9cc4f01fcaf8a8683cbe3d24d04b71e4f04cc9b73cee50a0e89a614b7000b380",
+  "0111f652a08b06d493e88668819c5fcb34e8209e4396502b90c1c65fa39baeab",
+  "3aeded154bf950ee6f92d13f2a702dcce781e37f03c4aeb703514d17a34d6f4d",
+  "64beed6b3b0d8ff2be10699fa0a4bdebdd9948bed2136ef058513cdb5984bfa4",
+  "629d1aaf1d2c5ec88669a69149f813b8083e4ac201b18c342d6920eb22abf533",
+  "ca000613ddee665ecfe580c146dea78a585f30344f966c7817198bfab53d1ef7",
+  "d4c62a6bbb18743333a41246f27f95b96f12143c123deb9e507a615408f35568",
+  "85dc0afb95e69d8b93c6de97c03f5592b6d433bad758b4a9f04e1b439afb8bee",
+  "1c12f26b47325459f21fe7202af08fd228c57cf90548827b2c6d0b24e5c7a0c5",
+  "d92ab400481adc940a248cfb7d346c42820829a24b47907d92b7f13318f420c1",
+  "d430faa597b5bf8b3562ad28e128ddf20b789766a41a3854a39c8e935235a58c",
+  "5c8e00a4c283bee702e65d4de6b44ffb12f02cdaa477d88c945eb442a4477467",
+  "c2119f1e0c34fbcf4d0e5fce65abae3c97d68bffd4f18c99e223593b5a918f01",
+  "20ea94e7c393581198dc5733ac06714f2af1eb2ce42a1d29e266eb397c6c3fd1",
+  "13652cb6ae52226cabed150b7caa83ff7a04857b99f5df1b07abb242616f1fcb",
+  "77d5432c1e7010d84eade0e85f3a3bc98615369ac31b063adeb04ad5bff11958",
+  "a90ab8e248f5247c30f81859fd5727d8a9182808b59bd0180e7f3a903a434f89",
+  "bb33e03206ec5759129c76a33d824fa18831fbbff2081b78de22acce5db8e0de",
+  "12cc10726e4c6b3e6bfeed0c23c7769a565b09987d6098691c6f48ed68c78094",
+  "18efb330710e94e6515ad7ecf81690cb784730feba539db94271d6c0090d6b10",
+  "03dd0c7bd076f8181edd3763f1c53e89126f5458abc2885958d0a898fbfee3d7",
+  "67e4b2c8df230d91a8f2f7227e422187c40e2cef0d010cb42ecedcf961f67e43",
+  "dcb9153a6e95222476cf55c5bb18a73c701e19ef3c92f28647b66ee77f0cc7a5",
+  "49c5809d5e73009039baa2a4a2b2bf4c62ec0ce805471c74e840e5beb7e739d8",
+  "bd883774afbbbce20884640128d689266b6ec9af06e75065dc1070c25f020cae",
+  "3c1a2b6f3f0f9f5e2dd8f0f961efb8e10f536a1aad8451ff4138c61a96fbf90d",
+  "119e66d8fed71014d9dc32e72aa402b2b91be31e9a8ee24827d2b23d855d5692",
+  "bfb7e3b7601594c59d2cfcb8e907f6f433ef5734e23dbc47bbc4187b24e45861",
+  "62290cb7697e76a9330a7527b64fbe0a045414f00f583bd41d16cf149ec741f5",
+  "93410b17943e1764f28cc45d89f5ee2764be602dcc199925e685f4248e2c0e61",
+  "59717cff290cb6a538260c2e13ff39c57e27cab94c09a7bce5077b4cc4ca4287"
+ ],
+ "image_digest": "754a76620ccad2e7540cf74e2a9a4e4cd2e365f5b101f850fd96c6be9a756303",
+ "files": {
+  "states.npy": {
+   "sha256": "42cdaf0f42db04f0a78731ced214d78f383f1e19d83fb91991ffc51b85e22b76",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "0a624c47bead5d24cab545cbc4ee83b694e726d44d10b36a4967f2d67a7c36f8",
+   "bytes": 471150
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A giraffe walking through a green grass covered field",
+  "negative": "",
+  "seed": 3949362874,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "35207822227f446c30ec05b058c2f557ea8daef37f2d4379b1e36f0ad7b6d99d"
+}

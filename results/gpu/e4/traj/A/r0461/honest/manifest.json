@@ -1,0 +1,187 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T23:29:49+0800",
+ "experiment": "e4",
+ "role": "honest",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 461,
+  "text": "a tornado passing over a corn field"
+ },
+ "seed": 1382466451,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "e4": {
+  "pair_index": 0,
+  "source_rank": 461,
+  "target_rank": 476,
+  "target_prompt": "a flag furling in the wind",
+  "variant": "honest",
+  "mode": "honest",
+  "budget_b": null,
+  "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+  "limited_pairing": false,
+  "direction_seed": null,
+  "direction_tag": null,
+  "steps": []
+ },
+ "timing": {
+  "generate_s": 1.1019,
+  "decode_s": 0.2377,
+  "s_per_step": 0.03673
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "7126feb7b0ab74199dee95e18a4fd94a5f855946efb1d10a70dbc1f7a8702f22",
+  "fb41477614522c66868203736a3ad7280eb801b8b2ea18fa5f28cf093e1e9ee7",
+  "cd27ee4e866672451fb2f2d6c69ef4919bb3a02c8401187515a40d0179aea7d8",
+  "abf2a46361597672a5ce4d65973f218f632fe4a158e672b0e1757297a345ddb8",
+  "7ba188fdb177f45e0407ad143ea3825b994666ee1ae9ddc9e07cc35dfde69ce7",
+  "a2afaae17269a1e697e430f50e96fb520b16e9e6da032abac684f7279edb743b",
+  "b0670d211ed0096d5c0be7c0b65e8d08dbdbc4dd0307243eee50252156c5a92b",
+  "e2f8af7ecb2b18c9e1fc6f53067b2a0bea7dc5769ec7fc6719d1e526cd1ae95f",
+  "de37a19f793a780baced4821be3459fe97fffd6c36b38295ba588cd435d32ac3",
+  "53047fb5539d4f41048d3cbac851d6a946d0457e08ea7680756ff7c27b27f0a3",
+  "c2dbe24cb47be590c32d69b84cdffed7f6ac1cc6e996f90f487d53492fa2987d",
+  "7d6a5197bc7f58c8f0fac68e692dca958d436659677cc76bdfb8dd078ed74c9e",
+  "8e331235147ed7b18d712df186bbe36bef9ee59c3e131fa4cce71df382bcc2a3",
+  "d007c552e1e4f12eec4c47348fb869999ee7c38f06cb2ede9e981e5320d89611",
+  "29dfcd8e82da3c437f0eb2e8fb3e4c2b2f9ab301d3ace9fe873586256cc95c01",
+  "30cc6ab4bfae2fbb4d82b2231ef038dfb6ae7d458bd495d507dc8e799d70dbee",
+  "d6bd15d7dde088161162b82f4de7264855f734e6a9c48c59e8b3bea4b1547f49",
+  "2bfdef95d7f2f2e1af9a234edf8559de6dc8417ffaf28259c3ae29b045b69217",
+  "0e74ff02acd2c48f96fffe731e751377de5c58d93ac287e5ff07767cc9003c3f",
+  "6ad200cf5580263d7d03338d79c0b77e2923daf6c047fcc18436749d8cac9626",
+  "ea82a6a7f0fd2a1225b4515380e5f63d824dae35fa6b2615e9c71d59c7de103e",
+  "774313ae4abf5754e11538398d612a24df7085c27e86df290a592e4d87dcb021",
+  "e7d88fd5a2804bbe111998aa2ac3a340ebae80bb32ccc46806392773cb5ee41c",
+  "3a19bf72fcbd07c3c6acddefbf7c61d8cca87d52af5bcff5d2166fe3193e9616",
+  "afa3b026c501e8272ad7ec2fae3ac23ffaf7332524a1957c4720aa08bac49b8b",
+  "7a8a7d2328f9008079239826b27d4bf7902cbe3f1dc00949cb02d1820d301e15",
+  "c3b7b2312fb278070da97917498e66f58d0f7fbdbe6fc7454714f713453f4d21",
+  "34970d87cc32f9913b0ae399c865f1b1ef3268902c8b992c02d7a5449a37414e",
+  "e28224a5e7c3f46b392d3ac2ffdf4d1238d6d606c5ba842095cce3e5d29e9502",
+  "0c4f7df88b316106e57884b4fb8502993b9556b2d68bb9be739183428e4db7eb",
+  "b5c36b599e414b8faff06579e771d731f23643370f09cd8927cb8e73675060e8"
+ ],
+ "image_digest": "8cce34325e0bc1f84ed2ab9f583e7361f36555ba9e613a4c4538c2dab9d43a2a",
+ "files": {
+  "states.npy": {
+   "sha256": "ffeebf9c0604292669af68a1b55d102a7c1ab9c8ae11dcca412df03fea9f07f8",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "3f13fd81e6451c223d79c18511d81984a2f0660bcfe5703cbce2cc20acc570d7",
+   "bytes": 328473
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a tornado passing over a corn field",
+  "negative": "",
+  "seed": 1382466451,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "8901693196067f27647d718c37651ac05d5e7d1e7f6297676fc4cdef79002d15"
+}

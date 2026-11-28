@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:11+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 263,
+  "text": "a robot holding a sign with \"Let's PAINT!\" written on it"
+ },
+ "seed": 1649763962,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8434,
+  "decode_s": 0.0616,
+  "s_per_step": 0.02811
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "8786666bfea204bda292c95292f05fa3d9db14e358803a52d85a4d3e5111b233",
+  "24a1efdcab39ead4445b1f58d4ad90b5526bd909f9188d1b2cee4834f48587a3",
+  "5849bc78faec123fb1d12754d6603e5c223d4c4c98abdf2b449d7b66fb20603e",
+  "dc2ddd694e4d9f6e5eb7e07dc3fa35fa95b5394dd6eeccaaf4bf1dd11487575e",
+  "442cd0e8567f714060de308ac892997e40db3ce505a2592035d8e6e734f77f0f",
+  "4380d37e6b13462bc0b13f7c8922a9b45b32ecd50b4eaf299665cd738f7b9440",
+  "e71b46f4a62ebc37fef4ae2c3c7ab70c5e1a41219dd125856124b56303740e79",
+  "e3915f48133c61c9349426734f84d895745fedfa0ee4ffa2e7050f861f852e64",
+  "67d117e057439abfad02ea6afb93ff6d4c5ffdc2ab4d7e569ddde2b06ca47ed1",
+  "47139077433e8e4bf754d8976c0ad779e714d8e2dd9ed84f322bb649db554da8",
+  "aea6afd9382294edfbdeb1ac0f4e233f7d989eec280d2017cb38ef35109fd3eb",
+  "91894accdb11f1122bd2eb9dad46b54dfc20fb329a325550f2ebe84102290278",
+  "f4ced217a1c7a13733aa1bf9c3da593af3d421b32f03f7b32e7a9fcb12a4ffff",
+  "c9ee4c84de8d80953bf71c3ca901949a087435c424634c7d69a77d663d2e1c37",
+  "97a1d42ca73cb9b0ac5dcbf913fe03cb2ae98f09aef17b335bc024dab73f16a7",
+  "08dabc64bb78556fae3d42eee4bc18bbe3b67b1ce46c1f68a467b7bffb1bf411",
+  "fa9a3da65a1b30092cf9a9d4e98b4d516d103925c1d66499ca218418837807b9",
+  "57223e4a935b766ade1510ab9848007744f0837bf1e7ebe8707a4ec9f080d277",
+  "d33ef908a294dcfb635ec1e41a638d55e728eac71a60624a75a81a346d312df3",
+  "76e26c4f150d20c8d13ddf14b25c5d2d2950b3297e2ea9f1dcc81391ad01102d",
+  "4b30d293bca48f606ac2df7e1a8b2b2ece639af4810b40865ce986cc02bfe5a2",
+  "42b02f27164c33613b23915b08e90e1d6cc5ceb5ba8c396ede5f44e7042781fe",
+  "4b2f59cd02b1c0064783d54ecd46ad1e6c82590eb2d615413fe9c3e90d2a5505",
+  "2f097061eb942b74dd4258cb6ecc465c2e5418b345d88522f3d9195f6bd2b9c3",
+  "261f1ca18451f4ff7db4599307caa11fcf9bd502e76fcf8d76dac3d458754bfe",
+  "53ffe3fbcbe19f255c5152030e13d4f091f4e0a22bace7b061aa42c3a685244f",
+  "b858e0390b0f42befa886e081f173f3483428e6c621332518d6b432242dbc2dd",
+  "e66c02c08e87a5388f5cbe21c9f8a96934571ea78c24fd86bd51008b500a729a",
+  "31ac604c6ccc5bbe3412d968af7b5979d87c47fb51fd195fa9911cc2c05ba3cd",
+  "4a73beed8e6351fca917fd797dd4d8485284c3196cce3a438b3bb9fc50696761",
+  "4ba3f6ca8e1355ea3d898ab4aa9db94b831466b2352a890dc44c43e9cc769d75"
+ ],
+ "image_digest": "0d3f1e19a2ae057b2c376b4f90bdd1f6e0fdd2412f2afd5aa11731d6680bc93c",
+ "files": {
+  "states.npy": {
+   "sha256": "d780ceb7c783c9fbba2e723941caacf822f815fbab9066aa68dd59dd93061b6c",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "b27e69770e526781c67845c02403e27e6579aa57d707af8f467bf2ffd7b4214a",
+   "bytes": 346155
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a robot holding a sign with \"Let's PAINT!\" written on it",
+  "negative": "",
+  "seed": 1649763962,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "bd42cb67f5371e99cf59f723313eea1221eff815997e7bf5f052375908cdee1a"
+}

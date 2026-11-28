@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:57:29+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 359,
+  "text": "a kitchen without a refrigerator"
+ },
+ "seed": 1892649035,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8583,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02861
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "3e54d505c5d48ec814223cc35f5b55f068c8f2678b1c3fa3b67079ecf3dfd292",
+  "18f893b9cc4062a541bfa3a33c59c7fd328f27d0c7bba06a879c7fde3e1d233d",
+  "6a2744bcc5d54f4f6c8001dd2b8182e48f0ad6f8c723a719cec288afe5328612",
+  "62c0badb69d0395349cea23fd2654c612f255d1184a0a0074cca15942090f7ba",
+  "a23acb770e2a0be4d089576891550efc68c4d8c6da3a721a8811894973ba0a2f",
+  "c47d4611aac79d87907bbdb6a6068b6fb12c97ff69d760dc9ee1ce0865debeee",
+  "208f7e3dc8b56c07ee0cfd13558e5d3ec38506c76c64bffb81163bb23f1f1477",
+  "111c6a9173915d782761f8a0c56dddbeae4c3a611c8c4215fba8de4311a36508",
+  "8889d7b581db560b4a3536350f811064734fa37662d83e0c65759229be5bd64a",
+  "fed5f77e71c2ec24c1355504a8324c92788be1ad8730eda0df611d6a194aab1b",
+  "ba907773cf3ca5c85f574c1a9198673a5df1db54d8766288a6598cc0d6b5fedc",
+  "b6db542f98771ecc1bb4571f0fbfc31597f3b19410be8d5379ed8386050c44ca",
+  "e7c1a48fa96b1c9040f0603cbd189f4f9d394c1ff341416158ed56832eb0867b",
+  "f6b90d8b104c071d204ca0e02efbc87431a20b9ec6aa5d67d74e17b3b809ef79",
+  "1c0ee5004b9dc34043db5b74df2840a9113581437b2e4d92c5007e514dc73ab7",
+  "869e057a157861c1001053517cc4672d86e3fc655bd1542d48983688b160c47c",
+  "8b9c960754a6e26d7635a5aa0efcf433093381faf1bb701e2d71e1e23eb2eaec",
+  "9184cedba868637fcc982628da0b6b6d12b4295cb805ddd66a7ae216a73be6c5",
+  "b72aab00b3fa932fbd55d572c57ef729cf433b14e367d2910edf8e0f24008fd4",
+  "9639f1314484bf9e1029872b4771ca9cd0b5262cd40dd0cde0ca7420bab2fab7",
+  "9d4525eb31060616fdb81bc2579270ad02ea6014dd70638b3211e924f867b449",
+  "b3f26f5bd5d4f6a5c9f8efd3ad38e354cf094736e07ad2bcee6ee5e888b772ce",
+  "12576227c3306a9c10995dba6d208976a159bb187f23877bd80b84f37d580069",
+  "1f00c6412112e31565f5de8f2575b3b3d79f905d20eab6994bc78073ce07a4f6",
+  "e5e0527cc30168fad8f052c3c109003bb075d1796ab78ce5cd62384213bbb0e9",
+  "fca01f6ada92b2c00fc0479146e134c9b2c1e83880b2da15ac4035af057b1681",
+  "4c768faf36e55a894da3315d4c7f3aba003c6f593f598cd839fd00776d87f2df",
+  "4bbe58279f9dea3a3958c80ffa99b34fac789353d72b99fdeb86c62c0ab75e0e",
+  "e9e1731e4383422e0a56a6c9f9899001425ead5b14e428c9c773ebf81cc697da",
+  "bbfd081ba23f58edc7ba5fc2e0abb2793e92b3524cc5581d959efa8a75fbb56e",
+  "9842bb02dfc350892de8e5f1896bffeb084b8b982b9c38fbd89371caa16988c6"
+ ],
+ "image_digest": "9ad477f12bb7a4259446791227755e7c93ac2e9d3c1408e14a7f8bbb28802f02",
+ "files": {
+  "states.npy": {
+   "sha256": "3daf4c817fc6aebeb325f30a401ed8a84da0999cac7eefb2fcb5e469b1ed7ddd",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "91956592e10ab8982c01fc1f050d60340cc6160f331fc2b8e12fab906cb86193",
+   "bytes": 232715
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a kitchen without a refrigerator",
+  "negative": "",
+  "seed": 1892649035,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "0c852566a996690877524a630e3e6a583ec3592820e7548f1ca206f11fe19f3a"
+}

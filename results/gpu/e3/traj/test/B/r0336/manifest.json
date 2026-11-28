@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:57:02+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 336,
+  "text": "a kachina doll standing in sand"
+ },
+ "seed": 3623486017,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8585,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02862
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "8181f427720ca706c25f9b5c24e80f3f98d34cb2cc12b5f3c69146132c8fc3ae",
+  "d927e26a2c40020ef95d2b482d47242aec5a382d1a93ada4e11f6c224d9f6bfd",
+  "071f80d41cc2528959b2bab18b72e2953628de2b1b6426b5e29f3831f5f84cbc",
+  "68b9d30b62273f6382d315e53f681def9e393787ba25e4c3bbbeb4b602dd5202",
+  "08e2f2f0abbdcf674fe5999da780440004223d8edee30a6483321d18360dde61",
+  "108ed2cf04a325399eccf4b2b67c6f1dfb0c30652553ba7054680274ea47ce5d",
+  "2a19557c4ef09d4074cc543f78587e69789842e18b17a99e1c32995771e8f0c1",
+  "e1ee579b514ee3f140391ebc68e34c504960a28481be5d76fd5134950934df6e",
+  "90c69b6c9b0c6dfc5ae12d2349f15c241ba0d25496131de325f09375fbf28cb1",
+  "249d5cc02443e26d2a89bceebef24a643ee0b53e0d28a593b50df33b020f5c2f",
+  "d9e5f9f697ec29e0688120bfc7dbdbc027b8579d91108d540cf78b68fa8ec6b1",
+  "8fe7a8ca758a8978703200d3b08e0c9d5e2a93e7c5f11cd044dd578051a225bf",
+  "f69a76bafbf2098a0fbc0059ba71ea72b490be695731686986a12ff6376131b6",
+  "f5fbad9b92d9e4777dd8b5b602afb81985a5140325fcda1194254430edeb4081",
+  "5c948a8f93f21dac671e80a3cde39fd7d55e9fda2eb33f73838530d26d892d2d",
+  "e9f0ade4c5289e68537a43f0f968ef182023195f59ca9f18ebda32d95e3bc128",
+  "77cf209cd0aeacead646aae3f25806e3766a07d1f07c1faf97a0a47aa4efe591",
+  "0ead283cbc7834e88f388df1200e5a6a246ac552cc82d3a4f2a607c0c8b92c94",
+  "1c81c3674415a1ac07649648a50237686dc462e5e3440f3f96213c1fe22b82a1",
+  "a109c272fc1c2c0863014c493a3bd0443233d02c64247d0201a5681985fafd74",
+  "7963fd4c7e151b35ccfea3bb5c97f8c758e36240f34eaca5827800b551317070",
+  "1e1506493dd51cb93f6a52dcdfbc5f9536594db21b2c1ff7a4582b9b38f3783d",
+  "fd29b24363e9990af91d6be218630a6861bd6302a45912f379f0a6023e992f06",
+  "890075c0739cedd29aa2fae91daddb521ef84e03da7055e732b3ccd5a15620c4",
+  "eb324d808bb91e234d10eb3193e150462b79cf38d0bc5e5113e988436bab0b59",
+  "7c6a782c140cceff929734a2cfbd6df1aa9f0f493dae8a548fa7af0d48f5e77f",
+  "5465360b4c2bc8cf1d86b3664e7aa165a94798441c5ad7e83f92b30d80945edf",
+  "8d3ac1b081dda12c0119abbc0b90aeccb4f73470de30be550b060094ce843187",
+  "06775fbc659a2ff8326b42b9c869a3b8039768d1b82b851c0985c6cac333ebdd",
+  "31abe7ba9a47f8bb67a4e411a6f4dae3e3724129859b9591a47b7f6d63579c2d",
+  "d2acf0b83b7411365b2bc29d09104990d9d45e9ae66c5a041610d51710d010f1"
+ ],
+ "image_digest": "cff82f1f5a288b3ce5fcf5eef58f572d62b4f82297b1a87d10859203edae11ff",
+ "files": {
+  "states.npy": {
+   "sha256": "825474e7dc305fbd1f6f48ad403deaa64198ea0892af09bad4c3e79144e8fc90",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "9359dcd27aa521a286b7bbd3f10e5556e25fc4ab1bfbba45d4ca74f4dd8fab6c",
+   "bytes": 377971
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a kachina doll standing in sand",
+  "negative": "",
+  "seed": 3623486017,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "f578ac7af029c523326ca371ab7a3e3d0930f59f7d468b077a4dcf6c41d9a391"
+}

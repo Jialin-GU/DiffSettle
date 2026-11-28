@@ -1,0 +1,173 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T13:21:20+0800",
+ "experiment": "e2",
+ "role": "honest",
+ "split": null,
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sdxl",
+  "repo": "stabilityai/stable-diffusion-xl-base-1.0",
+  "rev": "462165984030d82259a11f4367a4eed129e94a7b",
+  "variant": "fp16",
+  "mode": "real",
+  "stand_in": false,
+  "label": "stabilityai/stable-diffusion-xl-base-1.0@462165984030d82259a11f4367a4eed129e94a7b",
+  "res": 1024,
+  "steps": 30,
+  "cfg": 5.0,
+  "latent_scale": 0.13025
+ },
+ "config": {
+  "name": "B-bf16",
+  "settings": {
+   "dtype": "bfloat16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "bfloat16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 449,
+  "text": "a cat jumping in the air to catch a bird"
+ },
+ "seed": 2259795966,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 5.0,
+ "shape": [
+  1,
+  4,
+  128,
+  128
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "timing": {
+  "generate_s": 3.1124,
+  "decode_s": 0.4041,
+  "s_per_step": 0.10375
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  128,
+  128
+ ],
+ "finite": true,
+ "state_digests": [
+  "7731439e4df4404e3cb66b035dc3c93033c4752c107749e3d136402e7f23b41a",
+  "dc0e67f1d16e9e8fba890cfdef1af1ff49ad86d372452a0cd54b45ec967669af",
+  "1131dccc86d19015bc4f11ad57c94d70249909190dc4338050d61b2385e59822",
+  "51fe0d05b4f27caed715832ebba1fbb7aadf6ae4706054bf8667d34f342d96aa",
+  "e38a1be0b1a4510bf912e2a16cc190a20621a54c09cbe74d251c5db84c69d59a",
+  "943701ef74534e80b495cf098ad021888e9254d0e7440c97ce0252c88b434d5a",
+  "17dbdffe40ae595d4ae7f962d7cd69c01bfd240d4a792864158c3452847dafb5",
+  "97b50efdd50ce819e41969915aa72d7233d38ac8f991506cb7e5c4778c6751c0",
+  "7faaaad440b05dfc5678a8faeceecd736bc8aa9edef5e71360b279e47fc60eb9",
+  "4f2ce8dc43a7bbd2e89a2f37c4bbf9adefe920fe2979e364c530f948e7ed2530",
+  "3db639faf4ced25a44824cb01838dff84103c4f7471df8cdaf418a3dcd0733e5",
+  "79b5e6abd7c0e0cb0e5f5cb029f9f9a01cdc406b9232af826d88f78c06d692c9",
+  "444faf060f4efec54698d440d9ef9f1c420cabd230f707befa8d4f8dd9a3daea",
+  "69bf2d1cddc8667322ab2cae26958b6d85d6026b379eeb0b2eecc7a2f1e25f0f",
+  "6f333c637bfcd4362301f81ac2d6081721bb0ed29355fd9103dea84c79d7173c",
+  "6285b20935055f19b6d01c60712ab1d4f54cdef5b2e218d5c297d4d78cdd74ef",
+  "e3096f50a180231dfb5f0fc17d8db542cbddb2286e012a35118320a94a9797d7",
+  "36a3928a7cc60028ad23d764d66796e01ec780a0168acb78777fde8bc9864815",
+  "713ce9053bcb13a5f6b1b69e11d0aec1349f289bbbd08fa90e7c6557bcf29d8f",
+  "9339075082334bb52cd3f2c0af314b0c5ab20c1630c86a517279dd68cf925312",
+  "b98fe52a6330a3fd62705e9acf6f16bf6df868392e4d8714bcbc90b590a8b8bf",
+  "399ad02fe5b74d1025c7821f198746b311d5413c1104feb6057b203bf2654cbf",
+  "a714176f8367cac798ca7b49c108678d66b024044f10a9bebffa17546b465112",
+  "1e13187e9ed6034bfac548149f55e0134ec429c75f023bf978bd8de28b5a5d49",
+  "a6317b7aa84d4a0cd6667bfaddcaf51d16528e901de7ce357b420627ac9d7dcc",
+  "d05e55aa7fcf25ff72fcce19a0486f841090cc843e5ae6134d8dfdcf9773e9c6",
+  "ce6458e2606537211083992b90d9108075a37275169ca62dd69cb62d25ed1551",
+  "c698d203d059d2bb989488f7464df48f6c37649f2576c7218cfd3d44448975f2",
+  "c3b4778c7a4cbcf65dae8948cf4c270f6b8e0242946b13501f8cf929691dd830",
+  "8993a0cfc2c86891b802cb839dea587da78a38613da0d83d95bedd01e173ace5",
+  "9688f3028178069a3fd0530a606aa050f428ac8d658da0194d336f64c75fc9e7"
+ ],
+ "image_digest": "2dd9899761e4b318a9ab4cbe4679c6c8ea75f9dbc233d6e1dacf2142b56817fc",
+ "files": {
+  "states.npy": {
+   "sha256": "973e52b32ce66c382e50674a39705937b9eb761f59c8fb89e96d6aa3aa0dbd65",
+   "bytes": 8126592
+  },
+  "image.png": {
+   "sha256": "749773fb34a3c3eb81c6947badd81c6f05c678b3cad2575e42407890ef1698bf",
+   "bytes": 1308675
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stabilityai/stable-diffusion-xl-base-1.0@462165984030d82259a11f4367a4eed129e94a7b",
+  "unet_variant": "fp16",
+  "prompt": "a cat jumping in the air to catch a bird",
+  "negative": "",
+  "seed": 2259795966,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 5.0,
+  "shape": [
+   1,
+   4,
+   128,
+   128
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "2fdee278af88d023a7595cc38efcdebb6c3b53a9b79455ac758f612c86247ef6"
+}

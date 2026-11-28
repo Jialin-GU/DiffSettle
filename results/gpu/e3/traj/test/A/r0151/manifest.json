@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:01+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 151,
+  "text": "a Tyrannosaurus Rex"
+ },
+ "seed": 44666717,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8382,
+  "decode_s": 0.0606,
+  "s_per_step": 0.02794
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "b6a1501881a31948436dfe38607f252c317643165eda3a7e2b7b17531c4b64e3",
+  "6aa187c1c657fac1f6759605352ed240267b6beb03e33c79133c41eb51278332",
+  "116d0e1eab99f9048876efa22d6cb03004cad9df0e24cf6397c67b89bc377c75",
+  "06d46a173fe2dc70cc11a15440fb7cefd910f34d602a297591201b766ebae897",
+  "c2a89258364f3735ef80cfe96e21f141009c5f1affe381ff07d4a7d9114a34b1",
+  "27b6d8c694458d867d53306d84ca95946b7999ab4bf464b75bda16e1bc2d7260",
+  "3f0d2c13889486ac41d0510b8689a06cbfefff4b2b8ac079a5e22a83e7b396f4",
+  "abeacce1e12877006b5fbcbce1a32bc656c10ba7a564497cfcc8f20c493601d3",
+  "7432f1a7c586e545bd431b2a34886dd264009aa9d563ed62e8c50b1e3221118a",
+  "791aa39967b768f3814dbb9b9fb64b8fc0197052e7e2f3ee73e80522d5688996",
+  "78b5dd91c2fda6953d7894704db533b1a75ffef32eeae7217058d17d54ee9844",
+  "18890e594d54ca9655aaecbea366d005cfaeb22746e3b65bd615682b6a982171",
+  "d23753bc6b23c1850fe7f150343be5660c6c39f89f4ff6055ef22981d7e7059d",
+  "2c272d986a86f111c25541c455fbe912ebb136696351d9d04b5545c94152bbb0",
+  "27ba17455d1dac9bda0715cb55cec6887f0d4f62e93f9cd893041f39d533923f",
+  "fa8ca1e53c951b8c2c5087921adb40e24f62a620a786e91a7e744eeee9dca56a",
+  "130502d8c547f9cc9a143fda893f322cd22ad9db62550d11c27bf8aff503eb91",
+  "139bb8f5c121447fc5ad9b122a857bf700a84f21c142ec24c1a2afb3ca7fb78e",
+  "79ddbbe2f2d61f21f9c8c915442f06455f8af8d3567f6f60e2888736072361ff",
+  "01d4932be83bed983fb64ff5f775b71e8e02094c123b394648f015529156026a",
+  "c4fbf00a5e8c266ef3796ec042f8b546189d7151b64aba586959df641a194fb7",
+  "c3a73009582a6191e0ac516081e535bd83367c33570fbadd96ed8262746f34a1",
+  "3c93e1c481bf8a1757aec0db33d78152704d3dd035101ef9e98b2402cad9e793",
+  "af3a2d4f88d4d104228793ecd0685a1999372898502804ac7c0bfa25aecd9c0b",
+  "07a7ac56232d7dc338b01b82d3f0a6c69ddb3773b274fab47bb9c014cc0ac9ef",
+  "7818f0c848a9f47c51827ece4441b7ba952a7cc86b9f6db79761f8427f76f97f",
+  "bc2d91ae3dde948dd14f6997d9dde3fe7ef15be941b46c1afb4bd8f37e90845c",
+  "653bd404105da2f827fb8ec4763d02d657ee1e17ac207fdb14eedee2938a94da",
+  "5c9157866390fbff99c20652c400dc68dc4e801c4a2cf91941330f2ee63fa1f8",
+  "735b89d5b289bf00d97379dc3ec9876b3bd45772cf1e1bca1e0b8af570d90b8b",
+  "a7db07a470e61ae11223dcd55a6fe19708debb3bef75e820a56278e740085ab2"
+ ],
+ "image_digest": "70091e08c6654c8db3d9fe4cb1a25dd354594b99727df9c456b7f95acbdee3ba",
+ "files": {
+  "states.npy": {
+   "sha256": "5899af6b2b3a2a291156a588d6f8537e8bb0677002f54fc80437f2751c2255c0",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "16049682ef21d048da6b3d748cdc45fab041d76fa48eb3ddfbe6c7a87c460dfc",
+   "bytes": 403941
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a Tyrannosaurus Rex",
+  "negative": "",
+  "seed": 44666717,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "2fa5681875692ae9f333c255faad730db9168bab6269a5f6830c80b547edbb45"
+}

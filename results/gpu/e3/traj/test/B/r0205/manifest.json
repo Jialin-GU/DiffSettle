@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:29+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 205,
+  "text": "A helicopter flies over the Grand Canyon."
+ },
+ "seed": 864193150,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8515,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02838
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "6db6376803e7d857ee06ae19b1835531d98a80141982c62fcce05dfa96d3f391",
+  "f1562da15d9fbe42e9852896dbec5407bc63540379dd57e361133d457ceef478",
+  "e1de142eaa95f7652b20da1f710aa406b5d2d46c612c7b3e96be606e6b4dc958",
+  "4c7e6944cd54d09581be59816b804d74a684abed17e469e8e1ea287e51aa6aaa",
+  "5aa9d6808483fec49845d08c48001ca35e105f1a3042182529c6d06e0ac20b63",
+  "b14395108da0cab5bbba4f925fa1e6f9c2518413fc6b81c38b22e83324b3852e",
+  "8b268a2b2682bf3fa7009ebecfbe033f12761dc7aea040e7a2b860e5483b4345",
+  "3a5378cef1f4fe30dd2abbc1546836470f7d9ab392b3c6ab7790c5f16363e6b2",
+  "6a3a36ba8c0fa26a3471f8cbcfb6140516126510db2d4776b26ca04b1ef76fee",
+  "afe4b945d20556629583d15cc23239e5c1debb9c037a521382e3ae4947e121ba",
+  "8c8664cd5df78ed7497cfc4a1a772ffd81696ff10be295a63821e9fabdaf5247",
+  "a76a6ae39250fca3b558a478e8d78b8ba397b0a27cfe59d0cda79605c63ef3bd",
+  "a47f8288e71f63a76b1083db69d568a161e5b99dcd93c5058f89baf37d04563a",
+  "5ce29ba6c93bbc4c6a74a603277369fc80b32f97e6835a9c4ca4b712131833e2",
+  "8da5cd38d25fc98a0965050963d32df6ad08c502955e7f6aa3505f2fe3a01bb3",
+  "1131c083c0f383f9fafce6e1d02a67d93d879eee8ae1ba58e8b2d0ec749f5a64",
+  "c700289b488e2c288480ab869df6b2daac9d6f387893062b308e4e457959720f",
+  "458780adf969902c1178fe553d42ab592cfa82945029528dc8ea56e1afe2f604",
+  "f6cd55076736111ee1f0f734c9788a6c450b2aebcbaa1ae4ab0a71b8b075f94e",
+  "be29e62d759a5cfc065c74586082ac0c047a72432e6a432e5534ef6f38a6a464",
+  "da507e8293d42a567c22b03a58c8a204faf0a4eeceeecc10b1ffacba4a3538d3",
+  "b0522ce8fccff69b9ad624fc79a26cda8a631e58215f8b61a543b878f2275ea0",
+  "ef556905eb213ca45200547d89b667864b4d6ce316b93920d0afdc382ed2faed",
+  "365c3c5816aa84789494c60bc7447863eba802d1855b5b0e213ca7e966a1ae2e",
+  "59bb86cd4919a1a667eb68d5c43a7308e111b3c4036c070776cedc013fe4346f",
+  "24d9e31a353efe32bb04bed4134fa8341994106cfa73ffd170a497453c14d840",
+  "baa8d7a4bcb314bccf882e19ba43651365a384d0325137626fdc28b164f36421",
+  "b405479bcadc70af0c465e35456768fa374b13cd9c899d6f3dfe4e2078c2e224",
+  "c15bd5027a2f81ed67f8d905ea5843d5e9753f269c6c8c0e53aa7d24d08b36cd",
+  "b54212cc6fbbacae0aa2007e9675f47eafc0dc98e37de82a415e383907a82f25",
+  "b7dc9e83f7082fcee7c92412cfbc101299e34244a29fca39c203337c3d646581"
+ ],
+ "image_digest": "c93336dd3aab4b1bb8ad6b2fe6dfde87c5d050ab2b63cb1ab11fba2f4984abcd",
+ "files": {
+  "states.npy": {
+   "sha256": "7010eb5b2151d0e7bcb310da7cf2b037f05cb71aaaf55e6f46b26b310afc6526",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "665755806d12ad3dbf98506b0d3889271c94fcbc304a1122535c29d7837ddf3f",
+   "bytes": 565774
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A helicopter flies over the Grand Canyon.",
+  "negative": "",
+  "seed": 864193150,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "6b80e55ed6371854096be1a89c32aa76e234f0897f81cfbc348406999a91181c"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:10+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 262,
+  "text": "A large city fountain that has milk instead of water. Several cats are leaning into the fountain."
+ },
+ "seed": 2230365004,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.841,
+  "decode_s": 0.0618,
+  "s_per_step": 0.02803
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "4e1a904034ffa3c9b05204a1755cb8892387b74ab0b05ddb4b6d62ef46ad2296",
+  "af2ff510f419c9b692c24b8395f4d90c4a5894754fa6a63154deeee52619a1b4",
+  "b7b398a90f15bb54786f3c08bab31820da53b861755071fa924ca57543fc6f6d",
+  "9dd60f4320c0972f0092344a74b197e97256cb175d04371170895fda7bc9316e",
+  "42a6749c3c6bc08a0b3f2e5edfe1143c32352356f283889a9ee3c9e5cd4d2f77",
+  "466d10a3a83a51b53f3b7a0a00ea45c1780543918a1e2a3037924d8ca2a0fb80",
+  "a4289a93f84bed0014d03bcf7f12174c02ca912bc3ad8abccadca383f847de6d",
+  "f9012f1c1b45b02d3a612dd49ddb6e530cc5382508d2e78b53ca5a9885e93305",
+  "c6f4858c84789277131504a4d752d55a816d61529302bfc1c6fcab7ac939f968",
+  "9aabdd72e5633568fbbd3c6f80bef5eeb61f2c3c4f15149e3d297239586752e8",
+  "f93ddde3f8effedbf647a10cbcc48e99aac9694d68c2cb073415fcf8a8670efa",
+  "0f09b6d9c16f3fcc4ff392297000ed185930b928d76ddb479d10785aca324187",
+  "1cadb08775b2bc33294a2f8675f1fa4c0cd7778b61eb57938fda7c87a589e612",
+  "22251e98242826ea45b17dac1472f64ea8c1c7603f59c6f979ee993db58f709f",
+  "ffecdd04b4b3326d479338913ce7ba53580f814f331dedae7a557b3325ef0109",
+  "493c46e8b963bbd6f1ee64891f18fc166b0e140a0ce1641ca2ec1ae05dca2086",
+  "d6022cb671ae69211f03aa497a71683c41297d1cebbe7faa916321d54a3dd642",
+  "3f4b5af075860b100ff946a9791e4fe822fa1c26c0279015ea789caa07859b79",
+  "f82ecc69d8a07224b47b4cdbe898f76b15e47728586595c0f4988163c3f0b6b2",
+  "73030f42b33e552b4bfd2e7eb8178e5b6b87ff26b4e72f1b97403774e362a62e",
+  "562f48bece25c0b414e83861fa5853c06b6652c750b838666ffed320121c3c47",
+  "d81a8a7a9b4134b7c9d3dac804a1ead7dc8987632a1a3338886f7bebd8e6bfa8",
+  "53559979f540ec3dc857ab9f95656ffaad94728b3db969cd26ee21aca0f3e942",
+  "4749be75a51859be465acc432d404aa3c718e13459a62a217ad77be24306061c",
+  "f26c384e37ce977a2ef4c59430f82521559e345e198ad304187628a36da54967",
+  "4a53fdc850c0b8309b0ca679330faf76a39f6f11d4a655bdc4834b6c747ef9c5",
+  "70c095ddfb1812d492bcc9a06d890f0e91f0abecc7c227a0588bc1e0a28790d6",
+  "a9d4cd69fbebb79dcc1cae757e84470ad9372ce1ba85cfbd573cedf1fa9bb40c",
+  "323000a5b0ccd33f42d2de602968243895ffe6934117b47fa01ebb7e4ae793e6",
+  "868f2faa19b29b12227f0b7c2254e0df3623cd0ebd9d9e90ff7cf75ee1b9e07f",
+  "5b543cfc8ab3266474968c35c9fc00512856dd0b415139e01c0973343c229de0"
+ ],
+ "image_digest": "927f34eaf4ef3bbc9ff53581808343d74dadd4a2c54a9199419c5616e0af28f4",
+ "files": {
+  "states.npy": {
+   "sha256": "7c674f150d2e83b99416d33b557d86e57e8f78750d5f63c0dab6875da8385ec7",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "e50b2f3c8f1b0f91a856b6cb9c332878914de1bfc7088e9108711e8cc94c36e1",
+   "bytes": 498299
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A large city fountain that has milk instead of water. Several cats are leaning into the fountain.",
+  "negative": "",
+  "seed": 2230365004,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "f766bdaa6c60544687c13b6768f771e785e6d80508d04c8bd40608dcf12d2e8f"
+}

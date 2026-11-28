@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:58+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 304,
+  "text": "an elephant in a tennis court"
+ },
+ "seed": 510145088,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.9016,
+  "decode_s": 0.062,
+  "s_per_step": 0.03005
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "c55903d230d4501ffd2dbefa43bb0231736baab8fe45c91c333f50aec9e23d7d",
+  "77dacf5b34b3e30f9ba577d0b551d9682c44d94fdfecb820dfe2486393ff2f22",
+  "aae9b5175d67873355b3231aeb779421e961bd9cd02a50727d75e8a35e66b73c",
+  "7f60228c7015fc5dd065387b7c65ed826dbaded096371202f20a1f910b6ffa1d",
+  "a945db37134f4b5ee2c0a52ba6b8cfec32e5b84a0854ccbb2527ed6374c0d21f",
+  "340d8acdcf8e60c3251c97512a6fbd8ad5d1d583942fd05dc4c5505373ad7c15",
+  "24556bfee3c352e6b84aced37859a6eff3f6096066526837d13a829943eaeb4e",
+  "a88787cb37fdf696bbaf94d7432fb9cb7f0158ec874b005309c81838cc70b156",
+  "5737802f1c2149bc51d60850244a2e28063b99e8a5bc22021831ea83e4f7a52f",
+  "97ea49030fd839ac66a054fc407273fb01acae33279677140efb142ae88fe8df",
+  "1a03eff4126a135fa40376f36ea27076a65ce0d864f2971de0f58fcd157d8978",
+  "712611bbe7da1643c69cf952660de89efb132a1dc08e9582827b832cb01dc37e",
+  "024d663ee6e5b7fc639594fd03b2b44d74ba88d24769f9727d9bb3959e91885c",
+  "9d92e1f7ea1c3aea034941388fb80e93800ec601ad0df5859bf6a57c8a8758c9",
+  "16075f40f05d67786a20197cbb02d49c25e7b43262b1ee239c3b31f1ec7262a5",
+  "dfedcaa2049bf8986581fead74625303deedaa90d2fbf54e5b81a79e59c9c382",
+  "db8dfe1a62e2201966cd2115a69f528d7be672c144d4d72ed6b35c095de945be",
+  "5c7188579ced55da4072b56ba554ac6a90ecf030f67ce2450344acded0d6c404",
+  "2817b2576303832f5a83f2eece3cc86471dd6864e1a4fa7729f511ed6728fe28",
+  "964e21ea27db76b7a2908ece5c68756f5552ee7085d95c3a329b2c1e63ab947a",
+  "5b7004c260b3bc7c2e82c0167ff3e21fe357081639687d7e33b79584ddab26bb",
+  "72afe781deedad52b044f52636abd856976446b8c5da4f2a16abc5f235867be2",
+  "829c96420dec73cf5d4836de5f280696f47d31b25ca9123757fd1e8a7c832588",
+  "c568b4c5410b8d0dfce40627427490cafd0c10afb3cb6b6378d9ed1d37d36554",
+  "2d1f0c5d36a1506dcb3cd7778e561478f655ebd355696577d7ba031c92b9af41",
+  "c0b435b1edfd50b0fa47f4887bc4727925807c89afada14f5dfb65bbff75dbc8",
+  "9fc0d3915a218b4a9d7b8acb752e32610a0c545759e7844a86ea8234f179413e",
+  "90875eb5f0eef0a2a7ce8295aac47e36e33db6d9e10a642b0c6313547f28c8c3",
+  "fd9752af8193318faf8b16226ceb8c91cca6b37af0e5cc817bdacfe7396a817f",
+  "cfec142aff72079a89fac083b78cc3cc2f0fad8add1d72cb794416eb7271ca3a",
+  "a17fe3575ca85ea7f28e04eb3ee9bdadf979544d3bf09d1dd198677a72d81b15"
+ ],
+ "image_digest": "ddecc57f853a9a47a3da938394541bcb4d296cae002ef70f7a395456e3d76b36",
+ "files": {
+  "states.npy": {
+   "sha256": "207070d909f0af2fd6470708580700ec1d9b66c2fa3e6e3970c4e9dbe79bb183",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "fabe59388726439b39ea53edcc52a4d85ca7cb667146f2f1fc0c9aee94243bc7",
+   "bytes": 501338
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "an elephant in a tennis court",
+  "negative": "",
+  "seed": 510145088,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "0e9c4c8d7dbbcc04727c73c8e76a803e6c24415c30ddf58d3b5870b89891de4d"
+}

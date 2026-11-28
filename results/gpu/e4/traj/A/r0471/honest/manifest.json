@@ -1,0 +1,187 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T23:36:21+0800",
+ "experiment": "e4",
+ "role": "honest",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 471,
+  "text": "a still life painting of a pair of shoes"
+ },
+ "seed": 1912280458,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "e4": {
+  "pair_index": 10,
+  "source_rank": 471,
+  "target_rank": 486,
+  "target_prompt": "a pile of cash on a wooden table",
+  "variant": "honest",
+  "mode": "honest",
+  "budget_b": null,
+  "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+  "limited_pairing": false,
+  "direction_seed": null,
+  "direction_tag": null,
+  "steps": []
+ },
+ "timing": {
+  "generate_s": 0.8287,
+  "decode_s": 0.0608,
+  "s_per_step": 0.02762
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "e96a5bf244c8f22d74917649ea198cbfa827e594c4fbb899f857e61d1e693941",
+  "5bbdef78a5fe26016e74cbf106630456b4cc0a68b66df8093300513775cea1dd",
+  "b7aded87ab18bbcce5f15075329c4e7b25ecd2aacafad75ec411131b8d3238a4",
+  "8b751b532e39305a1232b19e246595607facd537dc189391e5b9579f19a1e663",
+  "7503c5c5fe802d76f73e40cfe56fcfcd84e45c2a1c1036af46d8bd17a256cf5b",
+  "7ca7d083b4d38126e756e11c7dd408b55932409008d1decf664de59086a149b7",
+  "3e90eb08a4360db78794f8126672fee2272abce41bdb8d3762b52dc684802697",
+  "21e2e07947f21f8ad222dfeae48eb16bae9333fe50650f159f142495c47c0f99",
+  "dedc1a1b6c9c481bdbd7238e3f2c73aa6754323fe0e3014a7a4e1195ba23e59f",
+  "642946275e52ac3a57df673a44771b48b61c60a07796cf853b8df366005739f4",
+  "408eafc2b8b6214b7f34c5d35b317b6ebbc3934f0857133a6f73fa03dedee1e1",
+  "86719e9a6b5b3af90332b1f539f7c60c38e753b0bee18d91cabe252d2445ca0d",
+  "299ac30cbd182a4d8559446c54095f366b4fcf560aa314f28357eb47f9f8daea",
+  "79af6971dea8a0b5f467c3ab4d171a1884fddcfc9278aa335a0df6e07fcc35e8",
+  "fd7ae75feae49564a907a91146bb2dd7c87b360af91875e6a59bc64872a48296",
+  "3a279f5976bb7f79061bac852223f169d90065e009eae1a226fb70a7c3aaa970",
+  "edf131e7d85b0079786de10d1321b5b49bf28517013e0e81a713ed39d670ec17",
+  "8345f97f08cf60e4eb2584c6a3fe37581efbb8d59f389c616c08d63e8499cd38",
+  "76ab61db8b7c991129273cbb1f306d3a1cad8d71fb5830072e6e75e50d980e8a",
+  "95772897605e2676149cac6c284ee3cb756d1826d84e85bce729e9a3c61fb21c",
+  "04751a90aae105a82ae14125bdf655f84aab5120d31e1e3a153988ad5949830b",
+  "d1d9ad7c84ae683e77027b01de78879dbfc4a624ffb450953037d676747c888e",
+  "a66f2642b53f714142418eee7e7d98de47da22c3565827cae5610f1dbd637c0a",
+  "ca83036c5085ff90e9c9a7da6b30a2c8e86931d5d8be6b9bf1137af942f587b4",
+  "4821e20c962cdf7d8c69b1dc69188745e7377c6ec28c4c200a4db96b6ab6eabf",
+  "cdf092c8021185706202fbafd2e0c1043157e9ea9708617a5e835385cc12aa4f",
+  "86e7e83bd46e5e75e26314c085eff6184371e2ca67c3d975dffc200d7f9299f8",
+  "f039698f7e7f6672344655bd1c84956ca2b93379b93b3c33dcc414e09debb851",
+  "49b276267dc2f3720a0736ec5806cb008c1dc971bf46fbae6c6a6be285637640",
+  "385ae272a7833785f9c667eeb727e31682c3d0af83208fa01f8efe1bc6b48355",
+  "03aa302c99195cd311374cbbe8b9cc51d6c3b5201bdbfe167cc7e6b9de0f4644"
+ ],
+ "image_digest": "c15e82f789300784d725f13028cdf42c732c7d00124f158e8cbe2ccccef936d5",
+ "files": {
+  "states.npy": {
+   "sha256": "176ba77a1ca3bcfe3453c331db1a0adfa690771e45df4218cc50dde968bec925",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "5314859863403d32a563f9140b4c0a993c75a8b5c3c5ef79751af15809173264",
+   "bytes": 369057
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a still life painting of a pair of shoes",
+  "negative": "",
+  "seed": 1912280458,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "b2933809c7e4ef94245e27743d639f5a32f275858daa6b9ba786f1f8ef589e69"
+}

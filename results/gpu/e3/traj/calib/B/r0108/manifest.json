@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T13:16:39+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "calib",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 108,
+  "text": "A red dragon dressed in a tuxedo and playing chess. The chess pieces are fashioned after robots."
+ },
+ "seed": 2241473988,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": null,
+ "timing": {
+  "generate_s": 0.8263,
+  "decode_s": 0.101,
+  "s_per_step": 0.02754
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "e910d1d93d93f9e3135f382532c5fe84e790697eabd82fe1bac37a876e23e38c",
+  "c2f6b5807aa62c8c3dae9fdccc38d35d71ba24f19212a94038d4beefb44f5ab1",
+  "38c348049cf90f807d4afbd301aa8bbbd20ce16b044b0894c83b131e446e2609",
+  "70655cb3e49a7135996bd0e58c0f10c325293e99e2d04432fc453914a14080cd",
+  "8364347d9cf0e85cd0f71ad00c715735dcd64e469d1f1498cf2ae39c63035409",
+  "3ffdf229256272e3c91b0003e3da8f80e2fff84a78fa6d34590be0e71688db89",
+  "88cd490d6136bdf3046671435f4243bde875a7dab4eced58d594339c6161ac7d",
+  "db1fb5d4029020fc631d93cac16bfd31b1a94bbc300e50358b8d9420534cc7ff",
+  "13ac1c47ee44f6c29b01a3f0d56b356e1c42d159cccacd5a52786611f06f9af7",
+  "af2292c8500a14363a1556695dc8e7a109e8c3bb8a523fb8546fc8a844b57d58",
+  "de09869dee03a45489ed932e149676731a7459d95fb2609a0085e958dfe2de82",
+  "eff88016a12830e08483ba8ef8ad8b75b61f4915ab2f355dd2481fb36515d592",
+  "f77de7355ca50501a54ad5b252600f31bc3b695e51cd9ed4c9b37caf2435b7cd",
+  "360585a39205814e205c5b2095c31eeb2144d63ce74ca96ae6821d211167aba9",
+  "e292bb9d619165686d73adf73eecd10e3e824870abb906c9ca1239e470f68ca0",
+  "1bbbed87a227780e4f5f0c7b214efba596c25651f57e4638c3fe70b284186856",
+  "0f0eefb23f3ee49ee43baa2fe6f070eb259e838d65054bcaaa772c98f9206c60",
+  "9ca013689ec1b2e7d39de3e374285d69b92cc88c9fd44aa59267d16ebd4b586a",
+  "743f30c49a405206386602b6b1abaebb60f673470545b4d5a40369938f20c081",
+  "68d9842e0d9e5bce401a53401ee5af426600000c4354ebf3c5589e09092ce5a0",
+  "53b3f7ad3894d102c300fbb8a8c12f5973a82ceba00fc4fd7604937fd38c63ac",
+  "43524c90c87e1cbe6ced0689496cbb51bff1924be6693a7a607801b844771173",
+  "56129eef46eb4b007f7328117d4ef4cad38caa5c4cfc6f1c115b58ef6d5c69a9",
+  "3064f601570aca2545e58df7af66090a88471c06fa626735ef4e3fa6273de86a",
+  "85eb1cff676decfa7e0c5d7b97095ea73cb38b87d57752a96d0e94c26df597ec",
+  "ee9305b939d521f3179baa4dcbe69f37f73165fe7cca7274e97dbcdfebcacf6f",
+  "c2398b299d723271500676ba6a4047fb2e159d1401d776b91eb75bab0288a261",
+  "cbaafe664d1ef3a2b6f5659f92f64ec26ba87824c850e66d96c151bd9417f9f5",
+  "858558a190d1baa618a78f89f8ba8934430bc020f838c31b55d32c3778c78cbe",
+  "36456f37eb1882b32c1f4c8255a2efe7710a7a65d8f55ffe00d3801c541e00a2",
+  "40d878bb831048817676a9c949396decbc837af921e1054991b2460c875b56db"
+ ],
+ "image_digest": "f8dc44d1fccc2e33868465bacb4ab9db5fee50d9598b9de7387deff010dd1d9a",
+ "files": {
+  "states.npy": {
+   "sha256": "7c7d8022e270a1ecda75793011dc1735cdcc0b1556ee7aebea832603671a098b",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "57ff4271b5f28724b68d157d620a975059759b727a1283063b08909bdbc63fbf",
+   "bytes": 343163
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A red dragon dressed in a tuxedo and playing chess. The chess pieces are fashioned after robots.",
+  "negative": "",
+  "seed": 2241473988,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "7c7c46cad94586899bd5a31e03efd45be534ec8cb4cca1e3e2407e4d5de0527a"
+}

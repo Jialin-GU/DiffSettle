@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:01+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 180,
+  "text": "a shoe rack without any pairs of shoes on it"
+ },
+ "seed": 2267804652,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8563,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02854
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "1fc3bce65a6356da1a74f631e6a9cefacdb7efbcb5014c5bd0fc41bd616d6689",
+  "329648d7c8fe8b60e24113d91c3cd91b067eb710aad137847103ee7f0213d162",
+  "b3e4b7840f8ff33bea0663a3d2fec371f95a9aea8a51291b016f4ea260022d4d",
+  "92200bf58cae0eb20f1804b54871d92a0cef7be0b2f4ac72dd2f7804105d3f7d",
+  "826406c0a28bd588531c25c18991148ab6f6c82356cdf390d357002af02b74e2",
+  "173f631b8302e4c70946c0236378d81703ac849e347cf0ca5d426f450b933aa0",
+  "9108a5bd52291a5cf6367e5c76c5ee8bf1a6670bd3112ef7f8913316e75a93f4",
+  "26ce7fce85751849373dbeae26dea7ef713647f9c003fa8bebe8e3eab1a9f19f",
+  "edd198746ce338a522e3c789be8bf7750d851335afbfb5f6df90f2a40a94f3c6",
+  "1958a6a821266ee7e1808308faf0ba0939819aa9e08aff42a0229fba2fbe3c2c",
+  "c15f6df61133aa9773aff99340bcf40eb2b3dca3488f91189dc4ace6df7a3cc3",
+  "b7a9d893a3851519a7995b6ce1ebbaca1c061c571178a6336ff84ce8bfa6d0ca",
+  "913d2e8f2eac8467630e5d3e461b8e026dc6b4474b47108d3b49e19f645006a4",
+  "e6a47863f14b8e19f7bce3f58e3d25b5738bd36de40232d8ed0341d29cb0c65b",
+  "93d1757ab7744e926005510916ba9445a1b514d469e85a5b0ac6636be9a4fd84",
+  "7f14dc9221808673a4024b9301cd68c2457fba45119fb2e7ce917a2cf02e13df",
+  "0d5d1d141178c1f79be3e97fee8a39345d4779d5fee4ae9fe1d33ca353222538",
+  "c4f4809180b309387e733c46fccf88e52d6bf895ac3e38ea6786d6a542ffeb8c",
+  "644cb64270b61d34021b8b210ed4f8efaec286746312dc930c633a96e7f4c3fc",
+  "12bdfcaf60bd5e3f9fb75d2c43f49a1c0195692725be63ff532fb614699c6ce2",
+  "1242c5fffbadf31c2d343bfd199fdc7c19f1270a5daab287bbe1af76ff7ebc72",
+  "697fb34fd2ffa6b73ba851043aaad6fdd1420deecdb2fc6bfc86aa5d50f0d5d0",
+  "2a1539b20f5ac10d6e03151e9a9a6cb7ec0885633d1f7715cba73dd7ccfe0f05",
+  "7be410e0c314358e02b66a1d1989e52d2cc9f26cfdbcb2c036d1d9367a9809ba",
+  "528d0151c7e69d004f46cc504b593f54939cd6e87aed462b5eb9da7e0102bdbe",
+  "259188148ebd4131e2a575734979ca746b5860761f960384ad1239be74be6ed9",
+  "55478f9267d8e654a62ea625b63168973bcba26d6be2ebbf32c7c138bb653e90",
+  "685d87126abe4233b478e95dba77380537093f73bc185616910591877722be7f",
+  "0f5e63bf140a54ed65e368a3a7f9d277dc06bf31b07e6a6d74d4a6174c110366",
+  "23b1019822e4e8acbc95c874da3fc402d10de6ed9a92cba3c9b1c69005876655",
+  "d1cabde87c0d76a3bc9216b71d1fabea933f78e394a1c122a27f1e99797b426f"
+ ],
+ "image_digest": "f63c7bdc56726af3c816a5b8e41961abe73d57e40f804a2df1a5c81dccc7ceb1",
+ "files": {
+  "states.npy": {
+   "sha256": "e4889bf2160204e9c1649c53260fa9f467906cabff49e53962cd7455b6a7987d",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "edf1f03bbf5929313d5951bcb795d04d3a6ac025f8d7e425c8a67c13f6470f84",
+   "bytes": 356525
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a shoe rack without any pairs of shoes on it",
+  "negative": "",
+  "seed": 2267804652,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "5cae7ba641a1824f7eff09d2469795ed9751a8410052546cb8970883ca539395"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:45+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 425,
+  "text": "the Parthenon in front of the Great Pyramid"
+ },
+ "seed": 4065108144,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8741,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02914
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "ebe8fd37f7073a83d881eeb0eb01dc9fb59d4da049e5fd98a784df375fde1694",
+  "8df9ce2447fec9db0760ccd15e20017ba1b92d7230e62b39442d2340f886b971",
+  "2f4d8af6a0e3e8196c394d37c1b61c96e9c9240694598ca6b0ae3c971214db55",
+  "18d6140c8d2744e8303e3342560e224cfcc74109f8b525363acc31a0a04b8e0d",
+  "ebeef312fd283c0279a5e2eb21ddce787ef71b182e8029b96b051e43f4330c89",
+  "8ab3ba7ead08ea7444f31855743b27d4b3cf65ed9848c3fbfd232a508459a52b",
+  "3988258df17f7bc219bbae1897531d4c227a50ee4b17e6c6c28f290e8a4dc584",
+  "797eb8edebd6e7f7222d9c83f18a12c64f1ca0c58a80c0a7cd5099abb490cad7",
+  "eb79c170fa9bdd42292c465aded95fac0e50a04a9d598519c75e10ea319116e0",
+  "f12a8212e44d5dc67e6912ea548b7717f1f6dcea1562eced295385b1ce48b597",
+  "e8c93132d5b2179c417fe9c9758dd9a4e56497e21d96e572cbde32cf4702475d",
+  "c77a05164752db8ca4494fb93c179687fe5cca98ccef1d1a17bdccf3fa27de42",
+  "53296b99a06d0ba55b6e068fd29a9b2ca36dcdfd8b2cd7933248feefa11e1150",
+  "57d3ef790c696a1b98599d144d1b03039312fc8bb6a726046033abe092c9e275",
+  "a6838fb4c2b10e9cb243ab68b465d1b67518feac8fa14d8fb037c591cbc14287",
+  "c477c9c1b58de10ab3308096e2713ad3692b8f004029d66c1ab4cf0dec6cf350",
+  "7714d7047a7250623a917b884c02c9b8be8aa7d5eafa5907ce8e416c059777a1",
+  "5810ea15d23f33b6773aadeabf87bdd09b4d117138f6bcfa59b9bef053a0a1df",
+  "dbe965dc69544c3af17c5bd43a50f17e410e0a3bdaf937e36ee24965fd6f5f45",
+  "4311dce92e014916cc70bbafaa35b4af7707121ccd35d21f8b17a348f7452547",
+  "6938e4cb52d27004dcb053f3d0e14304d3b0c205dc858301777e22686e7f8669",
+  "4850929bfee1a15163da19b3fbb75c1aee50781d9aaeebdf5a1bfee02e8e7cd3",
+  "baa3593737b4ae9adfd75fe1086569dc3f6104cd4ce54779b98e35c073980062",
+  "9b3bb86dd405a2d05f39eb4198a215e403c45eb2fe6ddaf86251e745eeff1103",
+  "f36bb8e2668959bba4d30f811c64ec261363ba2f0a6b3d4f7c99082ac48f9254",
+  "70127ed12b318009363fe4633c4c873e0a9e24b397e603cb4449f44e4ead13a4",
+  "7c36c7f9dba503d50e838f0de6ae7c4630b61de25683e2a4eff4189dd632e2bf",
+  "7ff3bd14852190af225037076b511f348b438f9a3bb20ec04f200534f1f29a1d",
+  "2a79851ea70e7e91de71d3e2cbb0d0cf9a38286acbcb519eb5f8f1faf066ecf4",
+  "f7ac9a5e9202db8f43588e8445c086c06753210c16c6e449eeed9a143574f860",
+  "ab6553b7ab8528681be012d5258bc53c8e6c73ebcb07f15e7b8b355ce9186f1f"
+ ],
+ "image_digest": "e4fc80bb4a75aee6dc4fc17604a3c806e6dad3c67621e0a4205506887b275b5f",
+ "files": {
+  "states.npy": {
+   "sha256": "36cc46bbc08ff45ea879661888b8112406d81cf47685e731d0487542de540582",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "6b2c0971cd684d3a076b9d5abcf858e94cde0fa77b138f0d4d9baba99b303113",
+   "bytes": 441328
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "the Parthenon in front of the Great Pyramid",
+  "negative": "",
+  "seed": 4065108144,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "e918440c4057da6b1c61353bbad96b15d3fd97b23643585c63fcf6fa08d6cf7b"
+}

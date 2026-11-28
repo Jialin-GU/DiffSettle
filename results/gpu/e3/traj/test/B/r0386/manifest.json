@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:57:59+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 386,
+  "text": "a painting of the food of china"
+ },
+ "seed": 1219310754,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8568,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02856
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "91c2a7b3d4988e1faaa1245ca164da63788f53f6b16c5489380b35d59720876a",
+  "17f7eeee943c705fbe9590abd707e729470559e78bb4cba9d2d8f35b33f4f97c",
+  "bd75ae626664269df9007f6132b72feec122ef58a578fab948ed26d9cccf1810",
+  "99b2fc6950837a8343ba9fdd2b59e6b848b9f94564bd6e3755e148c194c1d2a0",
+  "d733d8f427f576730e9434481f7a8449159281e8e3f8edf1f9d106af08cb661b",
+  "9746939932b869dd5bc26140a628edef7eaaa0249b2102520cd00fc4e6b072a1",
+  "77406ac4e6963bfa4f7843a733638de951838404ec4f0ebc09f9c670d7419373",
+  "cb8a5f9c25b040d3f82dc0eac48833d82bd29966e0bfec3049c969bbed91964e",
+  "4253a1b04c8c624c2403c7bee6856cda67ae35c8f41553fe1e6d328c9881f525",
+  "5c22e07df01383130fdd38534ad7cb6b1d717b00490594eb8a4658dfec161d98",
+  "79c398c90b9b0c895e56bce9cc4f4e9dddfe477fc69659a1d3704d8625fca220",
+  "872a8e3c8e9f82127be640b9be7f0de36c5062c2d4ae7d4de851fb4b04d8d9ed",
+  "a5ab1c1333a1ee7155dd8c88fbca886538c67a0f07c7c2690bd0ddffbc347388",
+  "ec9efceaf3e3c4aa094b34f215b357821fabd3fc3a4f7cb982d43e21aab64ee8",
+  "a94f46a6c9d507c85669204528e888d462af9a445d511b0a9b74d8b53785d247",
+  "49d8555ab98f7a19f89cd6e0be8f3a9eb61df42003eea6a3e8b80dc099c8d794",
+  "04fdc290bd7bb800ba823f46d3c931f8d106a69aab918028f853e4bff4fd5637",
+  "a8ad11c43656570a177d6029477ec3c2aee80998ff41c2064802ba511e4f61b7",
+  "3da97e13bc6a2db17c244d0ffa6ae559ed4b1a2fa8e4141dd64b795b5155ffdb",
+  "dde19c35516f82344f5e93180f97834f758eb3c631e9043853ad842b775028ae",
+  "424d497f1889aa040718d4f26963f8fb30e8a01ffb3011f60af5512749a166ea",
+  "e8c18d7d14847b1faed1aba9d30d8011f182c6b3c22beb39db6c456bf002b1c2",
+  "02b91c60e360977b7f111fec51d21e44deddb622329fc33732a62bf91910db80",
+  "7af22cfc73f1840ea0178362853f0d41dbdb18404b8f49f2a769d25102149464",
+  "c07a008f120746cb0af32d2945693578ea061c2bff3ce9b7d8fcb77bf6e567c0",
+  "0c72bd4ce44c130075bd6b43eb2990ace4b214960018fe3fdddf30b7494b8ebc",
+  "01ca696c942fa1f63ed092739facc3f186624eed3028a00a3cdb5d137978ceee",
+  "907a8a013b49a9a42d7321d4a88b8f30285c6f788720e4746d05ee98002e4c95",
+  "0df2796c0b3c1a44974f66f1bae845ddbfe3aeaba0363757439e38e3964ca4f7",
+  "649720b2164d3769e352975d4738b4f4c9c137734d830692bf4cb06adcbb20f7",
+  "e0998830a9dc83f7e75ff95b9610b7555554f5982b3c8e69b1a96385f357dd6b"
+ ],
+ "image_digest": "e69308c336a7d0ff741679cb9c3f64563fe23c5cec138571722838aba39e49b6",
+ "files": {
+  "states.npy": {
+   "sha256": "6422a6ceee1e9d88eabce15d17cd035120c5fb32c67c358ff8291b1669ed77b5",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "120a9ee7c6402bd63df6708c2ec4abf2ea2e3908d1ce70a1ca34dc715fb65f8a",
+   "bytes": 411243
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a painting of the food of china",
+  "negative": "",
+  "seed": 1219310754,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "e513a2e84d4a6b9b87171241b68368bce23dd0998d03d394d80ec6b1bf429917"
+}

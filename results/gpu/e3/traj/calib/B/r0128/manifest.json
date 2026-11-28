@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T13:17:05+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "calib",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 128,
+  "text": "a large white yacht tossed about in a stormy sea"
+ },
+ "seed": 857985218,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": null,
+ "timing": {
+  "generate_s": 0.8265,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02755
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "5134cd689880d54585c722a336dbfee342a87ac317e7c2b4e51fc442c24025e4",
+  "a82783ee6666c199fc0df2a1ef236baa956b181873470070776340dfe38ede69",
+  "5e8248a743a8cb3b75a12972b2eb8d9e4bf3c68e81da3d01962a6a08c9451862",
+  "ae2f4774deb63124bee6a1bd9b57159d9aca04e0e4a94fc6a6ef82e0ed111c2b",
+  "8df5d41bcda53d1e8646a83644901e80a29304aa423bf959d8964f15f28339de",
+  "1fbbb53b796a416fc0b7af20fa0a64365ef34c4a1b029726a73fbfb8db7e1568",
+  "3d3634c145905fb3a4f449ce9a64ac293d55c3719dce35bd9c9a32e63e6a69c8",
+  "9cb0871b6bd052d5705374491c465733b6e03b87f080cf2b7c5b505fee239612",
+  "0df41ddd6c55122958bbf3147d0639aaa1ac0cf7f994d8d8197a4b993f62e46d",
+  "432b1c09004472bc8864deed0f86efb4b6a678939a66cc8ca8b8f67de8031d59",
+  "ac175929b596e623fab042ebbc14740950830a0c4ed69f468e116a9b1543d4fe",
+  "1329952933f85339ef1b6349b40eb577e9a107dcc3628333866f53dac11d257e",
+  "368803c6deb25f886cac1d49a774ac162d6e7a9021e686efb2f1cff00dbcdaa1",
+  "c5b968edd4948227bf69f2cc2149d71e3b35f8aa5f0924150419669a77ca781b",
+  "1f25d184f93bb6cd75c59481443717494269460dccbe5cd7cf88df6595b7a75c",
+  "08d23e98bf4e5748a2bde0343337b75424b4c02f1b3705b179182ae9330b7457",
+  "9aa42ba110345c39c58c4043411316dcbd579f91752bf809be6d27724377ea25",
+  "58e7af5185ab911f1bd2fc4ca364bc837984d86fc6cc871844ed406556c86e90",
+  "ce9f2afa0c71ccbb0546244789eeafa9147e19c55a93e6ca1aa22e65799cfa83",
+  "8df37d2db79daea8f98c0b1670e4076dab7bcd84272340defbf253c1273acc6a",
+  "8e4a4746b8e547c5973a43f05aa1b5a5f236f74715923883204eba30b9b26880",
+  "ef3660f29c1b9f51e01b7e644d6204c6f3177003cb8cf1cc6e21c90f37eaae13",
+  "6558a292208a758bb368d1da5e175a3093ba9c62dc17ef4aeeafef2011628152",
+  "b6018a509980d4b747baa21a636331e5f7dfbc84cf308a85e200535901b827c1",
+  "a09940f2a136378b14bae0a6e21060a8e13d094d08048a783b0f79db1af964ba",
+  "c5628afff572bd392175b91389acaeb5cc6a37e0e90fd5817706a6a853887a50",
+  "5ee72127958653b3f56df22c62d011df7aa17646089b75a9f7335708398c373d",
+  "f8579d913b35ca31e7b3bf24f6bf8821e75dd1991a73d1c37a09cec48e7f8d0d",
+  "4a777f721da2e7029daa20265cba8c9d2152e9bed5ae18493a34a62371c78a5c",
+  "6adfa23ec5f6e6a6b82081c1df4a87f7c76d52539171f2fbfeb6690295de3a06",
+  "0d64386e21b1bf9c78511ae6553e20e65295dcb491e3209be698d0a1af33fef9"
+ ],
+ "image_digest": "9f1c3ca6118431d50eb848f471c8a2976b3e80669797db8455260bb776ea7325",
+ "files": {
+  "states.npy": {
+   "sha256": "437b28265da44579de9b32b9da02b77d4bc55dff4b91929ea0679ed9e18e73a2",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "ab53ec473531325108604020ad3fe1fe94d4d7d185293c1d6a99e0cc197695ba",
+   "bytes": 393007
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a large white yacht tossed about in a stormy sea",
+  "negative": "",
+  "seed": 857985218,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "167d59248cb9b995dcee000fc9c8b65d35f2e82fddc463a7b2cd2e89247d25d6"
+}

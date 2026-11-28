@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:57:30+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 360,
+  "text": "A high resolution photo of a chicken working out in a gym."
+ },
+ "seed": 3562501294,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8574,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02858
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "ac3fc7d13ca9510c542eaadfd44b31b9e338fc2ef41a37564f1cfdb42eda4a24",
+  "fd865ba7fab0bf7186244745280660d572cf8b24b55ba3c600d293fa16579c81",
+  "8389c0dafcd3398cf02da82e2005fe5dd64519e5b3340923e7352f8b1445c4f5",
+  "65b5493b3c97913b42edaed69e65de9b07c129c7c6cc1042708286479e5261a0",
+  "6062e03233b7b7c9ce84850407e685fc240dc69d5d3e5d890fafc609543708ba",
+  "7446ed062008e26b588023bfa9e984a0427608e6a0c0c5d88d0caf9e04613897",
+  "301f169be46ac211fe747916ac0c58e728985b7c7ac5a1fe1fe1e7882c47daad",
+  "8bfbd3239ea3168bacc936d3882728d73458fd0fe99760733f5d48b5e81746bd",
+  "e0e7372c77a0ee3f59def94db01f8249b7de2d68f7910399f8ff9c8b6833e985",
+  "790ef6acc172709c37f7e8ba479f144cf89c50e0d74ecdd69ea1aefdc2fbdaeb",
+  "19ffdaa5c20d7494451f211d9950928f2a2ce2d5a984da8429ea1dfe069a7a9d",
+  "d54e3343196cfe31e0618e843552d1fc3fc07aab1af0d465b4f89570f5e71241",
+  "6866e2c68db5cc63e1d50f8bdc2568f818e9c624332c3b815661bde29ee03fe2",
+  "f336e758e609756a2d9595bdc04da434c9538150dc69d9d5e2d203ced3b4e6b3",
+  "8a0f558d02a2853f9f5147cbfe62ca6afb45a64110de7bcb76f155a94c868364",
+  "2faceaa07d6921d804dd866e6a9948515ca53af8ad5124b23006b3ef7e8b600d",
+  "a7bde1de4bf315e2531b976d8974aac2267dcd506801d00fb9f16981590a1868",
+  "c774bf1ca369d888506217513fea631b656e5d5a8eb9b7519d2af82fd0324ab9",
+  "61fd0e160345922463a9bdd0acedbd29849822b8b91e8cb88ffa19fca017e9d5",
+  "82ba20df19876895338e0f5dc717e1cb47c1bdac2980642864ca3b4b7d336aa8",
+  "dc6ae2ea888195fe35fe3e18b6f5af9c5586b2c83bc4d53af882b7da49863b7a",
+  "d9500396f93917f9adcba4dd97e8f0b83fbf782f41f5bade8b81a81ba28d987c",
+  "11118ac0456d8a164f2a074706d8d4952b577e08bee73a0507cc67853640c00f",
+  "e1c1b6dc00472bba9c2a0d53761fa6b65c05c7c2bc82d03662ba991dca378e12",
+  "2b8bedf7a22277cd8e43fb8267ecd617a9565ebdc48cf7d343094b64bb40a679",
+  "49e96b518076fac1ee1d1c0a8f6bb00faa25a64e1667291f2b7523a4f98719e2",
+  "be304b69c447331a30c1e0aef321454394352cf66b87ae0c67469fb2e6d3bb9c",
+  "2267dce3a87cd6b348f82e6b020e377ff31fa49b9a8eaf21321fcf2e117581c5",
+  "10167412f15ed5683226eecc6e5a9d4bbb6d9ac5d0b50503c6029fc962843b0c",
+  "0a54f4ba150cad226d61a574a263fbad23aa0fdc46d2a5243e51c80b1c1d6257",
+  "7f2fc913519525957b9356cb45198d2cfbd093760776067216240012ad41caef"
+ ],
+ "image_digest": "08e81e94af7ae4f67713e8fa0386987e931a36ecf4588036d4d0a6500b862ab5",
+ "files": {
+  "states.npy": {
+   "sha256": "701e6c5f0f87332e9ccfdf54c7552fd5401bb8bd20083a8d86c9dd4cff9d64d9",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "062869a362c4a84ba6b9ecd412f84a9ed73f2a97129b2bd87aedcf48542d3883",
+   "bytes": 339572
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A high resolution photo of a chicken working out in a gym.",
+  "negative": "",
+  "seed": 3562501294,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "456e99f5f8155fedca8514f57df0fd2f700a33e6a210708ef9d4f380256738e8"
+}

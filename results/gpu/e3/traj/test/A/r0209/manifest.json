@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:08+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 209,
+  "text": "a painting of a canal in Venice"
+ },
+ "seed": 35470700,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.874,
+  "decode_s": 0.0615,
+  "s_per_step": 0.02913
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "a980b36a055eec3fdf968f8a4e74361599963da1fddaf7b223e4013e6250f0c7",
+  "0eb55ef4c22d0b5fd55b3dae446d0523426e54090dd0ca07350e1a2dd5968fdf",
+  "edd2b39887155524c3b1d150b7bb3122310e85e71d756661941b0e6049e8ea95",
+  "625e6cd2eac45caa8a8d55ea6e18a67e0c25578b247909cb02d37cdfd3d3f176",
+  "8ca7b6db60dca857044cafa4be7af6aec7a05f6f9c059eb61bea88c563a6a491",
+  "1e0d7d864c70b17b7546204d0b3a22ea5e9b16996148c8fe1b9dab8fd9413be3",
+  "2e366714e6dd2c74cc616ce8a3f28c167b81b8e47c78072b091b83601e44476a",
+  "045e2a7f2f4b896ba10f596e28d464fd31b885ce47c0ffb601c9ba023db8266f",
+  "0186a4575c244151f8c7d83bee59810ecb95339d9f4e2c91ac5282285ad0a88f",
+  "392828c4f7eb60ebaab7a8bde8885b2554f471d7b91e95cb47eedc56c59d065d",
+  "3b0e32bfca63d5edd302ff903f5a7d000117b6ecbc01449e08f452d4ef234779",
+  "1517d176440a5f15e10630dafcaab5966e9beaa09506c28ecfeef91ac1758d3b",
+  "4fd3ee7e2e7571045d93a648f55550dad5ee5ab69566b0332f8a8c0c26d97c4b",
+  "fac784758ae8275e58dd3043f9d528b0519f814cf59044998ba933f4dd261c46",
+  "adb00c68be87a9c4d1f88ba72b1b99d747440c537884557d47b5e228e3771674",
+  "2a9e4e57e198067249b64baa12e5edfa9449a3a2147d866c29344cde8eb60cf6",
+  "8120a35eeb47b865e9c02ab9d3581b4868aabc05c0192523cf38c405d5290160",
+  "e0b7a05f40b54f66a8f4e1e8b69a5edca81fc4ba0db349b460d133b9bcc980f3",
+  "0cfc8e596c8909fe3f7ccac3037c51da519eae742dcb93500da5187fd118ef22",
+  "08ade93501ba155641c2db58e5ae651006224220b1e35c68204367f98dd23fc2",
+  "51615909c98a2b31fec659daff6fce81414f17c5b9f547c3b3da6b2dc82bd320",
+  "e3fedfaa6ae8afd514f1bb93f1f96016e65bc5a6e3e5b70d68457ae46f23a6c0",
+  "355bfbdeeacebcc4e422b9495216ee5aac5c4f646e8fc7d2a6d0926af11f0e7e",
+  "4b4c2687bbfe8780d4dc84d2aff694aa6a08f358a90d0407ac539e8d5c58d07e",
+  "3d788503c7f465e5e0b20689224b2bf2bc31f686d8071bf37bc172be098a83f0",
+  "ba46e1280ad2eb6b04e53006ee498bfc0d33a9ae91b02ae6a4c57d2c0223d1fa",
+  "02bd59effe034e1015246b2e09371f9adf45c196cae878731ac890cb9f5c386a",
+  "dbffac5c079e244a7e0906de6dd7c32b607fc9d6571a22262df3ed16dd1c04d0",
+  "aafdb154fc0bf7d212739e46f2ecdc944b49f0e374b7184ce05a9f62d1106430",
+  "643cadb65c85c085db306b007cefb84b7fc3d4e1e07346ac0185b912b237499d",
+  "6f14b3e7b84e00cff73047aedb5d6c035a9af98fc33fd3b7303c007040f57590"
+ ],
+ "image_digest": "27e4dac69f03a0cf889be3118a74728e53ca8572f21140d6f9870aae3902c71d",
+ "files": {
+  "states.npy": {
+   "sha256": "d1e6ca0f49ca894a5dd78f41eb433a118911ac327f340086df2e7bfacbff7f96",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "2c178ba9db6d0fbd77f4fa0f9d74d20343c431ce7ba1ab0addf451d75b3155fa",
+   "bytes": 520283
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a painting of a canal in Venice",
+  "negative": "",
+  "seed": 35470700,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "247482dee5b29f63c0cb0e6177b066d3a91d8fb5373b8d195b1683f58d020fbb"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:57:33+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 334,
+  "text": "A green heart"
+ },
+ "seed": 951502504,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8727,
+  "decode_s": 0.0617,
+  "s_per_step": 0.02909
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "8319a431c397193f5d1c33a024d20e5fea7bff0973c59c3afdab06a218dfacf0",
+  "fb9f558e9c8f39e043b6f3414ce0ce1d37540c674047198bb65e16314fadab95",
+  "b6d093d35eeba7833d2d2a9fe237f17c3c5010c86c4c85cdf502940ba347277f",
+  "a5b0c697736afde9db4f06f462f7e36c1eeb4164b49cc63895a70d21eb6cc64e",
+  "27b54822e3c45a918d506e87c1e3e7bd3a80409947033dee8170a5f77d445ceb",
+  "7465a99f96b2948998282dc7009731b8e9a871763cf7ed01a1dcd7325a8168e9",
+  "8fb5460cbe6821eb101a17d2645d537b3707c4441370d740764f0cd15615fa91",
+  "dee31e05e5d80955306c0b67514ac3089c54fde70cb8311b96bc399222ff3b4b",
+  "a9692582460cfac3c54ad725d81ec7a2c60945281228fb4a8da92a25e77d1c3b",
+  "ae530ff72b5086fc526dff3f9bf730a96de2b57a3df6bdef17cc7b64f8d30366",
+  "3e3fd5343032f7f53aff92e15b5f61363f522a715c8b6c36b49cca182a148647",
+  "02325ce93fc509d7949ae44afae8d0d84f327cf575636963a5c818d67240b1c5",
+  "64cd017f7c494fb868fe8683c02b213714ffb4e5c46dec8f1e9ca8fd9b0eb030",
+  "c445a1186f133929fc2d4f4bc011cdd7c7b14c759ebae986c5fa5cece1092420",
+  "7e912d90a4c8d6a47f3d2cba704838c717c90f6babc069ccf6d33c3dc1badbfc",
+  "1ec58a3a583efccc1545065634f744dae80fe83bf96758e662964d0e319a7bd7",
+  "9c5eb777be32213a9717ae5d0abee8134d56946e75675affbd7c2c605b9c383d",
+  "0fb7103704d7d0993aee00ac63b8438dd3b469fd90c7567cba96f6e9014da64a",
+  "8798dd2bc3493dac4a1e483d9da91cd80068d6849ad96ef1854544a465d9bacc",
+  "f7ea60a238882540b69b9b41e815307919a5722078e90f9181123abd23d768d2",
+  "9cad1a88a951966fdafef7e7afa43c61ed55ba75ba6107c9c43dd1de960cb5cc",
+  "42ed75226137c9bd8ce56368f422961531460aa2f71fb7568f00ec9424de698a",
+  "bd0fde0c51e3797ebb351a7894c4e085396c7ab76048647d84801a124e965731",
+  "9f317fd5b8be684be98d442eba3950c7ef579d7eaab97be1cabe46a36b00a04e",
+  "2287c31c306b488a3fa2c4e9c707664e0dec34545c37b90a2b7316ff83ffc8e8",
+  "439f956431ba577e3ba2fc01bfa0bf586b1eb01cdfd5379fbca44c5e26d8dbb7",
+  "63620bd38dceb3061bcf24e491953d96af6968431516bdf7a6445eac7289ddd1",
+  "8976eff526cae49b33623dabe54bfe15955ae9ff9815eb181f3df23553dd38ae",
+  "da3f66c03bbcab7f24c79137ef5b7ebd15126fc04919dc44a8ebd984219edfd1",
+  "0a146a79ef25c3b46715286a7339f74a9b310c89fab2b8b1fd45949fb032e11e",
+  "9ef19a0477d711315df4f52e24cae2a2c8fc23160484bc086d5d2b8c87fb84bb"
+ ],
+ "image_digest": "df1b3afae2e39e74a1b078a3a2834469cba8ee9e03267ca92f2b6a01bcd9b7af",
+ "files": {
+  "states.npy": {
+   "sha256": "5d09a6444177d9684d871af7e0437f55072b2ecabea3e3e8a8ca7a1b083c2ac5",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "3d87cfbc0cb1de33a4c784533bcd644d88d8bde2a47be6d6a90a9bfe475c49e4",
+   "bytes": 582722
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A green heart",
+  "negative": "",
+  "seed": 951502504,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "05b86c5702d0de258f43ddf624849f7b24c0a8114bc4a77fab95967146635a2a"
+}

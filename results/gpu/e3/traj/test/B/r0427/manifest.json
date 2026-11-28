@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:47+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 427,
+  "text": "a yellow diamond-shaped sign with a turtle silhouette"
+ },
+ "seed": 3790832236,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8748,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02916
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "b0f53ba242ede018fa4d87fdfadf98c2c742950a6ac50660792b2317eb3856b5",
+  "5d4c5f7f83e66cf7daeb348c6b36ba9b0461a435394771e61fe29347f26d31d9",
+  "d4b34a15c50d070cb49b0a172494dd6786538b21c46edfccc248922b9fe1a6db",
+  "e5086fa2072e5a9cc1e8c82e48f02cfa48f9713d1a1200c933484098ea3a4235",
+  "38cb3bb2e0477feeb55e4946d97c94ecb35174c7fbbff237dd9e98e9da98ac9d",
+  "b5cfa95bf5cfcc3f209a70d906e8ce46dc24a88fc5543fb3744709b530175348",
+  "ea98d843cc554ae31256d3b05c7075b13f128bf0ec6a3a2ebcc6dd922b0d98df",
+  "2b771e7f679063de01c0d3299296e5316f1cdbd2df84d3e7b5df8f2747899db2",
+  "99c0b29ac66bed22d25e3e8138963e2c9fcfbfb75fcc1a4f8017fbe324de6f84",
+  "1b3dce14e273777ad5047b4b172839a9ce7d203842b31420e9d8832c27f41a82",
+  "5ad8219fbceb64125da75fe0cbfc5cf1836dacc39d1880b1ae39cd2330bff2ca",
+  "f087e88e2d83a5891c94327cdc10187946b58b8e36846bc58614bcf0c6c2c666",
+  "c57e476873e5d3741e64451d74c1c2aa15146871b85e4b300960b2c644874a5b",
+  "116950266678a7a845d8f742e4d3eaff181556a6691b22b35e7302479d2dd33c",
+  "e85b7e6d86a59d5c969598d8761faeab7c00c1d8377aa4468ebe3346802e1a55",
+  "a40800fefa30e01aaac523035013ef7c71a80c2c168382d6e1516e542fcce7e8",
+  "77e112b85c90710a35e4743afeae9f30e89c284cefef4a84b9a3ea653630e214",
+  "b9c5fa4d45cc48ad1a41779f78aecb3bd1a6c2cae831f5f68554f868e193974f",
+  "e7dd5485d31f77ff887418831b8c67a4935bce670e8f722fbbb51b5ce0d5fc6c",
+  "81d04b4cbbe2dce4c871cf409eecea49fe248440fbc98bd740d0ef9c7763870c",
+  "8fd77429455c3899c8f4080e430740c1f8c473070a0eeac46fdf9a5a0d058ee1",
+  "047ed133b49cbba3764f367a97c3fe9c53499ea762a935d7cfb0f458af49791a",
+  "d0450426eb87a30598006c02d828eeac16cd23cd7312a29622daf85ef1fd4a0a",
+  "136a235c1e1ac83bd7c4b529131b16c52807541f4d4468fc5cd63f01cb931377",
+  "498099a3077435eb3d94b757d3b56e133c58b15e070f6998dbc6d079df9e86bd",
+  "8440529829be327a838149b218c8975ae9f9e88c42c6e3390274ba447d637f5b",
+  "aa6c56dce6b146b9bbf415edb4a8c39eb9c20584785f026bb61aece93da0d81c",
+  "b5b6b5d35186dc8f6a749e850a6d1dfa964f971a10f80737c6e5ac92f07e642d",
+  "f078d19955f1475808721118d5c14bfc62ff54553f7c74f3c9371a7ad07ad327",
+  "dbdb3e828dfa4e6cc864c5fb8a9bd45bba766cacd9027c2c5ac599f1e0e48ebb",
+  "0832ff70b822a5b95a9cfd84ff2ab938d0adcfa649aa80f6722c83f7433972d5"
+ ],
+ "image_digest": "42a763e78394e26face32b4715c9bd4827d444a4d0e303238ab5c3b4ad1396ee",
+ "files": {
+  "states.npy": {
+   "sha256": "c2fd6edf969e280b99d7adcff047405f62c7d2fdde55fb548949ecb48ad0bbd3",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "8543672594bc477cfd0683c2356a74510dde580a73953b0e93706732b06685c6",
+   "bytes": 529024
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a yellow diamond-shaped sign with a turtle silhouette",
+  "negative": "",
+  "seed": 3790832236,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "9b8d06ef92b5800ce614a116151fcd9f949bb35ccffc3ad23c09371d7c1aee35"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T20:59:04+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "calib",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 123,
+  "text": "A tornado made of tigers crashing into a skyscraper. painting in the style of Hokusai."
+ },
+ "seed": 1537578460,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": null,
+ "timing": {
+  "generate_s": 0.848,
+  "decode_s": 0.0629,
+  "s_per_step": 0.02827
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "a19fded4ca47ac82022cbb28a5a5e9c08180752f236d7bd4503f832add8879ad",
+  "b5f4e96f3e24ed8bb2d91a3a3b2295e5cd1741b908156a04de6c6d9d06f668e7",
+  "168e871430d20a54c73c5f8c19230003c8f5d4bc8a32eb365d772223039b56d0",
+  "2eac451b47248f055f7b1a341172b4f2f3ac942c269b95d6a81c958841ea6c0a",
+  "8a55625b9e6313607a043085effdf15ef7cba05b606989127b2a6c4ae681764b",
+  "692b73b3c279d1ab506ba5a48b33d1ee696591ecd02fb4439a89347ed3760924",
+  "026757cb66381a925742e413087ec2729c4fd348cdfe2b142b6c58a2ed420b11",
+  "4b1d1798a88d6e7f9a21f96ab0c4479bd4910a873e7bbfd7d0fcf01e4cbb2334",
+  "3c865f1e6b07f34bba0f32e75c0acce3f17c1ade5e43694b06e03ef23647c841",
+  "505188a25a57144faa9a8f618f919e660a3c61f20e96c0c1c77c071ddb15e250",
+  "f20db16927dd43878db7a3d137661d4f17b38633db2d341a70d7ec6fa8290fdc",
+  "33471eee089a9331ba9d950af77089cf3784a33c00e454e946e87549fb91dab9",
+  "4603d56d31e20ce8f5956bbfe936c6132d7bb3f99bb87590fbfb9ba85e4d9051",
+  "5075f284eabd9eda5b6d5714ed96f907326ea4136f83f1a0c00af57811b9b5b5",
+  "e5a5d54810f9f0c75bcf1acc0c58e4eb0234ec1df69479871da322bd6610fe72",
+  "a76ee633dc3a8168b9ce2232f42dc92737e2db1c112538c4877786379920985b",
+  "0f0fe19c9374e630f837c77bb9784f8d4baa9af2daf450362690d99f8e01688d",
+  "1a34a72de1bc3beb52d5275423b2c41cf6df9983f8b2c55466ab241cc8ff7edf",
+  "13186f6036422721b25574c69fd651ff5ed6314c91a62cfbb5ceb221f5ae8035",
+  "01f22de43dfddbfcaea778c0683b8788947f69ace33da8341181ed7ae3d0ac4c",
+  "72770315d44508b67b166634a9d3ef7814e204518e5dd5dfc170848d7c943160",
+  "7b77d12d354a259e4c84154a6e4bf6c99562703289e652e2fc347313d67b72ab",
+  "6b4ada4dbffa13ef3e72f10babb31c4456ef493f291d6d794ee6f21a9a3c97f6",
+  "da33dff3d535ae1140d08fb98b430beb23a5b39a487d9bbb7dbeebf4b82834d0",
+  "378cfed03ecbdfbdb4b17b1ba3eebc16278d1f131b0f53c0e97f2d0b6ceec6ab",
+  "8b24f664f0dc7975a7f7ef0378582188fcc3533b22d5a57c93c172dce3b00727",
+  "c06ae83002dc08b51bcac1429643670601e678da8467428140de84f29ad88344",
+  "7d43462ab3520bf36728ef5797aa14b22c5a36a1052a76622aa6b96cc4a6ef8a",
+  "61a6941f1252c39fe5c0256ce07672c627dfaa48c8a9621e9957ed0912fd8224",
+  "dbdbbab51b0671fbfeff9be7f56619050badadd68fb8c2e3e03dbecf99346b11",
+  "33216c997fd0ae77b4ca0c8d2362c1f76aadfcb0c9438b754f50b64f67ed943f"
+ ],
+ "image_digest": "1c081160c81b3bcba684ba7a9d737a0e7a2fda3f2d66de6ebfa547447a5d33e3",
+ "files": {
+  "states.npy": {
+   "sha256": "002856cd24dc2bf79d967faf9c08798ac6c95039e8e65ebe7fcd20be3bd120ca",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "330214efe93f13ac367d083620162290067f9e1ac5ab948b0e2481720269091d",
+   "bytes": 511289
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A tornado made of tigers crashing into a skyscraper. painting in the style of Hokusai.",
+  "negative": "",
+  "seed": 1537578460,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "354c42df156959add4e3b7a88e5d626380115a15fc36c00a98eea944e9a160ad"
+}

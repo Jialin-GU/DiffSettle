@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:43+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 188,
+  "text": "two chemtrails forming an X in blue sky"
+ },
+ "seed": 3604258041,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.879,
+  "decode_s": 0.0612,
+  "s_per_step": 0.0293
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "222ba3c38db31abd988491514d9773e352d5bfb68e7ec9ddc841806acbbfd753",
+  "86c0cc94db824ea31fcc471421480b96d91b9bb77bae267bfdb36ee048365f26",
+  "1762f85e98d0dbbc8fb1bf1f3d53180137816af52508692a4c9d628ab33716e2",
+  "83857ad03326d1039abe5d9dc843bf02a33164a6d2593ffa543e01db0e546488",
+  "ae5498e8ee06d3a759e74569876552c5e604b798d21521b62b1f0bdd9f02b40c",
+  "9b78376280a1479a008578b870162e54bf0c6629542df736ed3a0cdf67fffdad",
+  "5598979cdb45063bf081fcba1f88ba4c16f772feb8d64d650fd790bc72e5e67f",
+  "54141edd0a62c3326401e5d496423666cb6ad435b09452f337b1d551b4fe9bb7",
+  "9dd6e57114b9d07a766aaa4a48e55752e7358bab691fd43ca777d8484c547bb4",
+  "c29f6df752a976f6c3396644610c96576874d44c010e06a52a8b236b05e05990",
+  "80924d2de83b08af68707766e6b0e0b055535341bb780477ac734b7e5358cb99",
+  "36f750584ad3af5127d99f6f3b459dde8db9c28bc211b57770008ed64c4ed605",
+  "a6eec53aba7d8f2e5d5e8d0157aa8982cf92edb2bceadbcbf6247924a6739977",
+  "8df962296675d94def11005526524c9ec77838ec19bee421b98e583536347d28",
+  "157af3a5d0ef17ef62b6199a1082b332d7b780b060efb9cea80b60d8fe6a5005",
+  "fa16fda4aafe5418002e6ddcd5d2bbe83a2be37141e27efc9abf6d080cf67eeb",
+  "0fa82e13600694ba7e93634a05921dc74d71fad29ac31f5bb41341874b1de27b",
+  "fb7d9610ccd5a5a52c62b620ecbca49aa604c4a3eaa230f97a2c830072074532",
+  "12427edebe1c33ddfdd3adce48929f97b0ad57e6e2007e1bef319a4ff6a5c3c3",
+  "4129ab52a8c099647268521332dc04ee3f4e867821b1f3becaf2909bbd0ada90",
+  "48b591d39651ba69f1837a70a797c4acf17b45781fed660a5a0590495ea8f805",
+  "7e61e8e8e86875b9f22869cef73a3cc1810504bb334f4efeb918a90c5d68021d",
+  "fbde132580a5c6c9fdb47ae4c8bc33a842de9d7e8d42b75509d148fc9acdd0f5",
+  "62fad3703ec0a337d5a948e9618516e1f022d63790591293f38596c92d4c1754",
+  "adadc9230e2c4f5bb4247cf78b87155990aa82c98be51451dd6d9ce981c42a8e",
+  "27ea50fb018dc1b5fe84a94935442428cb2a574598ccde4f3a5fb692d9ba49eb",
+  "e9cd9856117297bd6c42352e0cbfcc24673240a7dd2085ee4649d4cf21574b5c",
+  "93cf4ed9b6806c20e02907bfd344c42688bfdfd745c29ffd488faa8bb8a5da15",
+  "1bfb7504c163b0cfd2306f6a4dec50c2e995cf5ba3edcfdd86c9fff68a7b6246",
+  "3bab2925da5794c5a727d0f439def276cf1c0e59ed1a4b376b53e161c2faaeff",
+  "489a079747a76abbb05dbc0cae272a5ee59158b50515ee5f60d932914f47c93b"
+ ],
+ "image_digest": "d88a20fd1c1ff2716568c0daa7a9a924b5a54dfc8032f5ee3ddffc03a6a2db3b",
+ "files": {
+  "states.npy": {
+   "sha256": "b04226539e40d079ae064ea6489ec807e2de00a355785f04fde670f5f65b25ad",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "38e0ade38201dfb2c188e5402a9e2104d36ff449918820805e06e31cd3de5559",
+   "bytes": 376148
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "two chemtrails forming an X in blue sky",
+  "negative": "",
+  "seed": 3604258041,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "fded45caa2ea713ef37c9b6b827817d8ecbc0a966b30565ca1a9cc5df4d4930d"
+}

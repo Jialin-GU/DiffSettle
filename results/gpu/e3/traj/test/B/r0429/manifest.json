@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:49+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 429,
+  "text": "a map of South America"
+ },
+ "seed": 2005193562,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8753,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02918
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "9da43ecd17f029b71bdf9b4e785a50029687330df1e8b74a793a914b62fdca61",
+  "2f0555b26ff5475a417a157cec1722b141853fa7b31d3ccbe1304306bdc7f1af",
+  "46d60173a4ac26cd8e3fd03e6a74843f8140d735b6addebfe130afede0b3d463",
+  "e8e81be268f531f4c7d790d2a926f034a8d062ef3a2721ba14a07434fa147aeb",
+  "760874b0aebab0b47f69c66341885bd7b883985329b3a0ed92b3db631d22c81a",
+  "3c3cb442653d3c38036dee8a1009931e2576a303ca9a4f78c5f74011286e0d7c",
+  "f28047cd858050c520c898a0b70f4d49a9b0caf25d20fea79b628f0f93be6d38",
+  "646341a1bdd884100a495ac2291feb4bb80315d84ba6cfd3e3b8b1d3015bd14e",
+  "4f0260b70ff1aa1b34478861eca88f9b84970a036bbf771fb82d08921f561b7c",
+  "5dd9221e15ea1300fbf6eafeb1d6fd43950640247b5c700d7504f43203dc59d3",
+  "e95b77e5f76939aa0df393f3850b3db418c63655fa6b528dfb3002a271481df1",
+  "06a7cf44f82211fcc92c58adac9bd02b951e87a9f939e767a06d08393f1f80bb",
+  "0d628fd6460d2f2df005132b9fc6bf9dda620a307a6bc709e77886352aa374cb",
+  "e40f46fddb7b170bc931d5ff57c639235315b6a4a232d8e637d8ae21d307013a",
+  "dfa848880522e048abfb3cb9c126c2c28569e383c06310dd80868701b320c76b",
+  "fd669db050c7ab977f85710bca12ff275be4b6ff36aa70edc4c9da9757a33e0e",
+  "285939d6d8959cb0e73410846e6c032213e0ed03ed9b6abefda781475ca0a3a3",
+  "9bbd5b59f53b42653774dfbe4980ff10e9d4a088c20d68032e62cb5af5e0ebe7",
+  "e5befe5921b82fb4f10fb74de57670c113598f2d578011153242ce68ac3d8030",
+  "def801cc6a0b813105e05696565360be5650c3c7cfdfa5b419b29501ad75eb2d",
+  "69dae692538dbee59c8af1caa88a7499a1af66e9f34802b06e24ae7278b146a0",
+  "e71b027f6a8b4edd6a4f9e2982ffa2f1b5646d568938fdc516f47fe3dffcbdc2",
+  "e0ea911307a8557891dcbc052e0e83e09d8085a0819081bdf2a28f721536bdcc",
+  "02c787cb03a80ca0399fee94ac12affeb2d8ce8aaab44d210d35ca851cda7583",
+  "bf76207eb60e70ca78867887e69976320924ba8a66d898f859053438811112a0",
+  "ac55e3605fa858ec07ae9e96409b76dde5480225c509a2bb222cd26e5972b837",
+  "f4afcc29fe5534b10a99d8bdb7f91cd2e1bf3a9b757cf9355e8cfcda06b6d93d",
+  "fda4fb41ba6a5e100ca7099f94862cd46c9a1e5fef249fd09c1df472c4623b9c",
+  "0c07cdea68bf8e80b2f307affcfb8e7e8be3889d1b39498a96483fde504371c0",
+  "a4449697e536805a5e6e6aa73d17e2ef0efae57afa344af8df27b6de98b1c09a",
+  "70de246b3ee16253c68de6737242529e91a3050000ee0928d89f0c6f6c233a5e"
+ ],
+ "image_digest": "7e7f123ca0d3115b2bc314516dfbb2c6e5a7985a06da0e87a23472a035da1b61",
+ "files": {
+  "states.npy": {
+   "sha256": "e45ca57697cf9b054276917ad90a01932d865637dea99a3a687b43a29f326887",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "8e4bc2fd8838a66b37d843433d85f650f0ce9bc322126dc5aede18bd910a58da",
+   "bytes": 399893
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a map of South America",
+  "negative": "",
+  "seed": 2005193562,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "6719ed14b21d7f1956362f8d2bb06c3bdb757d04e45248735c13447faf024e57"
+}

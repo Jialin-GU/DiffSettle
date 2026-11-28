@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:57:53+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 351,
+  "text": "a selfie of an old man with a white beard"
+ },
+ "seed": 2603665693,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.9242,
+  "decode_s": 0.062,
+  "s_per_step": 0.03081
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "cb3a6ae1dd0386b685280ea23141beaced6489db16df9d1002b8b4135a16adc4",
+  "7b16912b396f017ca202c2faf96c647b7a3a670927ed92b93a5bb5171a01a281",
+  "4a9f6e41b98a6edddbebfa087fbd9f9c098c4d8871397ce9bdc917b249130659",
+  "86e02e3371a3fbd2be8f2a0e0dd073531131c7158189074adf1fea9653c3b199",
+  "ca24bf44b6c60c978cfcdf7aaf916163526ccc6ef84879a6a611605d814b2e1a",
+  "609122c4cafd9ca4b9baa65c6fc73d1318366aff05483ca6846e12f548f019b7",
+  "bfc4295882cbc66ed1d667620fc93f3e577356f3f556b7b6fc331b6ba272af83",
+  "793217fb682c23c42641a03fb34fcded9cccf6acacdd1d94334420cc9dcba85e",
+  "dbfaed47e140bc706cee9352c67d2949eeb0e0b47392494d18c6673c0a90dc29",
+  "7668c84135352600d5c456077911224d272d03ee86661d38a272cc145f7d1ee7",
+  "f610d2e03baefa9f7d1aed462200dd67a794190dc686f2e0870497a5ae47a06d",
+  "13508f630326befc857d509186e92f5e97fa285376de9be47360169acfd33735",
+  "2e335912575a5c32bd15b36ae9dd2bc5ebb292477e02ff13c851c5cc2d8dab01",
+  "df25358dd2305c14b644ce748a0ae2b04d809215842586671deeeb147d475eb2",
+  "c67fa4a3017b460bd47e8b6e377f5c92642deec5622eafa9c87ff069b90ef156",
+  "ee65d1dd38026f97c1b24845168db2b47e2106ec282a97e7ad8fe857a950c1cf",
+  "9378dac2fe6ecea2c52bf81b12b68819cdbe729ebb65a3c4d947c516fd6eb50f",
+  "2e76760b5b62ac3cf72be11830d905873af81a3724c81f7e048688280f315d20",
+  "e99aa44118353d912c8be7075dda7009ab41748dc9f6e60d387444be59aee66e",
+  "2a2e3551adb8585fe960abd1fd98ccac958c2fcbb007cff672e45c261347f0cc",
+  "950af9f67ca33e3aba81da27b4e74cb5d81fd1f667d8d3c509a358eb170b56f9",
+  "95e9bab1c51bf8414c947042fddaf552bcb1cf414d90b15a4a0387c43ece4fa9",
+  "abc162cc5046e8f0c5c92c092195c811c3821554c7c5578b6e7936f73f1640a9",
+  "c86df901ff82b0ec1d787c95ccc7a58bb927911ac6f1417cec71ee7b3c0045fb",
+  "fdf53cc694da99961b8d579d5127d78afc6cea23edb6e6564fa1a4c516f2f863",
+  "99daaaca4457f987ad3072092986225696c4e28ab09c008475ab490c3a93af1e",
+  "cf506438780ae42c968f0d64be2f08ab1ee9662f1977c6fbfb6d541ec37953b0",
+  "a887fa3671e9577f30f7fcc557d9c1c4d4225a27b9bc1b35d9ca9ba56dabfe86",
+  "79afc60bceb3fe72a43e23610c45b389ecd93a9e01cbaf4af108bf19b0cf1710",
+  "bc360dd87ed87afee060101790418d7755e8cdc67a4e3da839ef66b627ae9aff",
+  "8132ea1cca16b301a578b113295cb564bf91ea9a647ab4693fe2944efbd618c5"
+ ],
+ "image_digest": "5b7f6d438e816c7f50e1e29c58a2acd8d1ee0e4c81ec85a29975f4c0fefe2598",
+ "files": {
+  "states.npy": {
+   "sha256": "f44b694cc2860aeb486239ee5481735d8d69b8b6da1817155a542039f9df8e85",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "a11975f2b2462bd4972ad10dc1c09d18c4b24b5924f08d77cf00080c428d7aac",
+   "bytes": 495043
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a selfie of an old man with a white beard",
+  "negative": "",
+  "seed": 2603665693,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "465fbfd8b63e48ba070a2e669799b5f0c3f375061e2e4a9a6e813334874de9ed"
+}

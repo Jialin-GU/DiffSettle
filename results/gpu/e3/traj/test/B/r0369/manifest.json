@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:57:40+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 369,
+  "text": "a cream colored labradoodle next to a white cat with black-tipped ears"
+ },
+ "seed": 2655087747,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8557,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02852
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "fcaa7e764da1b25293b3aaeeed16f731dcc78a5d945220add425bd9354ae6ac3",
+  "ff331f5559f1b93f7ce8618d512f311f0d5ac184f50f069a1518fb4f5cda8f68",
+  "91222200ae3c33ef8870506bf3acc03f22e545902c641bd5144ebf877d1c8296",
+  "4403567e541751d3caf8119acb7b46dd431d38b936f0bec21d55cec7f9239ea2",
+  "352587eb55c6d1adf431c8d77e88bfb8532f04fefab75c0cad6a2d6132573e95",
+  "882b6058dfa0caa6c960d35c727a34bc755596dda6235f68c0c8c2f75a371013",
+  "3770b03a0a2d3c4300e5bfee352ac4d40d0b969534cec17f0ab4e6bf8ac8876c",
+  "568e7e4e96a7cd818ab5a2951a4c6c5520dbd4b9018b6c56f5418525aab5154c",
+  "c51bcfa9b8afe072d0056f6d78eba60dae7bc5da12c6882d9c5090527a971fbf",
+  "272b4344b0dc3ff3be47c3f57f1ede08ebc88da6218ae57718d2aea18f247dd3",
+  "18b9c5f352a06db95b3f2b9975c45cfba8c99408d0223c48b4c254db0a3777ec",
+  "646602c80290ca7803c9961db0c83c022f7d04bbc0c8b8be1a69e50fb302a5c0",
+  "85212bc3db4d58c3beba2574ac89533a71caa55496578d53061a200baf6a438f",
+  "42074b89eedd6ac6a304728361816321cade865131dc0100c3bc1265aa0db49d",
+  "ad96af9ff02f91ea6ac6ce34924c191ef3c6a538e6f56466f00b2a27d71f5e34",
+  "e815119be833b307ca05efccbf808a4be598cbb7a7ca042908b312163bf74662",
+  "60d3cb24b49578857014ba3c371aa5b5c9ab4814014367975177cb0d9c7ad6e4",
+  "7e47041968c91d0a09345f2d6563601a2fe10c9342416b6421929329302f1c07",
+  "18c1f9e93ca277ac6539b7fba9a472f39662996be7bfd0da6563fd2419f86950",
+  "d981a4a23611067781b5ba4165c8a86ef224d1062720a324b5e49ea060eb5353",
+  "a4aab4aeaf1cce37450c344d216e9b35440255b651c5aa2b7d58f9458e1a850b",
+  "746fe8e23f866005ac0b64b5034c7377deb3fe283cd1d5b86014f6ef933d91f6",
+  "717e4ce95a2770c4d875f0fef4bb124a730dc51b3d2881e5b9854f009c2c2928",
+  "4d3e43cd6b25b7555db06defdbd457473d9cbb52d98974b17492dbd021743aeb",
+  "d047e2b627b9e6de16ed6017d2d980291c46a35adb2782b708a409ac7124a9a4",
+  "3a503372e99bebeedd6eb74aac64f6c62ca96ca855a777bb322a3eae65eaeeb9",
+  "5541227bd9646544e3209fe6a3125e3962b777df5d13991c7029d9feee3d7295",
+  "f521ab45d630c27974931624648cb3b5268d6aa8e13a8005b47303ed23117cbe",
+  "dc55be8435691c2e537aae451a40392aa99a575eda599d28bdfcc0ea44751d2a",
+  "ce115a9debc6e7b6a7b88c3007fb3911b9f3dadcc3b3561fc4d71ea89760a2b0",
+  "0855aa507a1ec06718adac61c5335e251b080cb155482d0582749b975d9a0832"
+ ],
+ "image_digest": "3b6bf377831101c2be9d5549b6abfd75366ba701bdf5f805ebb50f271442123c",
+ "files": {
+  "states.npy": {
+   "sha256": "cf13c5178a9d4fdcf4da9bee177a00814409bd9859c33d4c87a23d83a8b1cf29",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "98a174189edc116ea8cf923181cfa2de4a6d1939e2aaab5e4d61bf5056f3105e",
+   "bytes": 331086
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a cream colored labradoodle next to a white cat with black-tipped ears",
+  "negative": "",
+  "seed": 2655087747,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "9210668c23b628fc7ff1c3c41cc1ee7c9c51e8979173d5c891b2dc185e77a573"
+}

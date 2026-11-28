@@ -1,0 +1,173 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T21:09:43+0800",
+ "experiment": "e2",
+ "role": "honest",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sdxl",
+  "repo": "stabilityai/stable-diffusion-xl-base-1.0",
+  "rev": "462165984030d82259a11f4367a4eed129e94a7b",
+  "variant": "fp16",
+  "mode": "real",
+  "stand_in": false,
+  "label": "stabilityai/stable-diffusion-xl-base-1.0@462165984030d82259a11f4367a4eed129e94a7b",
+  "res": 1024,
+  "steps": 30,
+  "cfg": 5.0,
+  "latent_scale": 0.13025
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 447,
+  "text": "a diagram of a suburban house"
+ },
+ "seed": 1081991571,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 5.0,
+ "shape": [
+  1,
+  4,
+  128,
+  128
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "timing": {
+  "generate_s": 3.6439,
+  "decode_s": 0.2672,
+  "s_per_step": 0.12146
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  128,
+  128
+ ],
+ "finite": true,
+ "state_digests": [
+  "e50e883baf24a07a83a8ffc4ba73de70f21166014460fb891689addd4341be65",
+  "2b7a1a5eb3bed1640749c0a9832ab03471d67758657409206ef2a1b95e8db2c2",
+  "9df75709c165f47da83392307d81718cd45d1d011dbb335596a638add6240690",
+  "28a81a2bf9ebdb9231d7fa81ba22a23c244da8a8bcb796a01342722853b27557",
+  "bc9289efc24ac509a8b6f4211f74411dfd48280d4bdc37252de2351a7e6872a9",
+  "0bce649e50945ed5e6a30781279bad1beccb242b827e334db0b973b9c9cd4a97",
+  "fa00b23d498f841ced448cb81699d8b0f1eadb8c28c86309a5f0e8dbbd659d86",
+  "7701384b77974e5ab7dd0103035f1c153228f8499324796665ed9013f4e6a030",
+  "9cadfbc1c81f3b51f2699b7ac51828214f90940df6eedb8e79a162d61b3dae7d",
+  "31b02ab8d229f64ff46158bd580d408ece595f606a1d83f8840ef41754df0fd9",
+  "f0a08ec6191ee7659ec75a9905a34a00b0e785c4ab8c508988e94c5f66e60183",
+  "cdfbaa6ead6a4bf6ec6abef7fc9a2135e2c22632d8cd8a1011a6e178b4f29e4b",
+  "043f69094c3f7c3dbc382988715b3a33bf01442a71bfd496990ccee8ba480841",
+  "ee671a1fafe079d23afa075769a39f43785899b376398024838b0778f0cb1489",
+  "411168b54e60f3a97d6474499b442375d505b9884daed8212ecedf8dcf930da0",
+  "5ce5f5ea2319cc0df875286def32534f9ac791bf9365a47fe44941d51fc4bacd",
+  "d56d4862e4855c9695cec70dafe0f241652e69a43c5ffe6f8b9e12a49c53cb27",
+  "174dfa6a3b3cd3a6b4d496598763620c0793f6a0cdc393471db870b4c7c33651",
+  "255d869a955ec453309af4743e96ae10cc88a5f94d0fc4808e1bc71bf12e6a66",
+  "ca9cf4eca928c308ec79f2d98f407a811972ab46dd537e5f4b2844f45d7d40e2",
+  "29377d9f747dea83b58eb7febdbf8f06c5742a50ad4ea304086b357fa3927dfe",
+  "4174896a84682510848bc5bc5318f68924c21f85c5ae8175fb25e77989d46a64",
+  "e53a577cc862ddf49fd68c330f899392b1f16ec49112cb4973fa9707efd2d545",
+  "1103a0d4ab59503c1e75749a04339a9881060f302afabec5b4265debe0f08187",
+  "4c9a74fc52c069ad7f877b3b31f236e3236a8d43dba66db6bdb071ae9901052e",
+  "a0a8e29ad51c6515088825e4d03e345104b23890a08fa815184282baf82edc07",
+  "f8cd72e7496293dd33b8c626f52f04af0597ce5f61398c4942fb6ecbeb63f9f7",
+  "21005ea752619c8617cede1ea78c87bde696c3c3b5e8005a68106551fd61ee88",
+  "38964ef00b6f0c062ecdc24529195bfbba18bf47d919cbd20fe7060d2d441b07",
+  "5a903a16d3fc775209994e6e9f97374fed9eea82000267876a51f006fec8a791",
+  "06fc215d0ddd874eb7c3e8af28b2e60c97c842838225ce03ae20800e81a29921"
+ ],
+ "image_digest": "ffa74a45f8072f33f053a5ba5075878551834446295876a6f2d2685eec1e97c2",
+ "files": {
+  "states.npy": {
+   "sha256": "784d1fb871eb28f14a07871433ffe813bcad5c95eea6ded94a9ee8a72d98943f",
+   "bytes": 8126592
+  },
+  "image.png": {
+   "sha256": "3f7b15446a55ad42eff3e4330dc140daa8885974abd40d737394eccfc4cc1881",
+   "bytes": 1690376
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stabilityai/stable-diffusion-xl-base-1.0@462165984030d82259a11f4367a4eed129e94a7b",
+  "unet_variant": "fp16",
+  "prompt": "a diagram of a suburban house",
+  "negative": "",
+  "seed": 1081991571,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 5.0,
+  "shape": [
+   1,
+   4,
+   128,
+   128
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "d330c952a74b67e6fe321a695f8b0b2073bc7fec055283bcbe528fdd89c3fb3e"
+}

@@ -1,0 +1,32 @@
+# SSH settings for the two AutoDL machines. Copy both blocks into ~/.ssh/config
+# (Git Bash: /c/Users/<you>/.ssh/config, the same file Windows OpenSSH reads) and replace the <...> parts
+# with the values from the AutoDL console. Its login command looks like:  ssh -p <PORT> root@<HOST>
+# Only HostName and Port change. No passwords anywhere: we log in with the key ~/.ssh/vgen_autodl, whose
+# public half (~/.ssh/vgen_autodl.pub) goes into ~/.ssh/authorized_keys on each machine.
+# Create the key once, after the user approves:  ssh-keygen -t ed25519 -f ~/.ssh/vgen_autodl -C vgen-autodl
+
+Host vgen-a
+    # machine A (RTX 4090)
+    HostName <HOST_A>
+    Port <PORT_A>
+    User root
+    IdentityFile ~/.ssh/vgen_autodl
+    IdentitiesOnly yes
+    ServerAliveInterval 30
+    ServerAliveCountMax 6
+    TCPKeepAlive yes
+    StrictHostKeyChecking accept-new
+    UserKnownHostsFile ~/.ssh/known_hosts_vgen
+
+Host vgen-b
+    # machine B (A800 80GB)
+    HostName <HOST_B>
+    Port <PORT_B>
+    User root
+    IdentityFile ~/.ssh/vgen_autodl
+    IdentitiesOnly yes
+    ServerAliveInterval 30
+    ServerAliveCountMax 6
+    TCPKeepAlive yes
+    StrictHostKeyChecking accept-new
+    UserKnownHostsFile ~/.ssh/known_hosts_vgen

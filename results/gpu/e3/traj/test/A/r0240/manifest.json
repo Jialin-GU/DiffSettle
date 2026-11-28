@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:44+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 240,
+  "text": "a roast turkey"
+ },
+ "seed": 3371461621,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8729,
+  "decode_s": 0.0622,
+  "s_per_step": 0.0291
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "25014c34ec8766e0817723e66183f89847a98e410036d01dc77cb492ec465f9a",
+  "0dd0aae599dd9e2e253b03ebf939d7694427e59d01d8a299d25a5fc069bc24c1",
+  "46c2f0103d22a301e5b7bc7a1b89f23ae1220ec3079a4e1008a2f2f4b1565017",
+  "c3c0991c9be14547bdc1ca387bfb1475ce43ba029a5435c36d8db46fea0652a5",
+  "73664036fa7253bcd906111697a0f3e0fe8f949fa1d321f4f79f71ec0b6269c6",
+  "6039a979e50c7b103e4885f6f0e59f7d83e82b911070369e472adab9b0675daa",
+  "9d9d2561a320cb1558db8324075dfc3e086e84f31f0355177c086e168bf2eb94",
+  "37d1230c7b44b9acc36efc0797b680ccc441ad9256aa8d7ebbc2ca5c330b0827",
+  "d5a577a3d1db1aff055b9bc93f49fd23bed19bbe41fe3cb59285c62cf770285b",
+  "12e1fa151154f861c3c5fb816b08873ca34b29608c4da27cce8f5a731e0478c7",
+  "49802d22ab154607944d96be324d6e065bd8ef63a1ecf3fc9c1a2016ce1541e1",
+  "3ff7c989ea5b37b2e0348ea433d843671e9f838a117ee2feafa15696b1a5387b",
+  "7cad22efbd7cd76a7f3aceeaf9abbd2bc672b1f723e273e0e50cd78683a5ba9c",
+  "5c8c7bf697ab5e668193bd5df8d0312943fae69015fd4c469e69fd0bbf0e349f",
+  "ca8865f5d4e5a8364e6181edd540e2e94a15cf86efa9904bc979cba8605863ea",
+  "9054268f17ae8ca753377db154a991be4262967d4c7eaac1fd6051788e1e3c9c",
+  "cd3f1af63899c4969f910bc00d4b0fc8229e30bb96bac70e9c5d369ab36a4d90",
+  "f8ff6afbae5365acb72fb6809df1b25da813d6f6af9c082978611608fa289008",
+  "1a3e77b47b0079b8396016df8cc8bead1db246c3d751f9c2f0df3804ed642713",
+  "5047730a0bcca56b152287ab5a1ec81afe264f79a3da597f29103ee8ac81ecaf",
+  "b23c50881c2df7f5b3719006eef0b0e197b15d1937c359824b3d0340eb22c75f",
+  "c3684ae72d759666b0993d383e975cf38d895ba7b3f373d25d085c475cca2d91",
+  "8572e713e27c924447097a3cb2ee99a0d73894f8fcd0ccae94f5afd633720fb6",
+  "77e0779fb63141ee86f56941c8632d5bc74e8c75d90cf6141d17ad7c7ba1b632",
+  "e18d13ccd64404a18e19288ae7fce8505d93ebd10d04103086d8ccdd9b6edb93",
+  "8030230bff1327aa665c29430445f57c054fccb3f3d85f8d0be156735c1d58e7",
+  "fdd0d373db940ba0cd804eebe86721fac3317e6745cd86adc37aaa3c3d65b154",
+  "80bd595af32f1ff517ab42294baf968129ac68475d3cc1b3a1330ed3879a8f63",
+  "62482242d489d1822c4cd9ab6194ac2769e2bc598b9eb8291c0d40fff35c5677",
+  "fdf5fd84d7f0a9acd0d0aa269c0d5c51c85c2bb7a0bde13e030b6a9afc984c91",
+  "b2a7b8ca6a898cd5c047f71f1cedb888b10ba8124c911dcb5000cd2bbbe4f354"
+ ],
+ "image_digest": "96d46800a5431fa30aa456203318a0fe94c195faad29b9a1bcdced529a12d237",
+ "files": {
+  "states.npy": {
+   "sha256": "c1ebdf39a75004c33e33536bb42f9903f24690e1f9eef035d27670cf0227b92c",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "afe17900764c67d7d157f25d3a050e5839e2eded1014b085f073f25e5df2b1dd",
+   "bytes": 475283
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a roast turkey",
+  "negative": "",
+  "seed": 3371461621,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "663d017d31848745c67669d3ad97e826e681ec759cb062f62d2c1824ade6e0f6"
+}

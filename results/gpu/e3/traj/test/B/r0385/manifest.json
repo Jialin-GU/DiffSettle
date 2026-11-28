@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:57:58+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 385,
+  "text": "a girl riding an ostrich"
+ },
+ "seed": 3812836653,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.856,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02853
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "162545f3428ca3ca3e0cd5c0969cabe4046c3a8682131e42901bda7075ee1f38",
+  "39d2ae48bc8d8303e00b9a9fa91f9a842694c084f00b178282798c88b629511d",
+  "bba2958f2bbe0e227414c7b9f27cfa91fd7e79d451791099285743d114edfc98",
+  "82f4da9d6d7b0c565faa281e74df95c3aea7c1a0149cccfda8aa609810fe982a",
+  "defbd33da34a48f62317c6bfa289df1bafaaa06766b265fadfb462a6e8ddd54a",
+  "80bcaa9049dd5abb6fe23cdc24fb43739b441c563433885f14e6ff816b4fd952",
+  "9a69abebcd04f43fd7f77410a219a9d24a254869d0c45e8f823b2104df97ac31",
+  "770efbc7dd2b6c214f45e868dfe5c04e1dc2b23f8c418912228ebf34e8a70ecd",
+  "a40b76a3d4a27529a028aa1f9f9cc8c7ef8a6861f1307946d2464602ae8a271d",
+  "2010ec39ea0c981545a460f0f9c42519aed242ac18ffc9d3eb0125309440b2a1",
+  "1e36a842b91eb3359655d58d7117983aeb943c16ab11777e9836244b4839aae7",
+  "0568ac5066baeefbb59229d840b2df7810f925631b95289a482bbe2e612593ac",
+  "3b6162b043eacef08037b79855968f6c91ed6c4b3d82a09ca047b5302cb55e5a",
+  "12229a018cbeb1b1fd6bc6ad2cc755b623b27f0899ffeea5ef64526200daf608",
+  "4abecc8608ff7463a40d469e19915c2bdcf83c192f248c466a624d3867e4c73e",
+  "a87c9fab55b03787b3c84628af852e42fb0331ac65d6cf2bcfeca634c88a8170",
+  "a8cd3c61780f06e8eeb41dfab4b3c7911b180c9d543b72c945a9d86dbb0f6126",
+  "fb8743c88b773fedbfa2fd9a88bb269d87c4b5f3146c1d59c4c6a372b2f8a55e",
+  "ec0ac8c0f9b786c78cb54f36154aa2895a5499435c1aed0be02ed2cc21fff24b",
+  "270219b751fb000869e372ea80ac1efa8a0d0a9a9f6996b18ec0b64a909a0a11",
+  "fe639dfd6a3ca375715b50cf398c88b058fbb63b30bc64815d8fccf61ff8eb88",
+  "cae91e7c463e922ef53874b2e13273ec465b10a31bee8a5fa63ce64dbe2e497f",
+  "1eb602b190b8734dd73b0b4bcfc059ae94c7f8186e52d486f640678e513ebe2b",
+  "882e841e4b159f326bd369fe8ebb67971fa9b9e443beeb910d4f2fac9b7612ec",
+  "a8f08b3133cb4e1b31199d321edd087c0dd50ca38679a3a2e73cc9d26c3365bc",
+  "d3c11404139c10f0850f34fbf459cc978473a448be11874ac6f14fe5833b4bfc",
+  "317a58b0f896dbaaea639e24a02290109768d45f0d0c08ddbe62b8d39074a333",
+  "d2f3ffd678dd6e8bd1340319a4521fb881d82514286ff17b12787b10f4d427b3",
+  "179037a87b4a7257bbed4e98b77f6064ec315c0c7d9589b1aed027b0f50c78ff",
+  "babdee2afd9f9555f97baa8c3647929a96f290611d11a5bb14fbf87b5c1fb157",
+  "22f8bcdaa6e2692e9a635c3a81e73897f55eaa5bb3fb64720f1419d08e860f86"
+ ],
+ "image_digest": "39afc13f3d53464599b5a59f9f48878a9c45d5d03fe056c53cff2e7a9a14e1a3",
+ "files": {
+  "states.npy": {
+   "sha256": "143b7b2f0455015bb529b9d11d7d1d2a3c153b0652e7c1b7e96ea26214dd8df9",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "168271d6bb51007303da09d88c8876793493a0f55166de7da4659bdeae94ac2e",
+   "bytes": 516160
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a girl riding an ostrich",
+  "negative": "",
+  "seed": 3812836653,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "8684bb34f1225cd8ce8e60c52dfa7f902e0967b0f366f7ba98b629fd765e8368"
+}

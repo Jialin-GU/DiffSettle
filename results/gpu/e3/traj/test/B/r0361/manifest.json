@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:57:31+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 361,
+  "text": "a laptop screen showing a bunch of photographs"
+ },
+ "seed": 2100453501,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8573,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02858
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "6ba11ca7d0e01cf0143e166f98db4889e39db8392fd3dbf4abeec8fda0dcadad",
+  "3233300d949022c93741090115a27e30ba55a564196d2c933ddd9bd833cbb6e2",
+  "964ad7b3256db45edc3eed143cf69740ee1482be08535adb8b2734da0f339e14",
+  "4f82d7f61fbce59c19b0665644f9ee92a185f9631117474527fc69a3084043be",
+  "3e8cbf1ae983f0a7e14a57edbf378daf419c07b8eb2e808c9bb2e74b05271491",
+  "b7acdddcbea91db39309fed5008462a18f7f03362b0a688058916e9dfb54c3d6",
+  "885ec9b2fd1369275fcc0a764f6090c6c3fa96055332c3f501ec2cf73e01d324",
+  "ec4a1d1e0eca580f24b128aba0cae146204667fcf1237a59749eb95080c7cc09",
+  "c280fcc1dd9a3f0000c2ca5f654ccb8055eba88b3449c99e0a33581641ea2d22",
+  "1f433db2caa789d79176c84e83328526eec1c4f9ec02fc1e35ccbe29ba470c7d",
+  "63968b37f6de2946bf117474be7e7ef5a0bcdf5a2851dc486af08d159b9241f6",
+  "f713c93646dfe66214d078bba08a464ccca8031ddb5fcd50b14fc0a7e9e70243",
+  "4c47b022dda6b4a5e5be336b0aca5b1a42cf76f61cbacd0e690c54a5768b34d2",
+  "57f52a0f21cddf3861dfff90b34e131f7a5e9c3aff9b6cdbf0d3dfe81530b546",
+  "9ac96c5eed4c381a1f3147d65eee0bb1fb8f3cff84f35b1acc606a66b9d259ba",
+  "c2f7f656bebef04cb041eb139647d6cd73a824d16c96b44cbb288ae616a0173e",
+  "861d1a14defad58cdb02261509c3354577a82e4cdaa2fcff55ecee8dac3b5aa6",
+  "cc53f188bdad728d2fecd2fa0a6cea3658e163fce3326631fc153591e658e38e",
+  "af34e78a4236e90a39c184f6af96fd07cfd82b878052239f3b0ac11f2d01d2ce",
+  "c4456fcbddaec2dcc9eb5bac31b361b371bf10f9d356ee9e9ee5bd319f3ed8ea",
+  "185ce56f1b9275dd137e5e4b633b3d3c0821cdaba1df491654c20ed403b0ccc8",
+  "dd5cbf738f30d5c5699dd9bbb4ebef79e0cf9f6f148da284464ee5307612e9cd",
+  "0189c392f156a1d999344b8e4a5b308c9093c2fbfcde7e416cdae8b57fef7613",
+  "aed6e84c00cdf85aecfa231c6179130f5b1b5b6f17eb9c843445225bc9ae5826",
+  "76a5b7b9827a886332d220f7870a35f2256ed6d65ab8aeae5235d22e998efa32",
+  "9f917197518ac1ade692dd00490d76a64e3832c9b7a3410d60807da402e13b94",
+  "165d4f89ca4b6158ebca5b3e76adb754261c6f2c9f70254b3f4363780a6f9816",
+  "3654e3d260852527fb024bec5480a94f14e2f596bdd1ab7122ec6d32e10bfcd9",
+  "c4929384a421a0c529c03b07df2a544307af8ed06d57ed66d53111927479bff1",
+  "905e5c6f2823cc10c4f7197d1e15cddfbc947683e0ec06c8724aeeb5a6f46ef5",
+  "6c2614dbd6f99d8de8d1ffe6857f8f58efeebbcda89b1344f11fba6d18c2dc24"
+ ],
+ "image_digest": "3b363a28eae97e13f1b594ded99e932dd679c696ac0145ca8aff49b685ac9414",
+ "files": {
+  "states.npy": {
+   "sha256": "0b12c37e2c773f377fa33527c2c2f58846c6d5b7e5e96f997f1e0c6027a73714",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "2d8b1c77568a7ba939fbe4c1a43d4fe455a7ea97360bfdf0a4555f13ca10a724",
+   "bytes": 333248
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a laptop screen showing a bunch of photographs",
+  "negative": "",
+  "seed": 2100453501,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "9bd9d6f3621cdfbc28d6d23df3add94cf59036b868c0b3e8a30daa147a90ae2e"
+}

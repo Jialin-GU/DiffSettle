@@ -1,0 +1,152 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T21:14:14+0800",
+ "experiment": "e2b",
+ "role": "cheat",
+ "cheat": "S1",
+ "gate_group": "swap",
+ "gate_setting": "S1:Lykon/dreamshaper-8",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "regenerated": true,
+ "stand_in": null,
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "gate_dry": false
+ },
+ "config": {
+  "name": "A-R(gate)",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "gate_index": 15,
+  "rank": 16,
+  "text": "the word 'START' written on a street surface"
+ },
+ "seed": 2155916334,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "gate_unit": "gate/sd15/units/swap__euler_a__S1_Lykon_dreamshaper-8__15.json",
+ "gate_rel_final_latent": 0.9884952975192047,
+ "regen_rel_final_latent": 0.9884952975192047,
+ "gate_latent_exact": true,
+ "gate_rel_final_latent_reldiff": 0.0,
+ "gate_match_threshold": 0.0001,
+ "gate_image_sha256": "83617f6999ae988fc87abfbfc03c7b8b7b39d32e7ee6cf319fec8e47a01f7a3a",
+ "regen_image_digest": "83617f6999ae988fc87abfbfc03c7b8b7b39d32e7ee6cf319fec8e47a01f7a3a",
+ "gate_image_match": true,
+ "gate_vae_device": "cuda",
+ "gate_match": true,
+ "timing": {
+  "generate_s": 0.8253920078277588,
+  "decode_s": 0.1423788070678711
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "ee18be9c489d705ffed52a076cc92eb26685291001e59aa2a405b50790e24b5b",
+  "bde2e8d94ac426b4486112efd4a35fc437754a94b26e515ecf6f1a1c1d23c467",
+  "be72b6b0c0b7c38ad06917015dab942602fcc769df9f0da9ff59e389dd45c162",
+  "9aba70d7063860456ca76d3d7a06dc1f3de14fd0f8e8cafa1e659f90825d4b5b",
+  "3f71da0489ace2a97e3d3e258c91e49765fd90b11513a221b093dfc91486c258",
+  "a50bb5a70d944af491f6717407abb36f14505705fa1420317c8bceeab736cb1f",
+  "b9036689f5739811db35d437a3109271c1da02eaa7d76a574ce30e956b39a879",
+  "92cfdb706069465c35cebf02f3be41b22db9a5be6f2ac62abaead3a46c9ef788",
+  "58bacc85cd55651d65c229d922b3a34f69437f8a1a47be093615b43ffaa4aadf",
+  "84f10511854ef446c227baa055a8da934377f854ef24d563cfd55d9e5b2d458c",
+  "63d0fc628bd0ac3ecd792c6ff4cf50ffc735a5931aa2fddc05f3b39680b2f883",
+  "5f4131c7472b01305074063fbf812315e393b2df37f84746529401f54b6d0c22",
+  "de974669a52faeb445af857b14fca42ca451577c2d94909643ca6514f494785e",
+  "161c812c8f15ed9103ca74d5e01d4a28e018cd05aada72684e1b702293a0c283",
+  "6c0e92fceefcdf21bd276593513a3ae1158836577b310601cefc9b3cb0221350",
+  "8742e776fe7c3e342e0100491d3b906f053b613c11878f7755d6a98e7efbe1cc",
+  "190b26d1a8d4caf8579ee55ec13322200f8b7799cc2d4b03f1930843c5bda196",
+  "52888d92fe1748ee7da5d9d25c6994880bbb5fdb6787871b8f9dd5ae486ff1a4",
+  "39cad77d3ce3a65c2c41dd4c3067143b6ae6587f9a0488873ecbff55ef81f28c",
+  "6108f58c1c837d35488a9911739b74e4a267ed37507192008696faee56b8538f",
+  "edf4189b4163eec96ae866d2110bba6501dc37f07cb2e0dc4a0697b6240677a0",
+  "323e4e37a777fe441fcc082b9e92f03dc79c49b9628e940aade2cd2d851f53db",
+  "2d6db9dbb4921be8c7f3b19d8b6ee88a48d59075e34963168194f562afedcc8c",
+  "514527ff7ab01e115cb24053b22a4ef4ae18942cc4af12a8af0cb80dee895c88",
+  "1363a8960ceea779ef82db7b8dc3a6ae9c7242c3588d398875a95498957eafec",
+  "0c8cfc6168a6f71e3291d20235a4b7d1f3f4f15a0d5446556fd2c16a503951ef",
+  "f84fa64756c6e8ab4805e920760c1087313682f12e61a54c24f3b1264ff80acd",
+  "ed3b194ab6ec21e7568235fbee1c93d100b34c359ab5e051743532162094b8b0",
+  "1f442f8d7b0ac6df2026df85b48fbd74ebc946b7a74716861fc93a75fd218e90",
+  "636128f0ccaa4f7b48d2cceffecb28912cbd060ab438ac758343fc9c08cf988b",
+  "d48969bb8270162b7b1908a3a8aa4c8a05fdb727e4289c9b487f83dd34e51072"
+ ],
+ "image_digest": "83617f6999ae988fc87abfbfc03c7b8b7b39d32e7ee6cf319fec8e47a01f7a3a",
+ "files": {
+  "states.npy": {
+   "sha256": "4624a93bb160deedf01b53775d7170cb14a6f0116d4fa523cfc9e5659a8c0ba2",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "2f206e3796950b62799b847d0c0dc0be9014acdd502c5eb8c83f5fcfaa9e39c0",
+   "bytes": 528336
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "the word 'START' written on a street surface",
+  "negative": "",
+  "seed": 2155916334,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "060d1773a4c077e96133adc389f54d781a94b7bcf565ddbc536b72632db2e844"
+}

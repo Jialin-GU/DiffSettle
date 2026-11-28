@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:48+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 428,
+  "text": "a wooden toy horse with a mane made of rope"
+ },
+ "seed": 3552552240,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.88,
+  "decode_s": 0.1013,
+  "s_per_step": 0.02933
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "d3813b0ab566bdfdd2854ddf62c7d554026b9c39aa7e26145213086ccf44f282",
+  "3e3828c10d1185f14fd21d2220fe3b101be0aa9709e098f37c20b0ba6dab3b37",
+  "880e94bf7ae149d743620556d707b4c5cddc3178c0c29a9c34ad5ab74079ad3f",
+  "773de0189a97ffdb3609a0c51494c0b3aacab28db27c0ad31fd6176bc93e7a24",
+  "e29e594553a0fa4aafd7123840042399dfe21ebbf78e659f7581b8ce3d1dd3c6",
+  "c8dff5abdeb4763d614c7ce2e01fd50e57ab86e35fe12ea71cad682fd41a7c18",
+  "439a9522f61c17944bedc5fdc87265baefd2880796d335d8f6698e37a633e1fa",
+  "661782ad77aed8bddbe59df5c474591dc8fade6fa765d1ad2513f79cd8bba687",
+  "a5f9b08ca8e01bd7c6501ecd9ffc3ad8cdf6840da6445fddca2106fcdae58e6f",
+  "5690aa2fbc4ba1cbf457e98f1b4f05a3b335215c6cdf1337769d0df17df85695",
+  "9b2f5ca9445c28ad6c144fe2bd893b691eb6d2c707f13f66d5d2f7177b8bda22",
+  "21b04025238b43afb3519e7944fedfb9973011ded889af5a0ba7f3317481d67b",
+  "83b6b40939e7edecbc6213612e0ded057409a3b4b81c38c561d1d079bafc5995",
+  "8273449bf3d9720ec471ff0f5a18e9db1cb71c7a1c4513e9b6000b72303c1835",
+  "3538faa3267d82c7d8da771a778d2eebbc0b34c1c547c7e9910834a8ac603274",
+  "d25ca27ab03ec3ff084331417da88e95f3856a4c9e2f66246a1c2a96aedd4235",
+  "95fba82402b8bbebb959925a1ccd0fd7509f1063b7d7b4f145f491a5a934cd89",
+  "c768b8d27620a5cc47e79bb56f2c1e4c771be9a5ad7f9e904faec9df4797409a",
+  "8832c8bbfdd19ce8b9a0b55b7f8e5c2c79f89bfe79e213c4ed9f2aaa8967b603",
+  "defe0dffe91a795e971a470de348a0f0c8d376b9a0d868c83d8ad6e4351c4a59",
+  "361f6cb57757e9bcd15a0b9aed738ecbe330773d494fa766f2d6c4b2a62705d9",
+  "a09c1cbc8ba58f65bc4274af02f5c4c45b67f7d0b74d85581972665ec9050593",
+  "971c252e691eae658db6c970aea059e37f02af071c919a64450a0ad46e888857",
+  "6e46bf0bef0c2213fe1aab36bbbbc7d12dfc2bc651a85ff5845e5f52993a9697",
+  "6451eda1986317023ab23a935d3b1a167d58634bb463d027d9ed3ffd885bafde",
+  "6dea40e16db1b6f60f8facd8beec8deaadb02a6a2f883a2f2b4685a19a9dcef0",
+  "3b8127a2e2fc32cb61a7247ceaf2036b432e063afb2e592cb4b441278575edd6",
+  "edc5856b312c70f99d619150d7903ba1df3bd08e3c314855c1974e04171d5cff",
+  "fa5c1958cfa89aaef533216063f80880822e8a2d036b7f54f3b7e94de2868276",
+  "8b525559c86ae15a99c8f43e66f412dd2c5e793b39d6a8d3e4d36a03a2d87c90",
+  "fdd758db10096ba3f2eddfc302c2793a39ff0b2c2374f6a7f4bf4379877f921d"
+ ],
+ "image_digest": "ef15d749969f41706480467554b5acfe0d360c6e8e2d25dfac1fdf12d684d071",
+ "files": {
+  "states.npy": {
+   "sha256": "ba4a383e8fdc4b218cf82d325e037ece3216338124ad3478d2c1510f64130a72",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "fc4db052a4be917231ff10d8747c9de7f2157037c4291b12187b6ebb1adb0edd",
+   "bytes": 422915
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a wooden toy horse with a mane made of rope",
+  "negative": "",
+  "seed": 3552552240,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "6d32637b413f8186a6a6b084ea940cb038255946242816fa4e2f2b14e281507f"
+}

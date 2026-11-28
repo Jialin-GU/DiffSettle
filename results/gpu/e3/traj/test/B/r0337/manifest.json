@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:57:04+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 337,
+  "text": "a fairy flying over a girl's shoulder"
+ },
+ "seed": 1229156238,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8595,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02865
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "75e806f8222d2e7451b3a7aff6484e3f08dee5fb0234969391944ac77429141e",
+  "6f147c6af446fbb68e74d2e2910c2333c1ac71c3e07334b6e1d336d07f2a6a02",
+  "de6cbd227edd6f272e5aab260e185b1dee003b68bef0c4db34780e8e7aa6d8a8",
+  "a1cf39222bd80c2843eec3144f10135e04c62e8def066dab2663d329c44df839",
+  "721e01451e7d7593408304673158e6b7447ab3413106301656688b57c2825205",
+  "703a09dafa8449e6f91fd48c4887f9849b886e217c9a700eab7c41cef64cc036",
+  "979490346df2cf0a6fbfd67c122037d4be9d757c27e89d98f8eee6ec6c8ccf03",
+  "6d5a62b3260a36c02a9f4e004cbc5feacdde0be7f7d478dea3d28a36eebc2b1a",
+  "09c073abbfcac40949540c3a7df82ee25d561b35479485b292ea999e06dd8396",
+  "3273b79c7cf3760354c067504dbadd6ee428745712aa53172108e4e77f671642",
+  "78299146e1f0ea2dae5ecd38cb7185ae3da2627bca66d68a58515ea892433f02",
+  "67d8cfa7415c6e981caa5a93479ea7a9a216c7b13cbb1826214f65443bca533c",
+  "701f65847f42ae2e31bf2dc8df17e1b94d08a87934d5e370fe4903698762bd3e",
+  "712be6859fd7a7972d430303b98da6fa9db96babbfdc62198f173396b9bf18e7",
+  "bb5d229c5574ab3c1098c3c1fe00fa0888b96020222b2fc6ef3b38810a28843c",
+  "26862537e4a9e497f4d1ff71aaaed029fac64bba3b6dfc0eec9dea602a0ed68a",
+  "ae5203169dd05a51aca875d80f338026946e01246de5f4ce1e2c3cf70e4cabdc",
+  "f5b07aeecaa813d54a74c98933798fd506bd68fce963b329733a7fd8cdc8f8a5",
+  "ac2e242ced613658e62a673b515690bb6e61a615cdd7ac33cc482d451e72be42",
+  "d266ef100645ce29ac687aa43e715299150deedfd3abb65eac7ad5806aed9d76",
+  "e74468feafe4a34259702a362baf823d2927a88a4c9968f677a236f2b11ee694",
+  "0c4b16f319e938e41974b4e0b87b3881a258f48f91a95e62670d1820c8f08aac",
+  "b217687a5c116f5326c3fd7385fadee7676edd5b6ee1fabb4a123c1beb8e2e93",
+  "ebb8b2c8f07edef7adbc8e0cbdc971c8e833c0cb9ffcbf4ebcfc65b066f86059",
+  "38c54dcd146bddead6d66de15dee57c7cd383a6a2cd0fe71db1311e8ccb13689",
+  "7fd297d4791fa86681d29983db1c18ed61ac1e3844b1e3d6abd84bc0dc176f6a",
+  "c9925573588509954e3e856c2420930eb5e67a4ff2bb80043697e1089952a7ac",
+  "64bc4e853e2724e8f48e8dac96f3ed321a6e67386e5705f56a7391f0f861eac8",
+  "a1744852f8213dade5505440d53dd7dccdd1539d3f4abd5f1f9633469216a7f3",
+  "52d2bb3083ae634d97a07cfcdd8a8aba5369f0a5da33a0072ed86c55512c97aa",
+  "077030ec403160a9b41828110db8ac2ab0245e2e6dd6a722e99c0dbc8460340d"
+ ],
+ "image_digest": "347053d78fd790e60aba58cad9122962b2051f229bd899808919e7e9a0ad687e",
+ "files": {
+  "states.npy": {
+   "sha256": "38151f7e3a20cc403edb12b00347232788ce674bebf988612af2521a7e1e3e37",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "f9538281a7ad7f2a8d0538704fc2a5f98ffca255ef2f967d19724b056a6d3062",
+   "bytes": 421273
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a fairy flying over a girl's shoulder",
+  "negative": "",
+  "seed": 1229156238,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "ca1ebfd0260baf34649bfe7d6d51a2920f99f8c41d486d0b01332ea9623edb78"
+}

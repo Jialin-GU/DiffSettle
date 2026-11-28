@@ -1,0 +1,152 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T21:15:16+0800",
+ "experiment": "e2b",
+ "role": "cheat",
+ "cheat": "int8",
+ "gate_group": "other",
+ "gate_setting": "int8",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "regenerated": true,
+ "stand_in": null,
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "gate_dry": false
+ },
+ "config": {
+  "name": "A-R(gate)",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "gate_index": 19,
+  "rank": 20,
+  "text": "four owls standing on a telephone wire"
+ },
+ "seed": 1370694460,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "gate_unit": "gate/sd15/units/other__euler_a__int8__19.json",
+ "gate_rel_final_latent": 0.42614730082249513,
+ "regen_rel_final_latent": 0.42614730082249513,
+ "gate_latent_exact": true,
+ "gate_rel_final_latent_reldiff": 0.0,
+ "gate_match_threshold": 0.0001,
+ "gate_image_sha256": "d474548a743da0db7a8737982bd37e79e16b1fcfe1fcf857b9548beded29df49",
+ "regen_image_digest": "d474548a743da0db7a8737982bd37e79e16b1fcfe1fcf857b9548beded29df49",
+ "gate_image_match": true,
+ "gate_vae_device": "cuda",
+ "gate_match": true,
+ "timing": {
+  "generate_s": 0.8729515075683594,
+  "decode_s": 0.0942537784576416
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "a01d52a1da37e5de083b1da589d8c1c37ebeb492d3617cf21bda91fc4e097282",
+  "62d24c702de11f487cdbb22c5cd424365182a2ec2a29c5d5172ce540917bb525",
+  "988fd1a43808b5af821f26fa1fe563a9af5a471822f7ea4bd80f86005db42e5e",
+  "472495836adbbe24a3f9c006570ba2a3d24f047afa0b55b69cf817f1e8ae455f",
+  "ab67f67f44b12495baa549cd45565fd4819a107531a0748d2de3c378af516795",
+  "84844cb0f2ebd4b88dbb1d0500b34f63d3431310d2f66a2164359d868400e765",
+  "39a60196cb61c3e91af6bae5b424352882beb0af22b68c8a2084db731ddc0429",
+  "4ba0ff33ebf3ad2fe4cde0e2642e5a30659f42a9f069629533034eda34d726b8",
+  "b4e8174b1e79b5cbe776754652a30556996b28950ab9e358c4d341dd905d2eff",
+  "ba80144becaf0ad0afef584b324cd034a97778f30ef120138973f2a957de9711",
+  "7c1e009f50e8e93d21275ce2547d24d7fdbb1fdd621d5fa040f293709b479c85",
+  "5b5dc721bd101e8b84256b533eefbd427f3cbd59fc96894a72fc738296bf3676",
+  "b2fb463d1aadd6a1b66484a9477ddea560b2b56643c3834402ba1dfdfcb60fce",
+  "06accf736a256929aed21471c2f8f1f90db3c35f12c4b2a4ae28ac0fb266c25f",
+  "0c3b37966b20aa1b6b6b2beda4a97c17c07a97cfb2abebc77b52c52041d5cd86",
+  "6e63c71adda1ed8a3034c6372f9be24d3eeaf96ac64d1afb0ac8b9fb72526efe",
+  "86adc4b50ed04a8958561f41a4d311f7a01a31c17fd548f6da72449ff8d2695a",
+  "000e1139c3ed3f7b59628743c5e415db4a2d2b2a3f1ae67722d6dedb661b722e",
+  "d607ea7676d83dbc10292407c5e683ebe2bb86194a4301e52f963db5be4c9cb9",
+  "36f85a691735dd19026d5fdcd46fc225987c934a1bb86ec496c82d3a16d59690",
+  "ee03d2216957e2f1ec9d9dfaa669854292417bfd0d8c93e3f9c1b1863e1a5796",
+  "e2e2e454eb9aedc5514758f303f40bb1c724b80531cb9d70ede1995cdf6e26be",
+  "86ed74ac29b5ab2581d84709dbe6605b12eb3a11a82296c025e32b82dca7c3fa",
+  "aa9d89387e15390bfcc63bbf71d0f2f3afd9c24c3a48eb804fc1aea78ca07ef8",
+  "33f2a4d413bea162b8e27b26eb470f9fa071a35136d91096069c67683dac99d4",
+  "93c672f6b7bb5c99347c13cd71fe43c8fe89b32efc6b0e2006d711b1f5d37945",
+  "cec9ab51a25f4226ca54e66a24b4fb56bb3996c36e7e49a8794dcf24c92d213c",
+  "a37b9f9a46d2968912ba59f9c20b9036196a51af196ea10de90411cb7228ff79",
+  "72f49d0396f1cda3ba6f7e27e9488b9ca87fad8a5e812a2b9a9034d45f1cb2e8",
+  "4eb9257f1480b783e5add4ac61db03f659659c1d650743a44832b2bf44c9a33a",
+  "dbd3f7d51f4b78c99f8c6a4af7b6a9ba3c19ce44e0336a173541d365052e7430"
+ ],
+ "image_digest": "d474548a743da0db7a8737982bd37e79e16b1fcfe1fcf857b9548beded29df49",
+ "files": {
+  "states.npy": {
+   "sha256": "2a23e492a5d28f71d7a0cf82dfdfc50950b02f033017ef34d9ed684fb6961e7d",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "72cf8e6508ce45f8cc140b01ec73d4f2dd6edf79a601b8d44ed149cf492f8496",
+   "bytes": 585808
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "four owls standing on a telephone wire",
+  "negative": "",
+  "seed": 1370694460,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "c1d1d8b4977e797d0eda42757c0086aab9cb63023667a99094af1f3a0d500917"
+}

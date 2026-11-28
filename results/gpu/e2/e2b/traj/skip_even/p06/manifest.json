@@ -1,0 +1,152 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T21:15:24+0800",
+ "experiment": "e2b",
+ "role": "cheat",
+ "cheat": "skip_even",
+ "gate_group": "other",
+ "gate_setting": "skip_even",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "regenerated": true,
+ "stand_in": null,
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "gate_dry": false
+ },
+ "config": {
+  "name": "A-R(gate)",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "gate_index": 6,
+  "rank": 7,
+  "text": "two frosted glass bottles"
+ },
+ "seed": 3872728350,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "gate_unit": "gate/sd15/units/other__euler_a__skip_even__6.json",
+ "gate_rel_final_latent": 0.5961338085289194,
+ "regen_rel_final_latent": 0.5961338085289194,
+ "gate_latent_exact": true,
+ "gate_rel_final_latent_reldiff": 0.0,
+ "gate_match_threshold": 0.0001,
+ "gate_image_sha256": "4829f05e6d99dc729c3dd195879fcc97b8257c7d68ae4073381c898edf5fd1ac",
+ "regen_image_digest": "4829f05e6d99dc729c3dd195879fcc97b8257c7d68ae4073381c898edf5fd1ac",
+ "gate_image_match": true,
+ "gate_vae_device": "cuda",
+ "gate_match": true,
+ "timing": {
+  "generate_s": 0.453061580657959,
+  "decode_s": 0.09439587593078613
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "f23c400356f73c9db9c0f6b2e67df407bb8a5873bc79536294e6f0976762522a",
+  "09c9ac591754267733a1ca7a3ab89dbba43b20f65fa223ca9ed12f8a65843a67",
+  "bf2fe5c050b16a066500443e98d20cc43da41e0ced1c6a52e270a6ee17524226",
+  "ae05322494c38873786f1549ada2db59b347d477c7fdfbc8751ff774514a8443",
+  "9232f175570e1575bb0dd7d81685bb4f53fc4f6c657c4970ba7d379f7a5e8609",
+  "57623b4a2c1fc1e74ce153a413a131086f0429e652f1161892b14d291b29f099",
+  "81a9ff2e4c7d01fa1b14d10a1481859a618fb0a896ec19b4d9e5050622e3410a",
+  "de4332e6f11d6f62f4ce529e712c73bdff1438ffaa7bb36c817d38e9879d3fb8",
+  "8a5c97cb7e8ec76671b31b0ffa4d2c27e061b088b6833cc68fa719399a04e1ba",
+  "b5f1ba2b5d7436a3f2cdd5d2904773d769a7314115d13871d694b6006b9c1957",
+  "24d1116a41aaf397f57248e7868e5cb82dcc0baff49c83d1b1897ea638f5c1a6",
+  "dc0a9ff0073363a1d3f6c4ae3291973f2bd12cbf4b3923e7f8cedd3e32a7ab41",
+  "efea92528d894164b8b64db3c8e7783eda68fc3640d55dfdc84bebb2c0bf5f69",
+  "e73790003e10f5c03e2b2f35a5bae09e67386e8cceae4a636729fb0433261cf8",
+  "aefdf161b082354b3e1352f7fa35daa5b192adbf7e2f1782d3038cb635171d8e",
+  "b385d52ba00ad44424d4a675e7a1081a57068cb7c56a2170b9392b4ca626e293",
+  "52f8d7afb74d66eddcedae8ab9be251cdaeb8982f9d3e8942251a3e948fe3f5b",
+  "c9a76435c90c9c5c476d09dc24a6ace30261790d74573af475bd108b8410e850",
+  "c6ad3e307956177acef8fda35cd684941f1ae467d69ce99017c3b378b15ab51b",
+  "f7eb3e6eb33e1c81476a664d9f48a88710e4e18845e731f9457e1f63bc67d306",
+  "8895c092daf9bf3986eae4b90fe61d429129e9af8c24c81749099ea6db177faf",
+  "a407b86fbf418f5682366cf36a6426d01b5201ede25cc798eca4eee88bbdd7a9",
+  "9aa885441edc106fca25b39cbe7456f93f09681d8ee0bf3a0127e03436122cca",
+  "7f5555d07df22c26d349b68b7661f07ff27eecd5aeb49d71a1375c14380bb753",
+  "0af7c5cbce8b93e8ebec5a07a5526195e8a8b906094231a5516f384b1acc1c8c",
+  "3d623653340b0cb142725f979f6efe56398a7882dba7698f3478e7d8ca403734",
+  "0611c6c685b8656aada6df75dc35c6bbe21f993d5b89f48f2cec65e2245b8445",
+  "95eebb8fb4978961b51c3de53489de2bd0efdfed4ac1e870982661e1b5344c31",
+  "3316005b952abf63bccb6b194b6574167f73bc4896b1bdd30503850205ca71ee",
+  "c7ccdc9b5c931eb116a60fc295bbd42b7e25798fa805de733690f2d42334e8ae",
+  "29be18a756e4a693ae89cb20544b387d9d8ba19266c2ad2948f25e1bcf5be87a"
+ ],
+ "image_digest": "4829f05e6d99dc729c3dd195879fcc97b8257c7d68ae4073381c898edf5fd1ac",
+ "files": {
+  "states.npy": {
+   "sha256": "986dc3fb4017deaa4a269c39767fc75da9e4e98128942b9fcae074b11a40f8ba",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "7c9bea3b5d34988b901d490accd6d92a348420913c6427afb921301ceea112cc",
+   "bytes": 400882
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "two frosted glass bottles",
+  "negative": "",
+  "seed": 3872728350,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "5b7fb8dd908a6f6c250ce0d87890bb384893421af0189cc8d0ca93be6013c746"
+}

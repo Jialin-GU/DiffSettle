@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T20:59:19+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "calib",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 136,
+  "text": "red and yellow balloons hanging from a ceiling fan"
+ },
+ "seed": 318548128,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": null,
+ "timing": {
+  "generate_s": 0.8627,
+  "decode_s": 0.0611,
+  "s_per_step": 0.02876
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "d7b5846f934fba22b2b8d1e685e5c8fb28dc1e9c029ea24044aaeb2c08d02930",
+  "2e93f90596571cddfc2783ffc3849932eaa0f7d124ee759bfb032d546ee8efe3",
+  "8bd3d11af10980b9c6a46e8265f4ccbdf85c1089a6f9d5de9b0ec643156dcf76",
+  "bf66f6a2798f3589d9a11db717d6b86ae9d6c75990f13c5fc7689ca8d494dbbb",
+  "be42e7a388b52aee64858fade607cf131a6e4581863f3e2ddc51ed4ffdd22348",
+  "9fdbd1c746f67310edd0ec12277965f409a6c8bb92bf0127033ae5bcbd8a5320",
+  "4d4f10f2f319707d02398773aceb810250e27d9749a3ebd12a16abca84dd5411",
+  "786eaa7a97fe0e130d61d0398d4d5ca9484c702cd8bc5d36c6b113101f0fa1c9",
+  "e902a753ce8bd6d7de77e472aa2e505194f5fbc6d22ecf8cea1301df2b3a19b1",
+  "ea00e46dee859d74a6809f0b32e42267b6d4f12d1bcc4241c1a7d5a7802006e9",
+  "f972afc86a49be315024a3e509c8733e2b298ca9b69fc1ec4a0819c04384bfac",
+  "cf09aaf129330139e2f417d45a9605cd210dafe1709fb5e7c1157dcab8ae3f91",
+  "da56ea7f42aff65cca4a537e703cbd95e7aedf04fa31046eb477307f92586b23",
+  "1b3a69397d326bd6095557d45c884bdbb9cdc51213238916311804f28141c184",
+  "31575603c97c87d1a899bd14a60b4d537c51414d793ea53ee5f6cade3f40583f",
+  "a73cebe1dfef60dbfc03d347ad1c1fd3c52b5f8e56c7ea3eaf32b841b12b2800",
+  "e1c8d79755e19612a4fc03cc3d433b043d80d2625422d4cc20ca8a1ae35eb34c",
+  "c1adad9b6d27406c077609cc1697ae1f26a9af53046dba036d8b4902d90c252c",
+  "2e2540ea87d756ec097b41e51061dac0e8a0076e68c844704c6118218fd2e560",
+  "891b073d42b3eebc2dc8d4eee230a931368fdc8f6efaca94660a4754f59bd066",
+  "351681032ceeda3b4d356ca3b2679defee07329081f098692edf080cb26cc554",
+  "d165a9128947907a56fc5afeb96b99c07a65388107500a79aaca3d396645e6cf",
+  "07b221b81fa427b28bf5bd4c53dce8a0779063cbd3e3696874c57b5be278a624",
+  "7338818f5a30dcee46a15738c0a41848597921d0559f8e0e3cf61a52e91683af",
+  "a97c23b5fc6913174633c6bf7d8eb563f9c7e99a54c35c90d723ce82cefd5177",
+  "f116173f6911fd7c6a67eeed117852f682270e5b3bacab104d6f260cd9659d9b",
+  "12cd8cb8a8385964fbd903f206bf5b281d49656c5ab2f78d5e0a811fcdefd0d5",
+  "4542a6df59d0f3912fd3721a37a676510bafae965f5f37dda8ca2632affd870d",
+  "9fbebb6279bc81c20cb50fa3f8a4085e52191f7acf76411cedbdb610556f6c34",
+  "8a54a4d81703490456c25fe2b8d2578c5c85648c1ea4ff4fb3569d3da620b140",
+  "980cc12bd44e89ff1566704b1830a934eee3225d4205560dc449ef7451ef9d42"
+ ],
+ "image_digest": "dabb65b2175e989cf113a6cc89d87322549ae95cc0577d0eb3fbd90e403ac190",
+ "files": {
+  "states.npy": {
+   "sha256": "5eef976fd07b9d03ac839b6ca3c7b6ea066ea44976030f0cd6b7b5bc3e199625",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "eb88a199cf601650933743382f915fefdc0d7faebafe8b574f01b14d0418fcf2",
+   "bytes": 356410
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "red and yellow balloons hanging from a ceiling fan",
+  "negative": "",
+  "seed": 318548128,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "fa1005dce328bc047054c870d0abfbfe935bf4cc4240ebe7b25556c660d2eb0a"
+}

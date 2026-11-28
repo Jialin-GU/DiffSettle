@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:21+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 249,
+  "text": "a pair of shoes on a tennis racquet"
+ },
+ "seed": 2873199731,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8788,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02929
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "ab3fea14da67a9220bad4fc5805bfa37158a38a9d4e7b28a88cd6ff6ab5ace70",
+  "9d0491b4f97fbc00efdbe96e89a8673a78193d084d1bc7af3412bc597ac2b228",
+  "f6f7f81639b748f263ff521d7a2e7408c338dce54802e732b0d503cd7e9f6a67",
+  "647b2aa04e5d2eb3a0ddc9832be1d1e36b95ed96e496604d262c157904036ccb",
+  "4c6d799e6f3865366b32d06bf5f06f34a355a3be2ebf2c0446e2ac5b8e32d1de",
+  "f4fe67d22af1d495a57942860e4adfd21f95472b4f81b758b84247cfb2107340",
+  "ebf15cc77f8974a56b25fdc21d075b65aaa1f4a4a38657f8949cc111c4e98a92",
+  "5ec8015e6557833d3d090120843896107533ad491b557b96f7c24a0f18b5d3b1",
+  "c49610caf0e3a2e190f861560e7caf01e1230ff49f6dbafff2e0e51fc7b84882",
+  "c4804d8e076fa9d642e93841e928b5a0a5f6e6da9ea3dd6af5fb2233659de727",
+  "ac2df4fb78de974c39683eed56d218284e33d6c6905365b8a5bc291fbed8f73f",
+  "42e21f031daa42defa73a64f46bc7089c97b3aa2793c1378445ea1b4e05ec5d4",
+  "37c39b0e85fdbf8e494fda2a27056f3a7fa4f46c4b1e2873a7db4355b5639c3a",
+  "5014521879d112585b3ca8f125dab76e27098936a6ff89bb7648d938c6b0688f",
+  "a01db58e64834962e6567662f693f1280329afe5a4a77b9937f5e11051a5a3b4",
+  "b52c712c4f87098c82d0438f3bf3a73138408440543c5a6fb006a9307c310944",
+  "7f1c5ea940801ff3f6bf8b8ca6b2cdb838d7bcaabd53e6202d7fe47001e88725",
+  "c0258ec15fd9703b04fde16a6eebf17636ee633c79c64f43f287589c707cfedd",
+  "147930a604fea67958be20538c90cb88dea387380693edbcf4c925cdfd30b0c1",
+  "77f3a13cd705df5a31bf57c9532c0a2ad6cfb216f9c265eefe1966550dcbebef",
+  "747d7d7806b31517f3968c3e4835243c048a246aca7f5d27c35f66e151fb8d4c",
+  "4495083fba55050fb98923b39833261f20413f489498de24a664cf5a284324e9",
+  "c34b2c2cc7c3bb7861b31b79edab89a75a785733c9cb824a4d8aebc5800ef02d",
+  "a3e4b12ee80f3a73f2bbed538f5d67ae705a8c8428dc2a71885b1e125d2b4eda",
+  "70ebe49062b54cfdd9cba7213e2193ad5c6a3e8ce43a5faa7fb062ad4d625e38",
+  "a96a82ed0e83aee324601856663a104a93390a757db4ffbad3e43fe24fc7093d",
+  "811bdbb6d80f8103048bff5b0f09ad0bb42224823c35e5b3da664701d9392333",
+  "4ff09e44320c817edc8a41286bfb446b47eaf5a2a8174fad9c25f7f3b7e0f124",
+  "04fd9621c9a817d7ef3991e3a1f61caf93ee61854246fd742bd3a97ad9c9c2b9",
+  "437c4fff8b4b54a0006a4d0882a9c03f922b6ab25741d20fdce946bf61a8620f",
+  "f20e4b74c92c40cb4a301db045acbcc1ce463a49930620d029baf3920f6ca02a"
+ ],
+ "image_digest": "158388628ec29a65445679205a28e29fd325d7eaec23be83fa8f89439ee93e96",
+ "files": {
+  "states.npy": {
+   "sha256": "2f5987bb1ac7b3de8a147d87515efc06e94d99f7987a3c7685ca0732710069e9",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "27b53d132de5c54ac769c6139244a8f9cf04701fb12c35e20abc6c95751d47e3",
+   "bytes": 434627
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a pair of shoes on a tennis racquet",
+  "negative": "",
+  "seed": 2873199731,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "129e1db5aeda10153fa430e6d9e1b2033c042301c62c4970acf6bad11fbbe43b"
+}

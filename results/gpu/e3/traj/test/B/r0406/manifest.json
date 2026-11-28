@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:22+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 406,
+  "text": "a herd of buffalo stampeding at the Kremlin"
+ },
+ "seed": 2718253420,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8828,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02943
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "1bbe90bc8ddd2f904f78ad07c1935ac0bcdd1bc802e55b6e071b16bbaca84fff",
+  "4125857dd1d810bd7b7e5ee3c3e4a790e556c33274901ad4fdd5680baf9a5a25",
+  "f1ff46431bf4c9d809b7bb451c6b1fce34abf9745bedd19e71f0806623bc88c9",
+  "814ca6256f9354c8081824cb6bf99c5f1ece0481f5aad4ba2f2d0b317630ba5f",
+  "f56f5cdf02b30004fa7507cbcb8b5f1a6ef0217570c33e8125536bc15cd09525",
+  "681a937864989b8bb28402b750e3436207c0f6cd7e74387280fb8f7f339a59bf",
+  "0c8e6ff5370d972a94ef8e0b1fdbbf325952fd65a74c529658ce1deeb987c067",
+  "35c973a3254091886ca720c4de86ff0e1a19f6ac17b87b40ae8d58e4300eea31",
+  "15ddc7e16089fc60033388c32f996890b8a2409b6a0ad9f4da85d32ab67c0ec0",
+  "b44698fdd57ece1d74b679a53db64985fda96230f387a97e417157210c01a550",
+  "a2da238c7b94eb5589355c3c4e3ff1eb01254d9ab5d1db18f6a29c495f9557c6",
+  "6ca19bfc03b4769ff34ce67d5edd4ca807e9c4ed2bce690ee98142922b7ed3a6",
+  "a0e2f478e4b09aa16deb91236a3d48d069941a68bb632d11b5038ba7ee0cdf3e",
+  "75ce39882718edacb09b94367427607eeecc1dabd0a356244c1bcc2ea0599c27",
+  "0497008f3c0cb7af9f67a51b5ee8fd767c10972c508df2bcbcbe5ebb37af21ef",
+  "d7a20d3b93958ec7d0992b26f21dc2e5a0efc8fec9172c66c4d5453aff57ff78",
+  "42cc2dad31dd457756aea181ed510329a429d33e6ee4419e34b25d06f328637d",
+  "f00e287e8dd8a47cc63f304e896ef10251245f9c4ce46b2f344519af1589fa72",
+  "02adcf1b4f579d89cd738e0952012b53701e647d7e2256ba7c01371267e26fab",
+  "710f6a87ed23acbd89c81f603d4efc543a6f164998ce473bd3d5574cd4358736",
+  "4d0e3756699734d516b31f46a9188f8d40fa7465e9e67baba0f3c499f5760d3e",
+  "09b88e329dec56dcae0f0b6a6fbdad67501a334f83d74bb063bf2ea311cb95b8",
+  "152fbc9c05c101625016f97a89ce22470858086cc22daa06f9b19b2647c3f93d",
+  "87578a3c69ca44af2383327250e3a35efa159d7c08bd8ea6fc8d312d6498b382",
+  "f3a758457cb9bbd026e47cd433cdef1bd13d29899c9fb6fa3ac1f38a9922bf1e",
+  "72d39172066959555c7d193bb126053b6def66f98e154f4f220d70c318554448",
+  "ad579e12a63ef89f15dbc79f4b5f617ddb49d3944f1f6f39d5f4fb7c01029754",
+  "e2d1a24cdfecf801e4f5bed1b34f32e2779e1ce8fe0ed4befe7ab8815bb19dd8",
+  "f1585b0d80371360d44d66ee9660c97c9f6cb0250d2cbb04b5c21f98c710275b",
+  "cc8edcf4611cb4b025c2154f74a02702273bfa2a39d15391020bfe887f954148",
+  "645711cf3e84d3322c30146e0ca3abb1ddbfb71c0490491d4370ed672c16d12a"
+ ],
+ "image_digest": "455905042e1140a98da06cf51e99c2c933bad213939a16d21c49f9f339bd7aa3",
+ "files": {
+  "states.npy": {
+   "sha256": "0ddff4d3a67450bffe98936f62c706a57dffd36c898c5baafca149a5ed7bdb7d",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "1db764d9e64d8383f5807e2e19d97fa3f28f8df7c485f77c22c0db63b912f907",
+   "bytes": 410657
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a herd of buffalo stampeding at the Kremlin",
+  "negative": "",
+  "seed": 2718253420,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "6b7a5460d03ca9643bc3a3c7ce91fa30d6d0e7b9894e9bbad2f469392567a5d6"
+}

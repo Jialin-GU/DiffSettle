@@ -1,0 +1,488 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T23:33:31+0800",
+ "experiment": "e4",
+ "role": "e4_rand",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 466,
+  "text": "Times Square with thousands of dogs running around"
+ },
+ "seed": 3051174557,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "e4": {
+  "pair_index": 5,
+  "source_rank": 466,
+  "target_rank": 481,
+  "target_prompt": "a three quarters view of a man getting into a car",
+  "variant": "rand_b0.25",
+  "mode": "rand",
+  "budget_b": 0.25,
+  "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+  "limited_pairing": false,
+  "direction_seed": 3863138470,
+  "direction_tag": "e4-randdir",
+  "steps": [
+   {
+    "step": 1,
+    "norm_eps_h": 128.22714643387192,
+    "norm_diff": 12.768075705970247,
+    "lambda": 0.021418364960559565,
+    "capped": false,
+    "ratio": 0.002132709905195909,
+    "tau_s": 0.008530839620783636,
+    "budget_b": 0.25
+   },
+   {
+    "step": 2,
+    "norm_eps_h": 127.12447836318485,
+    "norm_diff": 13.47040009932308,
+    "lambda": 0.019094070552445472,
+    "capped": false,
+    "ratio": 0.002023251329545905,
+    "tau_s": 0.00809300531818362,
+    "budget_b": 0.25
+   },
+   {
+    "step": 3,
+    "norm_eps_h": 128.14681530037873,
+    "norm_diff": 17.24777798637014,
+    "lambda": 0.015279535577111892,
+    "capped": false,
+    "ratio": 0.0020565320858823635,
+    "tau_s": 0.008226128343529454,
+    "budget_b": 0.25
+   },
+   {
+    "step": 4,
+    "norm_eps_h": 128.0693584485568,
+    "norm_diff": 21.32045255952142,
+    "lambda": 0.012957063075430117,
+    "capped": false,
+    "ratio": 0.0021570378110498567,
+    "tau_s": 0.008628151244199429,
+    "budget_b": 0.25
+   },
+   {
+    "step": 5,
+    "norm_eps_h": 128.08197053842957,
+    "norm_diff": 20.04156466837411,
+    "lambda": 0.013682229484273544,
+    "capped": false,
+    "ratio": 0.002140920270541345,
+    "tau_s": 0.008563681082165379,
+    "budget_b": 0.25
+   },
+   {
+    "step": 6,
+    "norm_eps_h": 127.46006679023553,
+    "norm_diff": 23.691987349971765,
+    "lambda": 0.012116347254915106,
+    "capped": false,
+    "ratio": 0.0022521590731922076,
+    "tau_s": 0.009008636292768832,
+    "budget_b": 0.25
+   },
+   {
+    "step": 7,
+    "norm_eps_h": 126.94415788581703,
+    "norm_diff": 24.58597242053115,
+    "lambda": 0.011248684256205392,
+    "capped": false,
+    "ratio": 0.002178594474107955,
+    "tau_s": 0.008714377896431818,
+    "budget_b": 0.25
+   },
+   {
+    "step": 8,
+    "norm_eps_h": 126.36075622215797,
+    "norm_diff": 30.995119858220978,
+    "lambda": 0.012459740553555582,
+    "capped": false,
+    "ratio": 0.0030562586312859637,
+    "tau_s": 0.012225034525143855,
+    "budget_b": 0.25
+   },
+   {
+    "step": 9,
+    "norm_eps_h": 126.06653362545244,
+    "norm_diff": 33.78119585505858,
+    "lambda": 0.010586685774338299,
+    "capped": false,
+    "ratio": 0.0028368425411094194,
+    "tau_s": 0.011347370164437678,
+    "budget_b": 0.25
+   },
+   {
+    "step": 10,
+    "norm_eps_h": 125.98347898730609,
+    "norm_diff": 43.000845812127565,
+    "lambda": 0.009177653076946493,
+    "capped": false,
+    "ratio": 0.003132528550975627,
+    "tau_s": 0.012530114203902508,
+    "budget_b": 0.25
+   },
+   {
+    "step": 11,
+    "norm_eps_h": 125.82455272391648,
+    "norm_diff": 51.466976823251095,
+    "lambda": 0.007495155430181554,
+    "capped": false,
+    "ratio": 0.003065800612526202,
+    "tau_s": 0.01226320245010481,
+    "budget_b": 0.25
+   },
+   {
+    "step": 12,
+    "norm_eps_h": 125.05772809289365,
+    "norm_diff": 55.997724318520476,
+    "lambda": 0.007582779003081368,
+    "capped": false,
+    "ratio": 0.003395378875485463,
+    "tau_s": 0.013581515501941848,
+    "budget_b": 0.25
+   },
+   {
+    "step": 13,
+    "norm_eps_h": 125.30859157361446,
+    "norm_diff": 41.88545371561264,
+    "lambda": 0.01058388227168259,
+    "capped": false,
+    "ratio": 0.003537751924708408,
+    "tau_s": 0.01415100769883363,
+    "budget_b": 0.25
+   },
+   {
+    "step": 14,
+    "norm_eps_h": 122.90844966105692,
+    "norm_diff": 42.09159115565722,
+    "lambda": 0.010517276704809776,
+    "capped": false,
+    "ratio": 0.003601777683719618,
+    "tau_s": 0.014407110734878471,
+    "budget_b": 0.25
+   },
+   {
+    "step": 15,
+    "norm_eps_h": 123.07163796568277,
+    "norm_diff": 38.89892855589735,
+    "lambda": 0.011959906089224343,
+    "capped": false,
+    "ratio": 0.0037801360263824816,
+    "tau_s": 0.015120544105529925,
+    "budget_b": 0.25
+   },
+   {
+    "step": 16,
+    "norm_eps_h": 123.39404651879035,
+    "norm_diff": 41.2682058952065,
+    "lambda": 0.011144932486245335,
+    "capped": false,
+    "ratio": 0.0037273384049408757,
+    "tau_s": 0.014909353619763501,
+    "budget_b": 0.25
+   },
+   {
+    "step": 17,
+    "norm_eps_h": 120.62532856269915,
+    "norm_diff": 36.69531613087788,
+    "lambda": 0.01287394101564393,
+    "capped": false,
+    "ratio": 0.003916369315203782,
+    "tau_s": 0.01566547726081512,
+    "budget_b": 0.25
+   },
+   {
+    "step": 18,
+    "norm_eps_h": 118.04428371965808,
+    "norm_diff": 34.0839095863452,
+    "lambda": 0.013811034073242497,
+    "capped": false,
+    "ratio": 0.003987774941853776,
+    "tau_s": 0.015951099767415104,
+    "budget_b": 0.25
+   },
+   {
+    "step": 19,
+    "norm_eps_h": 115.77533247016996,
+    "norm_diff": 31.44414862341916,
+    "lambda": 0.015180043815601644,
+    "capped": false,
+    "ratio": 0.00412284330058631,
+    "tau_s": 0.01649137320234524,
+    "budget_b": 0.25
+   },
+   {
+    "step": 20,
+    "norm_eps_h": 114.41894736231696,
+    "norm_diff": 31.702629866131694,
+    "lambda": 0.015476503604366885,
+    "capped": false,
+    "ratio": 0.0042881522396585785,
+    "tau_s": 0.017152608958634314,
+    "budget_b": 0.25
+   },
+   {
+    "step": 21,
+    "norm_eps_h": 111.75560455445235,
+    "norm_diff": 32.93267780440506,
+    "lambda": 0.015630037890809353,
+    "capped": false,
+    "ratio": 0.004605934565705501,
+    "tau_s": 0.018423738262822006,
+    "budget_b": 0.25
+   },
+   {
+    "step": 22,
+    "norm_eps_h": 109.04241590075517,
+    "norm_diff": 34.54188856530428,
+    "lambda": 0.014768373553713247,
+    "capped": false,
+    "ratio": 0.0046782484537708875,
+    "tau_s": 0.018712993815083543,
+    "budget_b": 0.25
+   },
+   {
+    "step": 23,
+    "norm_eps_h": 106.79896782238465,
+    "norm_diff": 31.540230862092365,
+    "lambda": 0.01664021974810801,
+    "capped": false,
+    "ratio": 0.00491424573806856,
+    "tau_s": 0.019656982952274242,
+    "budget_b": 0.25
+   },
+   {
+    "step": 24,
+    "norm_eps_h": 104.47405578391107,
+    "norm_diff": 30.75969664017208,
+    "lambda": 0.017336134680587048,
+    "capped": false,
+    "ratio": 0.005104178637335383,
+    "tau_s": 0.020416714549341537,
+    "budget_b": 0.25
+   },
+   {
+    "step": 25,
+    "norm_eps_h": 100.20783527748365,
+    "norm_diff": 27.639347060886305,
+    "lambda": 0.01989811537387463,
+    "capped": false,
+    "ratio": 0.005488302537951888,
+    "tau_s": 0.021953210151807553,
+    "budget_b": 0.25
+   },
+   {
+    "step": 26,
+    "norm_eps_h": 98.96827380509558,
+    "norm_diff": 28.521225668939387,
+    "lambda": 0.020590396630022368,
+    "capped": false,
+    "ratio": 0.005933854621475681,
+    "tau_s": 0.02373541848590273,
+    "budget_b": 0.25
+   },
+   {
+    "step": 27,
+    "norm_eps_h": 95.03527087243823,
+    "norm_diff": 27.488286230294573,
+    "lambda": 0.02276993256889292,
+    "capped": false,
+    "ratio": 0.0065860434568378555,
+    "tau_s": 0.026344173827351425,
+    "budget_b": 0.25
+   },
+   {
+    "step": 28,
+    "norm_eps_h": 89.08152059305361,
+    "norm_diff": 25.918626908732783,
+    "lambda": 0.026285088418803886,
+    "capped": false,
+    "ratio": 0.007647752254951461,
+    "tau_s": 0.030591009019805843,
+    "budget_b": 0.25
+   },
+   {
+    "step": 29,
+    "norm_eps_h": 79.13504238573127,
+    "norm_diff": 22.143733431228974,
+    "lambda": 0.03451892186537894,
+    "capped": false,
+    "ratio": 0.009659157069690234,
+    "tau_s": 0.03863662827876094,
+    "budget_b": 0.25
+   },
+   {
+    "step": 30,
+    "norm_eps_h": 37.20039124575894,
+    "norm_diff": 11.776579000726514,
+    "lambda": 0.07338558316657491,
+    "capped": false,
+    "ratio": 0.02323177495543364,
+    "tau_s": 0.09292709982173455,
+    "budget_b": 0.25
+   }
+  ]
+ },
+ "timing": {
+  "generate_s": 5.937,
+  "decode_s": 0.1487,
+  "s_per_step": 0.1979
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "617e9403b6066a4bac0e55db794ffd19167ce14778d35d4064eb26e071f74d61",
+  "42f182c6574041857006d094cf388dc8f27c853b7d884c7063c80aa2f4162426",
+  "bf71aa6c16ec7664ef605df56e0783dfdce1cd6ddba89f55f2fdecc597a637b3",
+  "783b28727a9f8634cae2b657b82a5e6188e1f6cc711565af1eaff610182fa706",
+  "72c2b571afeae7468b61884bb87e664713bb4f9dff8efa9439d7e0a6984723ef",
+  "91c28d8e46ad0ec0f3b699fd44663051226e4b2217f9b791c78a729e0c6aa5b9",
+  "e7bc97966ee763a6e7bf036e182e69556364061574b63e5e5f4d37b7d1ec2dba",
+  "20ad522e5bc1256670cd15fb6acce774e01ca7f414d951f774d29da52ccc8b10",
+  "0f83731a8f182809f99edabd14e14de3b583e51c6fd822ec0e4090cd6eb7f045",
+  "3a570c4e730e8a9fd68a22ba2dab9e28ca81bca0b9f672913e8aae3f9eaad446",
+  "c6d44120491213ae524858d3d51b2c1ad7222cd18c8e7e7edda1fa55ee374cac",
+  "c6386497dabab6a93d746d776429a3c1d12e7b8e8dfcbc0b6e0a968960f90efd",
+  "84734a44a11a366015ea2f4a56c20edb6cf7ed00d64d8713bc52bab05594ab3c",
+  "67f0bcddf33bfc8d32e2ad72f76c72ce6deb5d31adb862548c3bae0f2a3a8fdf",
+  "2fdb0ba8a9149d9a6f51ea3539c57f10e55616cf2b6a2d32684abb5046950dd4",
+  "b566d19085e4b9da3dd78040df91eaf738bdaa28243abb647c5679fe52f0e84d",
+  "8fa18498cdf7c424f4727d13a9f2094c187af985b6c881766512bb1ab374e05a",
+  "142cb5f50b58e7d87138a527f3ca0d775fe0d2b3aed9218a15a56fc8b0abe21c",
+  "d6b9bdc1b40f97deb68827e5d476953127b5348e8567cb31beb50a760c69fe83",
+  "09eed12285efcd56656e63d10e5c23f0590279ddfceb16d6fd175ccdc75cee75",
+  "d8197659a9ba087b5f078566136375fd65910ec66b70f25863a51b1b77b56961",
+  "ca12b6cca39afe86567ac1981dce2e9d59e753ec69e1acf4401ebe01a68ee4b4",
+  "7af951fd577787b1024282ebbf3a624e712c380b54e318b8884c8bd06e854e1d",
+  "4f4993caedadc4fc8674592ab752a2edbde34f17ecb84bc30612cd07c1625960",
+  "b73a01865deac5606d13f40a84c8356a0374656985e62f938502654ee3a18ab0",
+  "74146578f45f76212caa562b3811f61bf7e732aef6bab03eeae8f165b400477f",
+  "21621a263666ab83bf9a98e1be31aad0350b7f32f192f7b537db7502b6d9c108",
+  "558efd3811e81608cba82460f3a0993aff8d1b6145b68b1c166dbb29eeaad216",
+  "cd711c50d028661c69a8a61e2cd69e31382305fda90cb3e002b5b19d01a7248f",
+  "6f0979a1a87dbb797d498190d948435cf8b6975f5099447cc5bc984dab3d1eab",
+  "9f9d3ba1672dbc2842bebc594199be496e534fc52c5dcbd55f47a9ec7a4e896b"
+ ],
+ "image_digest": "afa5f4e3eb7da45c15e4f714e6e3171b2490425a82bf66a746b9d5f04ce2da71",
+ "files": {
+  "states.npy": {
+   "sha256": "d826cd6b3fae6ad1e7dbf437e3978943423279d51c170cdad3c6d82177c67e8e",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "6fa5c15db0cea664f54488572e3163fd0184580f1b2c37f082d368c5c8fd178d",
+   "bytes": 482467
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "Times Square with thousands of dogs running around",
+  "negative": "",
+  "seed": 3051174557,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "8d382a7a9e817809e67ed7661eba2b127fa196e0b3535e0fe158f45b6c104890"
+}

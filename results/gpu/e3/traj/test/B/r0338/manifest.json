@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:57:05+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 338,
+  "text": "A photo of a Japanese Porcelain Imari vase on the ground below a wooden chair."
+ },
+ "seed": 708898731,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8564,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02855
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "df0789d72222679d6da9a9045715c099cb05665662697ee719e70f3e9e554b74",
+  "99153ee95709c3122bbf8ed6b54a4afc6e829e1aaa80a176f0268a833571899e",
+  "a8f9816305a345ddc8830e172e7d5ffb825bc88833f651761e9902ca844f6334",
+  "7306fdf395c24051c9cb29aa58a2f03e2354d765a06a3f12b7983e300611ff92",
+  "a76a9f70528149f3d94070e52fd7e884573355f3b03905a98ba3b9664c1ba8b6",
+  "70369eedbd4dd22c37cc3338b8d50262c29387b50c8e470e4f394dcebb46db17",
+  "712c92754ab2ce77a2bdaf48d2a80b3c6eb0e4ed0d1cc3b0211929798743399e",
+  "f186cac505ccca77f6877cbf7f1ba5cb2d57130fb3b4ad16eace5201a0dde5c6",
+  "755b37d7a8be2bc7c66eecb6c83b217aa64c8d11af5b7e4601797135a8a585a0",
+  "99c8630a384ff54a654a6728be05bde7f6a97acd952ee55e9ec56d16c61cb97c",
+  "300bcbfd4c93eaa983aef698007e3ab7db5fdd5397e1c1c6e7588acecb608845",
+  "96ecd34d72b9088bbb2696de2d20ee1f913e071ccfd45e39db91568d1d2d954d",
+  "0475348f69418740f3c8df2d418c6f7558f769f860d57f74b98630bac1795cea",
+  "479766876083166d891d4c9cc6aac719071d9894b630b6c52f202f52150cde97",
+  "61bcdc98dad5c266bcf71ae44cee8ec847674da6aa1eee7a9aba6f7149d70682",
+  "63eca017ec4638a6114c4fa3ceb7e8d49b4e741ce62a3e36dba84057471790ed",
+  "244b0dd571ab3385354845961e02aa67de685af69dbb927511990e7429a12355",
+  "1f1404096b44b51bd4730876320943c480d2e7673742ef226e333bacf450ddd4",
+  "f9558cd802fc876648135c9cdea0965727ed8f7a92c6b0d16dd1ebda5ca4a707",
+  "6096a94e2e88c6e5e0fcd6c3e6e5c2006b5bb07d5e20e58111744233a0eb5a41",
+  "0c248222466cc142a9615b7b84e1dbe3431613343cf00aaf379ef69c6c0660b2",
+  "ad4abf1e3444ddd1e3a039333c8519d586efd031fbdaf2e4548b732bee5a2017",
+  "12b9b46a10e83c0b23367e3b09342bf0d8a570927fa601cbb76367e6e18f6080",
+  "89ba3924019456ee3a2b757457488c69e1d3d9146a665ab72c6b4356be375e98",
+  "928aa9af9f355814db3b62bb910d075abf3b4d095e8340c87ca5874051722119",
+  "c515c8b89582b2c5ed30b739c13297f6dabcc81680616701af511f7ecac7e493",
+  "ae593dcaae025354f7e4dac38909b729eaf798bc9c10b4188e158993e87d5292",
+  "118cdcad2ac6d61e4090803fed1a63ca52d2659f2d090a23ba366b89baf55296",
+  "562928da26c037ea28910fbcac02a0e88df6fe03431b0bd6935b56360edde46d",
+  "5d371f62251bfe943a30f8eb3161a1b2df8fc80fbbcf8272e65ec30ac8be2325",
+  "188801303eaf43294ca15f030a71cb181caa26fa0b11019daf9f8e2616707900"
+ ],
+ "image_digest": "2c33d663d48117c76e9e2ed48e08874b85f3a9f5544c6754accf987d214759c8",
+ "files": {
+  "states.npy": {
+   "sha256": "533ae4210df1cdd84f5a915d89c705e9d3b69251ce28dad5da47d72f0649b294",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "367dccc0e5acd22b550acb5b99d0af612a4aa550a966523784ca34d25f7bdc35",
+   "bytes": 330559
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A photo of a Japanese Porcelain Imari vase on the ground below a wooden chair.",
+  "negative": "",
+  "seed": 708898731,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "f6199c8192260d86dcf064456b32917b1a6b39448b61fd38b93fb90b77866639"
+}

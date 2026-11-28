@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:54+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 329,
+  "text": "A bowl of soup that looks like a monster made out of plasticine"
+ },
+ "seed": 1354889394,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8647,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02882
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "3ed9e71d211626ed82ae67524e54d2fb718937e35fd9cd22a13a5988d3d12179",
+  "9907abc53a1f497f54df44cfcf7d4d59f727d882d9f113ce1a76ec33d8e275d5",
+  "7dc7e5044b04d28f67beaab7ffae4a924893a3251d30fb196ecff756ed9c976e",
+  "db5cdcff999244853ac9c3fe84747551a167887daca690ffd8ac93c576c5a002",
+  "685f1ef5806745e23125c54523439bc5801e925ce1ce504aae574fb2dde89193",
+  "28250c2b7e92f531ed84be215c293c41c7f45066903c91df34ffba04d65f4326",
+  "47a1669f0dd968ae01402abfa522ea0f59982466cc0ee7a0ce3de0737b226e8f",
+  "89aecf767d2c09fa22d3f1aaf2b82cf38e30b86639595588b7a63e2bb5e2c416",
+  "73cf3a0c7a93d7d4350bebc09c6a2bea4644e9dab420bbf21770d48102216919",
+  "904449b77e440414abec4a939b13ba40acc5a9cf68d9af14ac1aa8415edd71c5",
+  "203195c3fc577df5623a229692d49fcca679f1a1fb26ea019a89ac6faf647160",
+  "01d53c286ae1092476ab15b6bcd412bfaf775d2dc0a0cc4274f2eb784fbf8758",
+  "33bf8db9d5d5d835210a1581648aca6833520a738b699389791fd1e1d94a3d9c",
+  "affeb62ca046935eecdc72e25e8ce7702034ec9779b5ca5af1505d659485e95a",
+  "0c2f02fa8bfe9bb24a5f508bc0add864f0656dcbcd2c5d8f5cccd9ce9395c5dc",
+  "196038e92d34704ee1f1ad8db7389d8974e4c4079a850dc988328eec2a49dd6a",
+  "825525d490cc7475577baff556af484c77665fe56ccc21f56a8ff24f49f14aef",
+  "232e05964a940243da548a976d445dd0500d82a803401b4cc9c4af9987af8c96",
+  "10a64dd2e6a06b24bdfc3ffe8ad14d8f83c333c9c180ddb6756f93d55961d268",
+  "08f64395d287f4578a2afc4686e2a30a3b109357f9d959575da52304eac5baba",
+  "11360942a35143d118b055f9ea72507f46b96fc47db6b88a6714cac07d4605f8",
+  "17ed7c3eaa482459eeb9319d98576ee3c2bb32b2b91d6d2d1062a30c5f9ec572",
+  "5ef18d24c36ac79ff28afaf4565224e2b63202358e16e9e62a5bfa1f613feec5",
+  "ff4632a3146123e51aee14393e4db8783b680383ddc812b0ddb8ac53ce56cf9d",
+  "9a472be4590a80ece89bb2f503f5f6a67308f7700c5a24c376a4a7a5719c684b",
+  "8182c34b7038ea4fcc8df1aa7eb7886bfee66e378ab1a7ed6bdbe7a4d88a0090",
+  "a52a7bef55491fbb3d4de19aee2dd9dac111c20fcfe46b44cb98307173bbcec9",
+  "b0e3fd574a6985ac9d1c8406804dccba54ebba0e1642e2ad03ed74210ea2171c",
+  "6e0077d627eb702e6cf09fe95df579f86c9e1386b5330fd98677cf90f7005617",
+  "1daaa25b50926a484f0407ab97e5f7a945212b7522dfec33b18219e70b99bfdd",
+  "a6dd82241c6f53f1ab81f5687dc65e111b24137f5a7a20d6fc25aad7310359f5"
+ ],
+ "image_digest": "b4104928cbb96339868f7e8c7b2535b07c0945b590b8c8d1f132aac478d7fda9",
+ "files": {
+  "states.npy": {
+   "sha256": "28243401ee25dcb180d3ecbb7b2d1b0fc0fdff675b4623828affd03a5a486967",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "4a2c3554422ca9af78a173c74873615ecef258caffe6b1b3f897719aca070689",
+   "bytes": 405174
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A bowl of soup that looks like a monster made out of plasticine",
+  "negative": "",
+  "seed": 1354889394,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "0b21a697b6bb0b678289784aec5eb41887ea9d9cb04c348cd112a1e06b6d0d27"
+}

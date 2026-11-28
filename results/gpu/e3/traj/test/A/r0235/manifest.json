@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:39+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 235,
+  "text": "black hi-top sneakers"
+ },
+ "seed": 1262153571,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8774,
+  "decode_s": 0.0619,
+  "s_per_step": 0.02925
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "cf689b87fe5cedb9cb95e38d338f587ea78b14df50aafe15b24aab45c10369cc",
+  "558ef855a0b9732e7f4a83c5fe9ad147674e20442899b2006c78fc5f74cd349d",
+  "99112e4b177ae52e93cf28ce5dffbf4f8b42849988b784ce22f2273ca404b9c2",
+  "2bc591c6e77abeafc50f8c73c71be239c16ef142a415cb2ed126e30266ea6c1b",
+  "e0b88dc494eeec63bc6429cf916394ef15bf644342b464f123d9f2c769cba8e4",
+  "f6ff9b436eb11f566d9debcd3f4056e12c41904f12b10dbd7a68f96deb6c949d",
+  "aca28a21a0c85ba63e0495a3939c4a2f62b1dfd219e7ead22d228e938d09f534",
+  "5dc6382f48983cad97305d05de3e44a885b21156b6cceb86021ff770fa43b2d3",
+  "4c9d75f1c6c39f59f69282f0238493e2590e23b338ac13cc17b8a5fb6d2e88ad",
+  "6210606656047e0d643814914fe82baa488cb7dd1cf9ae0740f6cf39a86e9f98",
+  "00aea3f53aa3a03deda4301fc8b2da5284237cdef2a43ded801524623190d4fa",
+  "1f509aa143f5c1b14d342b722f57ea3962a159a4d1079c8032cb2ace51d07355",
+  "bc8fe60f71ba4423f371a60272894fbe3f713c635b8a0ff69d8aca68f0ad2324",
+  "322c57b7cf23604f3cf0a6ca667e08b2ed6b727060d1bcec357a286c0e33e80b",
+  "21315ec61d05359f998ce0a252bdc70886a9a444689cfc95eff953225b67e214",
+  "84912a5350f4127510f5471bfbc0680e62f6bb7b61d876e4771551058fe6f7a8",
+  "308ffec3e76de8165f2c767d218b8e4aa02ba8b8aac203cc806d57bb906e23fe",
+  "6b77e45e5bbb6a07d19cae184f74e588eae87045e792c36be770cf4da6907daa",
+  "1d4758f2cb5dd02d2470b1b675c381fa4e6f5c3d19b904919a6a663358ef8e01",
+  "b87e2bbcc4c65dd11a6d147223f62c484423e790831364b68e8069f3563068da",
+  "da14296c018a6f521c7f81aa660f61f3fb7dc6f085c7d620554a4aeaf9d62ce5",
+  "75a03898549b1a64c32dfe3c181525f6127eb469712b60dbfe53a4a04af49de4",
+  "30b4877ecc8e48d5286bfac9fa102f2638ab818a178ef21caa5dc6d919136943",
+  "e76d7f22bc840a7b63dbb7be3e7d3c2d685a5c8bdb950b6a2a2b3dba4932f8be",
+  "24e22299c0b6ffbb2269f664bf7915ba7d973a5c0b8a1d613c55a5aac9cf759a",
+  "2fe1fab4c33219a85bb9b91751e488f5fea661c53aea5dedcb9c0965e634bd13",
+  "4f4628186b9bb79e5aebdd4f190dc0ab51c5ebcf6de4de343ee29ab6d2d86600",
+  "8d6ae847c0158ac48609e520e2a14c9f1bda0258979d75411214f094cb1c8752",
+  "0a1abf98d459c83e06af399ae765d00a271170bb0109571b06d26d4eb60e2292",
+  "029dd044bdbc65755cc22225b0325816cdf65d7db0bdaa1853b3d62fc1c1b469",
+  "9c1d423335f5237aefdda9709eb11c39523c19e8aa28b37317937338ba490428"
+ ],
+ "image_digest": "3999212815209e05cd260661e41771a559992b0733e1d6bfd7142f9f5ba3eb11",
+ "files": {
+  "states.npy": {
+   "sha256": "6936a6da02ed55b831338083e7d2b3e5f71ae7c3f57c85a57f19a81b324a01cb",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "0878e4896cd1ffbb5b7df9a4c40058f5a7fe1b3788ae771b8e363d6525edb84a",
+   "bytes": 482071
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "black hi-top sneakers",
+  "negative": "",
+  "seed": 1262153571,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "a0688a7859831dcb1836710c80997cca08c3cdfd4909d2f915b3a4ae303fb158"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:59+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 333,
+  "text": "a woman singing into a microphone"
+ },
+ "seed": 630741417,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8606,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02869
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "2a5cb6045b6904db13b15060718c30926c94749a0db3302b1e44d64d67a58815",
+  "0b25ab0c2abb3720fca138fc830f879bb65eddd475bdd355d5cc833bfc4f68ff",
+  "5a5bc272750680436568ba09fa3884e799c1503afad6f6b4bc9de67a2f8669b0",
+  "232d088c651c053f9db6531a4cd42de08d4316d67104e271db30705c50bfa798",
+  "0c2ce772e198278c7f32d192b35e74a638809855f895769a9b9d98859de38cac",
+  "82c6694ee0fbd07982950eb480b4aac244dc8f763e500fc931f88d50494c053a",
+  "02e14be9d5c68fea2085cecb38b7a697e9d99f9699cf8c05aeffa39024ced0c7",
+  "7737679e31c429b18729070bfec87fee269d240fac62273554db3de0725a2b00",
+  "085ea0ecc735367cedd0d68dc8ea14a4b7f0922b99651b534e908d1b3b1fedb5",
+  "6e04213a6995f3885b5b13f4e1df63935d05ab40ab87dac00ee4a17c5a30cda2",
+  "0ed8d814b49ab7e7367720d431da473da5000f4f8c5feae29d210890c3b11155",
+  "b11c20bed1403f1732b6f5db098f585bc503fcc49d6a8b9448a36213b13d5a6b",
+  "f5c69a6a3c2ff5bc40794a2eec2973143eb9ffb1e038825bfc0a883eba69c4e5",
+  "ab51b133f3ecd7e6b0f9d6d6cbc0d11d90d4adb6995c6e1ba29e9146f0bb11f0",
+  "7214f94ceecaac441eefe31359abb6aac831be4b4761c1031321058cc1889f98",
+  "30f11c5e975fd322ce8ce6542140c4592d212613bafab99db45b5b5ea47241d7",
+  "0a253e2899189d7e8133e07c59d4c408d16d6e283ad58275bbff7a6a4b58e891",
+  "ef544dfd7a37ea751b4b60e87421ddb830cdd1a9984b4257db787e457ccd4aa3",
+  "f28e0eb6942b8a9fafde85d609cd5407b2bd4bcadc30cdc12c95253a70f11a63",
+  "7f37849912020cac70709c9e87fa2bde2f52d14338501135a394c8463164d032",
+  "185001216231c1041c4f6fdff382fb58e2bbf3383b754c62e70ef66f03b2d3cd",
+  "c3e485cd4a2d77e9164599a4dfc518e055b9d4d89eff99ff969e59325beef191",
+  "5dd6be0785346f1bb5dcb92d08f9da98d1e532d04014f140c7e28a43f5b42082",
+  "4cf13b5146614a2cb23d008e57482af842ffdc7f7cded9f0511b30d8b0d3cdf2",
+  "182a80868849ea2eb09438c35ee5f1746ce441db870e47ff3503fe71ea60c3da",
+  "9c221781768362ba6d5fb06aa18a25cfa1806ee8e97973c529c575190892bc29",
+  "3fa5ef0af8320b526242347084bb49cfe55564b52f0e69477f1c927918171862",
+  "367e892ff99791696483e29b1fc25dfd1803637096c39264a8a308f5a6e8c3d2",
+  "9a3c4797256e1f9a8b1fe1e5db050dd7722d175ff9b79648683262841c5d2741",
+  "de0ad3f8b5064b834ebf975a29af987ecf541c01b739197179ac71ea4d04ad80",
+  "25999511b6b2d080d7e19ad793eedfabca871ad4ab1e4b06bcaee2d895567ffe"
+ ],
+ "image_digest": "3565c63e472e11b55e5126cf405c3359fdd8e2c63cd3de86997878537b56a1c3",
+ "files": {
+  "states.npy": {
+   "sha256": "134226e2eebbdf441bdbb6b9640a762865aaff184c51ce6d97c3ccd52e7f3e09",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "8906ab744744e85067f474e7c2b0c8a070410a5a2420dd4122832482fc859731",
+   "bytes": 459461
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a woman singing into a microphone",
+  "negative": "",
+  "seed": 630741417,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "e238ced9484aaeeef050105bdfdeb978c4bb04e5e8db624e185f7ff299d1fcbf"
+}

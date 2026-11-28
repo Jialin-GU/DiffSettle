@@ -1,0 +1,6526 @@
+{
+ "T": 30,
+ "params": {
+  "minProverBond": 1000000000000000000,
+  "challengeBond": 100000000000000000,
+  "disputeBond": 200000000000000000,
+  "bounty": 300000000000000000,
+  "arbiterFee": 50000000000000000,
+  "acceptWindow": 50,
+  "commitWindow": 50,
+  "challengeWindow": 20,
+  "responseWindow": 50,
+  "disputeWindow": 20,
+  "appealWindow": 20,
+  "arbiterWindow": 20,
+  "retentionMargin": 100
+ },
+ "escrow": 5000000000000000000,
+ "paths": {
+  "sd15": [
+   {
+    "job": "normal",
+    "path": "normal",
+    "k": 4,
+    "id": 1,
+    "outcome": "UNAUDITED_SETTLED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 166969,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 132,
+      "block": 6
+     },
+     {
+      "name": "accept",
+      "gas": 61513,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 7
+     },
+     {
+      "name": "commit",
+      "gas": 113683,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 8
+     },
+     {
+      "name": "finalize",
+      "gas": 112673,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 30
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 31
+     },
+     {
+      "name": "withdraw",
+      "gas": 32708,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 32
+     }
+    ],
+    "gas_total": 523631,
+    "gas_without_withdraw": 454838,
+    "blob_gas_total": 0,
+    "blobs_total": 0,
+    "blocks": 27
+   },
+   {
+    "job": "challenged_k4",
+    "path": "challenged",
+    "k": 4,
+    "id": 2,
+    "steps": [
+     22,
+     16,
+     6,
+     14
+    ],
+    "deliver_txs": 3,
+    "deliver_items": 12,
+    "delivered_objects": 11,
+    "outcome": "AUDIT_PASSED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 166969,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 132,
+      "block": 33
+     },
+     {
+      "name": "accept",
+      "gas": 61513,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 34
+     },
+     {
+      "name": "commit",
+      "gas": 113683,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 35
+     },
+     {
+      "name": "challenge",
+      "gas": 127630,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 39
+     },
+     {
+      "name": "deliver[1/3]",
+      "gas": 174019,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 3748,
+      "block": 40,
+      "items": 6
+     },
+     {
+      "name": "deliver[2/3]",
+      "gas": 164566,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 3332,
+      "block": 41,
+      "items": 5
+     },
+     {
+      "name": "deliver[3/3]",
+      "gas": 76221,
+      "blob_gas": 655360,
+      "blobs": 5,
+      "calldata_bytes": 900,
+      "block": 42,
+      "items": 1
+     },
+     {
+      "name": "finalize",
+      "gas": 135000,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 64
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 65
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 66
+     },
+     {
+      "name": "withdraw",
+      "gas": 32708,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 67
+     }
+    ],
+    "gas_total": 1124479,
+    "gas_without_withdraw": 1019601,
+    "blob_gas_total": 2228224,
+    "blobs_total": 17,
+    "blocks": 35
+   },
+   {
+    "job": "appeal",
+    "path": "appeal",
+    "k": 4,
+    "id": 3,
+    "steps": [
+     8,
+     23,
+     26,
+     19
+    ],
+    "deliver_txs": 3,
+    "deliver_items": 12,
+    "delivered_objects": 11,
+    "outcome": "APPEAL_PASSED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 166969,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 132,
+      "block": 68
+     },
+     {
+      "name": "accept",
+      "gas": 61513,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 69
+     },
+     {
+      "name": "commit",
+      "gas": 113683,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 70
+     },
+     {
+      "name": "challenge",
+      "gas": 127630,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 74
+     },
+     {
+      "name": "deliver[1/3]",
+      "gas": 174038,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 3748,
+      "block": 75,
+      "items": 6
+     },
+     {
+      "name": "deliver[2/3]",
+      "gas": 164566,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 3332,
+      "block": 76,
+      "items": 5
+     },
+     {
+      "name": "deliver[3/3]",
+      "gas": 76221,
+      "blob_gas": 655360,
+      "blobs": 5,
+      "calldata_bytes": 900,
+      "block": 77,
+      "items": 1
+     },
+     {
+      "name": "report",
+      "gas": 98833,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 100,
+      "block": 78
+     },
+     {
+      "name": "appeal",
+      "gas": 34217,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 79
+     },
+     {
+      "name": "arbitrate",
+      "gas": 197372,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 292,
+      "block": 80
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 81
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 82
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 83
+     },
+     {
+      "name": "withdraw",
+      "gas": 32708,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 84
+     }
+    ],
+    "gas_total": 1356005,
+    "gas_without_withdraw": 1215042,
+    "blob_gas_total": 2228224,
+    "blobs_total": 17,
+    "blocks": 17
+   },
+   {
+    "job": "grey",
+    "path": "grey",
+    "k": 4,
+    "id": 4,
+    "steps": [
+     20,
+     8,
+     3,
+     11
+    ],
+    "deliver_txs": 3,
+    "deliver_items": 12,
+    "delivered_objects": 11,
+    "outcome": "APPEAL_PASSED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 166969,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 132,
+      "block": 85
+     },
+     {
+      "name": "accept",
+      "gas": 61513,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 86
+     },
+     {
+      "name": "commit",
+      "gas": 113683,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 87
+     },
+     {
+      "name": "challenge",
+      "gas": 127630,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 91
+     },
+     {
+      "name": "deliver[1/3]",
+      "gas": 174047,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 3748,
+      "block": 92,
+      "items": 6
+     },
+     {
+      "name": "deliver[2/3]",
+      "gas": 164532,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 3332,
+      "block": 93,
+      "items": 5
+     },
+     {
+      "name": "deliver[3/3]",
+      "gas": 76221,
+      "blob_gas": 655360,
+      "blobs": 5,
+      "calldata_bytes": 900,
+      "block": 94,
+      "items": 1
+     },
+     {
+      "name": "report",
+      "gas": 100655,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 100,
+      "block": 95
+     },
+     {
+      "name": "arbitrate",
+      "gas": 192729,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 292,
+      "block": 96
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 97
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 98
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 99
+     },
+     {
+      "name": "withdraw",
+      "gas": 32708,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 100
+     }
+    ],
+    "gas_total": 1318942,
+    "gas_without_withdraw": 1177979,
+    "blob_gas_total": 2228224,
+    "blobs_total": 17,
+    "blocks": 16
+   },
+   {
+    "job": "fail_accepted",
+    "path": "fail_accepted",
+    "k": 4,
+    "id": 5,
+    "steps": [
+     1,
+     22,
+     15,
+     24
+    ],
+    "deliver_txs": 3,
+    "deliver_items": 11,
+    "delivered_objects": 10,
+    "outcome": "SLASHED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 166969,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 132,
+      "block": 101
+     },
+     {
+      "name": "accept",
+      "gas": 61513,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 102
+     },
+     {
+      "name": "commit",
+      "gas": 113683,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 103
+     },
+     {
+      "name": "challenge",
+      "gas": 127630,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 107
+     },
+     {
+      "name": "deliver[1/3]",
+      "gas": 174007,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 3748,
+      "block": 108,
+      "items": 6
+     },
+     {
+      "name": "deliver[2/3]",
+      "gas": 144982,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 2724,
+      "block": 109,
+      "items": 4
+     },
+     {
+      "name": "deliver[3/3]",
+      "gas": 75560,
+      "blob_gas": 524288,
+      "blobs": 4,
+      "calldata_bytes": 900,
+      "block": 110,
+      "items": 1
+     },
+     {
+      "name": "report",
+      "gas": 98933,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 100,
+      "block": 111
+     },
+     {
+      "name": "timeout",
+      "gas": 156307,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 133
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 134
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 135
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 136
+     },
+     {
+      "name": "withdraw",
+      "gas": 32708,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 137
+     }
+    ],
+    "gas_total": 1260547,
+    "gas_without_withdraw": 1119584,
+    "blob_gas_total": 2097152,
+    "blobs_total": 16,
+    "blocks": 37
+   },
+   {
+    "job": "response_timeout",
+    "path": "response_timeout",
+    "k": 4,
+    "id": 6,
+    "steps": [
+     20,
+     5,
+     10,
+     29
+    ],
+    "outcome": "SLASHED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 166969,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 132,
+      "block": 138
+     },
+     {
+      "name": "accept",
+      "gas": 61513,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 139
+     },
+     {
+      "name": "commit",
+      "gas": 113683,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 140
+     },
+     {
+      "name": "challenge",
+      "gas": 128692,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 144
+     },
+     {
+      "name": "timeout",
+      "gas": 135725,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 196
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 197
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 198
+     },
+     {
+      "name": "withdraw",
+      "gas": 32708,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 199
+     }
+    ],
+    "gas_total": 711460,
+    "gas_without_withdraw": 606582,
+    "blob_gas_total": 0,
+    "blobs_total": 0,
+    "blocks": 62
+   },
+   {
+    "job": "arbiter_timeout",
+    "path": "arbiter_timeout",
+    "k": 4,
+    "id": 7,
+    "steps": [
+     27,
+     10,
+     7,
+     12
+    ],
+    "deliver_txs": 3,
+    "deliver_items": 12,
+    "delivered_objects": 11,
+    "outcome": "VOIDED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 166969,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 132,
+      "block": 200
+     },
+     {
+      "name": "accept",
+      "gas": 61513,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 201
+     },
+     {
+      "name": "commit",
+      "gas": 113683,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 202
+     },
+     {
+      "name": "challenge",
+      "gas": 127630,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 206
+     },
+     {
+      "name": "deliver[1/3]",
+      "gas": 174033,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 3748,
+      "block": 207,
+      "items": 6
+     },
+     {
+      "name": "deliver[2/3]",
+      "gas": 164535,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 3332,
+      "block": 208,
+      "items": 5
+     },
+     {
+      "name": "deliver[3/3]",
+      "gas": 76221,
+      "blob_gas": 655360,
+      "blobs": 5,
+      "calldata_bytes": 900,
+      "block": 209,
+      "items": 1
+     },
+     {
+      "name": "report",
+      "gas": 100755,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 100,
+      "block": 210
+     },
+     {
+      "name": "timeout",
+      "gas": 155302,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 232
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 233
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 234
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 235
+     },
+     {
+      "name": "withdraw",
+      "gas": 32708,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 236
+     }
+    ],
+    "gas_total": 1281604,
+    "gas_without_withdraw": 1140641,
+    "blob_gas_total": 2228224,
+    "blobs_total": 17,
+    "blocks": 37
+   },
+   {
+    "job": "challenged_k1",
+    "path": "challenged",
+    "k": 1,
+    "id": 8,
+    "steps": [
+     12
+    ],
+    "deliver_txs": 2,
+    "deliver_items": 6,
+    "delivered_objects": 5,
+    "outcome": "AUDIT_PASSED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 166969,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 132,
+      "block": 237
+     },
+     {
+      "name": "accept",
+      "gas": 61513,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 238
+     },
+     {
+      "name": "commit",
+      "gas": 113683,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 239
+     },
+     {
+      "name": "challenge",
+      "gas": 121439,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 243
+     },
+     {
+      "name": "deliver[1/2]",
+      "gas": 181639,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 3332,
+      "block": 244,
+      "items": 5
+     },
+     {
+      "name": "deliver[2/2]",
+      "gas": 76221,
+      "blob_gas": 655360,
+      "blobs": 5,
+      "calldata_bytes": 900,
+      "block": 245,
+      "items": 1
+     },
+     {
+      "name": "finalize",
+      "gas": 135000,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 267
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 268
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 269
+     },
+     {
+      "name": "withdraw",
+      "gas": 32708,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 270
+     }
+    ],
+    "gas_total": 961342,
+    "gas_without_withdraw": 856464,
+    "blob_gas_total": 1441792,
+    "blobs_total": 11,
+    "blocks": 34
+   },
+   {
+    "job": "challenged_k2",
+    "path": "challenged",
+    "k": 2,
+    "id": 9,
+    "steps": [
+     6,
+     30
+    ],
+    "deliver_txs": 2,
+    "deliver_items": 7,
+    "delivered_objects": 6,
+    "outcome": "AUDIT_PASSED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 166969,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 132,
+      "block": 271
+     },
+     {
+      "name": "accept",
+      "gas": 61513,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 272
+     },
+     {
+      "name": "commit",
+      "gas": 113683,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 273
+     },
+     {
+      "name": "challenge",
+      "gas": 123375,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 277
+     },
+     {
+      "name": "deliver[1/2]",
+      "gas": 201215,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 3940,
+      "block": 278,
+      "items": 6
+     },
+     {
+      "name": "deliver[2/2]",
+      "gas": 76882,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 900,
+      "block": 279,
+      "items": 1
+     },
+     {
+      "name": "finalize",
+      "gas": 135000,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 301
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 302
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 303
+     },
+     {
+      "name": "withdraw",
+      "gas": 32708,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 304
+     }
+    ],
+    "gas_total": 983515,
+    "gas_without_withdraw": 878637,
+    "blob_gas_total": 1572864,
+    "blobs_total": 12,
+    "blocks": 34
+   },
+   {
+    "job": "challenged_k8",
+    "path": "challenged",
+    "k": 8,
+    "id": 10,
+    "steps": [
+     17,
+     24,
+     14,
+     27,
+     10,
+     29,
+     16,
+     4
+    ],
+    "deliver_txs": 4,
+    "deliver_items": 19,
+    "delivered_objects": 18,
+    "outcome": "AUDIT_PASSED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 166969,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 132,
+      "block": 305
+     },
+     {
+      "name": "accept",
+      "gas": 61513,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 306
+     },
+     {
+      "name": "commit",
+      "gas": 113683,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 307
+     },
+     {
+      "name": "challenge",
+      "gas": 137664,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 311
+     },
+     {
+      "name": "deliver[1/4]",
+      "gas": 174033,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 3748,
+      "block": 312,
+      "items": 6
+     },
+     {
+      "name": "deliver[2/4]",
+      "gas": 156907,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 3748,
+      "block": 313,
+      "items": 6
+     },
+     {
+      "name": "deliver[3/4]",
+      "gas": 184056,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 3940,
+      "block": 314,
+      "items": 6
+     },
+     {
+      "name": "deliver[4/4]",
+      "gas": 76882,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 900,
+      "block": 315,
+      "items": 1
+     },
+     {
+      "name": "finalize",
+      "gas": 135000,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 337
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 338
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 339
+     },
+     {
+      "name": "withdraw",
+      "gas": 32708,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 340
+     }
+    ],
+    "gas_total": 1311585,
+    "gas_without_withdraw": 1206707,
+    "blob_gas_total": 3145728,
+    "blobs_total": 24,
+    "blocks": 36
+   }
+  ],
+  "sdxl": [
+   {
+    "job": "normal",
+    "path": "normal",
+    "k": 4,
+    "id": 11,
+    "outcome": "UNAUDITED_SETTLED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 166969,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 132,
+      "block": 341
+     },
+     {
+      "name": "accept",
+      "gas": 61513,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 342
+     },
+     {
+      "name": "commit",
+      "gas": 113647,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 343
+     },
+     {
+      "name": "finalize",
+      "gas": 112673,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 365
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 366
+     },
+     {
+      "name": "withdraw",
+      "gas": 32708,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 367
+     }
+    ],
+    "gas_total": 523595,
+    "gas_without_withdraw": 454802,
+    "blob_gas_total": 0,
+    "blobs_total": 0,
+    "blocks": 27
+   },
+   {
+    "job": "challenged_k4",
+    "path": "challenged",
+    "k": 4,
+    "id": 12,
+    "steps": [
+     2,
+     9,
+     24,
+     3
+    ],
+    "deliver_txs": 9,
+    "deliver_items": 14,
+    "delivered_objects": 10,
+    "outcome": "AUDIT_PASSED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 166969,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 132,
+      "block": 368
+     },
+     {
+      "name": "accept",
+      "gas": 61513,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 369
+     },
+     {
+      "name": "commit",
+      "gas": 113647,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 370
+     },
+     {
+      "name": "challenge",
+      "gas": 127630,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 374
+     },
+     {
+      "name": "deliver[1/9]",
+      "gas": 97848,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 375,
+      "items": 2
+     },
+     {
+      "name": "deliver[2/9]",
+      "gas": 80741,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 376,
+      "items": 2
+     },
+     {
+      "name": "deliver[3/9]",
+      "gas": 80770,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 377,
+      "items": 2
+     },
+     {
+      "name": "deliver[4/9]",
+      "gas": 80775,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 378,
+      "items": 2
+     },
+     {
+      "name": "deliver[5/9]",
+      "gas": 116509,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 2148,
+      "block": 379,
+      "items": 2
+     },
+     {
+      "name": "deliver[6/9]",
+      "gas": 75988,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 380,
+      "items": 1
+     },
+     {
+      "name": "deliver[7/9]",
+      "gas": 75988,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 381,
+      "items": 1
+     },
+     {
+      "name": "deliver[8/9]",
+      "gas": 75988,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 382,
+      "items": 1
+     },
+     {
+      "name": "deliver[9/9]",
+      "gas": 85110,
+      "blob_gas": 524288,
+      "blobs": 4,
+      "calldata_bytes": 1476,
+      "block": 383,
+      "items": 1
+     },
+     {
+      "name": "finalize",
+      "gas": 135000,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 405
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 406
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 407
+     },
+     {
+      "name": "withdraw",
+      "gas": 32708,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 408
+     }
+    ],
+    "gas_total": 1479354,
+    "gas_without_withdraw": 1374476,
+    "blob_gas_total": 6815744,
+    "blobs_total": 52,
+    "blocks": 41
+   },
+   {
+    "job": "appeal",
+    "path": "appeal",
+    "k": 4,
+    "id": 13,
+    "steps": [
+     3,
+     19,
+     27,
+     8
+    ],
+    "deliver_txs": 10,
+    "deliver_items": 15,
+    "delivered_objects": 11,
+    "outcome": "APPEAL_PASSED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 166969,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 132,
+      "block": 409
+     },
+     {
+      "name": "accept",
+      "gas": 61513,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 410
+     },
+     {
+      "name": "commit",
+      "gas": 113647,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 411
+     },
+     {
+      "name": "challenge",
+      "gas": 128819,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 415
+     },
+     {
+      "name": "deliver[1/10]",
+      "gas": 97853,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 416,
+      "items": 2
+     },
+     {
+      "name": "deliver[2/10]",
+      "gas": 80736,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 417,
+      "items": 2
+     },
+     {
+      "name": "deliver[3/10]",
+      "gas": 80787,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 418,
+      "items": 2
+     },
+     {
+      "name": "deliver[4/10]",
+      "gas": 80804,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 419,
+      "items": 2
+     },
+     {
+      "name": "deliver[5/10]",
+      "gas": 80850,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 420,
+      "items": 2
+     },
+     {
+      "name": "deliver[6/10]",
+      "gas": 93076,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 421,
+      "items": 1
+     },
+     {
+      "name": "deliver[7/10]",
+      "gas": 75988,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 422,
+      "items": 1
+     },
+     {
+      "name": "deliver[8/10]",
+      "gas": 75988,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 423,
+      "items": 1
+     },
+     {
+      "name": "deliver[9/10]",
+      "gas": 75988,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 424,
+      "items": 1
+     },
+     {
+      "name": "deliver[10/10]",
+      "gas": 83127,
+      "blob_gas": 131072,
+      "blobs": 1,
+      "calldata_bytes": 1476,
+      "block": 425,
+      "items": 1
+     },
+     {
+      "name": "report",
+      "gas": 98933,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 100,
+      "block": 426
+     },
+     {
+      "name": "appeal",
+      "gas": 34217,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 427
+     },
+     {
+      "name": "arbitrate",
+      "gas": 195372,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 292,
+      "block": 428
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 429
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 430
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 431
+     },
+     {
+      "name": "withdraw",
+      "gas": 32708,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 432
+     }
+    ],
+    "gas_total": 1765630,
+    "gas_without_withdraw": 1624667,
+    "blob_gas_total": 7208960,
+    "blobs_total": 55,
+    "blocks": 24
+   },
+   {
+    "job": "grey",
+    "path": "grey",
+    "k": 4,
+    "id": 14,
+    "steps": [
+     23,
+     20,
+     5,
+     21
+    ],
+    "deliver_txs": 9,
+    "deliver_items": 14,
+    "delivered_objects": 10,
+    "outcome": "APPEAL_PASSED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 166969,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 132,
+      "block": 433
+     },
+     {
+      "name": "accept",
+      "gas": 61513,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 434
+     },
+     {
+      "name": "commit",
+      "gas": 113647,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 435
+     },
+     {
+      "name": "challenge",
+      "gas": 127630,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 439
+     },
+     {
+      "name": "deliver[1/9]",
+      "gas": 97841,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 440,
+      "items": 2
+     },
+     {
+      "name": "deliver[2/9]",
+      "gas": 80758,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 441,
+      "items": 2
+     },
+     {
+      "name": "deliver[3/9]",
+      "gas": 80768,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 442,
+      "items": 2
+     },
+     {
+      "name": "deliver[4/9]",
+      "gas": 80768,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 443,
+      "items": 2
+     },
+     {
+      "name": "deliver[5/9]",
+      "gas": 116509,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 2148,
+      "block": 444,
+      "items": 2
+     },
+     {
+      "name": "deliver[6/9]",
+      "gas": 75988,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 445,
+      "items": 1
+     },
+     {
+      "name": "deliver[7/9]",
+      "gas": 75988,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 446,
+      "items": 1
+     },
+     {
+      "name": "deliver[8/9]",
+      "gas": 75988,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 447,
+      "items": 1
+     },
+     {
+      "name": "deliver[9/9]",
+      "gas": 85110,
+      "blob_gas": 524288,
+      "blobs": 4,
+      "calldata_bytes": 1476,
+      "block": 448,
+      "items": 1
+     },
+     {
+      "name": "report",
+      "gas": 100755,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 100,
+      "block": 449
+     },
+     {
+      "name": "arbitrate",
+      "gas": 192779,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 292,
+      "block": 450
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 451
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 452
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 453
+     },
+     {
+      "name": "withdraw",
+      "gas": 32708,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 454
+     }
+    ],
+    "gas_total": 1673974,
+    "gas_without_withdraw": 1533011,
+    "blob_gas_total": 6815744,
+    "blobs_total": 52,
+    "blocks": 22
+   },
+   {
+    "job": "fail_accepted",
+    "path": "fail_accepted",
+    "k": 4,
+    "id": 15,
+    "steps": [
+     6,
+     21,
+     20,
+     27
+    ],
+    "deliver_txs": 9,
+    "deliver_items": 14,
+    "delivered_objects": 10,
+    "outcome": "SLASHED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 166969,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 132,
+      "block": 455
+     },
+     {
+      "name": "accept",
+      "gas": 61513,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 456
+     },
+     {
+      "name": "commit",
+      "gas": 113647,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 457
+     },
+     {
+      "name": "challenge",
+      "gas": 128692,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 461
+     },
+     {
+      "name": "deliver[1/9]",
+      "gas": 97841,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 462,
+      "items": 2
+     },
+     {
+      "name": "deliver[2/9]",
+      "gas": 80775,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 463,
+      "items": 2
+     },
+     {
+      "name": "deliver[3/9]",
+      "gas": 80768,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 464,
+      "items": 2
+     },
+     {
+      "name": "deliver[4/9]",
+      "gas": 80845,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 465,
+      "items": 2
+     },
+     {
+      "name": "deliver[5/9]",
+      "gas": 116509,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 2148,
+      "block": 466,
+      "items": 2
+     },
+     {
+      "name": "deliver[6/9]",
+      "gas": 75988,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 467,
+      "items": 1
+     },
+     {
+      "name": "deliver[7/9]",
+      "gas": 75988,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 468,
+      "items": 1
+     },
+     {
+      "name": "deliver[8/9]",
+      "gas": 75988,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 469,
+      "items": 1
+     },
+     {
+      "name": "deliver[9/9]",
+      "gas": 85110,
+      "blob_gas": 524288,
+      "blobs": 4,
+      "calldata_bytes": 1476,
+      "block": 470,
+      "items": 1
+     },
+     {
+      "name": "report",
+      "gas": 98933,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 100,
+      "block": 471
+     },
+     {
+      "name": "timeout",
+      "gas": 156307,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 493
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 494
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 495
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 496
+     },
+     {
+      "name": "withdraw",
+      "gas": 32708,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 497
+     }
+    ],
+    "gas_total": 1636836,
+    "gas_without_withdraw": 1495873,
+    "blob_gas_total": 6815744,
+    "blobs_total": 52,
+    "blocks": 43
+   },
+   {
+    "job": "response_timeout",
+    "path": "response_timeout",
+    "k": 4,
+    "id": 16,
+    "steps": [
+     20,
+     1,
+     2,
+     4
+    ],
+    "outcome": "SLASHED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 166969,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 132,
+      "block": 498
+     },
+     {
+      "name": "accept",
+      "gas": 61513,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 499
+     },
+     {
+      "name": "commit",
+      "gas": 113647,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 500
+     },
+     {
+      "name": "challenge",
+      "gas": 127630,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 504
+     },
+     {
+      "name": "timeout",
+      "gas": 135725,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 556
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 557
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 558
+     },
+     {
+      "name": "withdraw",
+      "gas": 32708,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 559
+     }
+    ],
+    "gas_total": 710362,
+    "gas_without_withdraw": 605484,
+    "blob_gas_total": 0,
+    "blobs_total": 0,
+    "blocks": 62
+   },
+   {
+    "job": "arbiter_timeout",
+    "path": "arbiter_timeout",
+    "k": 4,
+    "id": 17,
+    "steps": [
+     13,
+     30,
+     15,
+     20
+    ],
+    "deliver_txs": 9,
+    "deliver_items": 14,
+    "delivered_objects": 10,
+    "outcome": "VOIDED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 166969,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 132,
+      "block": 560
+     },
+     {
+      "name": "accept",
+      "gas": 61513,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 561
+     },
+     {
+      "name": "commit",
+      "gas": 113647,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 562
+     },
+     {
+      "name": "challenge",
+      "gas": 127630,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 566
+     },
+     {
+      "name": "deliver[1/9]",
+      "gas": 97870,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 567,
+      "items": 2
+     },
+     {
+      "name": "deliver[2/9]",
+      "gas": 80785,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 568,
+      "items": 2
+     },
+     {
+      "name": "deliver[3/9]",
+      "gas": 80789,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 569,
+      "items": 2
+     },
+     {
+      "name": "deliver[4/9]",
+      "gas": 80809,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 570,
+      "items": 2
+     },
+     {
+      "name": "deliver[5/9]",
+      "gas": 116509,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 2148,
+      "block": 571,
+      "items": 2
+     },
+     {
+      "name": "deliver[6/9]",
+      "gas": 75988,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 572,
+      "items": 1
+     },
+     {
+      "name": "deliver[7/9]",
+      "gas": 75988,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 573,
+      "items": 1
+     },
+     {
+      "name": "deliver[8/9]",
+      "gas": 75988,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 574,
+      "items": 1
+     },
+     {
+      "name": "deliver[9/9]",
+      "gas": 85110,
+      "blob_gas": 524288,
+      "blobs": 4,
+      "calldata_bytes": 1476,
+      "block": 575,
+      "items": 1
+     },
+     {
+      "name": "report",
+      "gas": 100755,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 100,
+      "block": 576
+     },
+     {
+      "name": "timeout",
+      "gas": 155302,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 598
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 599
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 600
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 601
+     },
+     {
+      "name": "withdraw",
+      "gas": 32708,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 602
+     }
+    ],
+    "gas_total": 1636615,
+    "gas_without_withdraw": 1495652,
+    "blob_gas_total": 6815744,
+    "blobs_total": 52,
+    "blocks": 43
+   },
+   {
+    "job": "challenged_k1",
+    "path": "challenged",
+    "k": 1,
+    "id": 18,
+    "steps": [
+     16
+    ],
+    "deliver_txs": 7,
+    "deliver_items": 9,
+    "delivered_objects": 5,
+    "outcome": "AUDIT_PASSED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 166969,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 132,
+      "block": 603
+     },
+     {
+      "name": "accept",
+      "gas": 61513,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 604
+     },
+     {
+      "name": "commit",
+      "gas": 113647,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 605
+     },
+     {
+      "name": "challenge",
+      "gas": 121439,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 609
+     },
+     {
+      "name": "deliver[1/7]",
+      "gas": 97872,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 610,
+      "items": 2
+     },
+     {
+      "name": "deliver[2/7]",
+      "gas": 80833,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 611,
+      "items": 2
+     },
+     {
+      "name": "deliver[3/7]",
+      "gas": 93076,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 612,
+      "items": 1
+     },
+     {
+      "name": "deliver[4/7]",
+      "gas": 75988,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 613,
+      "items": 1
+     },
+     {
+      "name": "deliver[5/7]",
+      "gas": 75988,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 614,
+      "items": 1
+     },
+     {
+      "name": "deliver[6/7]",
+      "gas": 75988,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 615,
+      "items": 1
+     },
+     {
+      "name": "deliver[7/7]",
+      "gas": 83127,
+      "blob_gas": 131072,
+      "blobs": 1,
+      "calldata_bytes": 1476,
+      "block": 616,
+      "items": 1
+     },
+     {
+      "name": "finalize",
+      "gas": 135000,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 638
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 639
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 640
+     },
+     {
+      "name": "withdraw",
+      "gas": 32708,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 641
+     }
+    ],
+    "gas_total": 1286318,
+    "gas_without_withdraw": 1181440,
+    "blob_gas_total": 4849664,
+    "blobs_total": 37,
+    "blocks": 39
+   },
+   {
+    "job": "challenged_k2",
+    "path": "challenged",
+    "k": 2,
+    "id": 19,
+    "steps": [
+     22,
+     28
+    ],
+    "deliver_txs": 8,
+    "deliver_items": 11,
+    "delivered_objects": 7,
+    "outcome": "AUDIT_PASSED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 166969,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 132,
+      "block": 642
+     },
+     {
+      "name": "accept",
+      "gas": 61513,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 643
+     },
+     {
+      "name": "commit",
+      "gas": 113647,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 644
+     },
+     {
+      "name": "challenge",
+      "gas": 123375,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 648
+     },
+     {
+      "name": "deliver[1/8]",
+      "gas": 97846,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 649,
+      "items": 2
+     },
+     {
+      "name": "deliver[2/8]",
+      "gas": 80833,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 650,
+      "items": 2
+     },
+     {
+      "name": "deliver[3/8]",
+      "gas": 80855,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 651,
+      "items": 2
+     },
+     {
+      "name": "deliver[4/8]",
+      "gas": 93076,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 652,
+      "items": 1
+     },
+     {
+      "name": "deliver[5/8]",
+      "gas": 75988,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 653,
+      "items": 1
+     },
+     {
+      "name": "deliver[6/8]",
+      "gas": 75988,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 654,
+      "items": 1
+     },
+     {
+      "name": "deliver[7/8]",
+      "gas": 75988,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 655,
+      "items": 1
+     },
+     {
+      "name": "deliver[8/8]",
+      "gas": 83127,
+      "blob_gas": 131072,
+      "blobs": 1,
+      "calldata_bytes": 1476,
+      "block": 656,
+      "items": 1
+     },
+     {
+      "name": "finalize",
+      "gas": 135000,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 678
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 679
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 680
+     },
+     {
+      "name": "withdraw",
+      "gas": 32708,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 681
+     }
+    ],
+    "gas_total": 1369083,
+    "gas_without_withdraw": 1264205,
+    "blob_gas_total": 5636096,
+    "blobs_total": 43,
+    "blocks": 40
+   },
+   {
+    "job": "challenged_k8",
+    "path": "challenged",
+    "k": 8,
+    "id": 20,
+    "steps": [
+     14,
+     20,
+     17,
+     21,
+     28,
+     1,
+     2,
+     12
+    ],
+    "deliver_txs": 12,
+    "deliver_items": 20,
+    "delivered_objects": 16,
+    "outcome": "AUDIT_PASSED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 166969,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 132,
+      "block": 682
+     },
+     {
+      "name": "accept",
+      "gas": 61513,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 683
+     },
+     {
+      "name": "commit",
+      "gas": 113647,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 684
+     },
+     {
+      "name": "challenge",
+      "gas": 141618,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 688
+     },
+     {
+      "name": "deliver[1/12]",
+      "gas": 97848,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 689,
+      "items": 2
+     },
+     {
+      "name": "deliver[2/12]",
+      "gas": 80782,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 690,
+      "items": 2
+     },
+     {
+      "name": "deliver[3/12]",
+      "gas": 80792,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 691,
+      "items": 2
+     },
+     {
+      "name": "deliver[4/12]",
+      "gas": 80804,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 692,
+      "items": 2
+     },
+     {
+      "name": "deliver[5/12]",
+      "gas": 80758,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 693,
+      "items": 2
+     },
+     {
+      "name": "deliver[6/12]",
+      "gas": 80768,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 694,
+      "items": 2
+     },
+     {
+      "name": "deliver[7/12]",
+      "gas": 80857,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 695,
+      "items": 2
+     },
+     {
+      "name": "deliver[8/12]",
+      "gas": 116509,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 2148,
+      "block": 696,
+      "items": 2
+     },
+     {
+      "name": "deliver[9/12]",
+      "gas": 75988,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 697,
+      "items": 1
+     },
+     {
+      "name": "deliver[10/12]",
+      "gas": 75988,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 698,
+      "items": 1
+     },
+     {
+      "name": "deliver[11/12]",
+      "gas": 75988,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 699,
+      "items": 1
+     },
+     {
+      "name": "deliver[12/12]",
+      "gas": 85110,
+      "blob_gas": 524288,
+      "blobs": 4,
+      "calldata_bytes": 1476,
+      "block": 700,
+      "items": 1
+     },
+     {
+      "name": "finalize",
+      "gas": 135000,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 722
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 723
+     },
+     {
+      "name": "withdraw",
+      "gas": 36085,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 724
+     },
+     {
+      "name": "withdraw",
+      "gas": 32708,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 725
+     }
+    ],
+    "gas_total": 1735817,
+    "gas_without_withdraw": 1630939,
+    "blob_gas_total": 9175040,
+    "blobs_total": 70,
+    "blocks": 44
+   }
+  ]
+ },
+ "commit_seconds": {
+  "sd15": 17.765613794326782,
+  "sdxl": 19.05936360359192
+ },
+ "deploy_gas": 3689187,
+ "profile_gas": 489555,
+ "blob_check": {
+  "anvil_verifies_kzg_proofs": true,
+  "note": "anvil rejects a tampered blob with 'invalid KZG proof' (probed during development); every bench blob tx was accepted and its versioned hashes matched vgen.blob's."
+ },
+ "env": {
+  "forge": "forge Version: 1.8.5",
+  "hardfork": "prague",
+  "date": "2026-11-21 05:27",
+  "kzg_backend": "foundry-cast",
+  "chain": "anvil (local)"
+ },
+ "costs": {
+  "sd15": {
+   "grid": [
+    {
+     "job": "normal",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.000523631
+    },
+    {
+     "job": "normal",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.000523631
+    },
+    {
+     "job": "normal",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.000523631
+    },
+    {
+     "job": "normal",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.00523631
+    },
+    {
+     "job": "normal",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.00523631
+    },
+    {
+     "job": "normal",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.00523631
+    },
+    {
+     "job": "normal",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.01570893
+    },
+    {
+     "job": "normal",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.01570893
+    },
+    {
+     "job": "normal",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.01570893
+    },
+    {
+     "job": "challenged_k4",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.001124479002228224
+    },
+    {
+     "job": "challenged_k4",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.003352703
+    },
+    {
+     "job": "challenged_k4",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.023406719
+    },
+    {
+     "job": "challenged_k4",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.011244790002228224
+    },
+    {
+     "job": "challenged_k4",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.013473014
+    },
+    {
+     "job": "challenged_k4",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.03352703
+    },
+    {
+     "job": "challenged_k4",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.033734370002228224
+    },
+    {
+     "job": "challenged_k4",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.035962594
+    },
+    {
+     "job": "challenged_k4",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.05601661
+    },
+    {
+     "job": "appeal",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.001356005002228224
+    },
+    {
+     "job": "appeal",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.003584229
+    },
+    {
+     "job": "appeal",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.023638245
+    },
+    {
+     "job": "appeal",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.013560050002228223
+    },
+    {
+     "job": "appeal",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.015788274
+    },
+    {
+     "job": "appeal",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.03584229
+    },
+    {
+     "job": "appeal",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.04068015000222822
+    },
+    {
+     "job": "appeal",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.042908374
+    },
+    {
+     "job": "appeal",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.06296239
+    },
+    {
+     "job": "grey",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.001318942002228224
+    },
+    {
+     "job": "grey",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.003547166
+    },
+    {
+     "job": "grey",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.023601182
+    },
+    {
+     "job": "grey",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.013189420002228225
+    },
+    {
+     "job": "grey",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.015417644
+    },
+    {
+     "job": "grey",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.03547166
+    },
+    {
+     "job": "grey",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.039568260002228225
+    },
+    {
+     "job": "grey",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.041796484
+    },
+    {
+     "job": "grey",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.0618505
+    },
+    {
+     "job": "fail_accepted",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.001260547002097152
+    },
+    {
+     "job": "fail_accepted",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.003357699
+    },
+    {
+     "job": "fail_accepted",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.022232067
+    },
+    {
+     "job": "fail_accepted",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.012605470002097151
+    },
+    {
+     "job": "fail_accepted",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.014702622
+    },
+    {
+     "job": "fail_accepted",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.03357699
+    },
+    {
+     "job": "fail_accepted",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.03781641000209715
+    },
+    {
+     "job": "fail_accepted",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.039913562
+    },
+    {
+     "job": "fail_accepted",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.05878793
+    },
+    {
+     "job": "response_timeout",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.00071146
+    },
+    {
+     "job": "response_timeout",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.00071146
+    },
+    {
+     "job": "response_timeout",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.00071146
+    },
+    {
+     "job": "response_timeout",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.0071146
+    },
+    {
+     "job": "response_timeout",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.0071146
+    },
+    {
+     "job": "response_timeout",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.0071146
+    },
+    {
+     "job": "response_timeout",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.0213438
+    },
+    {
+     "job": "response_timeout",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.0213438
+    },
+    {
+     "job": "response_timeout",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.0213438
+    },
+    {
+     "job": "arbiter_timeout",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.001281604002228224
+    },
+    {
+     "job": "arbiter_timeout",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.003509828
+    },
+    {
+     "job": "arbiter_timeout",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.023563844
+    },
+    {
+     "job": "arbiter_timeout",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.012816040002228224
+    },
+    {
+     "job": "arbiter_timeout",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.015044264
+    },
+    {
+     "job": "arbiter_timeout",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.03509828
+    },
+    {
+     "job": "arbiter_timeout",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.03844812000222823
+    },
+    {
+     "job": "arbiter_timeout",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.040676344
+    },
+    {
+     "job": "arbiter_timeout",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.06073036
+    },
+    {
+     "job": "challenged_k1",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.000961342001441792
+    },
+    {
+     "job": "challenged_k1",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.002403134
+    },
+    {
+     "job": "challenged_k1",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.015379262
+    },
+    {
+     "job": "challenged_k1",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.009613420001441792
+    },
+    {
+     "job": "challenged_k1",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.011055212
+    },
+    {
+     "job": "challenged_k1",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.02403134
+    },
+    {
+     "job": "challenged_k1",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.02884026000144179
+    },
+    {
+     "job": "challenged_k1",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.030282052
+    },
+    {
+     "job": "challenged_k1",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.04325818
+    },
+    {
+     "job": "challenged_k2",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.000983515001572864
+    },
+    {
+     "job": "challenged_k2",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.002556379
+    },
+    {
+     "job": "challenged_k2",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.016712155
+    },
+    {
+     "job": "challenged_k2",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.009835150001572864
+    },
+    {
+     "job": "challenged_k2",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.011408014
+    },
+    {
+     "job": "challenged_k2",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.02556379
+    },
+    {
+     "job": "challenged_k2",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.029505450001572862
+    },
+    {
+     "job": "challenged_k2",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.031078314
+    },
+    {
+     "job": "challenged_k2",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.04523409
+    },
+    {
+     "job": "challenged_k8",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.001311585003145728
+    },
+    {
+     "job": "challenged_k8",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.004457313
+    },
+    {
+     "job": "challenged_k8",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.032768865
+    },
+    {
+     "job": "challenged_k8",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.013115850003145729
+    },
+    {
+     "job": "challenged_k8",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.016261578
+    },
+    {
+     "job": "challenged_k8",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.04457313
+    },
+    {
+     "job": "challenged_k8",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.03934755000314573
+    },
+    {
+     "job": "challenged_k8",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.042493278
+    },
+    {
+     "job": "challenged_k8",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.07080483
+    }
+   ],
+   "amortized": [
+    {
+     "N": 1,
+     "q": 0.01,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 529639.48,
+     "blob_gas_per_image": 22282.24,
+     "eth_per_image": 0.0005296394800222823,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.01,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 529639.48,
+     "blob_gas_per_image": 22282.24,
+     "eth_per_image": 0.00055192172,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.01,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 529639.48,
+     "blob_gas_per_image": 22282.24,
+     "eth_per_image": 0.00075246188,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.01,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 529639.48,
+     "blob_gas_per_image": 22282.24,
+     "eth_per_image": 0.005296394800022282,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.01,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 529639.48,
+     "blob_gas_per_image": 22282.24,
+     "eth_per_image": 0.00531867704,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.01,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 529639.48,
+     "blob_gas_per_image": 22282.24,
+     "eth_per_image": 0.0055192172,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.01,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 529639.48,
+     "blob_gas_per_image": 22282.24,
+     "eth_per_image": 0.01588918440002228,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.01,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 529639.48,
+     "blob_gas_per_image": 22282.24,
+     "eth_per_image": 0.015911466639999997,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.01,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 529639.48,
+     "blob_gas_per_image": 22282.24,
+     "eth_per_image": 0.0161120068,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.05,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 553673.4,
+     "blob_gas_per_image": 111411.20000000001,
+     "eth_per_image": 0.0005536734001114112,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.05,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 553673.4,
+     "blob_gas_per_image": 111411.20000000001,
+     "eth_per_image": 0.0006650846,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.05,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 553673.4,
+     "blob_gas_per_image": 111411.20000000001,
+     "eth_per_image": 0.0016677854,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.05,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 553673.4,
+     "blob_gas_per_image": 111411.20000000001,
+     "eth_per_image": 0.005536734000111411,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.05,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 553673.4,
+     "blob_gas_per_image": 111411.20000000001,
+     "eth_per_image": 0.0056481452,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.05,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 553673.4,
+     "blob_gas_per_image": 111411.20000000001,
+     "eth_per_image": 0.006650846,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.05,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 553673.4,
+     "blob_gas_per_image": 111411.20000000001,
+     "eth_per_image": 0.016610202000111412,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.05,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 553673.4,
+     "blob_gas_per_image": 111411.20000000001,
+     "eth_per_image": 0.0167216132,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.05,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 553673.4,
+     "blob_gas_per_image": 111411.20000000001,
+     "eth_per_image": 0.017724314,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.1,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 583715.8,
+     "blob_gas_per_image": 222822.40000000002,
+     "eth_per_image": 0.0005837158002228224,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.1,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 583715.8,
+     "blob_gas_per_image": 222822.40000000002,
+     "eth_per_image": 0.0008065382,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.1,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 583715.8,
+     "blob_gas_per_image": 222822.40000000002,
+     "eth_per_image": 0.0028119398,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.1,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 583715.8,
+     "blob_gas_per_image": 222822.40000000002,
+     "eth_per_image": 0.005837158000222822,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.1,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 583715.8,
+     "blob_gas_per_image": 222822.40000000002,
+     "eth_per_image": 0.0060599804,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.1,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 583715.8,
+     "blob_gas_per_image": 222822.40000000002,
+     "eth_per_image": 0.008065382,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.1,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 583715.8,
+     "blob_gas_per_image": 222822.40000000002,
+     "eth_per_image": 0.01751147400022282,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.1,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 583715.8,
+     "blob_gas_per_image": 222822.40000000002,
+     "eth_per_image": 0.0177342964,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.1,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 583715.8,
+     "blob_gas_per_image": 222822.40000000002,
+     "eth_per_image": 0.019739698,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.2,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 643800.6,
+     "blob_gas_per_image": 445644.80000000005,
+     "eth_per_image": 0.0006438006004456447,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.2,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 643800.6,
+     "blob_gas_per_image": 445644.80000000005,
+     "eth_per_image": 0.0010894454,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.2,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 643800.6,
+     "blob_gas_per_image": 445644.80000000005,
+     "eth_per_image": 0.0051002486,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.2,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 643800.6,
+     "blob_gas_per_image": 445644.80000000005,
+     "eth_per_image": 0.006438006000445645,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.2,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 643800.6,
+     "blob_gas_per_image": 445644.80000000005,
+     "eth_per_image": 0.0068836508,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.2,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 643800.6,
+     "blob_gas_per_image": 445644.80000000005,
+     "eth_per_image": 0.010894454,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.2,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 643800.6,
+     "blob_gas_per_image": 445644.80000000005,
+     "eth_per_image": 0.019314018000445642,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.2,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 643800.6,
+     "blob_gas_per_image": 445644.80000000005,
+     "eth_per_image": 0.0197596628,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.2,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 643800.6,
+     "blob_gas_per_image": 445644.80000000005,
+     "eth_per_image": 0.023770466,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 1.0,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 1124479.0,
+     "blob_gas_per_image": 2228224.0,
+     "eth_per_image": 0.001124479002228224,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 1.0,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 1124479.0,
+     "blob_gas_per_image": 2228224.0,
+     "eth_per_image": 0.003352703,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 1.0,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 1124479.0,
+     "blob_gas_per_image": 2228224.0,
+     "eth_per_image": 0.023406719,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 1.0,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 1124479.0,
+     "blob_gas_per_image": 2228224.0,
+     "eth_per_image": 0.011244790002228224,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 1.0,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 1124479.0,
+     "blob_gas_per_image": 2228224.0,
+     "eth_per_image": 0.013473014,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 1.0,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 1124479.0,
+     "blob_gas_per_image": 2228224.0,
+     "eth_per_image": 0.03352703,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 1.0,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 1124479.0,
+     "blob_gas_per_image": 2228224.0,
+     "eth_per_image": 0.033734370002228224,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 1.0,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 1124479.0,
+     "blob_gas_per_image": 2228224.0,
+     "eth_per_image": 0.035962594,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 1.0,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 1124479.0,
+     "blob_gas_per_image": 2228224.0,
+     "eth_per_image": 0.05601661,
+     "basis": "measured"
+    },
+    {
+     "N": 100,
+     "q": 0.01,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 11832.79,
+     "blob_gas_per_image": 22282.24,
+     "eth_per_image": 1.183279002228224e-05,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.01,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 11832.79,
+     "blob_gas_per_image": 22282.24,
+     "eth_per_image": 3.411503e-05,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.01,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 11832.79,
+     "blob_gas_per_image": 22282.24,
+     "eth_per_image": 0.00023465519000000004,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.01,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 11832.79,
+     "blob_gas_per_image": 22282.24,
+     "eth_per_image": 0.00011832790002228225,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.01,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 11832.79,
+     "blob_gas_per_image": 22282.24,
+     "eth_per_image": 0.00014061014,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.01,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 11832.79,
+     "blob_gas_per_image": 22282.24,
+     "eth_per_image": 0.0003411503000000001,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.01,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 11832.79,
+     "blob_gas_per_image": 22282.24,
+     "eth_per_image": 0.00035498370002228223,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.01,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 11832.79,
+     "blob_gas_per_image": 22282.24,
+     "eth_per_image": 0.00037726594,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.01,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 11832.79,
+     "blob_gas_per_image": 22282.24,
+     "eth_per_image": 0.0005778061,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.05,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 38218.71,
+     "blob_gas_per_image": 111411.20000000001,
+     "eth_per_image": 3.82187101114112e-05,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.05,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 38218.71,
+     "blob_gas_per_image": 111411.20000000001,
+     "eth_per_image": 0.00014962991,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.05,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 38218.71,
+     "blob_gas_per_image": 111411.20000000001,
+     "eth_per_image": 0.00115233071,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.05,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 38218.71,
+     "blob_gas_per_image": 111411.20000000001,
+     "eth_per_image": 0.00038218710011141116,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.05,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 38218.71,
+     "blob_gas_per_image": 111411.20000000001,
+     "eth_per_image": 0.0004935983,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.05,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 38218.71,
+     "blob_gas_per_image": 111411.20000000001,
+     "eth_per_image": 0.0014962991,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.05,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 38218.71,
+     "blob_gas_per_image": 111411.20000000001,
+     "eth_per_image": 0.0011465613001114114,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.05,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 38218.71,
+     "blob_gas_per_image": 111411.20000000001,
+     "eth_per_image": 0.0012579725,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.05,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 38218.71,
+     "blob_gas_per_image": 111411.20000000001,
+     "eth_per_image": 0.0022606733,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.1,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 71201.11,
+     "blob_gas_per_image": 222822.40000000002,
+     "eth_per_image": 7.12011102228224e-05,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.1,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 71201.11,
+     "blob_gas_per_image": 222822.40000000002,
+     "eth_per_image": 0.00029402351,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.1,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 71201.11,
+     "blob_gas_per_image": 222822.40000000002,
+     "eth_per_image": 0.00229942511,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.1,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 71201.11,
+     "blob_gas_per_image": 222822.40000000002,
+     "eth_per_image": 0.0007120111002228224,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.1,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 71201.11,
+     "blob_gas_per_image": 222822.40000000002,
+     "eth_per_image": 0.0009348335,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.1,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 71201.11,
+     "blob_gas_per_image": 222822.40000000002,
+     "eth_per_image": 0.0029402351,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.1,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 71201.11,
+     "blob_gas_per_image": 222822.40000000002,
+     "eth_per_image": 0.002136033300222822,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.1,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 71201.11,
+     "blob_gas_per_image": 222822.40000000002,
+     "eth_per_image": 0.0023588557,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.1,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 71201.11,
+     "blob_gas_per_image": 222822.40000000002,
+     "eth_per_image": 0.0043642573,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.2,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 137165.91,
+     "blob_gas_per_image": 445644.80000000005,
+     "eth_per_image": 0.00013716591044564478,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.2,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 137165.91,
+     "blob_gas_per_image": 445644.80000000005,
+     "eth_per_image": 0.00058281071,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.2,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 137165.91,
+     "blob_gas_per_image": 445644.80000000005,
+     "eth_per_image": 0.00459361391,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.2,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 137165.91,
+     "blob_gas_per_image": 445644.80000000005,
+     "eth_per_image": 0.0013716591004456448,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.2,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 137165.91,
+     "blob_gas_per_image": 445644.80000000005,
+     "eth_per_image": 0.0018173039,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.2,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 137165.91,
+     "blob_gas_per_image": 445644.80000000005,
+     "eth_per_image": 0.0058281071,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.2,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 137165.91,
+     "blob_gas_per_image": 445644.80000000005,
+     "eth_per_image": 0.0041149773004456455,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.2,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 137165.91,
+     "blob_gas_per_image": 445644.80000000005,
+     "eth_per_image": 0.004560622100000001,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.2,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 137165.91,
+     "blob_gas_per_image": 445644.80000000005,
+     "eth_per_image": 0.008571425300000001,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 1.0,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 664884.31,
+     "blob_gas_per_image": 2228224.0,
+     "eth_per_image": 0.000664884312228224,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 1.0,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 664884.31,
+     "blob_gas_per_image": 2228224.0,
+     "eth_per_image": 0.00289310831,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 1.0,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 664884.31,
+     "blob_gas_per_image": 2228224.0,
+     "eth_per_image": 0.02294712431,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 1.0,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 664884.31,
+     "blob_gas_per_image": 2228224.0,
+     "eth_per_image": 0.006648843102228225,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 1.0,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 664884.31,
+     "blob_gas_per_image": 2228224.0,
+     "eth_per_image": 0.0088770671,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 1.0,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 664884.31,
+     "blob_gas_per_image": 2228224.0,
+     "eth_per_image": 0.0289310831,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 1.0,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 664884.31,
+     "blob_gas_per_image": 2228224.0,
+     "eth_per_image": 0.019946529302228223,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 1.0,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 664884.31,
+     "blob_gas_per_image": 2228224.0,
+     "eth_per_image": 0.0221747533,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 1.0,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 664884.31,
+     "blob_gas_per_image": 2228224.0,
+     "eth_per_image": 0.0422287693,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.01,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 7372.111000000001,
+     "blob_gas_per_image": 22282.24,
+     "eth_per_image": 7.372111022282241e-06,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.01,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 7372.111000000001,
+     "blob_gas_per_image": 22282.24,
+     "eth_per_image": 2.9654351e-05,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.01,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 7372.111000000001,
+     "blob_gas_per_image": 22282.24,
+     "eth_per_image": 0.00023019451100000004,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.01,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 7372.111000000001,
+     "blob_gas_per_image": 22282.24,
+     "eth_per_image": 7.372111002228225e-05,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.01,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 7372.111000000001,
+     "blob_gas_per_image": 22282.24,
+     "eth_per_image": 9.600335000000002e-05,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.01,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 7372.111000000001,
+     "blob_gas_per_image": 22282.24,
+     "eth_per_image": 0.00029654351000000005,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.01,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 7372.111000000001,
+     "blob_gas_per_image": 22282.24,
+     "eth_per_image": 0.00022116333002228229,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.01,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 7372.111000000001,
+     "blob_gas_per_image": 22282.24,
+     "eth_per_image": 0.00024344557000000004,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.01,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 7372.111000000001,
+     "blob_gas_per_image": 22282.24,
+     "eth_per_image": 0.00044398573000000005,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.05,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 34766.031,
+     "blob_gas_per_image": 111411.20000000001,
+     "eth_per_image": 3.47660311114112e-05,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.05,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 34766.031,
+     "blob_gas_per_image": 111411.20000000001,
+     "eth_per_image": 0.00014617723100000002,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.05,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 34766.031,
+     "blob_gas_per_image": 111411.20000000001,
+     "eth_per_image": 0.0011488780310000002,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.05,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 34766.031,
+     "blob_gas_per_image": 111411.20000000001,
+     "eth_per_image": 0.00034766031011141123,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.05,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 34766.031,
+     "blob_gas_per_image": 111411.20000000001,
+     "eth_per_image": 0.00045907151000000005,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.05,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 34766.031,
+     "blob_gas_per_image": 111411.20000000001,
+     "eth_per_image": 0.0014617723100000004,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.05,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 34766.031,
+     "blob_gas_per_image": 111411.20000000001,
+     "eth_per_image": 0.0010429809301114113,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.05,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 34766.031,
+     "blob_gas_per_image": 111411.20000000001,
+     "eth_per_image": 0.00115439213,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.05,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 34766.031,
+     "blob_gas_per_image": 111411.20000000001,
+     "eth_per_image": 0.00215709293,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.1,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 69008.431,
+     "blob_gas_per_image": 222822.40000000002,
+     "eth_per_image": 6.90084312228224e-05,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.1,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 69008.431,
+     "blob_gas_per_image": 222822.40000000002,
+     "eth_per_image": 0.000291830831,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.1,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 69008.431,
+     "blob_gas_per_image": 222822.40000000002,
+     "eth_per_image": 0.002297232431,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.1,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 69008.431,
+     "blob_gas_per_image": 222822.40000000002,
+     "eth_per_image": 0.0006900843102228224,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.1,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 69008.431,
+     "blob_gas_per_image": 222822.40000000002,
+     "eth_per_image": 0.00091290671,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.1,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 69008.431,
+     "blob_gas_per_image": 222822.40000000002,
+     "eth_per_image": 0.00291830831,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.1,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 69008.431,
+     "blob_gas_per_image": 222822.40000000002,
+     "eth_per_image": 0.0020702529302228227,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.1,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 69008.431,
+     "blob_gas_per_image": 222822.40000000002,
+     "eth_per_image": 0.00229307533,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.1,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 69008.431,
+     "blob_gas_per_image": 222822.40000000002,
+     "eth_per_image": 0.00429847693,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.2,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 137493.231,
+     "blob_gas_per_image": 445644.80000000005,
+     "eth_per_image": 0.0001374932314456448,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.2,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 137493.231,
+     "blob_gas_per_image": 445644.80000000005,
+     "eth_per_image": 0.000583138031,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.2,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 137493.231,
+     "blob_gas_per_image": 445644.80000000005,
+     "eth_per_image": 0.004593941231,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.2,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 137493.231,
+     "blob_gas_per_image": 445644.80000000005,
+     "eth_per_image": 0.0013749323104456448,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.2,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 137493.231,
+     "blob_gas_per_image": 445644.80000000005,
+     "eth_per_image": 0.00182057711,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.2,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 137493.231,
+     "blob_gas_per_image": 445644.80000000005,
+     "eth_per_image": 0.00583138031,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.2,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 137493.231,
+     "blob_gas_per_image": 445644.80000000005,
+     "eth_per_image": 0.004124796930445645,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.2,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 137493.231,
+     "blob_gas_per_image": 445644.80000000005,
+     "eth_per_image": 0.00457044173,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.2,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 137493.231,
+     "blob_gas_per_image": 445644.80000000005,
+     "eth_per_image": 0.00858124493,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 1.0,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 685371.631,
+     "blob_gas_per_image": 2228224.0,
+     "eth_per_image": 0.000685371633228224,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 1.0,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 685371.631,
+     "blob_gas_per_image": 2228224.0,
+     "eth_per_image": 0.002913595631,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 1.0,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 685371.631,
+     "blob_gas_per_image": 2228224.0,
+     "eth_per_image": 0.022967611631,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 1.0,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 685371.631,
+     "blob_gas_per_image": 2228224.0,
+     "eth_per_image": 0.006853716312228225,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 1.0,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 685371.631,
+     "blob_gas_per_image": 2228224.0,
+     "eth_per_image": 0.00908194031,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 1.0,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 685371.631,
+     "blob_gas_per_image": 2228224.0,
+     "eth_per_image": 0.02913595631,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 1.0,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 685371.631,
+     "blob_gas_per_image": 2228224.0,
+     "eth_per_image": 0.020561148932228223,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 1.0,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 685371.631,
+     "blob_gas_per_image": 2228224.0,
+     "eth_per_image": 0.02278937293,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 1.0,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 685371.631,
+     "blob_gas_per_image": 2228224.0,
+     "eth_per_image": 0.04284338893,
+     "basis": "projection"
+    }
+   ]
+  },
+  "sdxl": {
+   "grid": [
+    {
+     "job": "normal",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.000523595
+    },
+    {
+     "job": "normal",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.000523595
+    },
+    {
+     "job": "normal",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.000523595
+    },
+    {
+     "job": "normal",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.00523595
+    },
+    {
+     "job": "normal",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.00523595
+    },
+    {
+     "job": "normal",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.00523595
+    },
+    {
+     "job": "normal",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.01570785
+    },
+    {
+     "job": "normal",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.01570785
+    },
+    {
+     "job": "normal",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.01570785
+    },
+    {
+     "job": "challenged_k4",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.001479354006815744
+    },
+    {
+     "job": "challenged_k4",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.008295098
+    },
+    {
+     "job": "challenged_k4",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.069636794
+    },
+    {
+     "job": "challenged_k4",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.014793540006815743
+    },
+    {
+     "job": "challenged_k4",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.021609284
+    },
+    {
+     "job": "challenged_k4",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.08295098
+    },
+    {
+     "job": "challenged_k4",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.044380620006815745
+    },
+    {
+     "job": "challenged_k4",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.051196364
+    },
+    {
+     "job": "challenged_k4",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.11253806
+    },
+    {
+     "job": "appeal",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.00176563000720896
+    },
+    {
+     "job": "appeal",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.00897459
+    },
+    {
+     "job": "appeal",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.07385523
+    },
+    {
+     "job": "appeal",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.01765630000720896
+    },
+    {
+     "job": "appeal",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.02486526
+    },
+    {
+     "job": "appeal",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.0897459
+    },
+    {
+     "job": "appeal",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.05296890000720896
+    },
+    {
+     "job": "appeal",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.06017786
+    },
+    {
+     "job": "appeal",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.1250585
+    },
+    {
+     "job": "grey",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.001673974006815744
+    },
+    {
+     "job": "grey",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.008489718
+    },
+    {
+     "job": "grey",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.069831414
+    },
+    {
+     "job": "grey",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.016739740006815745
+    },
+    {
+     "job": "grey",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.023555484
+    },
+    {
+     "job": "grey",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.08489718
+    },
+    {
+     "job": "grey",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.050219220006815744
+    },
+    {
+     "job": "grey",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.057034964
+    },
+    {
+     "job": "grey",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.11837666
+    },
+    {
+     "job": "fail_accepted",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.001636836006815744
+    },
+    {
+     "job": "fail_accepted",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.00845258
+    },
+    {
+     "job": "fail_accepted",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.069794276
+    },
+    {
+     "job": "fail_accepted",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.016368360006815744
+    },
+    {
+     "job": "fail_accepted",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.023184104
+    },
+    {
+     "job": "fail_accepted",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.0845258
+    },
+    {
+     "job": "fail_accepted",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.049105080006815745
+    },
+    {
+     "job": "fail_accepted",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.055920824
+    },
+    {
+     "job": "fail_accepted",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.11726252
+    },
+    {
+     "job": "response_timeout",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.000710362
+    },
+    {
+     "job": "response_timeout",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.000710362
+    },
+    {
+     "job": "response_timeout",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.000710362
+    },
+    {
+     "job": "response_timeout",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.00710362
+    },
+    {
+     "job": "response_timeout",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.00710362
+    },
+    {
+     "job": "response_timeout",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.00710362
+    },
+    {
+     "job": "response_timeout",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.02131086
+    },
+    {
+     "job": "response_timeout",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.02131086
+    },
+    {
+     "job": "response_timeout",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.02131086
+    },
+    {
+     "job": "arbiter_timeout",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.001636615006815744
+    },
+    {
+     "job": "arbiter_timeout",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.008452359
+    },
+    {
+     "job": "arbiter_timeout",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.069794055
+    },
+    {
+     "job": "arbiter_timeout",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.016366150006815745
+    },
+    {
+     "job": "arbiter_timeout",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.023181894
+    },
+    {
+     "job": "arbiter_timeout",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.08452359
+    },
+    {
+     "job": "arbiter_timeout",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.049098450006815744
+    },
+    {
+     "job": "arbiter_timeout",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.055914194
+    },
+    {
+     "job": "arbiter_timeout",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.11725589
+    },
+    {
+     "job": "challenged_k1",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.001286318004849664
+    },
+    {
+     "job": "challenged_k1",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.006135982
+    },
+    {
+     "job": "challenged_k1",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.049782958
+    },
+    {
+     "job": "challenged_k1",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.012863180004849664
+    },
+    {
+     "job": "challenged_k1",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.017712844
+    },
+    {
+     "job": "challenged_k1",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.06135982
+    },
+    {
+     "job": "challenged_k1",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.03858954000484966
+    },
+    {
+     "job": "challenged_k1",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.043439204
+    },
+    {
+     "job": "challenged_k1",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.08708618
+    },
+    {
+     "job": "challenged_k2",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.001369083005636096
+    },
+    {
+     "job": "challenged_k2",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.007005179
+    },
+    {
+     "job": "challenged_k2",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.057730043
+    },
+    {
+     "job": "challenged_k2",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.013690830005636097
+    },
+    {
+     "job": "challenged_k2",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.019326926
+    },
+    {
+     "job": "challenged_k2",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.07005179
+    },
+    {
+     "job": "challenged_k2",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.0410724900056361
+    },
+    {
+     "job": "challenged_k2",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.046708586
+    },
+    {
+     "job": "challenged_k2",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.09743345
+    },
+    {
+     "job": "challenged_k8",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.00173581700917504
+    },
+    {
+     "job": "challenged_k8",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.010910857
+    },
+    {
+     "job": "challenged_k8",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.093486217
+    },
+    {
+     "job": "challenged_k8",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.01735817000917504
+    },
+    {
+     "job": "challenged_k8",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.02653321
+    },
+    {
+     "job": "challenged_k8",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.10910857
+    },
+    {
+     "job": "challenged_k8",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.05207451000917504
+    },
+    {
+     "job": "challenged_k8",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.06124955
+    },
+    {
+     "job": "challenged_k8",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.14382491
+    }
+   ],
+   "amortized": [
+    {
+     "N": 1,
+     "q": 0.01,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 533152.59,
+     "blob_gas_per_image": 68157.44,
+     "eth_per_image": 0.0005331525900681574,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.01,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 533152.59,
+     "blob_gas_per_image": 68157.44,
+     "eth_per_image": 0.00060131003,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.01,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 533152.59,
+     "blob_gas_per_image": 68157.44,
+     "eth_per_image": 0.00121472699,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.01,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 533152.59,
+     "blob_gas_per_image": 68157.44,
+     "eth_per_image": 0.005331525900068156,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.01,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 533152.59,
+     "blob_gas_per_image": 68157.44,
+     "eth_per_image": 0.005399683339999999,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.01,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 533152.59,
+     "blob_gas_per_image": 68157.44,
+     "eth_per_image": 0.006013100299999999,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.01,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 533152.59,
+     "blob_gas_per_image": 68157.44,
+     "eth_per_image": 0.01599457770006816,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.01,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 533152.59,
+     "blob_gas_per_image": 68157.44,
+     "eth_per_image": 0.01606273514,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.01,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 533152.59,
+     "blob_gas_per_image": 68157.44,
+     "eth_per_image": 0.0166761521,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.05,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 571382.95,
+     "blob_gas_per_image": 340787.2,
+     "eth_per_image": 0.0005713829503407872,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.05,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 571382.95,
+     "blob_gas_per_image": 340787.2,
+     "eth_per_image": 0.00091217015,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.05,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 571382.95,
+     "blob_gas_per_image": 340787.2,
+     "eth_per_image": 0.00397925495,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.05,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 571382.95,
+     "blob_gas_per_image": 340787.2,
+     "eth_per_image": 0.005713829500340787,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.05,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 571382.95,
+     "blob_gas_per_image": 340787.2,
+     "eth_per_image": 0.0060546167,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.05,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 571382.95,
+     "blob_gas_per_image": 340787.2,
+     "eth_per_image": 0.0091217015,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.05,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 571382.95,
+     "blob_gas_per_image": 340787.2,
+     "eth_per_image": 0.01714148850034079,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.05,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 571382.95,
+     "blob_gas_per_image": 340787.2,
+     "eth_per_image": 0.0174822757,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.05,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 571382.95,
+     "blob_gas_per_image": 340787.2,
+     "eth_per_image": 0.0205493605,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.1,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 619170.9,
+     "blob_gas_per_image": 681574.4,
+     "eth_per_image": 0.0006191709006815744,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.1,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 619170.9,
+     "blob_gas_per_image": 681574.4,
+     "eth_per_image": 0.0013007453,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.1,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 619170.9,
+     "blob_gas_per_image": 681574.4,
+     "eth_per_image": 0.0074349149,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.1,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 619170.9,
+     "blob_gas_per_image": 681574.4,
+     "eth_per_image": 0.006191709000681574,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.1,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 619170.9,
+     "blob_gas_per_image": 681574.4,
+     "eth_per_image": 0.0068732834,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.1,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 619170.9,
+     "blob_gas_per_image": 681574.4,
+     "eth_per_image": 0.013007453,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.1,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 619170.9,
+     "blob_gas_per_image": 681574.4,
+     "eth_per_image": 0.018575127000681577,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.1,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 619170.9,
+     "blob_gas_per_image": 681574.4,
+     "eth_per_image": 0.0192567014,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.1,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 619170.9,
+     "blob_gas_per_image": 681574.4,
+     "eth_per_image": 0.025390871,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.2,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 714746.8,
+     "blob_gas_per_image": 1363148.8,
+     "eth_per_image": 0.0007147468013631487,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.2,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 714746.8,
+     "blob_gas_per_image": 1363148.8,
+     "eth_per_image": 0.0020778956,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.2,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 714746.8,
+     "blob_gas_per_image": 1363148.8,
+     "eth_per_image": 0.0143462348,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.2,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 714746.8,
+     "blob_gas_per_image": 1363148.8,
+     "eth_per_image": 0.007147468001363149,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.2,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 714746.8,
+     "blob_gas_per_image": 1363148.8,
+     "eth_per_image": 0.0085106168,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.2,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 714746.8,
+     "blob_gas_per_image": 1363148.8,
+     "eth_per_image": 0.020778956,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.2,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 714746.8,
+     "blob_gas_per_image": 1363148.8,
+     "eth_per_image": 0.021442404001363147,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.2,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 714746.8,
+     "blob_gas_per_image": 1363148.8,
+     "eth_per_image": 0.0228055528,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.2,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 714746.8,
+     "blob_gas_per_image": 1363148.8,
+     "eth_per_image": 0.035073892,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 1.0,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 1479354.0,
+     "blob_gas_per_image": 6815744.0,
+     "eth_per_image": 0.001479354006815744,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 1.0,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 1479354.0,
+     "blob_gas_per_image": 6815744.0,
+     "eth_per_image": 0.008295098,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 1.0,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 1479354.0,
+     "blob_gas_per_image": 6815744.0,
+     "eth_per_image": 0.069636794,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 1.0,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 1479354.0,
+     "blob_gas_per_image": 6815744.0,
+     "eth_per_image": 0.014793540006815743,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 1.0,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 1479354.0,
+     "blob_gas_per_image": 6815744.0,
+     "eth_per_image": 0.021609284,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 1.0,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 1479354.0,
+     "blob_gas_per_image": 6815744.0,
+     "eth_per_image": 0.08295098,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 1.0,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 1479354.0,
+     "blob_gas_per_image": 6815744.0,
+     "eth_per_image": 0.044380620006815745,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 1.0,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 1479354.0,
+     "blob_gas_per_image": 6815744.0,
+     "eth_per_image": 0.051196364,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 1.0,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 1479354.0,
+     "blob_gas_per_image": 6815744.0,
+     "eth_per_image": 0.11253806,
+     "basis": "measured"
+    },
+    {
+     "N": 100,
+     "q": 0.01,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 15479.54,
+     "blob_gas_per_image": 68157.44,
+     "eth_per_image": 1.547954006815744e-05,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.01,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 15479.54,
+     "blob_gas_per_image": 68157.44,
+     "eth_per_image": 8.363698e-05,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.01,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 15479.54,
+     "blob_gas_per_image": 68157.44,
+     "eth_per_image": 0.00069705394,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.01,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 15479.54,
+     "blob_gas_per_image": 68157.44,
+     "eth_per_image": 0.00015479540006815747,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.01,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 15479.54,
+     "blob_gas_per_image": 68157.44,
+     "eth_per_image": 0.00022295284000000003,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.01,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 15479.54,
+     "blob_gas_per_image": 68157.44,
+     "eth_per_image": 0.0008363698,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.01,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 15479.54,
+     "blob_gas_per_image": 68157.44,
+     "eth_per_image": 0.0004643862000681574,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.01,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 15479.54,
+     "blob_gas_per_image": 68157.44,
+     "eth_per_image": 0.00053254364,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.01,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 15479.54,
+     "blob_gas_per_image": 68157.44,
+     "eth_per_image": 0.0011459606,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.05,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 56453.9,
+     "blob_gas_per_image": 340787.2,
+     "eth_per_image": 5.6453900340787204e-05,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.05,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 56453.9,
+     "blob_gas_per_image": 340787.2,
+     "eth_per_image": 0.0003972411,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.05,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 56453.9,
+     "blob_gas_per_image": 340787.2,
+     "eth_per_image": 0.0034643259,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.05,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 56453.9,
+     "blob_gas_per_image": 340787.2,
+     "eth_per_image": 0.0005645390003407873,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.05,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 56453.9,
+     "blob_gas_per_image": 340787.2,
+     "eth_per_image": 0.0009053262,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.05,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 56453.9,
+     "blob_gas_per_image": 340787.2,
+     "eth_per_image": 0.003972411,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.05,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 56453.9,
+     "blob_gas_per_image": 340787.2,
+     "eth_per_image": 0.0016936170003407872,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.05,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 56453.9,
+     "blob_gas_per_image": 340787.2,
+     "eth_per_image": 0.0020344042,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.05,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 56453.9,
+     "blob_gas_per_image": 340787.2,
+     "eth_per_image": 0.005101489,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.1,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 107671.85,
+     "blob_gas_per_image": 681574.4,
+     "eth_per_image": 0.00010767185068157441,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.1,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 107671.85,
+     "blob_gas_per_image": 681574.4,
+     "eth_per_image": 0.00078924625,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.1,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 107671.85,
+     "blob_gas_per_image": 681574.4,
+     "eth_per_image": 0.00692341585,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.1,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 107671.85,
+     "blob_gas_per_image": 681574.4,
+     "eth_per_image": 0.0010767185006815743,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.1,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 107671.85,
+     "blob_gas_per_image": 681574.4,
+     "eth_per_image": 0.0017582929,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.1,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 107671.85,
+     "blob_gas_per_image": 681574.4,
+     "eth_per_image": 0.0078924625,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.1,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 107671.85,
+     "blob_gas_per_image": 681574.4,
+     "eth_per_image": 0.0032301555006815745,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.1,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 107671.85,
+     "blob_gas_per_image": 681574.4,
+     "eth_per_image": 0.0039117299,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.1,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 107671.85,
+     "blob_gas_per_image": 681574.4,
+     "eth_per_image": 0.0100458995,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.2,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 210107.75000000003,
+     "blob_gas_per_image": 1363148.8,
+     "eth_per_image": 0.00021010775136314885,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.2,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 210107.75000000003,
+     "blob_gas_per_image": 1363148.8,
+     "eth_per_image": 0.00157325655,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.2,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 210107.75000000003,
+     "blob_gas_per_image": 1363148.8,
+     "eth_per_image": 0.01384159575,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.2,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 210107.75000000003,
+     "blob_gas_per_image": 1363148.8,
+     "eth_per_image": 0.002101077501363149,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.2,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 210107.75000000003,
+     "blob_gas_per_image": 1363148.8,
+     "eth_per_image": 0.0034642263000000005,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.2,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 210107.75000000003,
+     "blob_gas_per_image": 1363148.8,
+     "eth_per_image": 0.0157325655,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.2,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 210107.75000000003,
+     "blob_gas_per_image": 1363148.8,
+     "eth_per_image": 0.00630323250136315,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.2,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 210107.75000000003,
+     "blob_gas_per_image": 1363148.8,
+     "eth_per_image": 0.007666381300000001,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 0.2,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 210107.75000000003,
+     "blob_gas_per_image": 1363148.8,
+     "eth_per_image": 0.0199347205,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 1.0,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 1029594.95,
+     "blob_gas_per_image": 6815744.0,
+     "eth_per_image": 0.001029594956815744,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 1.0,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 1029594.95,
+     "blob_gas_per_image": 6815744.0,
+     "eth_per_image": 0.00784533895,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 1.0,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 1029594.95,
+     "blob_gas_per_image": 6815744.0,
+     "eth_per_image": 0.06918703495,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 1.0,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 1029594.95,
+     "blob_gas_per_image": 6815744.0,
+     "eth_per_image": 0.010295949506815744,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 1.0,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 1029594.95,
+     "blob_gas_per_image": 6815744.0,
+     "eth_per_image": 0.0171116935,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 1.0,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 1029594.95,
+     "blob_gas_per_image": 6815744.0,
+     "eth_per_image": 0.0784533895,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 1.0,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 1029594.95,
+     "blob_gas_per_image": 6815744.0,
+     "eth_per_image": 0.030887848506815745,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 1.0,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 1029594.95,
+     "blob_gas_per_image": 6815744.0,
+     "eth_per_image": 0.0377035925,
+     "basis": "projection"
+    },
+    {
+     "N": 100,
+     "q": 1.0,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 1029594.95,
+     "blob_gas_per_image": 6815744.0,
+     "eth_per_image": 0.0990452885,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.01,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 11061.185,
+     "blob_gas_per_image": 68157.44,
+     "eth_per_image": 1.106118506815744e-05,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.01,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 11061.185,
+     "blob_gas_per_image": 68157.44,
+     "eth_per_image": 7.9218625e-05,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.01,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 11061.185,
+     "blob_gas_per_image": 68157.44,
+     "eth_per_image": 0.000692635585,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.01,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 11061.185,
+     "blob_gas_per_image": 68157.44,
+     "eth_per_image": 0.00011061185006815743,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.01,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 11061.185,
+     "blob_gas_per_image": 68157.44,
+     "eth_per_image": 0.00017876929,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.01,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 11061.185,
+     "blob_gas_per_image": 68157.44,
+     "eth_per_image": 0.00079218625,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.01,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 11061.185,
+     "blob_gas_per_image": 68157.44,
+     "eth_per_image": 0.0003318355500681574,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.01,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 11061.185,
+     "blob_gas_per_image": 68157.44,
+     "eth_per_image": 0.00039999299,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.01,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 11061.185,
+     "blob_gas_per_image": 68157.44,
+     "eth_per_image": 0.00101340995,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.05,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 53211.545000000006,
+     "blob_gas_per_image": 340787.2,
+     "eth_per_image": 5.321154534078721e-05,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.05,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 53211.545000000006,
+     "blob_gas_per_image": 340787.2,
+     "eth_per_image": 0.000393998745,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.05,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 53211.545000000006,
+     "blob_gas_per_image": 340787.2,
+     "eth_per_image": 0.003461083545,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.05,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 53211.545000000006,
+     "blob_gas_per_image": 340787.2,
+     "eth_per_image": 0.0005321154503407872,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.05,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 53211.545000000006,
+     "blob_gas_per_image": 340787.2,
+     "eth_per_image": 0.00087290265,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.05,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 53211.545000000006,
+     "blob_gas_per_image": 340787.2,
+     "eth_per_image": 0.00393998745,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.05,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 53211.545000000006,
+     "blob_gas_per_image": 340787.2,
+     "eth_per_image": 0.0015963463503407872,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.05,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 53211.545000000006,
+     "blob_gas_per_image": 340787.2,
+     "eth_per_image": 0.00193713355,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.05,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 53211.545000000006,
+     "blob_gas_per_image": 340787.2,
+     "eth_per_image": 0.00500421835,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.1,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 105899.49500000001,
+     "blob_gas_per_image": 681574.4,
+     "eth_per_image": 0.00010589949568157442,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.1,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 105899.49500000001,
+     "blob_gas_per_image": 681574.4,
+     "eth_per_image": 0.000787473895,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.1,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 105899.49500000001,
+     "blob_gas_per_image": 681574.4,
+     "eth_per_image": 0.006921643495,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.1,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 105899.49500000001,
+     "blob_gas_per_image": 681574.4,
+     "eth_per_image": 0.0010589949506815744,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.1,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 105899.49500000001,
+     "blob_gas_per_image": 681574.4,
+     "eth_per_image": 0.00174056935,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.1,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 105899.49500000001,
+     "blob_gas_per_image": 681574.4,
+     "eth_per_image": 0.00787473895,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.1,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 105899.49500000001,
+     "blob_gas_per_image": 681574.4,
+     "eth_per_image": 0.0031769848506815745,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.1,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 105899.49500000001,
+     "blob_gas_per_image": 681574.4,
+     "eth_per_image": 0.00385855925,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.1,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 105899.49500000001,
+     "blob_gas_per_image": 681574.4,
+     "eth_per_image": 0.00999272885,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.2,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 211275.39500000002,
+     "blob_gas_per_image": 1363148.8,
+     "eth_per_image": 0.00021127539636314884,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.2,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 211275.39500000002,
+     "blob_gas_per_image": 1363148.8,
+     "eth_per_image": 0.001574424195,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.2,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 211275.39500000002,
+     "blob_gas_per_image": 1363148.8,
+     "eth_per_image": 0.013842763395,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.2,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 211275.39500000002,
+     "blob_gas_per_image": 1363148.8,
+     "eth_per_image": 0.002112753951363149,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.2,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 211275.39500000002,
+     "blob_gas_per_image": 1363148.8,
+     "eth_per_image": 0.00347590275,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.2,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 211275.39500000002,
+     "blob_gas_per_image": 1363148.8,
+     "eth_per_image": 0.01574424195,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.2,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 211275.39500000002,
+     "blob_gas_per_image": 1363148.8,
+     "eth_per_image": 0.00633826185136315,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.2,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 211275.39500000002,
+     "blob_gas_per_image": 1363148.8,
+     "eth_per_image": 0.007701410650000001,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.2,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 211275.39500000002,
+     "blob_gas_per_image": 1363148.8,
+     "eth_per_image": 0.01996974985,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 1.0,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 1054282.595,
+     "blob_gas_per_image": 6815744.0,
+     "eth_per_image": 0.001054282601815744,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 1.0,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 1054282.595,
+     "blob_gas_per_image": 6815744.0,
+     "eth_per_image": 0.007870026595,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 1.0,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 1054282.595,
+     "blob_gas_per_image": 6815744.0,
+     "eth_per_image": 0.069211722595,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 1.0,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 1054282.595,
+     "blob_gas_per_image": 6815744.0,
+     "eth_per_image": 0.010542825956815743,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 1.0,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 1054282.595,
+     "blob_gas_per_image": 6815744.0,
+     "eth_per_image": 0.01735856995,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 1.0,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 1054282.595,
+     "blob_gas_per_image": 6815744.0,
+     "eth_per_image": 0.07870026595,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 1.0,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 1054282.595,
+     "blob_gas_per_image": 6815744.0,
+     "eth_per_image": 0.03162847785681574,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 1.0,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 1054282.595,
+     "blob_gas_per_image": 6815744.0,
+     "eth_per_image": 0.03844422185,
+     "basis": "projection"
+    },
+    {
+     "N": 1000,
+     "q": 1.0,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 1054282.595,
+     "blob_gas_per_image": 6815744.0,
+     "eth_per_image": 0.09978591785,
+     "basis": "projection"
+    }
+   ]
+  }
+ }
+}

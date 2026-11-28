@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:09+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 394,
+  "text": "A high contrast portrait photo of a fluffy hamster wearing an orange beanie and sunglasses holding a sign that says \"Let's PAINT!\""
+ },
+ "seed": 3116510323,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8657,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02886
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "f8db4e575addeb55f45e0526f9301e88190211be6ff7b40b5bb0a677fe0a3037",
+  "41d8b0540a0f473f4b2ef5bcce720660c3d9307b9c6b79a02a8a61223374b9b6",
+  "5b86451bee19ab05965c2975968850285ef2b56b0ffbdaa9d5832f1babe1fe5d",
+  "d32a44f725b7b9761266ef9010b89d0ecc6d67bf60514a766edaef8ea454cbd6",
+  "e0fbb75fbdf025b8e640a8cb6a98cd4478fa58fb2e1d2fac0330b8dcada0ff78",
+  "73f61c6c1b768f4800fb9496a38ab6ae22d2ffa8d66b0ab269bb2f007ddf8551",
+  "c2f6b98727f6e6ba6c88a23556e84b50c8ceccd0c1292dd84e5460b5f0fdb4db",
+  "e05d312dee88e3eb453b722d675da58f34429cfeae5e511fbf60070805b90a2e",
+  "a9b7b96e68c463c5d6f4084f4b28d6ec78692c3bd00b9cba54708adcd5a18f96",
+  "6f57f065cbf11bc7d5f3215299bde8f0f0d165904a288ed6daed78a07ad3c5b9",
+  "b641f9d98e6dfe6cbf93f1b905bd56074aee5612c2293bb656c87baa62c0edf3",
+  "9f2f7c11c0bd8f3f6f23418218d6dad3e3c37cd58c536b828fa56680d55baa5a",
+  "2c45cb025b4ef70cd8e96a142a4220b69973ab89505bdad272eb2f2a1c4f7737",
+  "a555d7da6f57fed1f85ff3e105e1f8cba06878f56606f9656f810aa51d038a7c",
+  "41951cfe58908e175e35564686033a9592dadac9550ae515092466601490a743",
+  "5601cfc4deb8dd9665ea23ccd17eb5412feb7f7d0d83e0fb63912307f2e10ff1",
+  "bc2eb2b102f4ac3372ebeb776583a7e5c0052d2453620c127872bf0362cbdcd0",
+  "e4b3d3e770b746b2c33535f45ba4d67aec1fa33044abf643d12a3e50f17e71b4",
+  "7dfdf04a248b4e59c8689fec1ec1ffa434e9e66fcba63e6d9bd4ed3f3450fe7c",
+  "ac7dd9d5bb320f8770fa4eebfd21cc07f5461060727458407a87527584f62c57",
+  "ed8e2fa92d468fdb49aedca90df9ae956c05bcbf954ae3d2819b7be022e2abaa",
+  "e438dd300f0dea82bb2430653ec6ee90bf4251051be04b4cd6fdabe94cf9aba0",
+  "7ca0a360b480102e9d019fce70ecc4cba21ab9920b0911a30fc321bf904ef5a6",
+  "55783db48ecadbe355f364eada6d086d2a9594fbb77f2714fe17395d16fd3122",
+  "d43b21f6d0166dd460217197cf512b1292c8cb3d7c17ce152a0db5fd02b4c0a8",
+  "0618f36d9dda5a85a3e9b941b65f64c79151273f4592f4a5cd9ca602e834cd3b",
+  "2bbfa21b2771d0a1cdd4d4346fde2a7a99b92a464138b6b26a5d49bc666d0747",
+  "bf1a21a97dd733c7571b2455ecdf24b817f668b3c52c20a79d4b7d2b69fc573a",
+  "9bc464bea7dc5da380952def297bb153d2897e709d5eadba04f7ec994a9effed",
+  "89fd123a9bd049d9adf965d8a5bc74fb02ebf21276c1eeacb506c5608b0060e4",
+  "c5778bc0d662423a826969a760d7e9e197b369ba788f830243212613342cb1b2"
+ ],
+ "image_digest": "406cb67fab17ddf4f95947370f5cd6939277ed3c8baba82e041ef7d40c2795bd",
+ "files": {
+  "states.npy": {
+   "sha256": "336858147c134e2c1a300e3f9818b84435a3aae12e75fddb654841d878305c79",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "d8b2fe3c7a82327aea3ca516e9ba58db28b1ce55f869e9e73090ce603febc2b1",
+   "bytes": 375944
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A high contrast portrait photo of a fluffy hamster wearing an orange beanie and sunglasses holding a sign that says \"Let's PAINT!\"",
+  "negative": "",
+  "seed": 3116510323,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "83e33124fea719a7ce13ad394c23886ec0f4e3199d3aa2242a2ceff0d4710688"
+}

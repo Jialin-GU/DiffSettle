@@ -1,0 +1,43 @@
+[job queue] machine=A host=autodl-container-94c04983bb-7c772eab start=2026-11-23 00:22:33 +0800
+[job queue] cmd: bash exp/queue_A.sh --env deploy/queue_A.env
+2026-11-23 00:22:34 [queue A] queue start: env=deploy/queue_A.env results=/root/autodl-fs/vgen/results repo=/root/vgen python=python stub=0 code=2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97 gate_vae=cuda shutdown=0 only=<all> skip=<none> force=0
+2026-11-23 00:22:34 [queue A] skip gate_prompts (marker done)
+2026-11-23 00:22:34 [queue A] skip prompts (marker done)
+2026-11-23 00:22:34 [queue A] skip smoke (marker done)
+2026-11-23 00:22:34 [queue A] skip gate_sd15 (marker done)
+2026-11-23 00:22:34 [queue A] skip gate_sdxl (marker done)
+2026-11-23 00:22:34 [queue A] skip e3_calib_produce (marker done)
+2026-11-23 00:22:34 [queue A] skip e3_calib_verify (marker done)
+2026-11-23 00:22:34 [queue A] skip e3_freeze (marker done)
+2026-11-23 00:22:34 [queue A] skip e3_test_produce (marker done)
+2026-11-23 00:22:34 [queue A] skip e3_test_verify (marker done)
+2026-11-23 00:22:34 [queue A] skip e2_produce (marker done)
+2026-11-23 00:22:34 [queue A] skip e2b_regen (marker done)
+2026-11-23 00:22:34 [queue A] skip e2_verify (marker done)
+2026-11-23 00:22:34 [queue A] skip e2b_verify (marker done)
+2026-11-23 00:22:34 [queue A] skip e4_produce (marker done)
+2026-11-23 00:22:34 [queue A] skip e4_score (marker done)
+2026-11-23 00:22:34 [queue A] skip gate_analyze (marker done)
+2026-11-23 00:22:34 [queue A] skip e3_report (marker done)
+2026-11-23 00:22:34 [queue A] skip e2_summary (marker done)
+2026-11-23 00:22:35 [queue A] START e4_summary (attempt 1/2): python exp/steer_run.py summary --root /root/autodl-fs/vgen/results
+2026-11-23 00:22:37 2026-11-23 00:22:37 [e4/A/summary] INFO summary | jobs=30 scored=30
+2026-11-23 00:22:38 [queue A] DONE e4_summary in 3 s
+2026-11-23 00:22:38 [queue A] START package (attempt 1/2): q_package
+2026-11-23 00:22:38 9685 files in the package (A: whole results tree)
+2026-11-23 00:22:38 light archive (everything except *.npy) ...
+2026-11-23 00:23:06 full archive (with trajectories) ...
+2026-11-23 00:23:59 manifest (hashed after the archives were written) ...
+2026-11-23 00:24:50 4288a73e547cc2830bde486f5e7bd437b3345679ed75b61e0ee5ff822c00ee6f  MANIFEST_A.sha256
+2026-11-23 00:24:50 c838ac26b271d06ec86b7f530c039e6dbce941ae4e3890419c5f88dff4086ece  results_full_A.tar
+2026-11-23 00:24:50 9506cc3f09e12c515a5d9778e649d1e57f00315738be63cb6f50820720ad8728  results_light_A.tar.gz
+2026-11-23 00:24:50 512	/root/autodl-fs/vgen/packages/A/ARCHIVES_A.sha256
+2026-11-23 00:24:50 1.1M	/root/autodl-fs/vgen/packages/A/MANIFEST_A.sha256
+2026-11-23 00:24:50 3.5K	/root/autodl-fs/vgen/packages/A/package_A.final.log
+2026-11-23 00:24:50 13K	/root/autodl-fs/vgen/packages/A/queue_A.final.log
+2026-11-23 00:24:50 4.2G	/root/autodl-fs/vgen/packages/A/results_full_A.tar
+2026-11-23 00:24:50 718M	/root/autodl-fs/vgen/packages/A/results_light_A.tar.gz
+2026-11-23 00:24:50 pull back (local Git Bash): scp -r <host>:/root/autodl-fs/vgen/packages ./results/cloud_packages
+2026-11-23 00:24:50 [queue A] DONE package in 132 s
+2026-11-23 00:24:50 [queue A] queue end: failed=[] blocked=[]
+[job queue] end=2026-11-23 00:24:50 +0800 exit=0

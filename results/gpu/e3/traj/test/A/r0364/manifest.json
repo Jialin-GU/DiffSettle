@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:07+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 364,
+  "text": "an F1 race car"
+ },
+ "seed": 219483362,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8486,
+  "decode_s": 0.0617,
+  "s_per_step": 0.02829
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "4c4f724bfc5d47c1b25729d80a4ed9e87aa7806f434d527ba07bcbef6d255cc2",
+  "c3e72c0f6166a0b2b92c5a3b08b106954f4dc89e1e8dde242bf6044a4f82930d",
+  "67aad9d5b8b91456a77e092383db8b6c9e66b1649a1fc20a2cf548d18dc0f379",
+  "159d0287a93068c34bf29611a538b2ce9eae447c620f390420a49f00cef0e2f2",
+  "6d9da9c4b34e7643ce87c568ca98cea01951fd1a68b2435e8831599e4029680e",
+  "e4745666d68e8765b5b6972410c65e79d5c0b585d639c3d096171d90327d3504",
+  "e02f39826a2c9ece8b69e0c70b842cb9bba9718f7bef6cc91638b4fa4293e03d",
+  "fd0e3ede2ff5a021391e21070619926bfb1643ece5d2fe51042e101f903ff732",
+  "19d33bb14a48eaa4b9d57e35fca83b9bbac2d449a4bbb132fd2450104d795850",
+  "0fb10db7d16bb8dbcc260e99bc34db773bcf1c922eac6cf53d5f1bcda3836bc9",
+  "2eb517672eebd5cb7a597cf54bf5fc330bf8acfd663ca779dfa4762abb4861fe",
+  "ded49b18c9dd294d57631de5afa966bf7ce36fac9b546aa47507b87be8d8ab60",
+  "a91b69a69d28de70cd40fe7a474ef15485430171017c8e471170901a48c5eaa6",
+  "c130a3756160a25952d7e86a79923aaa485a65d4bfd0ea53eb8e99728e96b6f5",
+  "5952ade27d0fd5c3d81c011ef6c16ca5feffb7c41f2847aa09050b3f8afd27fd",
+  "7b3519ededaf7f6a55ad00f40a07d7e2fbf91a43a4e467b6b21610eb3490fa27",
+  "6bedbaffbe1e835269f4904c9b282c59f0638f4d9e289dcb118371a0a2210e49",
+  "70dc3c9584672d6f8ecebd1bde7ce9c999a05536749b24c5e517dda261c6849b",
+  "85408c8414865655c3712524f7ef61937fccb6cf3f315f1e5e7d429a9ddbefff",
+  "bbecc380dd06414286b997f26c65a51eafc3e8a1744ce05f5080f6817c4f60c4",
+  "1b3d7eb1031eff26296e7f1e306de67b42fd1d444324cef0f792e0e066d63406",
+  "e18dd04c8758683061e88b5157e1f84a48fc3f585cf87f1668c5de94642c41c6",
+  "848ef79c2f1fcb2bcf05854115bee263bf1627259c475d6d8f9906f1db81d8ec",
+  "406b72c433bf64eaeae77e60bea1e92086fe7a7aaa6237dde0db01df384290b0",
+  "d5720009a13c84b064ddb9435618ddd677e0e981e7f264914817f42fe50853eb",
+  "611d1144a75afe624ae3c96b9b0ea0f2b5f838bd919e5302ec16f44a2f55412c",
+  "9af5b256b0a03f961b1d7fcdd123f4b41444372a49195bf73a3674f72c7052bc",
+  "2f4345ecfce6e2992778445aac9c264f27835c2ef660034752ca82c4ad3261bb",
+  "c358f543c9e9317145f43365f7081c033598799a400c59101cc3dd6c5f379e94",
+  "1aa0cf039675a528ac6920423ae1043fc1f6e3f8b94f2e24fa042dc3be648dbf",
+  "bc2ce249165a064e9119a583567089f5464362032346cc624e15e3e9feabd30d"
+ ],
+ "image_digest": "413260163d747a76d4527caeca91c62c51c549bf725f785750fde4d84e061d07",
+ "files": {
+  "states.npy": {
+   "sha256": "cd86b23f43f270bde245701fa6f384bfddc2cb98d3b8710efb2f12b66f1bf2e9",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "5f99bc043d2de1093c420508c331fdef41e52bfd785be77ac1f65215add65e7b",
+   "bytes": 340944
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "an F1 race car",
+  "negative": "",
+  "seed": 219483362,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "beb8335de020da7bc5a693c890ac48e376cf166bd2ad65d0921dbc1ecd3347f9"
+}

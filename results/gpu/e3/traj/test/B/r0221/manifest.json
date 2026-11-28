@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:47+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 221,
+  "text": "a horse reading a newspaper"
+ },
+ "seed": 288394773,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8495,
+  "decode_s": 0.101,
+  "s_per_step": 0.02832
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "01a499083429ef8d456bdba889b48c2099e5e62562ee3819bfc513d0c21d02ca",
+  "7f68d4767b656ec20f008afce2a5b8d1d0d954ad136d2f65cbf70db69b26e4da",
+  "231234db9801fc8b968845eb5eea90252ac8bc689f8d100af0432e7b3312d3ce",
+  "5815285befc97b65a9d21b9c4641c123b086c9eaa1eca614b80680187cd7d732",
+  "1031a5d13dadd9f19aaeec8af2844546e3f95b2e42da05ebe77bce8513a7fb91",
+  "9272d34621b09cf90f0f2374b582c7ebdd3347ec17aa8e8368cbacd6c31069a7",
+  "8095d0721f29df3c3c772ec434d4366f02a335c7c4852336a27eddac969e9ad4",
+  "0aff8737edf1eed2b24f6dc1826f7973e4715537be9fae461d552b9204f0b865",
+  "c2742fe5385cd8c1d87c8d0ede67a98c40989a1747383123b61f0c8646f54c2c",
+  "92e3174818a8b43a44a363a10555f5b03f859edaca83e46b6fa033e529a9a9cc",
+  "8439257a147be66db92f4ba40bbe471d5d9e78a8bdbbdb0216c0d1dcc3901c36",
+  "2d344013eafe75d3cf5d2ec5cbf9141010f2f011ba145ab19898096faae8b0f7",
+  "baf0d2d56ca4484126125249d0f2df9063c2858e627b28db08868c7d65750020",
+  "a4d21b148276011b3044a5feae8fc080f5b4886305ea43aca0ddbc0d9054ae11",
+  "f87d78b41c31218a84533a4604a440dc722d475615b1e2a0fe81febcbbf1f13e",
+  "fe7365a45846426303e3f8d39e5b0375e0cb6d03b0fa2a15cec9172e07d0387c",
+  "aae0a309fb617cd014ff1d9859f21e8dd7019a735f911afc900a97a23c05cc61",
+  "8fc7125538c38882f1e9dffc93636aa9873cf92e427a0a6127afd2202c6ebeb5",
+  "dc6bd10f725d796b2e9f69774f5c07be18091a608bc55a5f5e7ecbdc37afcf42",
+  "bd66a1b6f85aa6b7a323d114d187a0b8b2ae69d74dd46dc6a3963dea99325e7e",
+  "6d7613ade67a2ff25b81d619ec2c09bd460e342613e2f7313e5d4599ceb9595a",
+  "8cea31693beacede43ccd85789a0a9c15ac1c50239a801a57a8931b92a356a19",
+  "1c9c9f2b9b543851c9586311714e29e65f89a1f7fdf33b56892a44c65e679170",
+  "9f3e19f779b1e4d5c2fbb65e245fce6172b0586554dc2cfe63e4e1eba08f6941",
+  "45d6526c2ef8afbc3a321e18282382271f3fee60252c4ec38a5c007c8b76cae3",
+  "a188b19321d03b17fadbd6daf3cfefe7206b209f00298dd4e3cd90b9729f027f",
+  "5e676b40620dc5412b2cb7c1ff2503c9ff3b1d70b78ae635cb0463671b46b670",
+  "619289f9e67a139fecc6a367d4285d4f7d18efe22cf56357ffebe54963a183a5",
+  "f7376f2877f69b1b5d977d982b24f41b07071f4d1cbb5faf2e7677b353717c3a",
+  "8aa2f931312cddecf05f37b6bd019d7682462f8ada761208f27f5460a8cadbb5",
+  "9cf66dca5ad12cebf994132c9ea54f21cc5af835cb1a5da0d4844d8d3033a170"
+ ],
+ "image_digest": "c88c860024ab7cd55e3a784b1f0799eadf143fb5cf8b0f0b2c0ee7ff543ef816",
+ "files": {
+  "states.npy": {
+   "sha256": "0e9078f352dabe93f8396c00ba9f7a7140f2807b883b44f441a6bbd366d95330",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "11aa55798e7950fc0176970f66948f348bd3c0f4bdeac63ce30e848fa8f10d9a",
+   "bytes": 449599
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a horse reading a newspaper",
+  "negative": "",
+  "seed": 288394773,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "19b09ed9d49520fe743ab6fd4dbddd345225f27e9184999bcc7db5fa80a8c973"
+}

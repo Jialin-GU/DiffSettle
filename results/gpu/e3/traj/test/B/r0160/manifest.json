@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:53:38+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 160,
+  "text": "a cat sitting in a car seat"
+ },
+ "seed": 366109803,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.852,
+  "decode_s": 0.1011,
+  "s_per_step": 0.0284
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "7946fb69c2355bec5bb851a3c227fd9bb9b7a859a43e0fd61b5aa60185c6d6e4",
+  "7ab125a9cfe2c39cb427c5a2a255678bb056fab3d95eb43f523da1e8a4278198",
+  "17663dd12edb2e5ccbc3892b48dc8b4642075970cdf58336b23c270cd798d198",
+  "75ad0521f2e7754deb34f9475b36f1b208d88fafd3af3a6bded7c0bd0c5488e9",
+  "3261085ae229485c442cc62b2fb5393dcad06baae369a8c0be97e27a46e7fcbf",
+  "75e3a9ed9e75e9f3776cd675ee57f352217e9173c1f4152f2486cdbaad35c96b",
+  "68b6e480ab67096f8f1c24ab64dbe31204d0f88163c7ff938b518b48285fee08",
+  "47408f109aeda6b14ebbd1d5c0f04d1899edfdce5e61cfbb3e4a455474f67c1c",
+  "3b67de3bd6c890c48475d1b458eaa55b3ee63419757b38944a947dab4f10ff14",
+  "48eef4a721f8fac2eb03534d2597eb866d73f3bdca1d0367c7ff5ac5114d6894",
+  "3249ba3804afd8727347222f0f5fc209ae63e600a1b6c893943f092ef7eddbca",
+  "d08eff8bb6fcbb90555e3fb24fe14af8faa917930ba1790272d69277eca6b3c8",
+  "eec5fe006ac95fdd72bdc9f1b9cbd0ccfa32d6abb8d55fb40d1043faf3eff4fb",
+  "6a7eb937b5799267a7c42a0d63c2702a7a42058a214fa179a4f9f9e61ede7e72",
+  "56242b9bc13b269d948044bd70b7ea64f2e8a5fe45fe11001b74d5b707877e04",
+  "fa8fdcdf9fa867bb9bab781d5c091a1bdf0422dd50a34495fe97c08197b8ed12",
+  "9346b381d7666b359c2c60b6c59a5347fdd444b60c736c421a49d9f0c18e089e",
+  "ba5730847e9d3c0d46c5af9c566eff3118480126f42a66e599b67d22f0edf66e",
+  "c490a583e03b481ccc14921310800ce67cf56feb0ee37bd07623968e0c8f1d0a",
+  "d728650cfb88004bb78ae4841d757308c9dc9f4fd6493075335863af61316579",
+  "25b5b4c419398cdd8aedf368a4c35e6853491334d65162a54ea993201c09b05d",
+  "78f028bf4407b80d9a81d774c007d67d0b1d7488e56a771d1ad16b0c3336cb6c",
+  "f821d5388980b4523a8e70e68c35e69ab63673f303f1394d544caaf1e1935626",
+  "107c3cc404496245d652ea2d1c119f85556cd120e9aca8a85e739a4229497185",
+  "822caff6023596c6db81c854d648a310ef1a3f028e9357ba7fc25529771d30fd",
+  "c32361254128eeb69569c2cd4257dc1c53946a7f486be54487e06e2769b7b75b",
+  "35639a847c90f5641d2a602ecab3a0c4d165052e3f4cab1862555c0d399e0e53",
+  "4f07cb3695712a8afeb84a92a74a5d0bbffa17af47445fef2e6a8e4d47d64f60",
+  "d810206e49853c26044fa48ba75e07bbafa97fdc8dc32601c8cfad04ef377f4d",
+  "6fa76484365741854a957da01ecd3ea301f6476800bba52fa461fcbc1201a81c",
+  "14f0390c511d58864de332095286ddda87b7b69cbea982f33f7b75b6eb19e407"
+ ],
+ "image_digest": "b3ae78dd5320d211be042ab1fec26d4293112666e7a7bc6f22bd9831e4c9c3b8",
+ "files": {
+  "states.npy": {
+   "sha256": "a4da126f36db41918351e676b0d3a967824c0e4908e81986398816d7b34ffc0c",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "aeaa85127e0c5e3cdfaff4643e40b17408418d8b25ec7ebca988557726eccc45",
+   "bytes": 335056
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a cat sitting in a car seat",
+  "negative": "",
+  "seed": 366109803,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "831581f0961a51233a780909ebf2fa031e31479cad7aca5e896b3a8af075038e"
+}

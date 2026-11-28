@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:57+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 331,
+  "text": "A bare kitchen has wood cabinets and white appliances"
+ },
+ "seed": 1640136780,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8601,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02867
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "5894d67d3e4d7323ace8222ad8738d8cf7dd965d89da05947007a60e0cafaebc",
+  "ee0bd17af25b079959dde951fae51b6232f7b6e2f6deb27635d5df6dc8f382eb",
+  "e597ad85ee6d1295ae8fb4198e210b2862666ebd4ce2c1658801f672d6c3f727",
+  "63ba746ef34ac5e3026daf9359ab1ee66f3f3323f6e16d63708bc73b8076e9a7",
+  "7b726e358e1a545674a28eba20ee23c3397b475bcdaa189e70e3369deeb9fb7a",
+  "97dbcd85239e6c46e5edddc84d7dbe15d807de37d2ecb27a976cba49fad7954a",
+  "4cd44d303d6b347c34c5dd5e1ba4d654ed4061c31daba6b7a6754d4cd6a630d0",
+  "1216a79131d79e1fead045585a37fbccf641cc60aa9c6681fb2b3665a29feacb",
+  "e8ccb351cdaf578fe08cb87fa1c1c50bb2ac230b3ca49a402b16cfcee390913d",
+  "d7acb8446ca43ae9d0a09b993635f2f5c4f916d83f4adb39c1129c13abc4bceb",
+  "1716581a77c80a950b1503a055ba3cf2dd7f61d45b93aba7788d4f545c58eb21",
+  "f2ef01ede70bcd003efb2e46fa1ba82d576a993c231f2f41da8a404ce5b3363b",
+  "ed9ce95d04974c6a93e796d2400ee492f4c992aee95aa1ec21caa815fa14018f",
+  "83a5ee61ec6917159a07ea108fb9d60cb36f5c06f58b504f589f64e719ee2745",
+  "104145020b643fef97d073d166643344ad30381166ddc7b88693ab7e0e906aac",
+  "b7c8252f0b20590133d7e56984fd51eb0348562af03ab75c0e7be1f906c75f8a",
+  "9cdda3f8a1bb0011530ffad0d2b547653b2c3e5e45c1eec3254162eb07d95a4b",
+  "5501da986ee31dda09b00ba94aefc6f0f99dccc17893b428a2d4447d59f25889",
+  "51c381cc6a42ccb2da9b39c9d13e5f5e82f291b5e4536418bcb87e046a433125",
+  "df4b04b892ff5027011f9b10cfac50e9a438a91bccfc05954bb4b99336dc76d3",
+  "36ece4fbc19da590071343f6f12e1ce01596a6541d91fce0360b44eb4f995918",
+  "3ff03b4f829ca54709c96594a92f1f0ed7243dbbf3d418b39187d166154f3164",
+  "70d99d295c3a6141fc6951253ec2aa084a59c11376ee4fcac258c98573146221",
+  "2b67f48967c2d407c379146818ed610324c4b27a4e1aed5e158351d60bb8d471",
+  "d16d13e05f5644eb2b59115276af99fb5df6d5c4622ccf91fb7b738724f772d7",
+  "7cafbf5b8e63a0ad7560944481c95f7ceeb0dcf9f5499a20c84475b979abbb85",
+  "bbdc8b5e3c7fcf5d153ffc6e3c82e18bb9d1f31e96141b7d492784f46414b5ce",
+  "7ef5dcfd04d1cf4f1c05ceef3d8ade9c7975a05ec0ae735a01533aaba1a26ca3",
+  "5f2f203a15e9b990928686eeff101f71953459b0ac00fa535f76739685b1f20f",
+  "33b328f0e0fc87eae859ba758376a6b01fcb7b7b4ccbb5fc7741e035520d3651",
+  "4b38726fc6f9f3baa8518869ff3e588bba269ac76e58283444d88a8918a8be02"
+ ],
+ "image_digest": "579b677e8374514ef81880a6773ad4f3ae58120e022099b895c4a6eac1b726c9",
+ "files": {
+  "states.npy": {
+   "sha256": "274dae891c703a35ad98e96d434de9bf2a2c020418f84bfa3f90f813d2176b6e",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "ba980c2035215cf99f62d54e5da044399202a2d8b3508c3bc5b9220740aa3771",
+   "bytes": 336417
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A bare kitchen has wood cabinets and white appliances",
+  "negative": "",
+  "seed": 1640136780,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "31ab74eaa11a581433309ae2415974f136906ec0fab379bd06f37812331b1c8c"
+}

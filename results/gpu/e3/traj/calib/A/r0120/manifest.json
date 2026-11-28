@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T20:59:01+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "calib",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 120,
+  "text": "a stack of three red cubes with a blue sphere on the right and two green cones on the left"
+ },
+ "seed": 2646727718,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": null,
+ "timing": {
+  "generate_s": 0.8295,
+  "decode_s": 0.0627,
+  "s_per_step": 0.02765
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "d614bc79748d6fe5f44a110910c859d3867583dc22568812601a57596823a55b",
+  "f4c62348c64fb0f212e059c462da96bb67f19b4fc6c22ae8a82a5926bad12875",
+  "76b8a3bc387e1c6870302bb2c0b05343d714352cc171b48708e4c19069ad1d31",
+  "37bfb590d5b930d93c0014e4c22864aab38410463512b6f3571383d62f365e25",
+  "73a232cdd60914aacf97d0e1834d2790858d06260dd7572b3b6eebb332598f34",
+  "68a00336528af7ec76d949234c985c1800bbbf2a73f7f1007f05b463f57280c6",
+  "5e6ab2e064dc1b26782fc5090694e66a18c9b73e1446690c0ccbe84c03814485",
+  "8217678dd203e5985b64dabefb6f94f96465781781e09b0b1dcbadc1701d855b",
+  "f5e2a921176d30cea9f56c1a26e1f5ee3dbd950e2be6646745b7773662a8999e",
+  "cf8fb246f4283aa221bbe6b7974a8826fab7362e95a285e928384bad8329a812",
+  "abd705669478401132c78fde439b0fc8066e63a23b70e60400050912a73f6d7e",
+  "e27b183ded3f785ce5ad90a4461d8f7fddb96452365ca6a35fb42433cad163e2",
+  "da2ed64ff0219c4b27a94c4825485954ab57b9750a8ff5ce9d63d51d45eac8ab",
+  "d155faa84b6f1d004269d71cdaf4751cd88e7277dce3bf84162e3ac65528bd6f",
+  "a4b05a8f067d393b9bbb34fb1b761ded41730a0eb6c2a6ddb994562b4a0a29da",
+  "cd4d0d3bacb680e2d451e8f2cade97ac30196d0abc63236074eeafff4b1f8346",
+  "cd6e6b10764c5f3c334bb6d9dce11a0372f078b3775e47a8ff5d5cfdcfb081cf",
+  "75e8f48295c4dc81bbdedb9fa931408cad03d0cd3c6823bc1591436167285c3d",
+  "624dfa1db17caf69927504ee37b554c7b03f0ed66475f331fbd45b4e6aed01db",
+  "ec8922aee7452bafd95be78c32b55bd7bff7334dd4ffb9628f568a459477232d",
+  "46ee0785d70bda2ca2d1373dfe71f91aa78de444eec22c3239a9fa3c9339b6a2",
+  "ba881ac6bdc81023417b73b8dbce7dd25346c9ec7707e072808fb34ab827dce5",
+  "467063b1f589ef188799cc93c86710081533941b80025407c8be092f29e683e3",
+  "afa2bd6ad64cd5f6324b9aee78cb26e29b013cccbdc4523b92241ef1d156ec2e",
+  "d343846ef0a2136e78cec625b0d23a5ae1228b29e832c5fd29c71394d830a7c6",
+  "87d91a122301c598215e4d0ca53365b63d94bd0997eb3d0c2406eaa3ee9602d0",
+  "789c2fe1a547fa18adbbfaf481a336111aeb498f0bb26311b6cc70addc94127c",
+  "a07169fa7ef24379686509290e6f3fef3ad102c68c06ffd1ad775fa82ce81e20",
+  "5e7fc20b72c2dc743a4b01e4c856690b396e732e7ae3e5e0688da5f7d035a2dc",
+  "a62ee3da38bdee3649024e6d62e2057a1e211cd3032686a51bb1c9ba552ea64b",
+  "36b72f45c547705457cdcbfb2689b5f8e121b16974029d862055844d73db5295"
+ ],
+ "image_digest": "61129d55e9862992ca2d264636f90d0219c1cd13d77c73987d13597268c942eb",
+ "files": {
+  "states.npy": {
+   "sha256": "7c4d2f73bc6c89a29ca0b09d05b28b37b88dae68fde6aead9250a6c6d3d10802",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "7e76a375dc27978a1a7c57a720c7a2ba2194554a4e4a177b4c7c36eeabe1e618",
+   "bytes": 440808
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a stack of three red cubes with a blue sphere on the right and two green cones on the left",
+  "negative": "",
+  "seed": 2646727718,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "07c5c86a49cc134c19a7fb289e5a5d6ab6dc6f4d269fdd5c20636dda2475d7d7"
+}

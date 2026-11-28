@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:19+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 374,
+  "text": "a cricketer standing next to a wicket"
+ },
+ "seed": 3079291183,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8469,
+  "decode_s": 0.0617,
+  "s_per_step": 0.02823
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "b4dadfb5fb6962a476336c3147740d1cfb7388df272d14c2051efbb8b1ec4b76",
+  "ea5d2bf16b25b51b27d4a6b1ccfd336e7e154edada58f56c0f4512ae3ff1af3b",
+  "19720a95da7b9ec5d1dda129227942db913d4dd374be8c1ab7c03efa4dfc9ab5",
+  "de96e4d184da0da8e8b36dacf245e9c1ec6f827f051a59946371b09187fbd09a",
+  "24b9441149aca093be52626b50be51053af947305a315b194a540eea8b877c0f",
+  "406a15a11791eb8b00e86fdc6800c033ffa8f498fbb6d32eae90b06b82bddc7d",
+  "6f7dc287e36cf4b07e81ca87de0fd96e585eda5a15104804ace6b7b004b563fd",
+  "c6cb62832d587b658be813ca46b9a2139b8841fa71039d6f8c327383c2fa6037",
+  "4b6723c5100d397e386e985b87e9896bad2c646f6a4b0bb22415f359be6b0a57",
+  "74367bea89c77b2b7b958dbad278169d92dfd243c5cf11b60eb2bf8230edfe9b",
+  "97f37862faf1b33ca23007faf13559fbe9b241f9443e6a99de392141ba337cce",
+  "c5658a5bf96a491ef1b5576fd70780bdb13b4fddde0983134cde12ac0ee5cfd1",
+  "ce00eaec8ab9159764bb2cf2bbbbfcbab4056a3fd970663cb6602b031e9ef00b",
+  "7f451089686d3a5334f419c022973cee197841d463eafcda510ab5679ad4e535",
+  "6bb0cb6d6ff4fd8874d7bc017443f7ceea7b0d1f2feacc53e7940c3e1c9a49b7",
+  "9bc01866511e814c2642528ec510c03c1e23a3294d7d6c22ebabc333bf71e220",
+  "e432811ac53e59f4a81a84d96748ecc7537498ce78cd25c0544cd5d0faf1c7ea",
+  "205757c70847400789dd75391afce94ad60d163d65d643bb274fa6a64cec19f6",
+  "ea5bceb7b96656693a5d7f7331d99040cfa551aee9381135f910b16f5dcdb837",
+  "f53d94b92fcb58369d9ea7c900e828dcf33e67e014f9e5da26f00a99bff5b1da",
+  "7e310c5d1c14d97768ba645aed1fe5a60cc4d2a4c5a88815b66cbf986238cd8a",
+  "19bd6dafccd51ec71a3c4361206e6aeb31022518f8d603fdf0e33f0f4726fa4f",
+  "04c211d420c3cf3ff97090dc3601a33a91e8f2300fdb3455f98da4cfed470a2e",
+  "ac7d41d3e3638e6d4e3d282ae161be854305866093f2e63b0e46cf918e0f2800",
+  "9ce362ed4940a31b49573eb5794ce950098976cf6cdc90224e6a8bf826b18d44",
+  "1208721c9afb03bf129130b44e8c30301aa0dfa4759264b578bea3b85e5bc246",
+  "be7265ef28938c269d423bcf681276de7e2987df11b9627e09410edf469839cc",
+  "86a5ca4fb6a47216bed0ae3ca2fac4e62b0e592490d50653c226ec8962ade844",
+  "0c2acc49cfcbcefcb591de9d6bbc535801be595acbab8cefbada1ff75628df90",
+  "217875344266770100b1bb3f1c0e217cffdd5cf7624eaa4150d49b86016a409d",
+  "eae9ce22069b0a769449ca2fdb27801ce974e0e390325631cc04292f6bbf26ec"
+ ],
+ "image_digest": "21585e1877a81435a6470d7af12f527cd0e1e5cfaa787c20d479597f06a40de3",
+ "files": {
+  "states.npy": {
+   "sha256": "0d4d20a2160a6c7229b5a1ed1157f0d4070d8bf58b850a95d8ad5c2a44bc59b3",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "de74fbdab3610e06be08ebdb798fe9912bcf3495c86bfeab26c08526619f3d15",
+   "bytes": 389359
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a cricketer standing next to a wicket",
+  "negative": "",
+  "seed": 3079291183,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "d451acf63f845997f9c9b98d8acb4911784b703a311f59e597891211d86d79f8"
+}

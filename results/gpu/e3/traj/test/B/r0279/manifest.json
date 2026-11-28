@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:56+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 279,
+  "text": "an abstract painting of the Great Pyramid"
+ },
+ "seed": 1807971864,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.876,
+  "decode_s": 0.1012,
+  "s_per_step": 0.0292
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "dbf0db099e7e0aa408f07a37adc12019bbbcc5d87bcc82e113fe493f70da7913",
+  "90cc97d84dc66a4a4dc309d3416e39e51128dfe9906295933d46ce8e30cf7e33",
+  "028e14dc3133ef34b35a8466f0e9dcea120711ebc4835e4ef7d863e5fd536176",
+  "c30d4a353892e6e9a09d21242eb6fb6a68558c89e31e3fa554e90d26b0860b47",
+  "2d49d369fcee3bdd978a6bd16867cfb5067be2e9ae6edbeb3c543ed907ab417f",
+  "7128f3f961cc0bf7d7676d89b363e4d18b3250396726503ccf70cf3b9a7537c9",
+  "51dff2846da86544875f19cd5768e9719619019837b7d2bba5b537c81c50b11c",
+  "26fcfc268ef862ca8e5e888458cdf2d716a66bf9637e1b244e8932bc84ef6587",
+  "09221a1030125424b338f0fdf73baff0ed5483ac0b0e2450b5a6464836cd1bfa",
+  "9ec5aa1599b61c1e7e99b2158656bfc085ded1e7b63f7451b6be6eb28ebdda6e",
+  "c86ea9a0adf8a16d3f4949639f5ec988c7db10a0d42bd6d0c03e8999ac0b475c",
+  "230049e33089af70fd43e50852ca543da28d8203421420fe292d14cf380f9127",
+  "27e11f218f6a009392c35548ceed35c53b7d9d49f609507d135f9da593ddec16",
+  "7a36a522cae67ae00b9c1eacebe14d8fb4439991ef914eabeb253ec9581ceb7b",
+  "b1c36528747c33588ca554177c2bc5fd3ad9aa22dfc4cd91273df82d0e7e1e2d",
+  "4c8beda7be97754fd45f025cbbdbf54475fb1af450e78bd0d33193c6ca4f5a91",
+  "36d041c4defae88ead288c520915f5d9d8879b6f6327f9f213f3fea7e3be772f",
+  "70393cbf3462ee728932998036a3c2059a778996aca1bfe232ae82dcc4d53140",
+  "0abedcc0c0e3ba0cabcce13115ea41aebe417ef7d3b3a4e274a4520ad24535f9",
+  "dcfb46aad8e6b4068457050ce81d577b20cd48a2bcd9b51f4e753979ff84bee8",
+  "390038e22291dce83a40ccbcd1ee567ea06a922699bb0696b5fb3da5f225c551",
+  "929726c77a694a54f5d6971e080a073c2dd34391aa61be194d735573e32e87cc",
+  "dc825a460c750918c37576123ba220a1a62322493f12edd73b32f4f1502e450a",
+  "4c42ab4cf8a448381400fdda48b5f01cf9d2e530de383f86707255a74de34c41",
+  "51ed8dd35fead9e02b9831103ddf3412aad65a2ab1e2d9740130ced03267dcc8",
+  "9830e9cb0f232c19a651d29233d67ed3a6faebdd0e0faa7c5276cd395f4e7216",
+  "14c464a8e0c9b721691b97dff94ea417bed78e54558bb0b211656c6555161c37",
+  "7c9297862efbe53bd252d63395f1cbe37174cff6a4b700d8c1ffe08c0354ab30",
+  "f9cba08c39bb16a04e00fc7d30a2cf5563497b3a5b69ceea60609499fc3a8cb2",
+  "f9e38d38f941d48623d3a702bb9cf16caffb56aeeaf6d3a9fa87ff55f63b6e91",
+  "67dcc817414d8d2f605aba0a979120a73e86f4bd05eb447f2d19bcae19153d97"
+ ],
+ "image_digest": "98395bc31d52fe09f412532065cf1c6bc5c0c34b82872438198e0568fc9d070e",
+ "files": {
+  "states.npy": {
+   "sha256": "61c9e30ab3ed2b1faf72ac7cda5d683250b578d9c9c48e790339558b82dbbdb5",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "4124a6d7bc09dea066d9f73bcd5e2e6d9f21a2e15ccf7bdcbe1ed8f8817fc472",
+   "bytes": 454791
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "an abstract painting of the Great Pyramid",
+  "negative": "",
+  "seed": 1807971864,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "691f36279d828a9b3c1299dd425c83a61c34a100c63e9a819d4efba716e558d8"
+}

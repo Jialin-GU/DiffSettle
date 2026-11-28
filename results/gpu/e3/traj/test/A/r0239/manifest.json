@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:43+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 239,
+  "text": "a woman with long black hair and dark skin in a long white dress"
+ },
+ "seed": 895685008,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8735,
+  "decode_s": 0.0617,
+  "s_per_step": 0.02912
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "956d36c99f8e112be6c5e8350edb21e683ae3020ec27095fe2e30738040b3db0",
+  "88768270904065d51b257970288e913f576e6706d1cfaa0ddfcf7986169bfadf",
+  "6fa787cf9462404fc37c75fc2e7040765d41477c372ee957657040097582b5cb",
+  "11a6292b9d31d0adbd3e94ef9574c597ab1a3dd5aa787722261cc600fdef10f7",
+  "370d58b2a2149ef7e3fe04cb8ca8e0b4855343759e0df22be16364479604d4bc",
+  "25e8995ec81772212e9a8156f02f5ac18f402d7b70a54cd051de434e61d377c0",
+  "d31c4fb277aa88b0408687219fa0dfe9cb2f89fe70bf4459d8f4fbfe81259f8c",
+  "26173f9e3565e2a1ea3f46c762b365fdd2e1f4f865f9a7e3ca2ae71666ca74bb",
+  "22400908556eab99f7b986ee75c950fa69e8c88fd867810214b85d6198ab81c7",
+  "7ce25f168f23de7bad6fac9f9c83439a50be622d21a2409634d66504a6b56231",
+  "aea222ebbbf862746268612fc10da4de8959eec7207fa53a775b9755ba15804c",
+  "4e7b0a1373b86862e00e1defd6a62ab214ab8b33762f24d42783a96f45e3552a",
+  "d2b603d2e0d34bbac865dde9f02fb94630010e60fead61b9d329dcf50260afdd",
+  "3b002c82f82dc52f21ffd28870dbe99482523078ce666c2cdae540d9faea086f",
+  "da4e2c6e4b4cba87503d7aa7e00e9820c90dc685c846de2606320e827106f122",
+  "db78db91cd4e817fca47e59bb7cc138a0427d51420cf4ed08ffcafb457cc763b",
+  "9a6278027d8e84b4005e91c17178bb9a92ccd2cb65a75a87cb99eb28a48f8486",
+  "fb0fd374833a82e34f33cb33543cddc7590655d7e531c2f37fe9ccccc4fc265d",
+  "08bb7f113d322e268c588d618d057730a0a84a5becfddf2eecba42a0db414773",
+  "6e0da5e90a0d45475b11d93e92f1d9104556c5bb7a4d48e5031385d883ba0503",
+  "d9170ee88cd775d508cee4184233d27489f5f1d7f022879e3f70fe0de081250e",
+  "93795ee8b20c0231473f17e824ebb55b7fe533345cba4135571c0653d2d4eab4",
+  "64b3f95f9a5616d6ce438aba7732b69c438e9567b05cdbe1f2ce93e02c0d3cfb",
+  "c50b0b163f24460b2dd226f2c9dc1d07e875da1eab1a85d3df6952aeb7a1be98",
+  "1bd2532d734ce5ccfc826d112615b908d877c0b3d5466cfe8a584bcbfc1f73ed",
+  "4128a9c35ded19fc4c51a2ec330751712acf77c8c65a19da842cab6476e1e986",
+  "0470c68ca2e211647f519072a64e0622ea71758bfc41672753964e363082e12c",
+  "a718ffa5b58d21295ae4cab6232a7c29d89562ad6ce966d5ba02952392c217f7",
+  "6a5537592018c0fccf8b4e57840df4d29e81666caebe0e4e897d6c71111d837a",
+  "7107c789dabfc2a1ed43e4fce83f0d97c48ef5b31610537c0dfe6128100c57d0",
+  "10057e3e1dad1944f00490f582a50dfe2eeca4bc8d112b3fd64a79ff9eeb819e"
+ ],
+ "image_digest": "9f8d4c76184e4a35f0702eada4b9233325153232efe757bc9989ba1373bb196b",
+ "files": {
+  "states.npy": {
+   "sha256": "84466f34206664de46bfbdf180c1ab0f463aca12cb1740d36782410612529cdd",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "994d8828660005b4e338a4c8b36bc12768558856c71f2cfe5ad3d8941820717a",
+   "bytes": 424472
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a woman with long black hair and dark skin in a long white dress",
+  "negative": "",
+  "seed": 895685008,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "b5fc8125aa68af44727b955b8738180e75791cb260c4d4820bb8f0207bfe8d72"
+}

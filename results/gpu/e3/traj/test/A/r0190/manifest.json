@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:46+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 190,
+  "text": "a cute wooden owl statue holding a large globe of the Earth above its head"
+ },
+ "seed": 349612003,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8713,
+  "decode_s": 0.0621,
+  "s_per_step": 0.02904
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "9a42f01f04f8155c5be7e02aab4a2215eb187b2673168751ae38f2cadb6196d9",
+  "7743ab06ba093269f8f76f188dab4c0b6b4e0a9c39182d2aa318a8654b2071f1",
+  "ed26d98ea0568472db697ce5d5a1ab80d32db7fb79cd05c2e6c64e9ea6222191",
+  "b2802c5b4155342e3c55a22eba7331d44a935abb1feac1518c71647deb82c820",
+  "444b3d5ee87a39e7fc63256ba8dc807136b8e311e22d207d8a80f5e35b2fe72c",
+  "2431c6d23d8a77c2351afec1eb0b5357fde92868269b9883d5047387997c2e5b",
+  "b749c32b983cd53c41abfdd745119bd018cc71dc469c16eea4756430cbd32ff8",
+  "5d0363842d88eb894d5660301881219d4b042eb4c2aad969116c871ed08934f0",
+  "2a9d7b6569e37aee28bb288af7d2e6f3cbecbba3b4108f4d89d9c1567af10274",
+  "4b2ec562fb7e1dbb1c6c01f53f226e0aed7db145cb60ed39df3d6863832fbcb3",
+  "9875d54f8856aa72c59cf1f882276434ffb23e0c4df5d137ecb4eb27dae99a01",
+  "379526dad7d2d657d4a848beb31c86d0fbf38c961cd7049890b98db7d457c871",
+  "582937298e98959e6fb1804c6689dfc8e1865a8a90b26e9e8ee52a9faf0f9d52",
+  "f14c9fa64a88e01f219822d0371cccb6e3aa4f5a5140d4a98f11978955a5580e",
+  "164bed181ce666e5137ef94acf646173d57581e9fb36310a9370086615d3a991",
+  "5d9962f929f08d4f0764ac46cd837172335dadec08fe774e33db50948e029132",
+  "e6f074b0fec7e9326dd11ee77fa67cd9fe2a7a0d0b8e168b9fd0d5f5e2b6511f",
+  "6f7c6cfb0f4f231a8f7d48d979718dad82bf563e3f668d4d3f307045ef9d7537",
+  "dc090cea6919e7c339b0fd6df53867e13fdb8ebcb049e4b2b12159c802e64938",
+  "ac967071de9496febd996d711062902eabe1de582baff4195d8292e188b1a08d",
+  "4d384b511f457d42989e3a7d3539cce41cdbf6d2aacba386f04e6b0de8827f65",
+  "89efc5ed0e6b00dce0e330a8f32ac38ac2b5dd8428b40f232919492c0db44abc",
+  "8bcc13911c9cfe66cde122f5d91634f2ac20bc36b443e0a480243eefc8de90f7",
+  "9a3782ea1d96615e62d8b3811792dd4682da78f3b5f76240a78e3dd98488d68a",
+  "0a3115027e5a3cff012fea22f91364616761ca11f12eb6b9ea2a799f794bfeda",
+  "038c03a486d36838ffc9e9d78c9ca8c7caa73a7b6cb36f2c93dd4fec8fdac976",
+  "e2b599c2b3d04bb541a9e5ea5d00d885fd75d9a3e5c70f59215901fb4a147fda",
+  "bbc23b80c51344aba09ad11c4957303d2434c33a657fd5ad61ea35132ca7c4d0",
+  "a0f5032737587c9ac0b43e48a73d8b5d90fc1048b441c19fc085be64f12f379a",
+  "f425d1d3c8bd4b1603a53b572c8fbb77f15127e2a57442fc838cc3cf8d2f4333",
+  "12d07b5454187a6189c6bbaae6b05ee7b87177449bdc81e5768ee4ba2bde4afd"
+ ],
+ "image_digest": "06a35520036d5c0b4d98182ef771da0d29048c9328c4db8670ce0133dde30862",
+ "files": {
+  "states.npy": {
+   "sha256": "18974061676ee45df12a1322469b33fd87542f895b5de6f7eee5134958cb95af",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "09662e5812a22f5deae47611e735c146b8af26959d489694e319c7a8838ea14c",
+   "bytes": 434647
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a cute wooden owl statue holding a large globe of the Earth above its head",
+  "negative": "",
+  "seed": 349612003,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "48a255e78175f810f19b4401ede8ce4aeb2aa9e322a6254f3107d402f4700e51"
+}

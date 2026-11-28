@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:57:26+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 357,
+  "text": "The Millennium Wheel next to the Statue of Liberty. The Sagrada Familia church is also visible."
+ },
+ "seed": 4262864763,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8545,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02848
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "860ec41196aaea7dc445c8becd2e9ba5f3830720c231c0ca446e5b9ddb76c358",
+  "79a2561d6b14231cf88739065b03d894449737fb4189fa2a5148552d0d4b04b0",
+  "f6f3c1af0ac2c28dddb67da7df4fc650bdb56549a2dc3a083f4502a9a4862d52",
+  "f33c820c420b10e974a10f0ad04f246a620e1dbef00c251b34e49facf7736682",
+  "cdbf146c838c41c32e1db84d076a6c58e8b7afda679d4e0ad24de538a1c7a485",
+  "6a8975841fd43fc2ae5b7dc59c7234792fad747b221d2d18f30c2dd785585fe0",
+  "729b40faf8e93db2405e5e48d8c31947bcf3eeef39d7d1487cf622e203a215dd",
+  "51b7c87bf2146a65049ab45ad22f1fa4c993f0534ac5844b4d323b6eaeb9a435",
+  "828e906e868d6b9f24320a9c50b4ed1d7af7087456bb29b6f43f3714eaa50504",
+  "9bbbb42357ff406f6cec0b86e1385e970f0c924266958429b83ecad505d33035",
+  "af466f8fe3da9396847c438768fe1a307ea622ef2b48582b40281fbc4a85711e",
+  "dc99c27506012ad47422d030e5287a35825322a6f7f2583e5bc0855106051863",
+  "e09774c9b909d531b93fc4bae686d01fc0bb7d150cfc75cc202eda1e5a88c989",
+  "2ca6c78228cf1be1db8bee177c9c908abea1ab7066fcce9d867a47f7b55a8b15",
+  "7b5f70f7fcd0bd5c65852313ad3a9af196e349df5e31e6f46ec4fc5e685584e0",
+  "375df0c3bece5dc7b9ca29c2fa155f9ab92f770d376fbce89a8ef08d3f011606",
+  "1d751f8a139924f434b9eae5d79a2ff998250f0158b1127d80a3ff5e4b6ddd3b",
+  "c3d9aa4a89b4c18996e4ada1bc8219d6768edea1ddcd8ea63ee6947462712ea7",
+  "e185cfd8f42e9a5806c0ce13e3cc042329be160edc555b2fff47adca5a1f7e99",
+  "6506a040de41b1049701c1da0ee84147a166940bf20c88445dbb09ef3365dece",
+  "aeea51e1aaef30dab559f850755a3b5f220bb4ed59432dec8bbded916ee0896a",
+  "41421f867e6339aae2e2a249309c04555fc920583c30170ea03cec6c2cf4b27c",
+  "b0ee48f26ea2e5e1b530508b4bc3396f4b9ec49cbf39397f366a37fd449f1e6b",
+  "5ebceb72fd3c0e0a4f5be1171f24444bc27643c7d2f0bb698b122bb0f970a307",
+  "f809cf22af61ab7f0cde90eb175afc7547e117cf761588d15621ecccef4d90be",
+  "43f8d335ee587860e292de8b1611306f056bbe6f8ec09643b864882787df7780",
+  "6c930418b6e3f30e8e7000fc2f3bab39d71e994f34afc0083d08c7d788776a58",
+  "5ce9163d91a9fd53e2ade9783fd2dbc5f8af7f8de3069532ffb37a9e0d0dfab9",
+  "a2f15bf6b8e722ff4541f9f416d69b7f3062f3a8663cb9ca573cf3286b4eb7e4",
+  "82aa1d3a9101a9d44720e0e20fce91a8ab442a47e803e41453e0f46703d74606",
+  "fe0f3b448eae6fef477f541ffcaf192c4549eef0471d0283f2619e35ab8b7e4b"
+ ],
+ "image_digest": "9ef609341dfeb7e1051874acf831a1f6bd56fea5b73daa373ad3a1a31d708f98",
+ "files": {
+  "states.npy": {
+   "sha256": "88d63e5393750d8374da2cc6276e91d9e6f0b940935e9f1ee69b64915b6707b8",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "c10797b60a349f9057421c74336b7145abc2f1c86145795ce8e08070d2dcbb78",
+   "bytes": 401608
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "The Millennium Wheel next to the Statue of Liberty. The Sagrada Familia church is also visible.",
+  "negative": "",
+  "seed": 4262864763,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "e3dad03b755dae6bc9825f4e33c5642439be32d7389e994fd1e75d3a905a9f4c"
+}

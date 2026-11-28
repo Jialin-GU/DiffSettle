@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:43+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 217,
+  "text": "A bird gives an apple to a squirrel"
+ },
+ "seed": 856294712,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8505,
+  "decode_s": 0.101,
+  "s_per_step": 0.02835
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "09647d9eda3c4b3d22ba1fbb5a446a15f4e3314c5a507476f06354ad485a45a5",
+  "a0ec2f8a34052cd7c76df53797c57a35dae8e68476853462729a40daf13d0046",
+  "1e1d9748962791841b6372ca4237fb887ac45ecf242c8dc4d7d688e238244762",
+  "ba78c14299c3500a2d80ce15c8da214efb73002d880c2d8540ab42efaa35877b",
+  "6463323878ce42976de5fdf8946e4622e5f5f9735890f392254a60174833eb3c",
+  "7ad0d0c75e9796c1da9c149c9a28e51f173fce44694e2c90b725d3bbe5e970ff",
+  "47fd3b66b235d9c9ab543ce0db913cca9e435df5e724ed400b8f1dc36d8a6aa8",
+  "f47167bf4102d7074d11b6b73ee306bb49aac26918346cb6fb94845fb0f73414",
+  "10c43d1dccdba752421014db27b686e42480443bb7bb8ef1b318d5ff08a6bce8",
+  "d954e00e45ef985e73d7cff3d9bed51970ffcb4610c49e8a7fa5a15184020151",
+  "59753cf68c78b863b9631a05d8f0b1da697dc0bbb60273e02efef28b938771c6",
+  "8127b934503026447f404c2cd3b6e29af04955376f58d687fb2e32ea5939f06c",
+  "e68d98667fc1703bf5bbffe118623748fac779e726c12bfd538bd5e40445a5b1",
+  "725c394ee9d4be7598a3ad0adfbc1de4f37092edf126271c5279fd6b1d083a65",
+  "6a8d6c7e03f5be59d356399d3776d80b92a56023237beb0159185ef0885020e0",
+  "4b4df9a8932e3d5f1c8b2d6000cb7d01c4ae73712a4aabcce55e6f53b45af7de",
+  "3f5ae0ae4c1f0fd3dde6ead6abeb359b563a4fbe25dd643eee3d6928da230586",
+  "132c0085a4a1e0bb3fd4071f910aecb01b4c86418e19f665841a889ffb321dd0",
+  "0502b88859983b408f2f880d5869644f6cdb1f9797bdb057756c00d1b1ca340c",
+  "a62977a645bc2694d2492bdffebaa842cfd34e0b1e68d4f9f91d068035661be1",
+  "0a757c8c54e2c1cfd6947cb1ea6f241e98b08b4a128bbfd78557a9c2161322c3",
+  "bf7a554048b20046ba79aa360aae57a422fd74c362f69f909f5e4b0191584457",
+  "be5a884a5b91cfea1af625909cf341331c0024be52160403e11e3b5f6c753cfe",
+  "c1ad6df1bf7f1ded2523ea4dd967230c7869cd8ed1a602a0fa93a897cb6a0126",
+  "cd09f4ef86c95843ca33d5f2c4ce5156dad75b446362fb19976ea4caafc02048",
+  "65741a53ea5c77f15d9c53476cfa8821e7be812291f72efde64506ebfc113d64",
+  "97b9ecc09bba1609b105ced3086ef3f1f727beaa9dce3491cf5413bb03d706ff",
+  "b59c016ff5707d37b5560d02627299d17fbc972a89298b02b12a87133d3dd0f7",
+  "0942e1cb85c4b44584c924cd13c164e58727c795baa2eefe03d8156bee3e7840",
+  "32e6b887c78d57c7264005daa163969c22952a17138d4edab0f685eb9dc662c1",
+  "624627c5f925381b3c12468260944ad5be4be47c90539ed2d0597a2804a0dc70"
+ ],
+ "image_digest": "50f729d6fa2dbffd8471d69b389a4671bf7f2dfa9f38835f221b7173cc0a5c84",
+ "files": {
+  "states.npy": {
+   "sha256": "27a01cbbcbb9e12d61bbc778020e764edfb004f97d2eb32d5f74d66d832d415a",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "b85d0ea9ccde0bf1ea83fd1da1d62d1524a3a86f04844296c970b74a70d93b1e",
+   "bytes": 455775
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A bird gives an apple to a squirrel",
+  "negative": "",
+  "seed": 856294712,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "5f301b3405daa5dc1ed8124a8698195233f5b87e5000f2a105fb3ed202bbfd80"
+}

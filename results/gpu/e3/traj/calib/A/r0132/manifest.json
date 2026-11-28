@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T20:59:15+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "calib",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 132,
+  "text": "a flying boat gliding past the Parthenon"
+ },
+ "seed": 2584215106,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": null,
+ "timing": {
+  "generate_s": 0.8723,
+  "decode_s": 0.0614,
+  "s_per_step": 0.02908
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "8d2da6fb32f2d0d26cadd4dbe4e337f8fda40df737d2fef3e6c32e282554cc31",
+  "92995867714dbafc1f7b31e371c3ac38c4413d86f41a810e0a60a895ea300f87",
+  "826f5cf0bb23cec90aec0c2f8ce26fe2c501aa47023574e078369d3fe0b4ab49",
+  "dc47d2a8cfa0ea93ac40adff093b3ffba77c9ebb5af866aa1f53454ff2b8e8d3",
+  "c2b520f648dd30376e7a504de32d8e16d3d3ac4f51937e4de57854500f4991ba",
+  "4fb70eaecfc547c316b2411e46ce5400e053ac8466d74414c52499954963fce7",
+  "d752f9849ee6102388793007fb4daadb1f5dded01db7df3df0848ce7af141270",
+  "407361bcf3d419869178ac4bab7f24f13e81be09fe3114a2b40de3c0432f2c19",
+  "9307707339a16d016b3afb1c6ce4b8a39508d7ad02570a552ab373a9e90e59d0",
+  "c6f40894e5071a7c3396f8f42dfdf109235281592f4e39cf41f3e43c6da9d759",
+  "9d889815f3619b74f7c86cf5bcc9fec873e89c0fc5c64ad2022cfc613e9d678c",
+  "9feffb767919d6b2b14ebc7b892a868050c6ff5505c1653bd197e0782095c725",
+  "a1c4c2f0be0331ead4abc203d0e9c5bbaaf5346de6ca9f94d169914a97d4de80",
+  "9c4f6ea555f451b0d2e6deac2acb4efec65da643d21366b683d379158c7423d1",
+  "fea118639634e634eb5901e85808c273aa32b4508236692f30dd1f81288db8b4",
+  "a4d417af1521a416b4872d09ea8e651aa84cd77ab2f2d7b1c3e8e288162f6a8f",
+  "1164e399ee401eda41d84de7a762d20027f475bc5adfeadbb1ab31fa3319374a",
+  "8884916cb8392cf515cf1bf1a238a3af05429ae01a7b6a313d2b94273b8ac6fc",
+  "09c8b1ef85524d39cc0b0f05f0153a95b286fea0db35c508358f7e5577bd9a9c",
+  "c89935eedf74f5ccd1f78e803acdc04ed274a725d41c6d8a29cdff810ef1d0da",
+  "daebcb8be79672068fa41584651d9ce3b7dd2e595b5730d6d3567477d95db2aa",
+  "f87cdd60d36de3512b58abfa9001ae5af0c9445eacb31dc2fc77b23a3ef41c98",
+  "ca6e50aa59a1e06088c325c77f890c14b9b1def111d38d2fca996f9e1d458ac9",
+  "31b81bd0c916095a497db0948badfdab8a40807a7cddd3273134ed0a1364d936",
+  "b041d115925dae396542054e9ffefa9a8b3eb88a4ada5f71dc7c6034cba4cecc",
+  "6d2ce1bafed7b70a6efd1c0f28abf2d8e66fc9e65419bc69a3c6c81908aa35fc",
+  "0badaa9e3fb37e269167650fd9c091c239beabfe34a62b948313f283c1df0cbc",
+  "65bcce8b5f62c4e2db697a8b70318d972b5582ed863f456a57a7750e6c6cddb7",
+  "a98b8d2e03e02a70504fef0eb14baddc225abb77d496f90d5e56d8c195d404a5",
+  "676ccf674c0ad35daddeee7685437b4900c74dbbef97884238c5f9c1d075af57",
+  "ce3b04fd3e3e576f205a6879b97e29baeb5dc8b209fcce9b5402448cdcc59d7d"
+ ],
+ "image_digest": "9ee551363d8b0d98b59a2b60fb2b2e10cf2e3eabfa5e8358be13ab7e6eaae60d",
+ "files": {
+  "states.npy": {
+   "sha256": "e3a8490eeb9cc4344f0bcfa834503131922c46d5f4b48e8342c6f68fd3b402f9",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "59ba296a54806cd1a222e15f961201098cc226503f2a3e02ad33b2ac220b363f",
+   "bytes": 407880
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a flying boat gliding past the Parthenon",
+  "negative": "",
+  "seed": 2584215106,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "a1889bbc200346c60469370f876951ed8d67d5832d0c6c394884fe29b709dbc7"
+}

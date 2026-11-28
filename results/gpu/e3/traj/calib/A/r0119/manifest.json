@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T20:59:00+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "calib",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 119,
+  "text": "a wooden post with a blue '5' painted on top"
+ },
+ "seed": 2023037,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": null,
+ "timing": {
+  "generate_s": 0.8441,
+  "decode_s": 0.0611,
+  "s_per_step": 0.02814
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "b3892472992ee480b6417a5a561ecb51ae204df7143c2e8ee0976d3b05bcd70b",
+  "2998721cdd92325c9f9eb2241cd6ac4ebbe274f11863aba21021c8c951ec2584",
+  "1b58cccd2fac60fd9a81ba70d463f933c7ff44a3171872dd41098cfb0079d18f",
+  "c48a545b97ed0a6ddec501b22e40b9b681f364f1133eb9bc231c653ff158b209",
+  "3899e41991d7a57b4da4dbcf98f7468bd39e3cb095a1e022dd2b2dea570a3dfe",
+  "9764f9b7b737cb5f4ea2999681217e33d8b3d60fda7d33bcba0d496f0268a4bc",
+  "59807ac3303e7ed12311d4bf6563a7619270b70aa98b00ecdcfcd9d4080328fa",
+  "0cc8b76f8a198b3129b087e328f1203b7ae33583ac4dd2762d979f4b95a2a24d",
+  "e23bfa03d98a7519958f8d11b371fc7c29437d634647d8c7954561853216d0a1",
+  "c72561e122b590ade985d47ab8a508bf0f370523b1aefe5b96c903f173016ddc",
+  "aed958b6464f6386b5de7676631cba057ca59b7edfa23b89f75d71d14673e66b",
+  "f69d60abd76420c62f19a99aa46f1b33c19a296642b81f54898a9422d635aebe",
+  "ba762a336c1d8b1cb2884b680fd6d4a519d74cc7ad442b2dbe25ba25751e1c44",
+  "012a36cd642df55f85f855a4426b7c31f7cc10cdea0ec4247b741fe8e1f8e5af",
+  "a51cb5a8beee127c6c4398d41db057a682738bd0c5b876f3e52ccbcaa57385ce",
+  "0a3c9e919fda8a560dc0916f87dafe26b6af5a1132ae7d6efa2603bf4e923d49",
+  "7cf46ce76f59695f0c4e86593c0fcd6f17129874310b604592dd2adb22a61d9b",
+  "e10d09a65fb9c4ae5b773e1e6db0bf827c42ef6fd9d26d951687d6d7b7f96119",
+  "c8532486bd327c88d48c59192e9001e142482e8d94daad0ea8ad41e8d0bfa6ce",
+  "3b0814f14935c2e3116c8edc82c9c560a3b1535f480be4c2be6ba8e2edf3bd8c",
+  "41dd209e11e457c40c989a2e8871e8299fb51686f77a250be3a4363020bd9f5c",
+  "df46239916d49b27129897dece5baf3f3c03adb6ace85369f523afd30b1cef56",
+  "946b5f278693d113ddbf4b5f18f962cb0e048730a5c733472a0a1d2f2e159e6f",
+  "81d4f57902d3ec9707e072c1942388d8817a5088a1bf11f9dd5bd74456cfee37",
+  "0f18df566a42bf9ec18b623dba3ba5cb86f998f4a2ec890241ba9cbe205096e9",
+  "e697fc42e28dffde650eda66bafe6460670bb78dc252d406df206b48f382f86f",
+  "07573df95745bd2c826998c2942c0dfc3b18bca459e1815a86236c2d1070d460",
+  "d1ebefb7616259baabdf4e61dba948ac3bac8cc7dc8561b1132776f4cd8fa91b",
+  "174a894f54f529e91b7baf515fe9fae864701357048dc6183e686007d9448b17",
+  "5d44c28725ac9400e172437b74d626a8cea1e9490c49387d961a8d5d73f69dd6",
+  "a9cbf599b79bb92648a448e6b2516e37160c89451d7b54d59eb22e211b029c86"
+ ],
+ "image_digest": "c840c165ea016dc6562c279fea059624e86f507848f7c9537bc8de1f26ba2915",
+ "files": {
+  "states.npy": {
+   "sha256": "9b2cafa2706ad877b1b99afa5fc38feac7b91332682b28264edbcb765cf09fab",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "25d2545c6ef09410bc34eb5a857b16901ba25503079d4f635c4610d7e9eedcbc",
+   "bytes": 333334
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a wooden post with a blue '5' painted on top",
+  "negative": "",
+  "seed": 2023037,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "1da41680227eeb71b0bab8ca3105afd28d738d94cb2f3696e71979fc46f91f83"
+}

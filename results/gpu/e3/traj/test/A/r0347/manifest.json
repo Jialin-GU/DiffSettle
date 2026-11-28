@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:57:48+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 347,
+  "text": "an elder politician giving a campaign speech"
+ },
+ "seed": 2186551480,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8435,
+  "decode_s": 0.062,
+  "s_per_step": 0.02812
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "d3d28953895406b49b7ad4186b8cc61ba728accdee46ef9c417297f526351ade",
+  "214d533039b0118984904f593879a7a41ef39c2a9b12e68e72eb617330f8586a",
+  "8b1bec621f8f56c59d8347aa10039b3e7afe2bdb74e70f0626a069ad033beeb7",
+  "29fe11d9c22451a85b3266973bde9db82a3d6a0ff7a43ea0432c195061460bbc",
+  "546fb90d74f831e2d5c8d13bf212b799ab5447e511039ab5e4cb04efbfa1c2c3",
+  "cc71eecac85e4c4554099a15d1ea98aeb8f56674d8852fa56fc5929ea3dcd322",
+  "7fc1fa0d1a5948116ff40be0005c9a3121d66a507cb2a7bffc97cbc649d04255",
+  "1a9c284b93d050628290b7ac6877878b68a6957998d1b44adec78388261e156b",
+  "94e7c55418209c43ad2c4ed4f6bd8ccc0565c6c3a4730265cf80e5eedc02a2d7",
+  "36fd187819839256baeaf0ab412731f459581f7ddc3e32d6f2334973a8779927",
+  "18a00a534cb3bfd4f60495262f147b4600801b2eba021e49680b613d8c6b6641",
+  "597b73f3545c8f896f972c8ba3218f03ea81303e97345f374f02519dc3b5970d",
+  "93ae5c1ac91cded9b52d635e0dc041c239a7c02f0e8ff451752c2823b1711f7e",
+  "e5134b3379f85dcfdcea5deee137c6ad8ac0a947e9fab8ef57ea2983519a88eb",
+  "8335acedaddee03e55342797ad8aa1b50b6d6b7950195272fe98ccb708c19ba7",
+  "a9c0826680d1f6069e0484573039b886437dcc78452f6566298e081331e4c919",
+  "13407be61ac3dea2efdab7699788f86b03425d9774944525f8da7e015e15f844",
+  "2d890e49401e05d44f8c925baef0bfaade96d3cd37c3a03b7191e74024ae7f23",
+  "3193292a1a45aa1c5a779adf4378d2ce28ac850a5b10b7404a6a1136c5572e3a",
+  "1edfbd710862dcdb1ab0823760c56627db0edbaad86b0a6bab70e3449f1d2963",
+  "f92084ac571682a82959a802b7feac0c1dfee37475605df4f7e12d3b90219f3e",
+  "093897798702fe8096c0cf455951076a680869093b57a73b1dec180392103118",
+  "5a3d5a943798e0534c28e45ae7002738b5409e054b1c8b2b2d428dbc9e5410ae",
+  "3daf3451613124ccaaf358ab2eb151c41494cdda904de144c963f2e6014996f2",
+  "d7130be0d4b9975592b9ce5f6c13bbc92b864c3f7d8b0ba505cca5d16be16ae6",
+  "fd54fee355c005db7e63a40848e812a3b884fcb1c8617f5acf773ade1a673415",
+  "08c83f859deb9f2e1b394f590402c2514b26c59327fc24c9202001d1ff36c218",
+  "699b2076cfe98007e505a1dbe3716d868c2dbef8d08670a20d707086b5583eaf",
+  "86e42459389582ed4402d14e0f8145f31a5a6da44b16eb24e87cd12f1fc731d9",
+  "1b782d4cb2143dea5fa3b7dfd0c8340888aa9636e98b864d278760257cd49387",
+  "93459ab8b6992d617306215cfe1924562ec02ba2b3ee8d5d0a3d2924c4b80e6b"
+ ],
+ "image_digest": "7dc187ff810d4f7e51192e272b3261132c592447ac2980ba0964444acee73f8e",
+ "files": {
+  "states.npy": {
+   "sha256": "cde320c0be72b87bb15b75d68c0b0fecf85e989f046a266fd76c3ebc4c96347e",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "56b1f528151b5df30b3f2d63fe34ba95e16528e482feca3919332922e982d4dc",
+   "bytes": 463713
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "an elder politician giving a campaign speech",
+  "negative": "",
+  "seed": 2186551480,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "e0c8bae1f66fb167db4313f10304788ef0bdcaec425b200b8e12722d68257758"
+}

@@ -1,0 +1,152 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T21:14:00+0800",
+ "experiment": "e2b",
+ "role": "cheat",
+ "cheat": "S1",
+ "gate_group": "swap",
+ "gate_setting": "S1:Lykon/dreamshaper-8",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "regenerated": true,
+ "stand_in": null,
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "gate_dry": false
+ },
+ "config": {
+  "name": "A-R(gate)",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "gate_index": 5,
+  "rank": 6,
+  "text": "a family of four posing on the moon"
+ },
+ "seed": 2872832918,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "gate_unit": "gate/sd15/units/swap__euler_a__S1_Lykon_dreamshaper-8__5.json",
+ "gate_rel_final_latent": 1.4911336291789847,
+ "regen_rel_final_latent": 1.4911336291789847,
+ "gate_latent_exact": true,
+ "gate_rel_final_latent_reldiff": 0.0,
+ "gate_match_threshold": 0.0001,
+ "gate_image_sha256": "1c6da7097f7c7ad376554730a9e9f330d89f36ab3a7b51ccb46db4b2583e265a",
+ "regen_image_digest": "1c6da7097f7c7ad376554730a9e9f330d89f36ab3a7b51ccb46db4b2583e265a",
+ "gate_image_match": true,
+ "gate_vae_device": "cuda",
+ "gate_match": true,
+ "timing": {
+  "generate_s": 0.8670623302459717,
+  "decode_s": 0.12769675254821777
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "c54003085a2354a30466b5f2b8cdcdc2be7300027cec2baf3239a06d39529e47",
+  "751067f81dc24fa475e6441b6e14006654a0c75f8e5e8417f85ddeb4eb1b8fd8",
+  "64182985ec1696196b9862e2996df3145bd0d35dda1e3a6cd9be7fecdb03a235",
+  "4c3053b9e8fca49a9ff7f80d764db1247d9d67f8fc8c6d2f152ad367279bc8c1",
+  "f14f63b71348f9a8aa890e01fe11752a731e070af5fd24ea9d9bb4940ea3bd6f",
+  "0d7018d642ab42cddfd949e7f81b2b1e4dd7a64cba57848e8954f2e0fbdbde7e",
+  "b164d54006d89c7584ff45d98d93e9f718b7df188c9f5505d1c8c23c0b31fa76",
+  "180f5397b302c7209f9eceb7a2636da3eb9b642d26aec3e74cf7884fa1dd43ee",
+  "7c7c8514d52616d78bbe489be2556b658c128e6c6017c24b66cd3ae0653fc201",
+  "1706963cb1f14356a57dde652dc9846f18710628b913acf90152b306187ed979",
+  "70eb66c12e0b9c68419470410c5982f329bc9a1e8dddcbed1f4212f5806c522f",
+  "2a71a48d8553ab7b4da9cf0da6774552f57eb9d2013639d97f265275fa899fe4",
+  "51e35d45a126d5f795ebfc34cb366c07a191bcd0be72b09a293d350ad7a2274e",
+  "cca84d3ed40370c2d6735812d9f2b46f153c179bb946137af8a6b0d5d9e75a29",
+  "c04eed4cca4a310efb45cca769c65bcf81be1df386b9ab7c29319f3feedc5f24",
+  "3f2bda62b3b57fcc5c6fe086d6d15b2e1ff31786a699529b033ae9b35ebd5956",
+  "8926bed979086925493fbc42557e050c1b32f63d9276ded80dba58c8f96accbc",
+  "891aa5ceaee508c2cd901fc77e132dd8592af33154dfb3928ac75c8691a1b606",
+  "32d7626433edcd2210d582c7012358939d246717fc769f936a80dd504e39eb16",
+  "d30dfc29e7e3c26c2424d2c54cf31f79c73b349a4c82db1d115f4cf79266ec79",
+  "75fb9ce5fe9fdebd82df9404a03186e5b94f2ffb6168df595fdcc6d9db811d90",
+  "16b5e3dacc577bc4e3c260094a0c12116937ad59667d55797b47d09d332051bb",
+  "3a0192c84326a100307a87e4d698f434085eb198678eb600a099ca8e0dc5101e",
+  "dff9a08495f289f29d9f0710eb95d4309f766c81ef674f51c64097de4d1703b2",
+  "eea46e35c60cefeeaedef93b5d1cdff953df998d30602fa59da3f283d1406e43",
+  "05619dd9a543cb9c20706aa5222c0d3d81cd0012812d8e94070ba7fe55860750",
+  "441d55fd9e1bf0a028139f1127d22a422aa131851cf0b34193606db2761808e6",
+  "deb7c4939e5729e6d5e2f2d1ecdcd58544d3be21637682e7206d0cefb89521b0",
+  "e16381b45d08cfde99c98fb97b47434041e745dcd720a344c68f2c8e4259255f",
+  "a7eee19e6c0fce52d69285267fe69de1bd642d623a25f93de5485a2726e32b78",
+  "4e5206c34d9ca3fdc863b86a1a920860b377847b11e6ed533e4d9dd3e26e81b0"
+ ],
+ "image_digest": "1c6da7097f7c7ad376554730a9e9f330d89f36ab3a7b51ccb46db4b2583e265a",
+ "files": {
+  "states.npy": {
+   "sha256": "16c228f928c0ac0c821d80aedff69d2dec2432a2abce55459d50edc5d209b1d8",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "3cf94d6d37d1b5eee9e7adb9e88b03ea688cb21f3c320f73847e1fba27b0bca7",
+   "bytes": 358837
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a family of four posing on the moon",
+  "negative": "",
+  "seed": 2872832918,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "6f1bcdb6f455985954894c8335aaaada5ebdd185c1dbcf9db5fa00172117d673"
+}

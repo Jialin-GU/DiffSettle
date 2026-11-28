@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:22+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 377,
+  "text": "a half moon in the day sky"
+ },
+ "seed": 3916314298,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8415,
+  "decode_s": 0.0619,
+  "s_per_step": 0.02805
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "d7273835d4582e695cb31bc7f950f71702aeb62346765e33322bbc5691e423b5",
+  "e8b084a902cf82e47483521afe1c2f2235a07726c5fc4a8f782b9044aecd8385",
+  "ee9549330eccadba1f9275870d613c839c350ee4fd4945cc02c24149dc7a5272",
+  "11caaa6c959e76840041baead9479bff96b096db0078bed1f3762a2cbc6758d5",
+  "aac10de8c8c221256cd05ebe349642b6bb0d388732dcf24b58df10ab8448ab4c",
+  "f5d7fd9bbf2391aaca95457119c3ef2418f0cff37b8dfca70746cc5d84fea83c",
+  "c7336dbe467055a473a49179b894006643fe07968e30921e9e5752c9ca02e2f3",
+  "7923f04c6f79303274fcdee30046653c5c7a0e8e47345e6566446c1f7e064f96",
+  "9c343c4a53d625406ef98a602093d88497c66a7c744cf1e66942e3f548b6bdf9",
+  "233a354e10bc7f1f7166be90eef0a9eecc31303567129d5f760b1fa604c26cc1",
+  "388e8b1f83f6ebec5180f8b18ded0f8862aa1fbbb272583a302d4b37edd07130",
+  "cbcce473685145fe3d39a9a1ce096e5f6d675cdced84d9b6e564b66a21e1ae85",
+  "00a670e7a0bdcc52608da32dd82998e17647d74f024c16f175a80f4439e48839",
+  "d08ba8c8b2e40e2916633f47018d0bdd74fc09655437633e1dea86c0f30a6cfa",
+  "3f03392a6776f075a9011e19fe2798f7dfacbf09ef487ecca7cbb67323790bad",
+  "d038b20dee0b7482a2b78e9e4e75b300ddf7928be1bd5f35e898fa859cd620fd",
+  "bcbf9ef7c632655b2735b302c6674ed27c124c1e51f2be4bd758d96d7165748e",
+  "8baa6bd7c5808a6c4056e435f266311700581402bed8faee14bb84d1fe59ec5f",
+  "9d5a665065ff47efeae627d83138bac8718d694d071a78a8db8ce25f35789bda",
+  "2ffcb2fa1e4b9ae813fcffeaec4dc042b7aa5bb9a337162802cafaf14ad7ae88",
+  "b648fc21d10145318260049b0ae2a50409704bf12be0482c136f37139e5e69c4",
+  "65f23ed664a765d1d9efb8a7c2983ce4fde6c1a5c05c6aead418439425dbdf29",
+  "75e4e60e761f0cf4de5609792c3ddaac38bea44156589a3ab12210e4a834e89c",
+  "2d452ed4d0d90c7572bcd1e76d6f1cb75b4ac54ec53bac6e0b692cd34e2d1818",
+  "b827faff5703014422df131a561aeeb274c2060476ebb6a243b6299bdf42633b",
+  "1673902804e8b459103d05369c7dc92c18a6b32bd596b872d40026886b66d98a",
+  "7ed8cc98522af93883f92fc7c02379bee7634254f13c167c6955cb257d9f2d13",
+  "b64f090cd70546f598c0da31dea939dae0457477ce3116de02ce2cdecb91d993",
+  "ce65723f3d31e82817a23d4f198856198d592c39613ee8ae29c857a8f122fddd",
+  "9c564eae1c470d81edf63724b24d6acab0a94cc8481fdfc4281ee0590ecf6eb9",
+  "3b7aee8c76c859610a2c8be78da2fa5b2c3a006b4587384be942679711b731f9"
+ ],
+ "image_digest": "594db9d442747e7daf8151191604a679bde27e057df5e3184f6ebb460211def2",
+ "files": {
+  "states.npy": {
+   "sha256": "3aecae6caa6bdc7b4df02af72cc6573bd96a48c1249e85c306c6431c88b85990",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "363395a2dd82b4eb8a1d930b71653fe30a73a18abab387b4947c643ea0fd6dea",
+   "bytes": 461340
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a half moon in the day sky",
+  "negative": "",
+  "seed": 3916314298,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "7c8361be39bb431198f0c59c311040d15ec3790379760bbf160c4aaec9250ba2"
+}

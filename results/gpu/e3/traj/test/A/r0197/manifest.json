@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:54+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 197,
+  "text": "a blue wall with a large framed watercolor painting of a mountain"
+ },
+ "seed": 973117825,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.9026,
+  "decode_s": 0.0615,
+  "s_per_step": 0.03009
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "6d1577eb2747c03d6d3daeaed46a0989576b43d4b60edff8752e6abbc4042701",
+  "4d6366386fb75e3a1a24b32c21072cc8a4a0961bc496be12e96c84246c6da8f5",
+  "eb90627c86c4f89b4bf05b6e6fd81ccb297d14dca17ed8ca53a9e4dfd44b687c",
+  "973ef56488f2b13b7aa258ead9c3ea70af199c068f5cc320ebbfd7ce8a5f5ee1",
+  "6b550dc737b0c92822d52e60d75c3777232b3b324c5dc695589707f8088b6abc",
+  "fe74c6eaa0fbb37362a136052587924b7a03f1de5b348f6f8d64c1f3d485845a",
+  "4e7d2515ccd5ea00c96db38244c444580cdd19c4360ef351cc6728c9e505e5e0",
+  "9c0ca4437cf9960f2f9f9939067c37318b63dc885fcc17b95d9f151cfbb850c5",
+  "4e6296e0d8f2114869e859f20c6a959762e0f1b87a70be1c77c8aec41c80161b",
+  "d3fd5abec9aefe2e4507d15d99ae4adfdb5ee7688d7a34f0a1e81a0b2a825bd9",
+  "d4eae4b3290814852f17214d2de15a56bf47cb4e6733c946df95dc510ccd33cc",
+  "8270bc5b9ef024953b59199c9fc890756870030a6f4bf71057232befaba775f2",
+  "343b18080a6c48613d02e17b02e0927c4f8e6fafbe70a13f8bc34e5bc17244df",
+  "12caa15631ca14f1fc5d7f0e8e4e8de36c17f40b1e27069521e7e9c44815791a",
+  "7baf95933f64710a45bcd156526a1f3f4f5aa54e9a54eb92e7bc0f7b8504e494",
+  "e7fcb56b01a71c2b1c98eaa2e8e2af42f756b5a6701e70da2031a6a8f48075a8",
+  "8f76889149996db5d9520541351f869df8ff5c73cb2c372f247d5af1bffc79fd",
+  "3254c404aa2c599925b0f28ccdb84226e5b1fdbeb19198c81dc30ed36c6862bd",
+  "3f0b7584104ed5700e54ef339716d0cedf76c44441a6136802b14252b6f91878",
+  "d8757c189c2edf8c1736c187d826264054a75f99dae406a52cc3c171e7213d41",
+  "3fcd09ad307bb2ef6e3e775adee7d637f93bfe996067caf997262e498bf09456",
+  "fc5a88c47bb113a9aed2e8eb156cef2381cd07c1b62d1fe9a9a10172561b9336",
+  "08901b7f88fd54badc0193dbf13ecdc726460ef0334d0893f09ae23715eb29fb",
+  "51d35da4592a9e1e19d6a42d1c9e413f8916138da638262af0093522603a6eba",
+  "39227b6bdd3cf7cc98df1ce883772464f8118114085cdacc36fce77333d6183c",
+  "c2fdc916bf061c98bc0ebeb4ae6218fcc6c987cd6ddb514e0f99f8216683bf10",
+  "7ce6efff7a18de3465e2b0701b4415fe0b966c591c4cb7c83b1802a99856a25b",
+  "6e7da4ba62ab557feda9e17e8770345aded770dfb33559aab40b88b0b49d1bb3",
+  "c91924fec778bf9a40c60396fec04c8b5aa6dc6eac99bf9f3551b8f2fc77cf7a",
+  "d7f832c639fd8268fc2a9c562c919818796ed20b7fd10a86a3a1cbea0035cd4f",
+  "19dfc334dc3ac56823823abac51420c524a4e12b2d1f3e0866e830ff15866654"
+ ],
+ "image_digest": "bb6581e832a514b27b3d511e4205932bd86adc8a098a83255c23fdc2d0f25c51",
+ "files": {
+  "states.npy": {
+   "sha256": "9f8e613ff5445735cf680e2abb2170c86fd39017ababeea5d97912715c4cf3a9",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "349e482ca2417e07ea0ff814b4388bd0c6239f347545009ca1c67414c0a8786a",
+   "bytes": 312225
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a blue wall with a large framed watercolor painting of a mountain",
+  "negative": "",
+  "seed": 973117825,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "b5a21badbb77cbcaa09193da49571b65f5b57bd8c61149b23bdbf42e6e234613"
+}

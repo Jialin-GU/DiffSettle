@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:57:24+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 355,
+  "text": "a pig face with an eye patch"
+ },
+ "seed": 1293374708,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8548,
+  "decode_s": 0.101,
+  "s_per_step": 0.02849
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "69652e68397f70b6796c2a58d4d10af5debc81833d2a3843e36d28d747046c8c",
+  "ab0dd39b32dd9f28933099b332550af423d83f4778dc2fbe24fa4788458ff1a4",
+  "2c623490911009a5ea2f3a4db7f052dc60820e2e8555de073046883f290a8385",
+  "51c4b486b2700d37a75f97424611b72798ab4a760990c410433f4de6585a0ee2",
+  "b478fd0901917a7236bcaae3983c415ccd2112619c1ce853da77c4f467c7cf14",
+  "8fd0f0007d3cae214d97d353c7c73f1e95d49971f5a2d98ed31d60aa96addb62",
+  "ef8aec0604f089208881a20195186e37f459d978c84308356975967bc611db3d",
+  "b64627a909c8b2d76bf2760bdc21956a54473d30e9c9c95288549cd2439886f5",
+  "3a1d4596468b99ab00a30d8b79437c56725b370a20a945c2a70484f99a3a7c89",
+  "d913179d337f62ff7a96fa62ab312e1fa489c0fc028779c7e502cefaf1b0de6b",
+  "98450fdb631cab2bd974e4a19138e19ae1fc959750d46b437b68d2124d53cf26",
+  "2703982a7a54addee1c5c4797e48910cde5a3172e7b0011a8d71c65b174f474d",
+  "b408df19c900ef57ac4837032d0a50e96a1e7db1f2b9f715ec4a0f3c43d40d93",
+  "aff6c443e058ab7a66c170894446b3eb8a6b8e6dc39c40626b94d8efa6c5d3c0",
+  "1c6c930eabb3790a048ed78cb7585799169f3806d18782543a00a5b15e231a1f",
+  "04028bd096a7d9430928eff50ade81d88f92ac9d29782ae29cb1d0118cafc518",
+  "5c8564eebb6567451152d99451cf2a07df3cb36dcdd7ee144a02752aa292557b",
+  "6263421baf571cd3c535f112c2ea97f6877509aacf6c01c3ed82720de047f870",
+  "0f638acfe3f3a3006792bdf19982c16abfa811355b7cc4695edb62d1f398d5ef",
+  "0ab6ab558c4857f5da4a181da66fc29de248d164693f98df20ce3a3e0ce6cf48",
+  "0da04e537c9bd66df72f85be6ae1078b349f3489a95f6691e677b342e2decbbb",
+  "6e85b165dc3cd05ae79cc13d74c9d52dfab9ee4450766adb6fccd128265241dd",
+  "72e4f966fc92e22d97e6556a3e9c92be8d71a93e69340079e0cb71af5ef08552",
+  "e89048d97cec04a937f053ecb7ad5cea01f63b7f19ee1bcac1970ccfb62dde24",
+  "f86a5f3eeefb996eb0217a1c13bf14a7cba472da04df6aaf427887f45d70bea5",
+  "1b0a8d53d6511cadc8051370267189fff1fb67c9d891c4c7034bf22e4cead78a",
+  "3bcb22adc847fba77991ecc51afa76b2ec18c74d81f159fd6c51bea3fe7b4c6b",
+  "43f12478d7efac1fdc4bf2c469b558a0a10b4bf5eb0f8fe458ef53a2811bb459",
+  "fbe6d59e66030741f47bcbe2a0b56f1bf7a82c5d94369ec8d75612e56e63f3b0",
+  "d03f27434320b035662b9778a64c7aa5f9d32ca5f3fff3f6dd5f679019ddc8ca",
+  "0a12eb2c0e16536a3817ea952b48d9984b4a5223ddb0509258091e42120517f5"
+ ],
+ "image_digest": "b1368074534db830bf65609f3cf735b43965ddee8696bdcf58b771e7710811c6",
+ "files": {
+  "states.npy": {
+   "sha256": "970c5da3332094da7693728b20b1854d5154e2b577e970ca30ac639b2ff704ee",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "b930da9075f45a9a9ee1cd86270d50564171219eb865deedd517df041095a289",
+   "bytes": 425023
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a pig face with an eye patch",
+  "negative": "",
+  "seed": 1293374708,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "aba136c942f66f4a2ed8dff59e0ecd4eec0d267b6167a4a0ed6181a47e8d9839"
+}

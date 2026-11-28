@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:39+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 420,
+  "text": "A funny Rube Goldberg machine made out of paper"
+ },
+ "seed": 3405688669,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.876,
+  "decode_s": 0.1012,
+  "s_per_step": 0.0292
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "b0e90269610aa26d987b001909b38ea145edfaccd31db4581c6d8b8d5349f3d5",
+  "39fd29cab100f5356aa86b598b2c5def6d04371bc9b3897f2db31c55f7676749",
+  "14c5a8c25b3e0653420d0863ebe383fd6bdfb5c465c1f4df4bc1e6a115599202",
+  "6ae5919beb0c2a848fde7df2b79da95fb803ab715c4b5926291d45f3d36c24d4",
+  "e521856c3e4151761009a2f414ec454cd123215ca1c8de6c0ef0129220a99582",
+  "b4f76ad46c4cdc57e7b515c89cfcca2eec369bf96c9f533fc67cd4c9cf600b5b",
+  "b2afa49cef1ee32c8b5b93366a8f98d25324d287ebefd9ed65552ef12f7763e8",
+  "96a9551490384ac43e7c9b6ed6e3aa8c619387bca192c855aa3719aa21188c59",
+  "f55289b04baa310fdb7b28c26a8e09b4561517616a1a265885a7bd7795ec502f",
+  "4d42aed8395af9568074995c2ef082df2aa4dfee1e8c4e1510e6c426b4a69708",
+  "fa06bae1f629502ab7b8b618cada705accfe0a19b9b9dc75439095c1b6d40c13",
+  "16215b33c25fc2c7f89cfcab55ef1ed2b543c2e2d54edd13ebefbf65d0f081c3",
+  "a1b3ba3c1050ffc93b04ca0b88740893eccbc9f9f121351881b066e33de5f79c",
+  "a68d61bdf68bc8b45a5e1156cd5c586c1f569840e97379bfff9ec89404e14115",
+  "1b07c447d16d7015d6446cfe2afc181afbb8ad2447dc23b1dccfa8dd8eb363bb",
+  "6a28178462c80007c62bab681ccc3cdad4205090dcccd0745544c6638b1d46bf",
+  "40b9320b868e8632a3298a4edec57f07a5f7ea19a5fc5ecacae4f03ec8d97902",
+  "2b9026a4dfb47e77159d0ed5dc34acd60b07ecb3f96b088c47a5cbe25b59259b",
+  "66608faa02fcc959f39e2afb40db00006f021b13b7e75e2477b7e19a73b8cb1e",
+  "9a2959f0c9283f8d3ce7cc1bfbbc3c5fd598a52d5d1c9192cdf616bf9404c9f7",
+  "a0557b5c759d181f18ba616360751daab23c5ac94987a5e4f1c82e2faffba35b",
+  "ac131b66765bd9ba604fb207d78ab7e19cb0feb49a6f018f8733367c3e90ca11",
+  "f3204726769725696038fb4a75e3f1759b7f710d2c8ef40ca9111f1c56addbf6",
+  "3975508f2f72b45342f15b999844ec8207ce8cee581a4580d14ff6cd408efa44",
+  "abaecf67955bbe0f401b2d6c932fa098fe198f14316c7f70ae1659a779ebbdf7",
+  "93a7786525c2dc077f1167c4290d7170f16c197a38e3313df340ff82e1ff5407",
+  "6b9f289377fa754488d181aa1f3bf49a4cabc2e56c1cbe9ca910aff5ebfd465e",
+  "907b8dd1a7c71a36f48c9a1ac431e33834149acc6bb6b16e18763d04d95aaf5c",
+  "b4789a973d1240b46b681ed86c1ac15a10991b6160cdab27cbb5728f9fae1b56",
+  "6257a3a366dbc281f34dbf4bfbc8ad3370bf852baa97f55585b4e5067b29fff0",
+  "77b6f063660e1f8c427045d36900efb985bed1a2ab2a5f804eb031f9c6b5bf02"
+ ],
+ "image_digest": "808db0a6f4d4ac227da7a0d24e9f4d3be5c31b527c1ea28be839175934c4242a",
+ "files": {
+  "states.npy": {
+   "sha256": "eb80faa430da13c66456c3babc7fe9e5856d203c85963aad8504dcbc3a309645",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "9ed36677adb305469e35ad9563010b73b4ee7873a2be435abca1b384cbad0edd",
+   "bytes": 289290
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A funny Rube Goldberg machine made out of paper",
+  "negative": "",
+  "seed": 3405688669,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "bddaa87525779bf025ca940c1dbebef9cffbfe6fc8f9b176847a80dc402d0a34"
+}

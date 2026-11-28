@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:53:22+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 146,
+  "text": "A bowl of Beef Pho"
+ },
+ "seed": 4182133143,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8627,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02876
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "e6982927f2329fb71dea7a6787ce9c7ba540d8404ba856eb27f3018b0aaf7a1e",
+  "e5eeb9f4bf65b3abb3af1c008efc40d2206f56e92aeceb30da264e0c4cb5773b",
+  "8d249a7646d7d326d7168126d3a2eaf256665bb03147fbe5dd189fba9d4f65ff",
+  "9fd7bffda7b78239a31092c3ace9a356fc1498c416bfe0a19183dfbbca05d982",
+  "8a35cee1ccd7d9731abe643fe4fad1cd041e4338f9ce41e24d3b4863ebf61c82",
+  "def40cefefa7c829a5bbebf1c9cd89639b4c84ecf482e2d988aa8085a5214535",
+  "77eb4f4cc63acaa16e0799907eeee962943c2d82cd61f97d38533aa904e144d0",
+  "8f72f32b008a55f1894b14150cab26f8865cb6c4b5b54b02d9ea86f4dfa5a27c",
+  "b036da1ac9b5a9422335913c09a45ad3f994e6d3d36ec76f35dce8eedadbb56e",
+  "4587e710aaa9462947e9afbf5ec5679f127127005cad555b3901adf00dcf6963",
+  "d113527d9e0956b05cb9cdd4e20bf033a398d73f8806fef2146afcef5186a957",
+  "a08d6d338e8ed3d63e81313d973424965617e278152ae3034643bc69159ff0b9",
+  "b616092b0c35cee23541003933f190058523c44805e9437121cf2bf34337c4fa",
+  "4b0e4ce3b6c153b7b22d62cef9295adc897b38081ccafb9815a8891c9c62c5f4",
+  "d655912372b4a50a6169abdb47d64e473edda361a4d84e9017b77f510c766ff0",
+  "99039af752b9d9d42bb8f15aafb9f79edeae12394f76ef10a82a5322b123c25b",
+  "b8ba2eb66b0637fed2c79e2fb7119cb0e00b0f427aa073e4af341a94af7b3b19",
+  "cc9044a2fdd2812391cdc0c4c5f5c7a649ee3dcaf7b3a729ef34663eab831d7e",
+  "e85daea633f3c4e7a4e7338022e4d0e7c32a80886920e3315b077ab475a4a6de",
+  "f55fe307ffb69ad19ea237596682a06b483cdd5ce19f9557cf7ad2d8773a0700",
+  "caa0c4a4464b185db1992b13bc4c1cc116a9976a3f200dbd1e3c1f47112690c2",
+  "729c8c0e6bb7db5117b0a672b4ae05f9a031310c0cf7d0bec67aa6a0400e9ffb",
+  "ca6c3338719bfe54f6cefcda0b0d76e0ca407ed14f9d97a42c1a39cc47422ed8",
+  "b8e837e7e8a381987bb0be00b41c678da69bf87f5b82397833f8c71b541eb379",
+  "1f72e72ae426f5d46c4c612ede51ee4a81c6663cdec67692b2871c68094baf74",
+  "d85fed7fb31d503e6cc38f1f08d7c54438ac891be3a147099af4208952dc8d4c",
+  "068ba81ae3f737b02061b07d5e611e9cd7c1b81b2aaeefecc545a65317080e5f",
+  "e961239c7f3e14cacbd22aaf94a9d7f052775b8a97116a6d212c0dff3b6ba876",
+  "7138d4b5bb1c464a04882c05dce682c3756d76cff69679a20383db27f9352fdc",
+  "35642824cad3e0352169f8f8930d7e4418466632cb6f07929a00b1eb4bcbec72",
+  "83d90bfd8f95e7fab71c1e7294e9696530cda51bd4e615d41f4efc3e4cb8738f"
+ ],
+ "image_digest": "e7a22606bde1a66601f98ccc13e5fbd843d8a829972c9c6562861434b2883279",
+ "files": {
+  "states.npy": {
+   "sha256": "5a9ca2e69f39ec34821fcd54ba756200f4f4fac6839a13428eb31bff989ae90c",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "724308c54d08a460870f475b5d86919cd96b02c988074645f269fa786cf77862",
+   "bytes": 465270
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A bowl of Beef Pho",
+  "negative": "",
+  "seed": 4182133143,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "40752ee8d9ed3f9aa6f52e3dbde940e18879f160a7c100d000edcb0d6222b5d3"
+}

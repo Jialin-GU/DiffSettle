@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:32+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 310,
+  "text": "A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like pandas. All of the pandas are wearing colorful sunglasses."
+ },
+ "seed": 1768986391,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8757,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02919
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "7b398a1327703ce6164b3030e54624f1f89676546e77e04bb244bfee03791344",
+  "41a4f8848f0e1b2ff98a45a0c2edfbe66dc6eaee98a41c0fc347d64917acb0a1",
+  "d5adef719b415537e1f4e0d68f94659c0e973af39e796aa336bf760498412266",
+  "eddbce1be6bf43b230ccaf88ef18f2b67b842d8c615896951642a5424fde8d88",
+  "cf62d7248e293f2b9f6bae15dcb31c3f5f17befb5db6acf91319ddc990fc9070",
+  "6e07d6ead3aece8ec33772441cee42a943ae9006395bbabf97338a36d6cabf5f",
+  "584bec0776055c92497a6dbe4599b679ee4c23ea92ec88fcb9a749f4ac7c4080",
+  "8bf9f614cb6e0d18eafeb581ebd0ad9b5b46bae975711bf0c69e1d022a0c3eed",
+  "ee64bf617d7554b6f85fe38be82d801daf9f63e20bf1af7f2c316c26e5f0db9a",
+  "2dff6a8712e9b0450e438319417d097028bd9ea30c29feb26c192798edcda021",
+  "8ee813f49821be726b2cfd971f0efbea2845541eb9ae9c80117f1f530f7cd566",
+  "cc8154cef423451e5fe44ff18b1081d4d10455c17d5e9cdc98a16b1f72d485e2",
+  "bfab407dc7a4522a15d26b8e4bb379be13196176dbf2fbd0e403fa68f2e3e38d",
+  "af504405dcd5a6fc32acb6dc70d78a0480896baef23bd50415395c40f78e0262",
+  "f353786ac26fc807b728eacb815e937c16f363b1923ee1e605dd164f714a05e8",
+  "34d07f66b082e9b721778d98be057eac87f0ae48a5333d1dfa13114796dd1be2",
+  "f87924a52ab0bfdd5d820d4305a75064230fb655902c868441da569bfc4eb30b",
+  "1eff20028d15b6289d11c4dca6dd5ab918ac5034d65b99ba4513a56ca3f20a06",
+  "61977116be35ab400a163843ecb3df1652ba89dbd56bd126320b73a411eb7433",
+  "b341e87a55767b1473fd15f80a7078131be2b991ff6fa75be745160004443b49",
+  "65ffefa1c4b46e14c673b4df2bb0485bc18743e536528b2b4256f7471a0d835a",
+  "c71322c608a411c1fb711286cf4151b70ae7f7da56ca05d7f054a28aaf80db13",
+  "2199da09b0adf2ec168a64c36b37b3b63b825907029f1d5a1d63ab59720cc487",
+  "ee40af32292bbdceebd64682f2fd266d991cdc2ff44c993853cbd25ee235f273",
+  "423c4fdca24533b6fb7212ba92f59beabac9cb53c09a6b3360ce6cb3cf62d7a2",
+  "c18f9c6cefb25d41c2add88f1bcae6f89a741c4d61169416ced372cef858fb13",
+  "008d077a1653676e79dcb42daed288606a83101840de969586b76b3f93c7d5a3",
+  "e083526bc915094974a19449c943a7aecb1bad76f04c9d2e2d35cd48abc50fdd",
+  "d84e1ebc0799a11c4fd864dffb1256b279bb0d8178c8a5a0e3a250b500b7a535",
+  "ca15393a5b3d1094581a56e5ba41edaf9715ea86c95eaab996de78b9cbf1db95",
+  "99410d2685f1fd6f607b71d4220df304e2b855dc74f2443e34986f93c3fc4982"
+ ],
+ "image_digest": "702084ded8ffc456b9310f5e8e922185b957ccdd5bd30e29e2fe91fce099d963",
+ "files": {
+  "states.npy": {
+   "sha256": "6838759503ce1e50342678edc57d5375d36c41ccd48a2a81a934b4ce84d7585d",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "4aeb095018775406cd98c8af346a18f38eaf6855cfc0b7850e1c0399bbaf0b92",
+   "bytes": 212226
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like pandas. All of the pandas are wearing colorful sunglasses.",
+  "negative": "",
+  "seed": 1768986391,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "43a4f98f31a868440fe34efc724fca1034cab57d128bbc77fd962ac36c8098b6"
+}

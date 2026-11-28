@@ -1,0 +1,187 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T23:38:20+0800",
+ "experiment": "e4",
+ "role": "honest",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 474,
+  "text": "a portrait of a man wearing sunglasses and a business suit, painting in pop art style"
+ },
+ "seed": 936066586,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "e4": {
+  "pair_index": 13,
+  "source_rank": 474,
+  "target_rank": 489,
+  "target_prompt": "a dolphin in an astronaut suit on saturn",
+  "variant": "honest",
+  "mode": "honest",
+  "budget_b": null,
+  "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+  "limited_pairing": false,
+  "direction_seed": null,
+  "direction_tag": null,
+  "steps": []
+ },
+ "timing": {
+  "generate_s": 0.8318,
+  "decode_s": 0.0609,
+  "s_per_step": 0.02773
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "41222047490d197831ba217cb7dc1662d202456bc2bffd4bfc3594082191b4cf",
+  "ffcea7cb6875c2e29bf532dd41ce6a32a577672e4a2218f2b0b17e0762a7a130",
+  "9ea108bb48b7a44080e2a7ca58bad7723c2940645b00c02608bf2db563f56f98",
+  "6d88242ee8e85b722755502a0efbb0a62569736a3b0f23c8340c80f6feb9eb19",
+  "02ff5a7d4fe0d3026f8a028a8bf1ff33b74d6a4ec881b057d713a8706999cb3d",
+  "668ee62a7978cfe42297974685fd6e8d76cd5fd009b0aee5152a999f50be2b58",
+  "9ce0db6fe2ba2fa470cbb6f301fa57e0988f4448b88660d6852daddadeac5f2d",
+  "dfe4e7ba77b4e73a0991bbf6906500118eee37937c5e410078c94ca1815e8259",
+  "d810f15947cf5558dc487da63cb0fa11813601e981a432dca5dfc803027a81e0",
+  "0321fdcf380db0639675347ad437eea62fc6fa098e065b075d745199345ad5ac",
+  "173f5b7a2171799c3f3a110d064783cb71551345bf42ccca8d26a8e87b9113a6",
+  "c879b33a27334dbca8586554140f47769d1444d3916946908bc81efc9aeda9fe",
+  "061320f5cfcbd8c493f87b2bb8574d84c82d079ec12cced1100791b617db2d0d",
+  "0dbed03ae557e2563c9ab4189438ace681c06f7c5767ad47a1836247991c77a4",
+  "b3bd6c5f5bd1f19dab48d68c8500ef2ee96b35356dd97ea2f7ba92fd9105d9d6",
+  "976b5d166fada8ae0d324d7914805796058c2e6e4020e4b1cf67335fbaea37ba",
+  "cd7181e8ff185f3a2f31fac63f3951f3e3142f9e300a61d3195a90b81c1914ec",
+  "d497b7f77256f8b27bfccf1e3eedf9d1f5cd64c9b3810248eec95421ee5440d4",
+  "f637ae74d3f21267ef85ee55ab42eb852df84f52318e328698481258a563ad1a",
+  "044788ff2114216147bffae50ecef6036337cefc07c217984a5141f997219762",
+  "a2af4b2d4aa4faae9aad5e9e4b40e42f2f3e624d34df0a7a84bfa1e9d0d1d260",
+  "8cadb0f2a688d43d66499ae1731354d74bd6d275bb5c0f5d618df92b073e9522",
+  "7476bdf24fd6656cca3f04b958b8fa31444440863cd41978bf8326d351aa0321",
+  "20a31040be81026170705538abd579a9a2d63f64cc2b839ed517d73a4b2b669b",
+  "c7b54f4ecdc6f433e89b051e341555243d1b3d41f06f147d73bbffd0453463f5",
+  "63ea8ce4493b56f66c44f998c0f55a78e323bebede2b78695695f0c4318441b4",
+  "54119706328ef46979ae58728b5d4f370655c85ca99b679e2edd351c55730a01",
+  "89c8d429f76cb42e8ae8db1966afd101b4960ca38388b30e19fc6c878e56b720",
+  "34d640a7cea661590e99c84bf57e5ad7c92e7bedbb432f56ca783c54173f0c74",
+  "16d8a03dd151b4693c024aa5a9800151a97509e12cab98a03d03d05e179faa89",
+  "e501e8e2a43e2bb7261721f80a698be358f2a31ce14f04114962cb63aeb93606"
+ ],
+ "image_digest": "448bb660ac6ed57e62bbc8375dda059b177295e6ff937fcd35ae3fa76b698ed9",
+ "files": {
+  "states.npy": {
+   "sha256": "202527d66fb1ba8eb566dd469da4072fe981237a970d564b4d7eb08e883fb47a",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "3858da69b6631f048b938df1290d464e9b514d1bde5a318721f9479eb69d4922",
+   "bytes": 482342
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a portrait of a man wearing sunglasses and a business suit, painting in pop art style",
+  "negative": "",
+  "seed": 936066586,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "62e72bc2f631088fe9343e00811d4a0ba4c6f428c3736b66e3a681008142cc74"
+}

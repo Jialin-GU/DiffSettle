@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:59+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 410,
+  "text": "a thumbnail image of an ice cream cone"
+ },
+ "seed": 2658756511,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.895,
+  "decode_s": 0.0618,
+  "s_per_step": 0.02983
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "b9a32aa2560f53de66976d62488871e1c7e697d109613750ad56e35e070eff02",
+  "5af5c40ab1189965fd18e7982d597d35b71c352e3c7a2f9a0c64454820e87b0a",
+  "191eac01972f57d72ec9ca751fe4bf6ce34e82a085eb6c418a1a80e9e496efae",
+  "7fb9be104f8b49e0abce6d78ddc60750bc4d0ca1895bc174791b43f3e089ab99",
+  "d5fc49c26073d1fac7a43597c0c6be908b6ce0da9024187df5d299fa73c44ffa",
+  "7c3821359f112b412c4b548c63c88512bb897e864f3415d3bf1646eb0ac76cee",
+  "39a13274c281b6828750961cee2ae07da102727f04596ae7677b79cc911439ef",
+  "0b23c35eef8297e78ac00048265a9bb0ec06847c0901fa69836b04f106a242d8",
+  "c85e8924d81b73e73ab5ff6e5b366b782ee3ae0876eaac8eb9d0b667426c034b",
+  "537c583a978b9b088a3ba4e6984408322de7892bdf158de964e3d530015dd857",
+  "eab37c29254d0ca1af73d3fa167d048b81c5e6c8958284779bf8a0eb047a65b1",
+  "d551082a86e1d7433305cace18dc885ca1207cfd962dfb76c1e4ed98c3bcb6c7",
+  "bcf626980cea066ebefb94e2e2d468c98051185397b554083b68697b445b723e",
+  "2005d23955e9f8bfb77e6df5741358aae2169ac5a5aadfa1a4721cc75e95312e",
+  "8693ace7f83c3f450d651615d7e0ec4446c2547ce460fa999bca6c2013052cb2",
+  "bafc5eb91f3a4a7535723ab1f7939a415ac62d8626cbcacaa02774094c50090f",
+  "9fc4d69a37b33e03314b7a5c9e08dc6b908e079f7dab91d878869738dec11022",
+  "5aa6f740a5521ebff52f23cae94dfb6b09ffc13c0df22988249282b77fe4e24f",
+  "06898b47d48a1453ff2eea158f32cc80a7a97e8eb9f9938c677f39fb551b0922",
+  "49d25716d9f9ab6cd2c2d93f69a392019a760f12bd69a91ada0e4a287506e521",
+  "9c7ce64604b0982f1104af9902417c4cc972131baa9b9b4b46d3c84ddcd0d03f",
+  "03531f55ba1057afd0209264d36c120f452a08cebbe7b1c2983d23d89751f7c4",
+  "939adeccb69d6c553c07a4c972a3520e1f7cc0c824ef081e23fb97864c7d221e",
+  "2d24ef2fc19e575a0b88f9b54dcb480f8cb6199aef6a056045669614e48cfc33",
+  "e160c4457fc9ff1130e6f40230330ef279e8b545a32ed28526d0d071c5860fd9",
+  "b15b1c39a94673c0acc84eaa6ca8f7836ea5ccf70ae47a01bc8ee93eb390c6a8",
+  "0996f37ae4c1dff4cc6da2296e046f676b1ef2585bb3ef5fdd1ffb685c715b7e",
+  "b8340af792990796b9a9235eb6b5e12e58729849638cbc941b58266b7fd9ec6b",
+  "49ea8d4981b3ae56b23c6ddcfa9cd6a8957d49908f7a8ed2e8a8f715793a6b71",
+  "0c9ee93b46ef4aa6856677dc17542e9d0b31882e669233ff8b6cd08b39c84d49",
+  "f9ef973ddd115444ce461fa1add61cc89b555fede0faa2aa9086cf3e16c10504"
+ ],
+ "image_digest": "f62445ee0bcba54beabb9f19db4655c12ecafd43f706a31b1b5ca967ccdc2cf8",
+ "files": {
+  "states.npy": {
+   "sha256": "fa90468eacbf1efb02d9e6c4e4590223918593d7304f159137310950cd4836d5",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "63cce601c8474668fba259c9f25304cc18a132dcc4d1e31dec2ca44066a98de1",
+   "bytes": 346740
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a thumbnail image of an ice cream cone",
+  "negative": "",
+  "seed": 2658756511,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "2eb55a965edaf3bf653feb00fac6a1d499a8895f02c29871fbb47538bacc370b"
+}

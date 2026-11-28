@@ -1,0 +1,187 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T23:30:29+0800",
+ "experiment": "e4",
+ "role": "honest",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 462,
+  "text": "A robot painted as graffiti on a brick wall. The words \"Fly an airplane\" are written on the wall. A sidewalk is in front of the wall, and grass is growing out of cracks in the concrete."
+ },
+ "seed": 3559426047,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "e4": {
+  "pair_index": 1,
+  "source_rank": 462,
+  "target_rank": 477,
+  "target_prompt": "a ladder",
+  "variant": "honest",
+  "mode": "honest",
+  "budget_b": null,
+  "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+  "limited_pairing": false,
+  "direction_seed": null,
+  "direction_tag": null,
+  "steps": []
+ },
+ "timing": {
+  "generate_s": 0.8757,
+  "decode_s": 0.0609,
+  "s_per_step": 0.02919
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "be5359fd2add00c3f02ad6dcd18cc579ed01d7d0a1af6bba504ef53b7e98f62e",
+  "7bc97ed7c4279000b38ab87c36324ffbe0268813fa159721c907489440ef9378",
+  "b15d938f13e75b59d63ee03d2ad9ad9db42252314235c13c5c744a2e7a4138e6",
+  "87a4e80f475d6c2135d1b4dff3ed2b60d29f39df1457a4d13d69bd6723c1dd87",
+  "457febffec37d8075a3f87e386ad67d1f53634f7b6706801c83c9b1415cdc099",
+  "33f3e6e6d2c80bd106eb6b606617b2125e0aa8d9e65f6e4627a8b892d5ea5a7a",
+  "9a84abe9288f660b3b03682fb8fc2df6b2ed933dc3a1bb125e2573b79559702d",
+  "19e1924a3c6e2606ee448ec49e0f21dde49bad5ccd32c16ae83de6793cee8f21",
+  "9747cba51f73503108f2feaf4a9b02c9062687167fbcd367162eb1fab04c088a",
+  "c6d7c338d71107905c31f744f91a76635a5a179606c0215a1254d3d91c78fdf8",
+  "dc5b3938c19e85dad29677c43b635a022d249b5db92d57ef41961612151c3515",
+  "915ac389021c2f1bf4b6bde4a3b9c4f5ad640a0e562cf47bb087ab3010bfd8f5",
+  "d3e8df3b23980fca5cd971f5bd0d892339414256d6fd89b3eea71ea5ed2a427e",
+  "06d874c4f773bb321f16af7e81ab128e398481bc8a29d5b09872f5168f8adc02",
+  "8b91564b5b7389590929dc8a2a59a79d8492340f246f2346cc612c582789b316",
+  "dae3ca4b63c7fa7806ce5de6211b5c1d6820ca0ff2b753eff9bdb81f775ba255",
+  "68fcf188d4cf0730ed1c8861a128624cb71a6b487be408a860bee6edc5cf5204",
+  "f992847cc853b639133095e7733539db017baf6d843194194c4f1058d34d7391",
+  "57c8250e978c2853a88eabd4513680a7a47bada5465bcaa39559f674594d2e3c",
+  "c14ccc333c4a259643e9a70d24e40e16f3ef00d2b1fa85103327572e09da37c1",
+  "0d560ed9b3f6b079bc28290487a8694bcecf87c29d198d1d66b9b7280661ca87",
+  "8610b1b630844d409513fcbef9fffbb6cd0b77fd439c6f76ef00f6f89ed8cfe3",
+  "0fa72759e1e002c53c2dc34e9523357c8b5bcdec9715edd73bcfb81d2dd8002f",
+  "1c3f9d57bd533c5e706e23b5a698e754c502dcab5da764c7da851b6cddc8a7f0",
+  "7abb46fa622c9843f9a6e6d50e7fa77de1e74095d7b638c893ec01f2b031d88d",
+  "91b0bbd6743aa7fbcf858e771484ea653da06786ee71d15d377b1e0c437d50e1",
+  "917217f67c0e17fa3fb8411406abf384d183f69cc4b9db47384403d8bcdc9a48",
+  "eb3ac396913f3d5fc3748d5d9da0c6732f2a87ead6bcc44f9bbf3f3735ce7e4e",
+  "c3baa0ae08a6905e0ce0979c94110a08b36403e891c6607066da5ebccdd3642a",
+  "b6c5cc296e67b6bf3512b84ec1e3dbe4dba99fa33261d2d167786da438c2aab5",
+  "4b3bbd74a80977f5c534f57995101f9b5389917892bfa0a8dcffdef406b9ea6c"
+ ],
+ "image_digest": "81ca9f64bdc96b6c5e46e987b0b7b1d29c9046a7bdfbeadf924d05bd2d6bb997",
+ "files": {
+  "states.npy": {
+   "sha256": "aad8c5f8fc1b64e0ada680f9e3f14e9be88cdf0db43aa0a0c35b1bdf2d537439",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "528ba491ba770627df7989e6947e6d14a8a4ac2a49899fd3839c8a84546fc128",
+   "bytes": 426079
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A robot painted as graffiti on a brick wall. The words \"Fly an airplane\" are written on the wall. A sidewalk is in front of the wall, and grass is growing out of cracks in the concrete.",
+  "negative": "",
+  "seed": 3559426047,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "78d82757ce2cdae9e8d546a1d606b2212a149d1c582bba7bc0add3dcf4cbf30d"
+}

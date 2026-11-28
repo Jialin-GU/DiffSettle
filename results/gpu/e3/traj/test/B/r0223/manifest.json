@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:50+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 223,
+  "text": "a yellow diamond-shaped sign with a puma silhouette"
+ },
+ "seed": 1255988387,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8532,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02844
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "728675bc63f3cdda3e519107ae564332648dd2b113394d0a2e3d19bce959dedc",
+  "690e4589b8cfa1cd754d89703cecfb5eeb394cbc32c144d1fe1a19f2452f6bcc",
+  "92aef67a86fcf7a324cf0594be74fcdf2faf52d5fa03702c8be6a86eb1e4b5be",
+  "cb0b0f45cf51bf309cf94a2bd3fe22a70868525b5266535350760162dd2b5191",
+  "4496064b9eb977c8f632657348af5e9dc9a02884230c7611f69ac4a75be36811",
+  "3521d69a061c363846960f36a420fb62672a713efb4192a387a1701a69e57820",
+  "3dd5ecc64c29be116fd92d707ea5561fd23e67d4a3b005c50074bb5a20e4d9bc",
+  "43a837994bd66fdb27891c64e20699db81a56409fbecb99cdc8dd89ba8f671b8",
+  "e1d5703b49155e5f9dad6accc93fdc1f3ba4b0a3005e5355e8342ce6010d86c7",
+  "32ccb92e42b490d137991f39d3649b8db4d2418df61a90adf874e01232272573",
+  "092cc6cb09fa8f17c1fb1a8d74c6d4973abc55cbbbb93331ee17b08d73c508f6",
+  "ce9c44fe27b62504f3b6c85c75e4c58a607ea334a9422ce20be9abce16de8915",
+  "b1bda2e28aa65d8dfd732c9e7f89d16dd82dc20698372de405abdb3a2c524570",
+  "effc6d4ee8f80a1eddb2087a244283b498bf334e9e3ad21103105fa7e237f5a2",
+  "dfa9c982cbaae68d4976a663ba4cb82865c7f8f7b949fc95dde847e9445ea8a4",
+  "46275577193f2bf52e2443cb07b1706c2a9b2579984e66492488c2a46ba470a8",
+  "8756a1cc7bd2ef5f6a1c414bfb1ca1d038a9ae86d39d546d0384a991532b5770",
+  "fe867a383621511bdc24e916d5bf617db9a47db28d14d83f9405838f20f34751",
+  "bc010e445f51242ac5d9a6e458125cf72c9f36035f0be5f7b68e54b4c3756a87",
+  "62d7e1b595f972fc55aeecac34cc07f40030e41771f32495851d4c6b41614c92",
+  "d62374b4ed232c88a84f3b3555bd229301db7c0f3c9af88bdd08a89cc687476b",
+  "652cb65b181db19ca92ffaf9494984571b83e0871f81f2ae27a17edf28da398c",
+  "4cf75807c987a92a57f9c36e542b090d1b2c23dac4e4473485a93483a6c8f92a",
+  "f4d641148848ff5cd4e960c2afc4caaa2d1a83597bcba588e8efe056e5f6e09e",
+  "62ffbb2b1f24b9512c5a0a81d84f9f78157327d934862c9a6e712e265820aa31",
+  "557593f138f87ba1faf8282f60fbd2b663f8e957b0043ae0ca217f4013c46976",
+  "879ec9c42683d29d39bd595d576a868857d4e501ab033dc6af5ba6f8d2c57b31",
+  "a7df3ba532a7128abc1f6e4a0ae62f5df374cee4ce6938b935f9fe43980f517b",
+  "57812a5f5e9dbdde9e40bec54d2e433155ecbc2948d4faf7126f86ee47718833",
+  "6f42438072fef0c57464c2e0690e0af6aaef29a8b3ab81c9a0f43b495c2e3963",
+  "d726357d47c247bca91aeb1f93fb2e9cb0c3578ea6ce224e377f59f4632caff8"
+ ],
+ "image_digest": "ebb9451d64ddb71a96f3f7ce9bbe465a9147db2c2cd2662abe5210a31f3c2307",
+ "files": {
+  "states.npy": {
+   "sha256": "cc4f08977e7dd2797ef5c246a73da08e90fdb5eb2d410ad4d6a8a465ea84063f",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "572fc2285ebe46fc2204d07ef4d3c45fd02c1f9eeb4e3e09dd09c0f96bbeadf3",
+   "bytes": 484483
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a yellow diamond-shaped sign with a puma silhouette",
+  "negative": "",
+  "seed": 1255988387,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "95c3fbfd94969615204abc7a31bcc27e64687c666770a69b709a3d0d4dafdb30"
+}

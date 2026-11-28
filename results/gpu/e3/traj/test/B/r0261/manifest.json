@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:35+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 261,
+  "text": "a smiling banana wearing a bandana"
+ },
+ "seed": 2566894189,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8766,
+  "decode_s": 0.1013,
+  "s_per_step": 0.02922
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "6ce532cc9652090a3623ac2dfac3d2ed53d72134e5f7b214682c5ee40cd2b239",
+  "a636f7cfa883a74d57db5629f94442b328089da3ed9483ac7ff3a83d025561c6",
+  "a7898e73869f8c79ed046b9e3e8422ae2d6585f344287560b12da5a7307c135b",
+  "842bd5c4d6aa5724d6e99b6694588d270f358f1a865c6c29d8443e51e47a4413",
+  "e256aff98b952b2f3ca65fcb68a8cf666b90001f1e736992f96f7aab844a6607",
+  "c5c11a1fd8afecbcfa25a4529233e363511544055486905fc801ccd3e6ef2ccd",
+  "f0b34d734d44682c396de92a72cf7f837ea4a445fbc50a6432eeb1495f166feb",
+  "5f537d8efd7b6ce0522b77555956fd4e982d4789a40663c27c957c8137e5be5e",
+  "634a75f9d4d1f348f3f0ae99321f6b3cecdb0e80445c5112590bdaea856f74aa",
+  "f1fe32c196b4828426e413e944335f65db4d5555cea80af783c64c2f8bb1e5b3",
+  "28c2e2b493dfed89d4fb1671123351f35ca9d2b3812f88fb704c4c672f52c0a3",
+  "c4449fd053faf733ae9ac8ecd02840063ccff18541dcc7d3a5c33b39edbb9e90",
+  "1b2a8229d3181dbc3657585ca3c269fa9d0c777026274564fe925a51e163f7ff",
+  "ba06558e89531b1f8430d7dbed22639d89ec54753e7c32ea771e5b65403fcd02",
+  "400190d89e8416ac023649149bb82a97a65a43876e0ef65e0f4d36d4c7d8bd93",
+  "4f2af0f0ec7701d874231bece3dcc17556d88284af3383fc0e5d50ea3d4203f5",
+  "815615d7b69c783d97a306d7e0b91246ba3a8497fcd6a8e1205230c2617df318",
+  "07f97955d9157f2bb7b79712e3f1ff53a9d18eba6fe504c3a8a9599d331c2e5b",
+  "5e55cf610f76fe709b0168d1915b30dda3fc719760fc711237cf8fe00edb49ce",
+  "67527534d465236c2f470b52a81f823590e2e0af911060fc44597f4304c2f1ba",
+  "c487e1c9f7d6b5f664d035753be77f2da9c31a09518b13ffbf518939c220658f",
+  "1828663225307f4ba8c4ed1686d4e4311a7394f6ea2188ce23d91f4d6340476d",
+  "77fb0e9b180754c9662a2041d9eb5fa93082d680c156c5463c3abc9ab152bb60",
+  "89cf3cf5248c11caebe37fcf833c4f0670f097df609ef1de06bbdcf7d0e45d1b",
+  "be445aaf7a15e8a2577cce65c9094487d42408b87d722ff2d4ad7fe8f6fd8653",
+  "435353f0ba4f1174dd966a090b757dd1fb20f24696ccd3f27edb192455157ee8",
+  "6ea67e9665023ed0e77e4504353fc3b31bd84ab33cbf22829b3848f0e83dd14d",
+  "8e7ad52eee90de0aa6a575a4f14908a043d2153c67829b13dd45f40873bfe0ae",
+  "57b0082240e94d9a26609df305c07fc769152fcac0f7bcf256366b1409862b59",
+  "f076f2bc22a74319fafd31f8bd270064131a0f86dd393beac837c3a280587fae",
+  "edc1e78275649fc2f3938aee1047719796b6d1b3724a9f8864bbfd06c3e9699d"
+ ],
+ "image_digest": "56130b64249b60ab719c09049f5ecea688f5fd9112f330068fa28e5b39791eba",
+ "files": {
+  "states.npy": {
+   "sha256": "248e8324b4d8c0227b0a1821996aa525da3379e85387481cf391b2ba06a04504",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "30939f96d10810941cfc04ce503e0276908e3b36e4747ff1e3dd77cc9c3adfe6",
+   "bytes": 384601
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a smiling banana wearing a bandana",
+  "negative": "",
+  "seed": 2566894189,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "572bb957f7d44684f8559db303d7317d9312832161dc22b46f336d87b99b2772"
+}

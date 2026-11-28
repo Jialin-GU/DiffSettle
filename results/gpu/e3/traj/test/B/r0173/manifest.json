@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:53:53+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 173,
+  "text": "a volcano with lava pouring down its slopes"
+ },
+ "seed": 1471562947,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8557,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02852
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "e4b4f43110e5885d019ad51df653d354ded976df75a4d5da2f0f989e995b276a",
+  "d98dff8aaafec33d63d22aaa62164d1966fae08a5e679e421303f9902dd6ada5",
+  "08ba02867175e6fe7d7baa941e9b28fc967485dcf119a5b57fbb5956d0d820a1",
+  "38a25a8ff098dcda32bc0f2fc7b5f78d735146a39a8ba7150919b9b93208f912",
+  "3c56defcbd0519ee80fa1f4bf0ce471df896f2ba3272fbdc3a44ce5802b5e283",
+  "7e652f8061a939f6bc0a1fb7169fc419884fc5557ec1e01111e162a861c2c4e8",
+  "cbce7a567f4911ba182f13ec6499a4ba80e4382d86c3a53b6d4f09cc40203581",
+  "63f500989143c42eb7e41ef8dae3c978f7b98fe2b4704af6a63dbab774095e78",
+  "89c56e5a6c5b4a227eb7833fdb5fa21822984fb10730bcb5f3d18d4a025e0709",
+  "95f165a56f077249b2e1d269f796f434fee8a6ffb1bac8dd077585ba717f4191",
+  "b0cc26a9486035eb6e96b8faf5250fb060b3d8a174e5a8fa892767b7309abdf6",
+  "a70b550ada0e2991123b970daa55322a5b70d13cf6fe71c408900fb8efc2cad5",
+  "038149fc835408590979c7f821a3feba0f05d71a76616792067a3a460399ae71",
+  "258fee2a00e8e1391ebe203ee376e7a96cf7be5f7fff30117550336049edc5d4",
+  "436c734356934427a0b6482d7d3f3a8669a4550aa8e0853af66be65bedd13220",
+  "ea01ae7cccc48ff8bbc12c4e725d701f194539d3b2ecaa2e16debac0e9e9e135",
+  "d19a162061b0eb3a090a04c9092fc6131d0f4822a6565a5b0e161b4e19069a54",
+  "5dae0b09b43fb5ded316e556d69e8bd8592c3e4827090428bbd3fc0723503a5e",
+  "029855fb4b48e3890cda8f768fedb8ddade5d86b211e3f74d0fd098e6bf2a354",
+  "f6d4c8060520579e91134bcdcbd3d1869343fbf6339f63da930d1857e00d89cf",
+  "5b02dfae6521f89d3ca0cbe049609bf2a43c9ce095b5914a2e52a1f9b1063c15",
+  "0d05d98ae525679b24c232d9ef15a126fc11163eeefa27b2dfc8552fe2c000a4",
+  "263165987322f9866442dee849ee6b7ffb7e2c5cb5eaae436036ea16be465252",
+  "0aefb0fd16f4b1c2835a189947b60674ce38e079e43ef54414a7516c9c21bee3",
+  "964f8f6cdd1e4dbbd7c1b187cae02aabea819b90664dddc6479b48bfc1599627",
+  "cc5878b791d446543fe917d31243eebf346acef3abd18a2d5b38a6df6b73c26e",
+  "32c5a8f8856d2e71ad251cd8d90c3c89fafa26b5efea534abfd9f031720a8e3c",
+  "d9b25705d07e25455d4d79238841038590a97b633fb1abc6e6b39bbffdd17b5c",
+  "fb16cc0c52c746fb86cbeef08827c4b09680ee2f1690ddde8cdc1735d50b4de6",
+  "0eda267a9a0fe01ae0525550a90b7fbbecd123ec9cb09db0107729eb54de3d1c",
+  "b8a1f002d5d230bd7d39e9a4d0ec52735bbf4c6398e4514b86ef6c669d8a8723"
+ ],
+ "image_digest": "237d255874ce197e55195c69ef5873f9def3bd35e5f03cf5326baa1972c6bb85",
+ "files": {
+  "states.npy": {
+   "sha256": "58590aa353ba05e51c610fbf9ab6e1df149f96d5f7d0c7f36ca8f89130540eec",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "b6fe587bc7c90deb131a6ebcbe63c202e0cc2841676164e2b01300240e9e600b",
+   "bytes": 374631
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a volcano with lava pouring down its slopes",
+  "negative": "",
+  "seed": 1471562947,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "742b4ccaf48655c3094b7fd3c1484cf99fd88282ce87f7c1d2b35240872a9981"
+}

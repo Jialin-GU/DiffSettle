@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:57:47+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 375,
+  "text": "a four-piece band on a stage in front of a small crowd"
+ },
+ "seed": 4024730270,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8572,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02857
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "045f41c8e602094b6089bd58d5ee099dd8e4d0ad47cb7e9a894ab1c70aa3061b",
+  "f0e3d7496d9e16abcbf831bf9e7626b004100493ec812c616207e01812e97e9a",
+  "219c405781ce3abb66c5e5d88612babd18f9ecea639a8db33561211af246a0d5",
+  "25b0763afb2ae5293f13afeeb1210b53c14239bcf8d9993352bba5c27743d5ba",
+  "07aa9629a14a52ba8735b391a22de89a95864346ea6891d91e5726608f902f09",
+  "7bf55996bacfaf4b060d1a065ed92369ad7973d2a4fa9f8d676b9a379ecb334d",
+  "7970052b4864c27547ec537664a8f553d49beb9a246daa2aac3adb055ca41280",
+  "e7ed808971f47d27efbd237ce14ca7cf136d523f40886715cc305618356d42f2",
+  "c2d90d259cc1ad1340bc8bb8c7c8d246aec1828a532d95ce28665babed7caefd",
+  "50c0357044061255a7dac69868ddfc81101516991eb1c07417a09d494cf0c108",
+  "28f629ccc88832111e5d1e515fad34ba56025c43dfc0cd32ad06a64f0858734c",
+  "02fb5c63c352b1ee58b844a84a0d2cd13bf0d71005f85fc83b66d61eb9a9224a",
+  "624dd5b7dbf24474d647e29faefed1eedc6e42e356173066d65d304dbc176ac2",
+  "f9df9a1d529ab0b747c030cf932b7b92a5c131e14ab5e7cc6a549d07bb397475",
+  "89452807bdc47ecdd4165454b49a60166f23ba062c1151e6fdfcde01aff74655",
+  "ae85f3e68a312ecf7e675b26134d9dfdcc1dcfb4157c1a82908d9e7db9cf9a9d",
+  "8de225f3fdcb8116cfe76677227893ec70726a20ee988b738e1efb498f780dd8",
+  "3b5cbe5db293d2c85ad53f47543ee53b86b1aa838511a2e597e35e11b6eb79c1",
+  "ad14e21242629c1592378c3efc7f99a5808aa819a3610ec2cc838d2e871871ff",
+  "c0ae7f6237053aea6269965b92147381a6db92c3502bfa8f5a1e4b86098f03e6",
+  "a8bdfbc8628254e90d02482176b3f2255c742508a7d8b23c8aa32bf464e6e753",
+  "684ae5c59073254bfe26d07ead0e4aa6b4b11e360a9130f377144ddcc06a5c37",
+  "4766543eba2458edf196aaeb0d68c6fc97ad5ffc0dfdd788280e16d20c014e92",
+  "85d27a1b8abd2c0bd56804538e7f1d8b667103975a29285bcbdcc1fc2930a82d",
+  "6a71d4a2eee56338d46d4b65abb6e4c869d6ecf5b9e5d387cbedd8f7b5033ed3",
+  "225b807ab0d11d4c7bc16e4d970fee8f6b889907414caf9cce84ce2e5b89024f",
+  "aefec3b2d6c9efc57e7f1fc00612efa128b3380c94a8065ee20b17f016134174",
+  "9ae53f2683bf067f0673fc0c60fba4ff20ddc1d4ff3ae29412cde732fad9d8d1",
+  "7bd992a4a4d65688a4374870d36dc8099a7268b50f0dd2229d0a3dd348a26b36",
+  "13246ffd6679fac0b728976e567bb90836a54791711177bb77922b006ab179f9",
+  "2ea4a4ec597c5f46417c4390c4953e2896dc42a22f0994b270a3bcbefebe5642"
+ ],
+ "image_digest": "375a31352282411beb8d0e882fa434607c55814bcbf46057e54e42dfeaecda48",
+ "files": {
+  "states.npy": {
+   "sha256": "c59289dcc3652b9bb1b5c875cf11c9d1a5bf7f4b14785b39e83a997086e535b7",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "216267b08807631f103b0c0b0ebfdc0ad2936ba0792150dd6ff6b1d3d9c29a00",
+   "bytes": 413313
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a four-piece band on a stage in front of a small crowd",
+  "negative": "",
+  "seed": 4024730270,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "b4f2ab5ca24cd41c3fe00b5df7e157f775d9e3c5adaa33e1ec3bbb25119bbb00"
+}

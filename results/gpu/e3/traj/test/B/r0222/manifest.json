@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:48+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 222,
+  "text": "a painting of the Mona Lisa with a frown"
+ },
+ "seed": 3458106188,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8512,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02837
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "2588b9f0b5e08db4cc3d3dab5f710d4ba9693d078df7368538c1e8ac8c561b41",
+  "5992d41729da48a8913f3bdf6aa2e96548f357b575502bf7312f7201234d7d0d",
+  "ae91e3ca5ea2138077ba362d09579bd00890bfaf401b2f533b2913d12901d92b",
+  "6d5aa4031df375b17e48ed1754ef756404143db5bcf411aa420b070f7587d006",
+  "0a8175097a01c2044db2f5372de224a44dabf19c9df86e8232614f337ecf2c56",
+  "ecbd2f18307fdf337a53f9163682e0943305d734389fe402d419904ab8629266",
+  "ca16005e0136f0e47889610ad6e48cb04b59e1dfa27c681b713b733708da027f",
+  "46a803c88ec2402c725525f6f7d90d8d1912d2682d488ea31e5258f9abbcf786",
+  "fe99228fcb0fb9ebd8a0f60914dff214794472f3a647aa2a3be50f20b11251cd",
+  "db91d16d3f28086bee614738a1f3c7369f4eb705b60bba30e5ff2ca67423b1f3",
+  "91a034ef275ced35233d5950a7c88d3569bd3fc620c9259eb5c8e5c23e044f54",
+  "dd04830dd861216ccbc90d43e6a86bfb60d7b84bdb028272fec583c2dc304391",
+  "35be3733a3ecbd45e307c13f4c49a882ca7d0bc199baef1fb603d6b6796d4c41",
+  "d7db60dabc6dc1878c079c915a5aab2c73aa65ee4d2530b3c1848a76e29c163f",
+  "2ff0401e11e09ae695ad3db4d0eb02ac4d13f6ce950d1bd021430f40a213b3d6",
+  "e094eb998d163ea01b996f179e9460e6816d8aa3e116f1b79337ff5b6693669f",
+  "f95bd83381bd68fedbc7ecc9ff588f7c9c4b4a71f0f5254af93ee8fe8da7f546",
+  "b42a20cac89960bed5281687473dbcdb5583dc877b90d8449790a52c73cc0a3f",
+  "29614fa064636e66ce50dc731ccf2f0c7390795e54fbb89aa6155e57142f5d04",
+  "1786460c4340b1d8b0dadb6075ce2641ec0fb9f260e8d5a2d338ba86a5230cd5",
+  "d85193d337323bdcb829d96bde2ec4be809897f943f5a9c9e50c62e6939e563b",
+  "e4b3fc6641878e045a68e82eabdc3f1fb80ba8161df7feaa7ea231da133adeac",
+  "ac750affcb9b4d4609450c1585aaec4f40d5f778bde2e8566f3e977ec5309c84",
+  "875bf30497fb05dcf9e25722c48a5e197503f47e3582c832a34333936766d85b",
+  "3a84763daf55a438ba2d3877439f662ed0edf49df809145a3ea1e7485e75cb21",
+  "065d3c61e52a2da4227156db8b7e83bda2c9f77f74552aa0e5d5af1f897957f0",
+  "d28167b641b75d3e1fe70b33b4b05e4d8782785a33dd816527eeb916fb7b8918",
+  "e6fb8a92fe34cc63e4a16f9f2a2e2d30ef916a9dd0f2ed7a337ac956caae6b07",
+  "9e8af6513dd46bfc9878ff1e691ab2bf9b1530cb02996f65d00caa30b47439ca",
+  "cce2e8b6120697bc24bd5710f840457e4d8002b173637ab202aa1d2a0d588ea1",
+  "b7f44c3e5442a30f719b829afac60c1fd24d9db9a73dca607d020206f8ccadd5"
+ ],
+ "image_digest": "1d648dd0f7892d2c199c002c412427a94858b35ed4cf7fd1ad4eb31e690b08db",
+ "files": {
+  "states.npy": {
+   "sha256": "ecbd03bcc29b17c84fbe19467569130ed1ad9812b65ef1c4550e562d4c46ed92",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "9fcb12791934714a08d9092764206b84cfdb393b6e5db09f5f965b6a15f00844",
+   "bytes": 426455
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a painting of the Mona Lisa with a frown",
+  "negative": "",
+  "seed": 3458106188,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "fd2324af4fe8a1333b9b52a246f386b812e05cad81c4e1d937fa7b0ff34d61a0"
+}

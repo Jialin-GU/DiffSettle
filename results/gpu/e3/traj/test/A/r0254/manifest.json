@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:01+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 254,
+  "text": "a painting of a house on a mountain"
+ },
+ "seed": 2468738716,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8953,
+  "decode_s": 0.0618,
+  "s_per_step": 0.02984
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "1e194df33529dd82284e54aada59cfde48d49e229dc4da27ef7e4dc2fe4f7e99",
+  "bab6a71374aa10296d2e047e733d386f3b444b5d1e99e3c64b40531a3fec4690",
+  "c54bd20c9e942ed0d6aa969f9c743bdfe4ca56b6e2a84e871643283f531ddf6a",
+  "757699d86ff6737a3d7a92433323934440f517176ffe003d320c87c9df32842d",
+  "e351ebf0d1791d13a4076fabb12ffcb394b1c8b447b407203873a9f795a1b030",
+  "e60c69c7949e7ca378c95241afdf6e47f7b65d3332cfe7875a265d208602e7de",
+  "046550d2ec9fe0c1ef43f8a16e49d77aaf8f22755673e6e712aac7b192502ff3",
+  "b2345122473a5a30d493f016c89700a4dea79e077cdf4decd188fbf580b72b43",
+  "1a0d6e814afde730da38157f441504949b752614669b05a2ce2585dcc46cffd8",
+  "cad25aab8ed9b6de63c9e81167c78801b960681c04e7e452d5939cbc0fbd89e3",
+  "cf877fd704f75ce27729809089824571af1159b7ef79d9d5d798fc246fdc2e71",
+  "786447a65262f325b5ff77318e15971624e2e0c4398bf51665a34d126207578d",
+  "bb427230484d93a2357fa2604aa86c80605f85396b2aa6fac5207f3a32484c0a",
+  "bb4453a087bedb3936ea4aebc78da503cbefad6bd603b38ec9b7a3bbd469fd91",
+  "9648c47b18765364d58c4bda9b907279e66475f39a2f8e0d88fdfe69ee49517b",
+  "43aba9a0820f0c7e74ec0572f1697d23ac35877cff41b4ba186364764e003d4e",
+  "257fed43902426715c5264b16a9a4e38324a6d3b1c11d318e57e8df0b825a760",
+  "ad79c912862773b076572bee6adbfff59d270227d6d8d3bb6f0a8013cca4cb32",
+  "af00c307b8265d512602e227d2a6c026ee13bc27cb1b51386da64a7ed55b2c68",
+  "317128cf2519e8df888041aba3f427e2e0979329abbdac44e76c41506b236b4e",
+  "20e3a270d86acdf4334649ea7e1e1122497f040ab55ae6f2ce98af4691626d86",
+  "91cf4b524e8fab6d9f9e8e2f5519154f00408d85a0d0a398efd7df8033d0c2b9",
+  "c24da67a1a10f6b8be790a4747ce1ddf07f8629d3ad72c231f4d7d25994b240c",
+  "d264cf2f2aa965c6cf53286f272939a59bf57e7b52d49c022a89c4d932d5f720",
+  "27cfaa8358e8f707a90d1eb98bc6e595b936061a2226437df128258bc35e60ac",
+  "1c856a3ccdfee385e264a6732d014882f5996a3f6307f0596bd8263895d5bff7",
+  "86529e42205b59b3cd17f7bc88251dd4ebbfab1b366dc3f0e1cc9b6cf5dd2a74",
+  "740cae92839ee125c9ad092a32f05bbdb9db6206a123fadbc108349357b289e7",
+  "8c95a9180754df7f2ec2dcf47fb7214d8945cd871a18a4e868068e89e7c3c0a0",
+  "127a845cf55b30f6ba4b5b2450418f3c149a9d880587b706795beec0965e9dc4",
+  "b682ff12cb09a31f1f0bd201bd10730167e0d42ec859f1cd32c778f82c7bb5c4"
+ ],
+ "image_digest": "e5f307bb86403e456f9db77b14c2a1ddb6851f9d5325cdef574f5549792e03ac",
+ "files": {
+  "states.npy": {
+   "sha256": "e33e48c45cd686099ff9c7d562d8aaeb1942f6f115b8db959ce169a187e19e10",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "de67144e8135a3b57038dde19d82439417cc9c12dcac99ff5afaadf43b1066a9",
+   "bytes": 505628
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a painting of a house on a mountain",
+  "negative": "",
+  "seed": 2468738716,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "1ea89c451c678894d97b7421330c2b629d8e9e8919f37d4497815bc4f478e468"
+}

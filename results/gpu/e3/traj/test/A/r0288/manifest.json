@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:40+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 288,
+  "text": "A helicopter flies over Yosemite."
+ },
+ "seed": 1487729028,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8986,
+  "decode_s": 0.0619,
+  "s_per_step": 0.02995
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "7307831269eb699c0861785e10b2b7fc180273df36d56bc5ae1c16efdd318d91",
+  "d40c957f3c98e7253d5231db8e3fbb0c5526f37135e5317c7f85c24085e96a12",
+  "bea907a0261cf2ae3194189758311843ccd136bfd6574b0c47dd0d77609cbb57",
+  "87eba3ebcbc252ce265bfc5a5f238d4d3c98d0b320e920fdd9eb7927288cbb27",
+  "fb7d77226bee601cd84c085395c73c4267d1e615184cd5ff5edaaff705ff9640",
+  "7bc384676a1d99bb6bc934db04924c22a69ac5dc59832ef796fe176835935e6d",
+  "e0bf2dde69e843caee80083a560b803a18786c8df4f552091a296ab9bc2a98a8",
+  "aee25d460903cbc89160d1184abbd7d0e524d817e8b92b7f2ccf2caeab26d4be",
+  "495414f8218e34e4a09cdf18d59aaebcb6c189f2603fa69d754f194d2ea40c4d",
+  "43d54e19813f0c119365cd25e0fab04a17d37604811473a4c8db534ad45be6b6",
+  "48c2090d85ab35321a1b4433ab3cc9d12ff18d7d49cf853a55549940512de890",
+  "a3cf986a3e73aba0b6b66cfd8114a41c65d6e9bb4a57ee382971202a32e12271",
+  "3ac8c4b1eadf282b543ab44ae8520f404365202d89e7d9314fa40ca34eb1fe94",
+  "5e1ed74d0b9b9fcacc4e208726b16136a65ccd06d94164666606a9509e65cf9f",
+  "aecb5ff8bd7e3331a6d1088bd0c1315f1f653ce613e49d2dbecb797634968c56",
+  "e23ccece92543366c7dbc33c60352a99ee084d0c30745792778e4378db0a59a9",
+  "72fcfa2665094171bcde6f54000a6787ff3b10ca6ce670c9399668f1a2b16d15",
+  "aecbe1a8d43f6c0a34e8288ec523c5ed068cb35584f809851257bf3ce6981809",
+  "ffb62d97b98e888ec3bcb758fb5fe4fb1e438fe7ee9407ad799613feaab6916c",
+  "6d572662ca57410bfd7a534f1e4cbf4c135d875dca5d6c33d844c231ea311960",
+  "e4bacc459d13c7bde0841db55ef989688cbc0a621eec924e60228d5de2c7fe96",
+  "baa221d51c7fa4841469f31c2760cab33e2d254ecb578c07fa70157aaf14111f",
+  "ff7dc143a874f789d5c8ef2b32bd4cd1c08d14af76a020b1601ffdde912460aa",
+  "d24930f4ccbf709f695a9aaa131220679e35e1c8726e071a1e182306c0ea7729",
+  "ce1052f2552c58f64eda9f1c93995ea907f1d6611ecfaa51878fa60f82752e56",
+  "4e8fb4913d5fd7638372efd27bd61dd5dc9105d1a927e779556d17acb7a04b89",
+  "bb8e1c60f230e1d794358a3ca4ebfbfe57655f2cc9aa192830164683920ca61f",
+  "f390bac68920d2ab16a21c41548911d6b35ee83fcd43d09c9bf2b9e8a6e781a5",
+  "c8eea8f7956c4f6f53cf0053cab44a74b1127fa45827613bef7a1501643eeb86",
+  "55ac44ce996b693cbaeabb3cf117fd902b5f4bfc9bd3cb6a12078b176360382e",
+  "7479f707d3af45fdec7dd99d37019f423517cb2f0e949e6a1b08b4c124da6675"
+ ],
+ "image_digest": "b786563fb2226dfcda81a6ce2afdaf2f4967e2ef45670fdadb82687846de648e",
+ "files": {
+  "states.npy": {
+   "sha256": "87b8e475b67374cd47600a7a926961c34dbf9c411fe06aba0d9470ebeaa7e7c4",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "a74e4a06e01a340c297f7d1b05d52df9f9dfe224ffc3de3d63e4e38f0956ae48",
+   "bytes": 520639
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A helicopter flies over Yosemite.",
+  "negative": "",
+  "seed": 1487729028,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "6527119695d724a27a61f678da781b1e4a1f91cdcc60f7fea8d388b7e40be652"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:14+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 214,
+  "text": "the city of London"
+ },
+ "seed": 3885057323,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8801,
+  "decode_s": 0.0616,
+  "s_per_step": 0.02934
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "0d8a93c1a09ce60ee7f7206fead11bacdc541b26eb0727464be99874e92cb191",
+  "5bc35d3bc54d3b0a9ac9adf27f31c0f4fad31bfefa609f031c35fb6815c65f90",
+  "2df9b303dbc7f1ac42513d0afe5cd8148702c85ea1b83de5d99b75c99b01ed4b",
+  "d171d5426ba75928eb050dd7f1032f66ccea92607e3a3d1212b326d79db916ec",
+  "8df55807a7776cb64e302eb66ca893165ce36342479888fcaeb853470b35deff",
+  "547f362644868859b8362914af382f126dffd3c7cd6e305357b8420a266db366",
+  "f6071a7e04dc1c8524d1e4ab20eb06416993cbec8f612b976781f663a24ea136",
+  "81b87f6b4b32a76a52232eb8eb1d8bce800ce5b921b5012b2d98e8acd8125653",
+  "bf8107644ab64cc853f45152ec3902f451cabf737a449f63fc8ed639d38aa001",
+  "7752fb002a185f6aaf78f219963f5eeeb43503a4588bb8764f555723875fa8b5",
+  "cd16af5d6d75d628deac4b6e870b7baa668157ed347b82a92abb492238eb162a",
+  "5606a2428b62b5203e7d2304bc8b508d16f84d135021f33faaf7e7a2ee13b669",
+  "0c8666222499edc51a4c7c49cda7a5df98f2ad6c5c5e90a261ce5ee742e71e10",
+  "461db4861f8e59f3da0489e9cfc731a5194c3220039670234ea2597eea2fc550",
+  "2673db791c5d0cee43bb5994ac64892464cec1f651e29045f83b9503106259c4",
+  "3d49699c1f2c92bc329fc391937b6c578abe32c951e9bcae58189836b38c6b38",
+  "6dd09306dc4ae95d36b8706e619d41ffcdb789494b704c1c24e37fe0a06e8d41",
+  "b996eba29d0aaecf9cc8662340b44e34bfe910ca7bc9446c513829a95974bc15",
+  "f6c9999b636ec99a283f3f0683c6b8042a98280fa70681233febecc9de86f895",
+  "0bc2043cb893d39c5c8d1f44bd228fd986ca4c499891bcbd68b3f8827c9bc801",
+  "581e2e22c4191befdfc0925473f3563194f7adee69d9489525649e8c33ddecf0",
+  "a4578e42934ff3c42207cae17b38830b7923807db0dfe61b06e291a1bba828c1",
+  "38de00a68537154162ee106c4f9e8f1ba4b806fb598840e108a429b2a998ba96",
+  "cb701ce90ffe7c4d1599c6ad11b5b628b7cbba1fb7631b115ce591b5d189b060",
+  "f16e81818d6659d291ff6fd1984a332b9f2a495fd0e86610d3af091da5ba4b27",
+  "f2560f656f0ec6fcfe61aacace83324b1f441da4a4aefd3d42a878a7eb912a68",
+  "40a5b93c02cb289512b4b132b83ceeb9eda0a43fb1003af02ba8d1c223675018",
+  "bcfc53947c043d84b814b698c1780de53b39c1ff2967eae407782f5079752463",
+  "5eb17415c1baabec3a05d7bd12f437f97379a93ee8f0bae64dd21547ca38b36c",
+  "a63fc6375331a47d131d16fc87c624f826332213ba90273f05f109309139bd83",
+  "c6377096e569c9db5930c46d1e41c5c2164e936cf4959d5a2f1a5ef0c1403651"
+ ],
+ "image_digest": "ef847f1fea6a7108041f2daf03b2f6ccf786ff74217d554f7ff5ed9390f9058c",
+ "files": {
+  "states.npy": {
+   "sha256": "0968a05a87576be50c697d5852b72e0ab41c94c25a1cfc1cf523238a23e740eb",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "73fc47cb968c80f81ac0c63cf6175f89978f84f7ed3bbce492f79a29af0eeed2",
+   "bytes": 415991
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "the city of London",
+  "negative": "",
+  "seed": 3885057323,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "ad1c14002e3107609db73471fc1506fe95c8e9a3264f80b1f73980eabdce4296"
+}

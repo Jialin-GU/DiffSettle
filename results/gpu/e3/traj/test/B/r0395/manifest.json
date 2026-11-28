@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:10+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 395,
+  "text": "Four deer surrounding a moose."
+ },
+ "seed": 1415217685,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8679,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02893
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "09281993405939461c9855a63afae6b7056fe9cd6343a7d7b19a3e609f0be070",
+  "8efc7fa1f130647f9df5f49ed60a2c3ec74a9182dd91edc3f29a4409209d9e4b",
+  "95b7fe6fff3f6fda43cacaca0ce3737c8a01c1b6f84bf9efb0479edf0e434458",
+  "0cedbab865c0bdc367c4eb486b5d58f146252064b0000afbb460495b8ff9a40b",
+  "f606a43b841514e5b1263bea0425d34a0fd2c4ed2e2977133e9d2721ba70b430",
+  "df51e718f51a36ef98bf3910a7d03d38bb59a1fd9a2e201b4b98f741e5a86702",
+  "904e2022417fb61cca9ecfb52a3186c7287359a7388d6754f98ac446d145bab4",
+  "7a80c41c9086abbc7290abcec44d35c74dc90fdd47baea29fab22a3fedb6f0d0",
+  "86297996d3e2a6fd1250bd02741c08f86b1a77376cba35c531adf6577b159966",
+  "48c4e106967d765f64104f59098906c604dde69bd4586c53a99266900d7e3449",
+  "92050f7c341445282493f07f81d54610ee6a6b3431609291c0dcca00fdb60489",
+  "2c5fe98ea8d9d47de187c87fb97121f7d884c7c2b98984fe699acdd8adf062c2",
+  "7650976ad297a93a9971712867cba4e7965870b468acd3415895c96b0b0b1f1b",
+  "5571dc4b8603441e3515c730437db2710d9a74cb812175724746c458d93b4218",
+  "0335e91f3283f76cbceb9184a4fefa1e4882791ab4edb77acac7d5b5d1b35611",
+  "bf5afc0b3bdad8994a54f1f596996b558605dbb39a44f7cb5ff00ed66c794cff",
+  "9936874640cae4d1460e22a7893ead271db3b21794f32c6aeaa5728f167e12b1",
+  "a28de8ea4451983bc7d66c6ab4fc10083d02ca37ead81b014a299a785849be83",
+  "676fe5383646668cc4525271a306108a034e9210f88c2d1d4880ce8f0e58cae6",
+  "ed438cb7bd1620205adbc257e9539c817a0cebede30275903725517f57193034",
+  "94acc4658cd0cc54363e32938673c5002afbb8b0d947b0b9408476fa6746e91c",
+  "480297298714c1c9dbef631fa3c5b2397aa06343e3ba0b044546ac0cb5618b8a",
+  "b85b14975b4ae3cff6d2db425345ac0e9e143e2f799efcd98f115927fa6f1158",
+  "03ae282dcb20520efa081562ad52bf79238c1a87e5949dc43c6be784404b3aec",
+  "99037001a5b6d9933b3fa884fb7028e6b9a814980210b0b594cbcad684a3cc6b",
+  "92ecf3eb4a7a338a9bdada8d967c6e51d097700c7fcc6b5eb6567a973813de0b",
+  "a3c03034fd03be84a814640c1fbf7a1a498835f93976523ae5e9a271e01ec975",
+  "f243f7e704900e0e2618dd2ea705ab395dd5f9b801ca74ddfb74f4027712c58d",
+  "e106c2eee38a787bc4f0d0951f212571a8dbe5b4e9071d28aa09e4daee57ef3c",
+  "15742a5812a889e1b1710e72aa85541eb39a552ef32e8ed1135ef385653d3f48",
+  "ee67b956f669e010ddae26f1190fb09d67f8fa9dac0b90a317d9ad69897b7855"
+ ],
+ "image_digest": "42a491badb5194807fb4299f1c095f1a2cd1a395888e5a0f874055b2b13ab84d",
+ "files": {
+  "states.npy": {
+   "sha256": "317ad70308296c01ae51e38c19afca2d7e366ad8092d0255909eba1cdd2f0504",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "0d7ae06440c66f450ed7456bbc4e701ca8b363c34eb58faef718274ce011018f",
+   "bytes": 541332
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "Four deer surrounding a moose.",
+  "negative": "",
+  "seed": 1415217685,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "8630a545ff98f3e093bd63b633458fab61e617d0e1cd7cd10207168f8ea5b56c"
+}

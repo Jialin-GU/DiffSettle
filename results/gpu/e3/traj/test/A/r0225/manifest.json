@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:27+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 225,
+  "text": "snow covering the Great Pyramid"
+ },
+ "seed": 1953240359,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8732,
+  "decode_s": 0.0614,
+  "s_per_step": 0.02911
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "780ccdb9bb04c3628e69df383bfb1fae3aa1f3326fcf8abbfcaaea19904bb4cd",
+  "ccf5632b7c17c23178bf963d826bc090f9607cfa0141952234fd594afce0d4e5",
+  "b6f4f0a3a103ce6f5f81b1493375eb53983b0763e7d74c6c71138342dc4cf958",
+  "e9b01ebda970d475565f823aaabe0261791f7a60025eabf9508321d162660a69",
+  "950dd3b39b04a0973b5c0c94ef38f72407b685e28277b85879d46bc8bb6945b8",
+  "46570db6080b4a8cfae11bbae05cdc50f60e5ad514a10a56c676deb92038659b",
+  "9ba905ac4703ba4042d565997715a8339fcfaa365b87c1d4757bcc92b8c7a71d",
+  "71d9fe327084acc3f8b6890637a53c28204ec5d41c7a69493adfaa3f76f6dc66",
+  "92933de4aeb1b5fb01e9d2c729ff2c287104512418a9980103913ad18ca0647f",
+  "f1f7c043f5a16c1dbf92590abf76ec2a7ce899c5801352c627ad124fd9cdb898",
+  "dc2e2dc096d2fbf1fd00711bccd8b4331ecb6bc8cfd9e6608ecc0387aa3d920f",
+  "72d6916711c999ed5fe938e601016aeff3e2f11fb56258dcd902896f690da388",
+  "1f4af6018917d3e18fff8b5b1253f9ea8049869cd7f4ee737f181bbaf4d2d846",
+  "c90dce54ed47824a38404c20796c604505c8e025d71dc04f5b52a044dbfa6b8b",
+  "2d6e4796bfd29035c3523287974999442b284e06b2112d742448fa8d314bef06",
+  "62564eefc911f3ee729d3d22b49f2ab771528f89c0f586268df2886d861ac522",
+  "a1205d9ed4205c4d1b5ea20482ff93d7234ca70b5723c5a5386ef3c6b7a546c9",
+  "ecb3b7bb192c1860e58d450aabd10a9ec174657b876fb16ad10beae8b0acfc47",
+  "89868ed78646c5f93483465da08fea2067eb34c2b7abcc6f48ee44dede68db1d",
+  "da0f0c3bbd6bfab68e121bc788bd6ca5d600a0e2924ff51f8ad736879ac9efe7",
+  "f651f303106c8ace92944025594f7bb7fadf1e8f19de310123cbcf38c0a303fd",
+  "a376b2bae68fcce71763e856d078bcce4391a0a9432732e36b2742825c7fdb47",
+  "f550c5183ab8b05a7cb20261aec351d001c2a96a65434f16688af4951076703e",
+  "267e68462c44ebdafe38f7c6fc88161302e490db91c6c81693f57457ddda9f1b",
+  "2f862aa50584f5ba19cb09dcc0eb51a71042fa6d2e7649e1b30a6c9a9d7e05b4",
+  "2e9524f62024d0bbaa117b4ac27874a73b0df6fc2eb5ba9dd4dba1c4ccaa91d8",
+  "0aa435f318ea9a3915d67422fef460b7fbadd3fa38807cfde34b7769bd477dfc",
+  "4e3badc95f779c1f500592aea85643653d21e35c5bfd832c5bddcab476be9fb0",
+  "5d22da7256c2c8327e896d69c9835e2aff11ba8edd6e50d64508337822a9ece4",
+  "5c6a3d12b2732eb6d404318086a0bebd104abc839cb8d5e8cf5b7ea64e938dac",
+  "ab3ee21078840ce9c0d213b44db9e0efe4cc22fa1c21ea49d7842522197ddb6c"
+ ],
+ "image_digest": "dfdfb79c0c764f3887a903d6e0790bd94a1ff0bf0cead81155cdb9b2b0fbc2f0",
+ "files": {
+  "states.npy": {
+   "sha256": "9f1a1c8ffcbd4f32f4ad7a1c3999e9d6c29fc30aa24f86e41e0332fb6e9ea3cb",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "974d85daa12dc7910f6d78e577d29992852c6457c4506517a97d990b951b5bce",
+   "bytes": 473043
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "snow covering the Great Pyramid",
+  "negative": "",
+  "seed": 1953240359,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "fc37cbee69839ba434b579cfea355f3298d62c72950f0fe3b98d20800520d31e"
+}

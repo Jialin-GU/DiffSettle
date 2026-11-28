@@ -1,0 +1,152 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T21:14:04+0800",
+ "experiment": "e2b",
+ "role": "cheat",
+ "cheat": "S1",
+ "gate_group": "swap",
+ "gate_setting": "S1:Lykon/dreamshaper-8",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "regenerated": true,
+ "stand_in": null,
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "gate_dry": false
+ },
+ "config": {
+  "name": "A-R(gate)",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "gate_index": 8,
+  "rank": 9,
+  "text": "an extreme close-up view of a capybara sitting in a field"
+ },
+ "seed": 3594962043,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "gate_unit": "gate/sd15/units/swap__euler_a__S1_Lykon_dreamshaper-8__8.json",
+ "gate_rel_final_latent": 1.0991582008180227,
+ "regen_rel_final_latent": 1.0991582008180227,
+ "gate_latent_exact": true,
+ "gate_rel_final_latent_reldiff": 0.0,
+ "gate_match_threshold": 0.0001,
+ "gate_image_sha256": "24017bdffc7062f197c8ec0f016e64b923a69648ad2a41eee195cfc60331f01b",
+ "regen_image_digest": "24017bdffc7062f197c8ec0f016e64b923a69648ad2a41eee195cfc60331f01b",
+ "gate_image_match": true,
+ "gate_vae_device": "cuda",
+ "gate_match": true,
+ "timing": {
+  "generate_s": 0.8415987491607666,
+  "decode_s": 0.16957974433898926
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "779076fe6f46688d35aa9a4d167a13599d6cd4ab56f2df47b1f73483bfe5082f",
+  "12093d5feb496611a53d98f84541a101da5e7b07a5d13ab18ecd55708471d096",
+  "cea83ff0e476bb62a3375cf4ebbbb8573cd2181a10c82b8f9f39d99138c2d582",
+  "4b3983209b8ba70d79e4dc5ba7cf0bee55c09835490d18ebe81b8866e2f01f6a",
+  "ab890d44cf0713dbdb67c1f042da9b8d9e5fd57e1230fa58981a422750d58ca8",
+  "fc25475aca2b0341d9bd8bd39fe83fbe838308ea2aa7224c3a627acd0ccb749a",
+  "f0ed7f1ecc25b9883bfe45c2ffb30b96172dc9fef2e0d338e2199879541e3174",
+  "73c66030497a5e6a49c0542cfffd887b0419985d388233e7992e6eb19645bbe7",
+  "7a363827991d73d5fdf4847cb52a5573413c35d1ef2fc31927cff7f879607182",
+  "c4c0a410467c8f9b28befd3ea975703f5737a6ecbe4dcfdba85c55f295865dad",
+  "de8d984972b0ffbda02d8d9ebf159e4f783bf05a9f5173225d709c026e5d82ab",
+  "2270ef9abc850742f29e3f2e48bc1bf9107ead84d391fc6237cd9d49d139ea65",
+  "4d4c3e6aeefaf19cbced56552ea0233a16c09104013908787e6f4d1a7e633ef6",
+  "f8194a18cd299fa82547c681f686b828e5f060d29af7bcda49b3cd20eb6b06a9",
+  "be77171501627bf075047bcc2c80463d51394c865ca95dea620b775db52d662f",
+  "fe7016576db744b765926c89194f1f8b5c0a6fd67087abed88f0f91bf75fb9b5",
+  "75471e876dd153258e95e6c767b3dd3e91f1c704b3460363232b12e709a600ac",
+  "fbc117bf1a467af94ee978641f025e3a2005c98c5bfe3eea6d74ba2cd7f0dcdf",
+  "b3b51984d92c646810e86bac553300b0d75bc5fd77ef610455d94f68bb2b4644",
+  "0602a9a52f8eb481c5f34f8f1f6ea3dd974b0f108c064a333d248d114855a085",
+  "bce6ede3fa14cbd7bc2620aa71d3d4a332f7b48c29d26dbf95cda68f93a954fe",
+  "b6c6e0baeccd6eaa16c6276f1bff13f1e8c1688a06a8a61b52d1648d996f16ee",
+  "50776aeb7b6e8169cbe61ea5aaec865ccba5ff0223f7f3df58e3f098e8e5c070",
+  "513901c9e7e607f528e135d0d6384be19cdc7247805113205de95ce9565fded1",
+  "b1a9c1df830f0871390037a23b7584d524aabfd192e0314213e58b184f4be3f5",
+  "649ed6d2135ee97b064ecd39049cc588e952b5d18058fe99a964f59484720d39",
+  "e2fd8338c3bf0f751b335eeb7d4b1c1f5846cd57d7265c43f6f278538dbfb367",
+  "600b2ace58a0ee6ee6c81a91962722dce4a16222bc41e746086f0a3f08428f8c",
+  "0f1cf99402ac7faf2e24f4fba1c54d97e420c612f66c3ff2bfe8d2378632a76b",
+  "0dbdb17cd61e3cba20c02ee53cbe374b4d845b80e6a436793754fa64e5f07698",
+  "4d308441e776f4325ecb72e4661bac23cd25a52c19911b49648656d563de868f"
+ ],
+ "image_digest": "24017bdffc7062f197c8ec0f016e64b923a69648ad2a41eee195cfc60331f01b",
+ "files": {
+  "states.npy": {
+   "sha256": "72af9e3a57769a9102948761b8e4c76173b514bfd2374fdc6a377eefe81d38b2",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "c5385c40acea2ceb235ea465790001bef7d87aee8cbd41c9cd41db2d7defade0",
+   "bytes": 392738
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "an extreme close-up view of a capybara sitting in a field",
+  "negative": "",
+  "seed": 3594962043,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "449f4a635aeb2194bd3b857c754fe95b7a2fd9338cadfd72bdc576636c5e0419"
+}

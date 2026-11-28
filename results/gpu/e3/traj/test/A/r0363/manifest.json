@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:06+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 363,
+  "text": "a room with two chairs and a painting of the Statue of Liberty"
+ },
+ "seed": 4213330374,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8363,
+  "decode_s": 0.0617,
+  "s_per_step": 0.02788
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "df649244a930d9273e93feafab68d119f314dcb5991e4ad9c8f6102a24dfe1e1",
+  "90b7c9c5a58df43e417f2fd1938cb4c17df2db3a1bdc01f1d241d795396bc00c",
+  "5e4426fd65ed46bca21a8923872f581c4a566b5e3f4fbe22c7e2c4426bcbeeb3",
+  "77c526e7647d160c452439e3db1c9deaa9ffa1a367fb830f20e28ac1d21057c9",
+  "6420e074b4740a4c0dd4c326d43cd3bb601b7a734429a9c23fb2e1ab338b3548",
+  "5ee10d1c8e50445dd26b49b298dfda743c96eaab12218b7553ba030016c42151",
+  "4b2560a3d23059d1a52eb3c47a50d203b3ed2c8bbc0c587be1144714d56f4212",
+  "8fe268cb5d1f5a14c020c34b19118a220273efaf9fc3c65c83a1d093b4434786",
+  "b08244c2fba90d62f283d910d55c0aac8db9b6d6a7b148a6e191f393a1de332b",
+  "2c24aef0b43d91b41d0ff534b2c3d62ed54530169ab0c562fa33290f25c6a6c0",
+  "5db151fe558be3d984d9e20cab16e5a761be74787793415c5094cd1e206c0239",
+  "86819e45266aaf238c55a42afe91cd2e941bb1a4d9ab4ac569b213dfed8e30ef",
+  "24a9322593ff0275142e5e5174500fcfa602cdc8f367a926bde17ea74b641dd0",
+  "5fc8377512759e28122e2e08f42ab22391a69fdaf1d8586a4c2f1cf80d2ea008",
+  "9740ebe26ed74fd6cdf56e4f01f5e8e01583da76921152d098c4006e6646dc06",
+  "cfa87b1853cf338cd8fa12cee84e2d2030e0a1f1b63f99d96d3b6e675eb989c8",
+  "65aeb04d17a3244ef7b3a00ed1bed81e8085e6946db9ebafdb44d88d2089247f",
+  "0789cd337a96e88a43d9fe79c36e213bb827a47e4697036d160f9680f487bb53",
+  "b8203fc40523cb6f2da2d4b4b6201d1d683bdad4740669653434a20739c2f90a",
+  "40e1242d1ca01e5896d8844b9f69e1abd2d9c75d374ff283f94dca47adb611f5",
+  "19842c9b5007c9a5bd3759bd35815b5681055504850679e7e8b663eddb0e7962",
+  "1e78c68058954bf0b61cbd042f219ee4b9ba187fa09979f363d026a1f5827990",
+  "4188a5a46da3de5981068081d092d765d26577effb41746dbb4626a3052836f7",
+  "4938c7e00da9ef23397f958be7aed13761fd153229e78f6898bc2b252010845c",
+  "186ca34bb581403d59983ebd207c2b72e2aa586759ba47cd712ed938b46a092b",
+  "657aa3df8f0df261a7667d880ff856a7c2b3592357996088145ad6cd512a3e84",
+  "277c6b7a1b540aed652dabc626c87d1d99bbcd57dc911307a644d5c6ef8df0f7",
+  "1dd100140e4dad763d37954c1e508024c9cd17794056c23bdaf9082575345207",
+  "7897471fa97f3382c9d6172e6f61d49e56fe749ea0a495c6277260b9b880491b",
+  "f3b835a9abd3d7b09f1030425c095767efd721776c6640e8b25d5572078c82bd",
+  "d16fcc64ffcb241d71bc4b06008f73612893a916acb181f9b3ee6353b7f34107"
+ ],
+ "image_digest": "a796c676736055ad9b17d97bde993ddb62a407f72c7c491293c5b180ba9bf148",
+ "files": {
+  "states.npy": {
+   "sha256": "097fc1410eaf4be11c2f2a9acccc4d11ec7ad5b7bc3e91a375037ae3e263d5c1",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "6557d34091791444cecd9ecc2cfab269919b361b315208658829307803a71d64",
+   "bytes": 371946
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a room with two chairs and a painting of the Statue of Liberty",
+  "negative": "",
+  "seed": 4213330374,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "653c053659aca7c064e7833ee18765b7689eedf553dd52b03c944a83223e66a6"
+}

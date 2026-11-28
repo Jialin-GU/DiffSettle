@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:35+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 417,
+  "text": "a cricket team walking on to the pitch"
+ },
+ "seed": 3755884235,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.875,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02917
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "509be338a248e277b2f96386146404ca4e2b12682f83b2e18de1958435c5c75e",
+  "59f7aeb49b8ab8fb9ecf4b830d954eaf8e054037294b6929685be1970e1a5f74",
+  "c539a98eb42d88034576ed77badbaa1946924629d665d2aa46985023ed83c740",
+  "423af6c9e4368fae13bdc02ded9e8330b0fc0997f2b9fd7e4438fd8bee2b8abb",
+  "d890e66a4ce115c0d3f32f68017863096217ef7ed169e8569b41e60929a49952",
+  "417fc4ddeecf8f2e28bf29bedb6ff67c54878441de4d25f529debd701862d0f6",
+  "60eda66f1d115ee2460691491880ecf231c74a8bc32d856c4636d24dc5fa547f",
+  "6cb7f9f9cd2023281259f51b375d86f5465662412dad9b24f7fa853247cf48e7",
+  "5714533c1ff4af53ebe5853e0da02c1c212c4c2ea644e10dac2878dcccf3e643",
+  "6a681099b75981154ebf724ce00dd58a5dbb0910fd0c800030d7c97f7f5f37fc",
+  "719012ca5a5c738ee7091d6abc5c6741b62c56f2a3bf27fd1c317092626dfcc5",
+  "00436f43e92fb5d4898ba7caf876a76d582b8a4e3f822f971b73a6451f5a90f8",
+  "2480d532c4354a9de3a68d3207bcb7e8a757abc4b8a5c1212f3a2bbb1fbb5a07",
+  "b7d84cfee92f68177012e9402b990729dc5233bd39f6338f6a647b9b95a95bf7",
+  "4de9b21766c5677fc5d93bf1c5a9b5822da3f999c71aba9a941ee8af15881f5c",
+  "e5599997a3cde444160395a3c858bbee7131da7d08cde580368a6d8edcaaf2cd",
+  "e8447ad876aea0f516a9be829083df900e73c5f6efa77f79eacacf7157519c7c",
+  "77b829e4789394d2cb5c56f578ae12b1d74e52696f58f67a07e455aebf2eb399",
+  "defbb0630dfab865f63a49b662654e250721872119a9573f1b29bb4d95bd0a3e",
+  "707c875e4d697222c25ea34ea52db05f64d4c41c4ae7e8f8243da142a7dcfa26",
+  "3ab38466d202b9ac7c69076ce5680cb2391466e1a0f42be5fcab5ac32336f07e",
+  "3b1788bbddd38f1d985712d19ca33d46a9df6379b0b041a20ca9404165ca6f41",
+  "265bb264a45670b0c9ef91d01b35a08a9875e91d783a73be045aedd948b2550e",
+  "66a644441c1e04517dc5c8993d8186aaf86328787b4c3299cf52c295d6f759af",
+  "ea234e53d809bceb15c565873905bc320b7c195d2a397ce1cb0c10f6b8657f06",
+  "0ff6ec40fbb5f871b604b0723fcab935160ceb33b9810a54c97131a896f3d98c",
+  "41034d1f80090c3acf67d95543430470fbcceb05c7687015671d96bbded9a7f5",
+  "89e9809aa51cdc0ce9caa20069d8cb873d9402a4736d720d280f2e3d6185b436",
+  "76b34411daff4b775551c9ebd4c6474faeadef9977bb854b5f7937a23c1b4c63",
+  "3924524ef93256c737d970cc55b0250f7de5e75d2a2602fa5117a73f8edeb156",
+  "9fb67cb2af992e0a0059ffd1191a4ce143ed8a1895dc7678ae8f4349d964a496"
+ ],
+ "image_digest": "2d83e8183fe408b9340e12bbbe2572c5d95c83d7350380de3c18c81f4c0c3846",
+ "files": {
+  "states.npy": {
+   "sha256": "29e7bb086ae193145bbc29dc4fe2a4d36871ab090a3cac9f6e8e5f3d0fa78480",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "1f044a6a378993704b30632dc046da00fff5d1b0e2f6649703f8c7db85cac5a6",
+   "bytes": 470927
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a cricket team walking on to the pitch",
+  "negative": "",
+  "seed": 3755884235,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "1bd31d9318eb8ece0dab779c654c1dec3a2ccafaf3b86855c39fa0275b11d466"
+}

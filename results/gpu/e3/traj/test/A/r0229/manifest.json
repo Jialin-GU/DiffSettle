@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:32+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 229,
+  "text": "An aerial view of Ha Long Bay"
+ },
+ "seed": 1213363354,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8674,
+  "decode_s": 0.0616,
+  "s_per_step": 0.02891
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "88b36f33b51516a62926635935b83949e1c31bc48d27c8c4349e61445c58a131",
+  "d3bd64660e059299bf603d6bc176f8bfa282208652167dd692608f00da36735b",
+  "46dca3767c164bd78502f29d3783a6d863f9f568dfd996db3b1c2baeb29ce447",
+  "ba2b8235961180b209281462b7431dbe93beb0a120160d6edd68f623a76a0269",
+  "69b5b4d1b6c0221da13bde3b235fc0450c73f5feb3624194f7eedc1d826fd2fc",
+  "5e2adcd639c43b2e98b98647eec07570897448c6f86aec807ca174cf783b94b6",
+  "fac95d90f02947a1171cf25d0fdbcdfa345829fd6059fcf1b20943666cd77cb8",
+  "140ed66d513b3632e994e04329c5d0b882bd7ee1d33ce407fdb1634d3451a53b",
+  "7dc7771b5874527c90a93245640c84b7e29d948f4e9cac3c8ab8ac058c80505b",
+  "595c70cbd65645dcae68be888bfc586435c5d598ee81c17a620d37b64a729003",
+  "8c81c6b8a6adad0eedd4c15bf60b14ab42fc75361fa8b64bca0e687b47f79c60",
+  "5a6b803396e81af23776e3d81e5e3195a7dc98b0e34ee217052690396dbcf468",
+  "7abd92dd14d0da084fcc3dd9781125a43a99f73ec962cd9759eb654dda3d85c9",
+  "70016a35170e258871193119461fd45d591925df184b2eef05156016bdc2ddd5",
+  "caaefb4580191f3e3126cf0646b8072220d67c8b0f28310e91018c98fc361480",
+  "b4f45096a74d5735444bb14a9b592dd465f2684f87a991588f20b0eedb56029e",
+  "c94d1b3869de1344bfd883d76826ff24fb3d7135c6a463b30ab1c1ae9dc8657f",
+  "44461e617c057e78258dc92ca2dc6034cc50778177ce779ffcf47eb4ba717e74",
+  "5acd6ee31ac2528e32538761446ba8a56e17792d649f1944a5d73e9398b0c14a",
+  "06ccff40c7d20741ba511cff2a5489ef36477b080423ca7eb4e3c3d94bb1302e",
+  "03461daab919ac7155961a9516d3579a8d288289cb32d9be4ebfc76f024ecc9e",
+  "72e28ce786a1c29d8a136d8196fd5b38357f41f4314d6cf6363b6b4acfa3abd6",
+  "361519c2b078386ffc9f6891ff31e97eb6adfed7bc5a5c49b73d3bf02222dc8d",
+  "bf9293f52285361b201b5e80dc070836f7e633b180e4cf61626d544e86e72f77",
+  "9ef9ad3262ca99f2b746fbd6b9cfd16417a3ddbbf15eb9be1c6639403a54086b",
+  "7beb1c30f57e8b28782a76ffbf105af39e5c9543e86da1d0f562b52c23968374",
+  "42bbcb0a99a3bf1293b7fa367a9f4724cd10063f0081c0fcbd01788188b9a709",
+  "7087300f263f1ab12682f6f46270226fc996f45cb7c056fc024298ebc489b175",
+  "8a3bd12b1681d797509632edc9d0ff3eea2c194000fd6c9e7f3077dc0f1a5ab1",
+  "449fcffe44fd4e9772da4b592463702ab8c5b9bf9119ce53f4635b0fc3be5406",
+  "d8ecce1349f24c74f45871621f0cf32fbb0490784c20656d71d9504367882199"
+ ],
+ "image_digest": "6677f416a65ad448b699207516215773b9eae90fab6220ea185f8a8ac533c2b3",
+ "files": {
+  "states.npy": {
+   "sha256": "01fe83e83186a27f0ee01c18a11990077dccc93498bf4ee44b5ceb623e1718bf",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "e8da99800a1b1e7d9949db82a936597fe0f71b7cb9cf5758ebffeb86673be564",
+   "bytes": 561683
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "An aerial view of Ha Long Bay",
+  "negative": "",
+  "seed": 1213363354,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "a5e54b12d279ed9635e657992658c6109c92132c2575c7553f883a83d0552328"
+}

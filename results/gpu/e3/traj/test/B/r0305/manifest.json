@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:27+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 305,
+  "text": "a person with arms like a tree branch"
+ },
+ "seed": 2584368681,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8782,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02927
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "e00a2a71b6d481e1efda43d553a1e1e7267b178cbd34a5c72e5631c15a37679c",
+  "7b8fd467bf6a08b0159fab49e98c096d5a0166304384babf59b76b24be8aeaf9",
+  "dae310c6db6cfbd9ad76b5b4ead1ebbeafee20da95ecea43da91d5ab7fda94e0",
+  "633a0decb950b649a6a0f7adae7e09cb385bc23e8bad0d7fb7d66abc579b90c8",
+  "4450602a01b96912574b6e762b63bb0d66a297f32032a5445e3eafcef98ad952",
+  "4e093f9624eec86cec577aef1fde9aa7214d85b372324b16d4721070a12517a7",
+  "2a2a14faf2d7ca0e2d0e3def6976755b3087fbf3a249c3eaaf8674f09d744da6",
+  "c3305ded63ddc85b641eca796e23221e2d35567b729d0555956a5cc0f9ba48ed",
+  "7f746634185a2d44c884ccf5e397b0b1d625cce91b3486ef5589f6d0f755f35c",
+  "a78d1e2387b012e686a0a1729ec99dc73675336a464e71b530aee0308484c9ff",
+  "3edb010706afe40047dbdec793d592336e53743731659c2cbaa660e06771e9c5",
+  "ece75e73d9a81fdadb6d66f72ed96d050b3ebdf13433a2c470745637a18a4585",
+  "435db6d69f18303c7aac4a62d0388d1fac44cb982aa5a017f5f1b62006fbd4e6",
+  "eacade417add06b4b05c1195d7de8d6f46352e23f8fdd16524b6cf04a5a03b3b",
+  "0568a496cf4f08a9293b684e1501ce54dbe5cd0c26365ffcf896fe51dab2d472",
+  "04d945d107ff40a84580ec21222f40bd90b1cba665fb1e1c566995864ad56b4d",
+  "6724eacc896fab3fd9e522fc3c9372c894b9c0693989d09b11b0e2835956f87a",
+  "404683d475e5d01d5b681e956336d14f9d38bf98b7c825dc4157436495b6fe8e",
+  "ea647a5baf84431abc496467bf13145b950374eeffab60956b636025b575d928",
+  "c96988bb8716e623f1bed009202be256699c4947f783eb6d9d44e667cf70d7bb",
+  "3983836b2ffb66f872e4e86830f4e87fc5a5b5cb9597e6e08061d43dcc3a071d",
+  "29bffbb51164a76b2795d32dbd3cd080c320ad6b05ba8f71364e15e6b791f933",
+  "472fa18a7db0b69b7f34c558a1f11b6d6b0716c951c5963a7f941e09a9f739a1",
+  "103e318f8dcbe864fc70cd86295c8b5dc1ff4d127622bbab3b54b44cbfa2e760",
+  "5b4df4dac0dec06dfbb5b6ee4bb6c71664d86c3f07f286586518ff65f92b40ab",
+  "3452b02dd304486d7e12abc3eb404894516e6ab641d51e3656da8932c571a5e7",
+  "8e15ed62213b943224f2dfb1fb9b45ddafbb0fcff2d9fefe3beaa37e746f8b51",
+  "d5801d90778240e046796d313eb169bcb5823b40c19d2c49b3b085ff4fb9d69a",
+  "32e1521b043475b291022a99f6fa5b854e65f8ddcc41ae3cf07fe62c9f01b974",
+  "be9ed6ce5e357e5793ea448f6a5b90015f2f5cbb0706a1f8169644a7e06191f0",
+  "18f0ccd2b9d41d9bc8944b1e048fb667ba09bc76d50e855612604c6f47a3b0f2"
+ ],
+ "image_digest": "d026b7f7b6e0b267cc380d0a60c0a3fe70dbdf57e1d8e98ed408fba91c9cc205",
+ "files": {
+  "states.npy": {
+   "sha256": "e2609bf2a2d4b2d752c0a8dfda49499019a06639d90aa3feb4c211d7589c67ea",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "0dd8c6cc853b376c123b2998eefad3f0642ba71a662137f03b5d748edd6f2d34",
+   "bytes": 603441
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a person with arms like a tree branch",
+  "negative": "",
+  "seed": 2584368681,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "24ec3efa187a6a701b884cb530fb89277a39c1b90797bcaee1d51844b2196316"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:58+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 201,
+  "text": "a group of penguins in a snowstorm"
+ },
+ "seed": 2250440100,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8959,
+  "decode_s": 0.0648,
+  "s_per_step": 0.02986
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "7ed30854208940199039a0c5270ac1a509a9b4eba22627585d1c7b00ad0d8c37",
+  "ae1cb76b2e6568517542e512379eb58aaa87c1d51d0c65693aa3441d4845fba8",
+  "9e14ac586471044da73eaea24a1afe3e93ce52de6087b1336c7923f6cf4891c5",
+  "c5b99ac9124f18cf0e099d294df2e886fef25ba40ca180ccbede32aa663a582b",
+  "77eaa5f361ecb896c57b19c73630f80b662b694de3e0561c3b06caec28705ca4",
+  "a41e62f10db1e47e095a9cfbd6efce367cd7fc5bce2c3116b8e60ef9bc711303",
+  "420dd065fe5671b41fb5416434944f6c196281636cef0bc329bd54106a6f77cd",
+  "973b195c24ded62accef330d402491dcc5013acb47a0b3782ab158b5cd32d486",
+  "41ef462cc60c96728a2661622da927cbf7fdba92da7cdb054c403b6ea625d9cd",
+  "bc6198343fc5648c6a48fbba7785d5e1b0988f223d9eab4fb7029a5ff901abdc",
+  "f5b196399e5bc876fda7a186cdebf28d627919cf384a778db0c12695421018eb",
+  "5df4903ea2dc6ba57704c405aa45b10f8b6f69c29d775cd8a793d5fe5f1087ef",
+  "0e151e369ac96c4304e680533d05b9c9a3186faccc9b9d086d071ae7f7480d91",
+  "c73fe9f9f70670c209878bfe07e901ada9193be0d2dfaa6ccc2b2cb117beea5e",
+  "d9e715e4afbf0b6334982dd80a04ec9d2b3e3bcfbe0be3ed24eb80dfbfaf43f9",
+  "4a8ddd76820d83944b4ba4114bed32a738160bfad248b625b9ae0eb16a7234fe",
+  "110097399388549cdc178623f67e39aea255bf6dbf9d9e81ad324c6a6bd3e2ef",
+  "6e5e294f36145029873b345151b8400ccc2de39d0ff9bc17c1e46e707deedbe4",
+  "5996c277342fa60ba0b05fb8595c15ea743a946dbf0835f338a0a4b64250d235",
+  "209f0152bd64e115dbe2e3005db6ed8d73e6d1b888073ac85cf96f54ff3259f8",
+  "0fd57b8ce662c5da25ef8016790db8387255868a0772dd0cfc79f0469b2bba0f",
+  "f5b5cd2723684174db3b6a92b2293f8a772d86df7b1f0695cfdaa1f623db9119",
+  "9a12a7e20c983bb4e9b32f9317d8820739d388f69b2f66177c4b47ec57991610",
+  "9c32f0273ee0fe974744bd70fadba9c9d40e0650a60a4d875d1df6c52d19dc60",
+  "c88255cab19966142ef5de1b1429746e16a0a8d40d65bfad3faf6ff885512520",
+  "b6ca46649cc9812da5a9ed1bb787a4f51baf396f33196d9430444399d353b316",
+  "67c3a22f8ddd195a2e50ab3a766396a067d16999920d15d78bae23898634d3ed",
+  "127e4f4d0a38201a1dc5cd33c68fdedb61917181ba151f38569b199eb7d69867",
+  "6b9a46179fabdafba89f91b3ee50fe65b7c7e6ee15dfa2076d08bad10d07e944",
+  "7928af5cba57f75eab23ee066bd16ee23bd7694c972d94c84aaad54018980ec3",
+  "baf849589dc061a76a9a6396f6fffb9fc7991b93eb3e182086097f742292132a"
+ ],
+ "image_digest": "7bf2e09b8ea9b965c9e4e32677167dcd4eb1bda6ba6a10916df289822c8678b4",
+ "files": {
+  "states.npy": {
+   "sha256": "579a2ddc0230a43b453fc0421369ea38279008fbe6a01fbf040e7590879c7f7f",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "a078a1e031bb2ab7c464f3d9aa40430ff8f755f4d657972dc887c4175a5be7b8",
+   "bytes": 349487
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a group of penguins in a snowstorm",
+  "negative": "",
+  "seed": 2250440100,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "e9111c394536d9f89057887d863e7d45db1aaf5ae2845627b7c35449b1571c51"
+}

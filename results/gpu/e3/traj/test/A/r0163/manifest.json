@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:14+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 163,
+  "text": "A tornado made of bees crashing into a skyscraper. painting in the style of abstract cubism."
+ },
+ "seed": 257500370,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8462,
+  "decode_s": 0.061,
+  "s_per_step": 0.02821
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "b07551370126259cf5191d295926b0c3447be0e6301b4b238b601105f8051aab",
+  "533ed0d55b4c6c9ecc7d8127ddcc282f43dc18a633bac8e2fcee26b838d8e027",
+  "cf838f8cbb82c2ddb7a707e15b01a87316f5d5147b653af10c758c161c008a0a",
+  "319faf3718af7b920516da1410843b381132e8149f1b5869e6895a258f4b09b1",
+  "4a8baa3b00f98bfc7b8812246afcbaa675953801c3d4ec51e7dd62d3cad0e617",
+  "172cf5c94c931d83723c28b655b863d0c4c435dd5654bae1a3b1255dc30724de",
+  "7686bfd4e777516e04bad885466a52f96ba17aad65ed5c5edd2a5ff5822bc499",
+  "fcf5165aa5e161051bccfb68e830c298413c14d2a0877abfcace026e2dd8f14f",
+  "688679b37ef7a04871a28b197d8e77017763c387a4ecc843276215dbcfc01647",
+  "7d87e1be20f9dbee04d24fc785511d7de5ff8a578f52dcb51c12e08f1cac45da",
+  "310500b1f30e94ebeca552fc534e943202b68d5f3e7ed7344a56416f7a7dbb93",
+  "2fc7dfd7d6ba07bcc39604739f4e71035923896f8f957fb9af177f4eb254605e",
+  "fa1cf68d52f3c517557246cf10b38fa327fa1a0ea6b0223e0526a80d24be0838",
+  "b52ba5e613105bac219cb2b746ef4218233a275bc7754c2a5b6d48471b1138e2",
+  "c428fa8e052643de911feeae09b12e8bcfa0c3fc26b31b45767eaa17e09ca3a4",
+  "14de3f25191ed631791472ccb755e0ea993405bf5f8157ee5af0fecf946ae18c",
+  "b0a226c522f58ceefbbd6933e01525cecfa3b9c1c24e91d5c875b65ab1dc86f8",
+  "e7da330f255f3793d99eade49ececed3ceecb5c020b5389ae0f43f41d5aee897",
+  "b6cab0daf869ea67eeb15fe2f67b468b922d46eb244b97ddfd8e04b9f9bb0ddd",
+  "96e405ebca510fc061e0170b4e6d2cadec7546726477eb9c9ac708a10e928b25",
+  "966b929d887d3b0d59f95b25cb93889bc5d362cfdd0d3d2a78346efabc60747c",
+  "737f3b9f969c56e01dc19ee115830a32ff324a539ecb7d9922c5969385d46202",
+  "cff6f5952f9f8a319120162ca1eb0a674579176297eba40d3d3b8cb4986e07f0",
+  "9adddd588a9154f4dc6f911888fc105693e6bab58743823f78d7d188e865f9bf",
+  "e8c80f3fe5d2f10d90d98693e14fb458f0d3cbcbf9f848651dc71828a579c0e2",
+  "92d858ec4150f7331e835b3b6f691ba1ad6cd9988d46107d35171892a3c06d49",
+  "3c34fa87f6ba0d4fa1f30209d8213a4dd8fe6675e2d46c04590b55508cedb171",
+  "3c36bdf0a0d9e67c08c71fea3a03255c84bb68164f810a5e451541106b9ec0fd",
+  "3dbe04a9a4031e9a40d8d0dd88305b66c8e01a3dcd24f68926ace18dc58a24f5",
+  "b4b58b96c9d399aaa633fada7b9f8a55b79bd09d7b4269f2376224909ea04705",
+  "3ebce831a850054119c55c61e789ebfc489368e70c9ef0edb02feb0b4c04f50e"
+ ],
+ "image_digest": "eaab9afb187f82982bfb4ec8ec38499012b3b22151569ff4e5039159b4134bbb",
+ "files": {
+  "states.npy": {
+   "sha256": "9cd34cea95d1dc148c09ba143b10f1348b1073607dcc0f351d20a9caf0d84843",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "f21e596d8c2c057f0623d042de0c22cdcf6acd0b03809972c0f3695336d13feb",
+   "bytes": 479061
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A tornado made of bees crashing into a skyscraper. painting in the style of abstract cubism.",
+  "negative": "",
+  "seed": 257500370,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "7f91de04debc91a2e075901022216b30b75630055e9b064e2adb010d3c17b557"
+}

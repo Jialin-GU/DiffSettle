@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:57:18+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 350,
+  "text": "A television made of water that displays an image of a cityscape at night."
+ },
+ "seed": 2542744406,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8553,
+  "decode_s": 0.101,
+  "s_per_step": 0.02851
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "c53d603de7df825883536485ebb36e925c5dd3b4641d4c1831f59412e81b3391",
+  "eb5e29259167a16620766fbe8ca498f650042cc164f51e9da55a593aa0e17bc1",
+  "3f2c4dd0fdd56c40eb3466d60c10b2b53d71a1639f3b4f628dfb4c74df251c8a",
+  "927b2e0de290a19c14cbe8e6b1309d070321eb5d90e4a34e1f490389eb7e1cd7",
+  "705482555c8436784a05b7b9991aea7fb634597d0b8fc25ea34d30cd97f10a98",
+  "3fd5a667c004724fedd961b131f084edf5afdaf196b91d4ec624a6403c3d4320",
+  "f6e179fffe26f88f1997609d4c707ff14b6d63b9f2490b170d6a2c79f375da44",
+  "9a13ba3cebfad986031e6f806903061dd19f8f03b64b5ccb6d42810b17dc3a07",
+  "ace718f618c34e82287ce314412a987fc086b9088069692eb40697bc48fb4b3a",
+  "1d102eaf2bfc51f96991baafce7f2aac541e1a59ecbad3bc4869a85ca340cea5",
+  "a939555b7712ae1122e60d3d2d196f2dd7e1d55ccad4d775e54182fcefef250f",
+  "454556d6d9e9c7fce94e8b9c4a4110d85332976a4743707342a43925f7dc24b6",
+  "b6a4884d5f955bfe289c8bf6e23e0219d86754c6745238b303256c11c4e7922a",
+  "c4801949d1588c61a3f73d47a89984e074068867087571f6c36262cb0d8c1331",
+  "85d18b4862a3a16b30cd0fc0653ba56fcd92644fd39c66fd76d808a3d70e481d",
+  "34da5c000fe56e49e7fe563b52ce0370ed33504c7c0b109b146bd18b4345a58d",
+  "df566cc84086b7bb5b12c99ff2c6b38a7a553157bec882b33e07c4373abe775b",
+  "0e01ed7c95616fbfa788f4b1118be5024f35914a90038e6fc6dc0e46b8a90c2c",
+  "befd3760f10eeeebc875d41aa8d7065cc322a256f7c41c39fbf3983dd9aed536",
+  "3c2b0f7938b6a0bda63c27d96e2f14d637702cb5859fa2e224cea9023bd727aa",
+  "675fe76926ba374a5a70955ac8ed949a44712793644359bde9ed37d1e6781e52",
+  "455d2a7c92b11acad0612a5b5025cf31450edeccb7c89c5f8fe7800f1b188a63",
+  "8493a075c1c4206770c2b47be63cad20dcedb9ecb7e010e9bdfd992b015a0695",
+  "20f812dce6d18a394183a0544dc4ff6ca9a9c2043485b88ffd2dcd907549ac0e",
+  "5800a9a0b3a170c8c5461966ce5200ff2a549dfb898b55ee1c3be9931b4af945",
+  "b4de03424efc24cf13abcb3a608f659f05b6ba10163705d1daf9528fcaf8e61a",
+  "8458c3cefa7318c0ab740238be0f0d0aa145dd0355993459c9e178daa6f10842",
+  "7edacd6eebf70e30ac9c4cd6620c83e351fa21b2b77bb74295766dcc28ef7f1c",
+  "78005b8da8c620fa5b9183d351d86aa4bbd25f356790bbfd0c9b4411f54745dd",
+  "60c596e55ac47b539ab3b1b7515c4d371efbdc34424ce2e88ea975fb6634198a",
+  "b6f001345c5cd12d731b73139d4721dc922b16e461afa8db4c985f2111016400"
+ ],
+ "image_digest": "0a303886d5b76795ddf0f6b58174bcdf8b43e7b6a2c4ad777c7f58b91a2c9f9f",
+ "files": {
+  "states.npy": {
+   "sha256": "c35769145f56e0666cbc77c6a1c12627fa5017ff1ad857bf5f50e3d1a4915351",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "db2ee9b32c1e5f48bf3cac9cc12cee79ca0eb8d83235547c3f77452b2134f5f6",
+   "bytes": 435724
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A television made of water that displays an image of a cityscape at night.",
+  "negative": "",
+  "seed": 2542744406,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "c3610f964cd8f00dc2b51566e549e5bc48f1c7e8df2355e0b8e890b30371ea93"
+}

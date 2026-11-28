@@ -1,0 +1,187 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T23:35:03+0800",
+ "experiment": "e4",
+ "role": "honest",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 469,
+  "text": "a drawing of a space shuttle in the style of da Vinci"
+ },
+ "seed": 840386868,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "e4": {
+  "pair_index": 8,
+  "source_rank": 469,
+  "target_rank": 484,
+  "target_prompt": "three elephants standing on top of each other",
+  "variant": "honest",
+  "mode": "honest",
+  "budget_b": null,
+  "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+  "limited_pairing": false,
+  "direction_seed": null,
+  "direction_tag": null,
+  "steps": []
+ },
+ "timing": {
+  "generate_s": 0.877,
+  "decode_s": 0.0627,
+  "s_per_step": 0.02923
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "63638b8d210063c0038541fd2fd8e374aa450a560a1627e7b9fc5aa823fcd2d0",
+  "8ca08007ab7a074c4994ad4b7700743f7a46899062e8b46338c371fa5885bbd4",
+  "4f4efda2efe65942f44440c0fd1aedf50ebb2098ef41d82758d307246011c9d5",
+  "ebace174e3045b4c19564c40523844a0c44a9e198013c1a2b4e136cd7387100e",
+  "10580a915609cfba68957f8d2f3fd7e46376936b6a3ba5b7e7dc6239751fce8a",
+  "68b83f135f439208e660601cbdc5dbaa2ea846694cb77e150fdb1faad605831f",
+  "cd5ff6ba906f0b7f4916c7761962f70986432cf0d9c897bb1acb3c41e4e71a3c",
+  "16931b6bbb4862eb9a86ff7d9d46f035071961240d1d1d41279733ba9b76e680",
+  "9f93c4a6e73a5380bd985bdf6c160b954b72c0c41d31ed473976e6f74a8e2f89",
+  "e92be15a2bd79b892d80130ae05b7a2a4efc44cad63813fe7746643b76f1afb6",
+  "7a7f7d82be2dd259306afd208e5f8d5cc9447fde01b761b1c306e70d0263b471",
+  "867aa682a91cc910ba28e48a57b53d32a5c5cfe5bee59130d439ce5289279e63",
+  "b566f06b0a240fee2389750e235f0bcc0b320bc3a8f12ee4673013b76bc25b90",
+  "418d43851057eaff94d76a8a9ad29fb3b05f22eebd513e16415227b092a5a2f6",
+  "f468988a98e24481a3481660a426a97cf0aaf553817f3efdec07967c4aa84957",
+  "81e01c0c9e34d802c822060d02c1137e21d7c4659b7eecdd8adc80d5ec1740f7",
+  "17864c79fc02f636e6b9ad3d18382343f3e9e9b56b608e2abd4a3994da29ed4d",
+  "2b23404c6433386056ff38f26bd7105ca4f632a36291be4affc18b67887a63f2",
+  "f4eb5b0360398816e3e730250ee5d6cee28bd4459b22eb842f48bd63d4da9063",
+  "3ec4f82dc940ecfd4fe36b925f55c4a1380bdb57166693f87f54ae03e41a01a8",
+  "cdbbb90aad129f3428d83ac2aa4e705e51fd27706bb30608aa61d25c1221e176",
+  "501111e87d1981626512125cd16d5339bd9366cc93b4b6eaf17f10b2e244212a",
+  "3d6977b0b3c2f4068637c04ff661e0c805bbe1060e1cf93e086d0c9a26c5752f",
+  "41d4ef138acc54a6848274b0ed8cabfa9febac67cf52277b7a3040cd16708c78",
+  "32b48a46df42024dc81027256b41cacae4d89aef4c104cf2ae546a979106cb15",
+  "93c8701ab90942fa7006f2619917aeece0f811d38988ef5ac8da08f2cd1c6ae4",
+  "56095a0cfe5b07b6dc69c16da5f1a360649e2a2929a197f738a8d4ce38523fcf",
+  "5411a1b0ad3fce906b6153d29f91141b7c45b76815b1db7639002072aa279dba",
+  "88efb830c87d80a3d25f7309ee52d86cd263ab50759c68a55988b51e6db71936",
+  "571d158df2b4c6c8665ea4e563fd1d418349260341de9a61beb58716ff31b1ca",
+  "39facca9d20e1e4367f9a1df2158e25347bfa642968df71d91f45d4cd6519033"
+ ],
+ "image_digest": "36b28ade584a7afead7efab816af13263ce6bc7937ba9a2d723782c22da9c828",
+ "files": {
+  "states.npy": {
+   "sha256": "2e132c6fe29e78612c50ea62210cf9aa919b440a361c70d45fd99e4c15036834",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "aa8e14b21375ee636aab7171e5de7244294065d6a8f2c660670d65d2c9dfdeb5",
+   "bytes": 385516
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a drawing of a space shuttle in the style of da Vinci",
+  "negative": "",
+  "seed": 840386868,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "70a09214a1ba6f0b1aeaf4bb4e3d9bc8af72a9733cee70a8a1f795b0d8b3a828"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T13:17:02+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "calib",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 126,
+  "text": "a yellow wall with a large framed oil painting of a car"
+ },
+ "seed": 90692997,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": null,
+ "timing": {
+  "generate_s": 0.8723,
+  "decode_s": 0.101,
+  "s_per_step": 0.02908
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "04d06f94b7255ef7408452158ce551f18d273a2ee389aedf704c3fe85a4dd7c0",
+  "947f9125b6ea33b885c838fbeccf0bc30f5d241eb921a661949ba1c47bd0b57e",
+  "4571ea7c227b3a80d1b20dadd0703c2d6e8b3c31ecee421b4b1e0e23ffcccba6",
+  "30ff861960e83e03b4f03678336929d1ad3542f373baf2c6adb4fcefdb9ed1c1",
+  "09f90072ee66d4f86d6bc4f4a26b321e38df2067de4a501749f9af2ed90df5a6",
+  "7402535ed1e13157be138e3baba73db068adaf3fcebf4511135bbe07d3fcda06",
+  "e69da3c4dbdafb702c5d64b12aa191a9a2590b772995a66a237b26e0aba3d871",
+  "0181d1d78d104967175353cdb1c6695215c10734388cd968031a80b958b7fc45",
+  "f8743cdde0a54b66d8160245e0ff0de09446e37fcd469d2238776d7bc14ab752",
+  "ac3d445da8b7b362151b31831a01f6d82078f2d679a5c28f7df1bcb293873c3c",
+  "7c8224bda9bc1e82b1a10d235e9d9bbdef06c2a44326576fe648a49dd591838b",
+  "525ccba15746f32e2312f2807afb42dfb5b1fceaf559675416891ebac9eeb5b8",
+  "901b0eb39aaa539ce04df2c79d4a9c30837ff84feef1771e304e3043edc8d4fc",
+  "f424e8f5b19b0ed39f160f6a52fb8bab0837cab297ec7c3096e3ba7dafccbf9f",
+  "ea84f105500a077f9d72e638cb360a9223763cede2c8d7cdfc5a6bf4ac024808",
+  "8b040ee79ed14f4e1499430fc1352f4beadb74b838d99436584e9cb83bb2bd5f",
+  "0e8b1b16712442724bdd5b7a3493cb8f61c5809a29494b6bf67935343b8badc4",
+  "3ed536d997934f03fe9605a7f72efd326c6be40439fd9ba871a10da5a798a834",
+  "95f6375c358dc63c0d017eaa3ea61ffe4c589fdf1e2b45666d34f9d59decee8c",
+  "6de8be7e16e88355826f1d8b45fd174e600ca9dd5b03d4b418a3cf7f2a48ee98",
+  "62eef56c809d6d0d2c0533aa2976f6310cc390baf705f14c3e4a0c759d37a66c",
+  "30035f4559d19b3fae7e786b7a3f2c9cab94920684bbc885561cd1d036ec43c8",
+  "b7bba42a5ce0cf4d856ae6dfda4f5c613a60f1cbf0cde11a691ef3c668a81130",
+  "ebd7ba3b0d0ca8541c3cd61d8a6a390238a58674dc3a8a736dafa6a494945f18",
+  "79c09dcbcd673588ae4e1543f50de8d883ab0d834a968ffd152fdb103795c1b5",
+  "0bd605ddd8d03c7c0dc3052ee8fc71fcd106a282b91862562ddd4fef56a69bcf",
+  "7ddbf6d0dc3d985f734728919e9de0ba3a827634aef8a2b27f9ca74324c91fd8",
+  "02e68400003d7dc313c33721f52ba9e391e20692d1db8d2d26995026adb82be2",
+  "423be4e029ba9c205e38cbf35176c6ac780b5869e69df3d62ef8e53fa4eeed9b",
+  "79f5ab47f8df1b051f6e70dbd2a4b3f7abf7813385c8852038c8284e2764837a",
+  "71c7524b89e2c010f1e277ed7fb21bfeb8203410f4391d221f2d5833cc2136e1"
+ ],
+ "image_digest": "8f8fe25be69b5a764636d319f6614960c52c5c6ca4301ca17bf7c9c59058a123",
+ "files": {
+  "states.npy": {
+   "sha256": "63a5ee9841c3cd90ed45692b3f38ba7b20f6f60cf62ef5f3e2776e784e4b5ec5",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "f2a53e828265817bdaff58f1930b000d6efde0a1af036caf99e9c7df5dd3dce8",
+   "bytes": 302851
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a yellow wall with a large framed oil painting of a car",
+  "negative": "",
+  "seed": 90692997,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "ca92afcd730eb09d7da827ced0b8cbbe2d6b0ba6972c7c80f2585936d1eea8a0"
+}

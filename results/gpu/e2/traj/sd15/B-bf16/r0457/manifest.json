@@ -1,0 +1,173 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T13:18:39+0800",
+ "experiment": "e2",
+ "role": "honest",
+ "split": null,
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-bf16",
+  "settings": {
+   "dtype": "bfloat16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "bfloat16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 457,
+  "text": "Four cats surrounding a dog"
+ },
+ "seed": 2851590273,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "timing": {
+  "generate_s": 0.8425,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02808
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "a67a2dc749bcf7fbee718083b25177b8456803d7a5c7cff023f3f9e4db8bf735",
+  "7828aa574861d099abc705f389dc6d78ce426c4bcdceba6b03faf6fce7a1d890",
+  "3407db4b32a0a449e7f8ed2754efb639fb2ecd1fcd8d4f33d7c6ccd26611210d",
+  "49e9e73a2b2ecdb6bd30791fda44d3deb0807d50d7df94aaa671d866d0e34b2b",
+  "18518543d4a0d7b4dfafa8f16d0649853638137a4b8a4af9dc6c047d8b68fd13",
+  "20d42b606903d48be1874dd36600599c4e97be9229aaa773add32f856073915e",
+  "e87eae43b94ca2968c378c7acdfc79218aa9d735ae0c5c4909519f92f3026cac",
+  "77d5d23ec932bb3b1d003c221943c328c7c914f224981cbea1f3a043061acb50",
+  "b4caf331e15bb6c205ad00689968577454eb71c54855f962138c93c157de6968",
+  "687eb5b43377e7da71f33cc9c143136b09ebe169b6c2dae9d74395b2eebf784e",
+  "fea32fd47237833c01f8396562758c3cd989fadba8130249c2e5c465d0e91240",
+  "4137315ffa9a324c8292f9d12c7b7ae43c5e9134324040195a84312ff9b06afe",
+  "06a0490fc9fedd26dc6131e14e87a5fdc4966711bec2deab797503bbe6d20dcd",
+  "96a5cb9c311eb6600ed8c0f19bc62f88a19ee6509778607267116dad0fbb5c71",
+  "b6254a80d86c771a3547c93f352b3e5e04622e887cb73b8c524eecb87adb5695",
+  "c10c6ee9c5982ec51b0ed43ab279ce008372f2c23b117777174841c6a0d7a9a7",
+  "5b7c67042fcc9ff7c998636abf8d642416661f629c0959f92bd8b7b403af4bf5",
+  "b3de955d327e73154bac627f6667597dcfeeeabda88973a4ffad03190654672d",
+  "2ad2b6a5bc4f629e2779204731a838d819ba3739adaf943c24776be5f32bd7aa",
+  "08e5f0ea90e001c1ec23c5693b3bc8820a1dbbd728d97c45d7fa7f9db2eecc5c",
+  "c90d2c4295d0cafc33d9862b26040910a1da3817555f866dfea5377d483265e2",
+  "c90e67b21c9c57968b6023ce67b7ea278109ec7cc333489fad670977e16fa514",
+  "1550930a8bb9aa0ed500747cbe61355f9d77e7d12d4a62de31df6b6f10d7df34",
+  "47e081b469a90e68967298d57112ce9d88c7fb957b50859930d82dfb2a775240",
+  "fbb6f1f45d0a19a08fa865767d1bb00c3915ee249dc509e7292183733625680b",
+  "a4b403fc3f650a2c6622d1b0dbe27397870ea3c4014e1ed1cf9aae96647bd0e4",
+  "d61d2257503f9b4f0fbff82a83d23098f98feba8abe6ff407d66aeede466125b",
+  "49625d94f9eb6e6b8ba9ae28841578cd241b9f4a9144b8764147383faeba4fbe",
+  "bc2f20f8823c87b67718cbf4ab5c39de4ce48848948458f084da16ccf5cd7369",
+  "0dcec9480019014601807ccdc5b73ccf81e4a030c5e6f0fc5ac1185ccb832be8",
+  "532578555e69e9788a4d80d7f29c0100c2b1c832bc871080866a5198643642f7"
+ ],
+ "image_digest": "6a0da47b20a342afb656799daf44fcb43086b4c14233bd3e5259d7ab7daee761",
+ "files": {
+  "states.npy": {
+   "sha256": "7d296bcd33d79bd76bad7632815e391498b42c4064767779bae84e3c379ceff3",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "c48ea1bc6dafd19e03360ef4518646d0dae861f70eae657be4015a2154bf6ebf",
+   "bytes": 475369
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "Four cats surrounding a dog",
+  "negative": "",
+  "seed": 2851590273,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "ff17d46605190899caad627692cc8976bae0fadd72f628fb7e515197c5dfcaa2"
+}

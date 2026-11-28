@@ -1,0 +1,271 @@
+{
+ "written_by": "deploy/verify_env.py",
+ "machine": "B",
+ "started": "2026-11-22T12:31:27+0800",
+ "env": {
+  "HF_HOME": "/root/autodl-fs/hf",
+  "HF_HUB_OFFLINE": "1",
+  "TORCH_HOME": "/root/autodl-fs/torch",
+  "VGEN_ROOT": "/root/vgen",
+  "VGEN_VENV": "/root/venvs/vgen",
+  "VGEN_CLIP_PATH": "/root/autodl-fs/vgen/models/clip-vit-large-patch14",
+  "CUDA_VISIBLE_DEVICES": null
+ },
+ "system": {
+  "host": "autodl-container-bp79n9ktxr-f2f7f16d",
+  "python": "3.12.3",
+  "executable": "/root/venvs/vgen/bin/python",
+  "platform": "Linux-5.15.0-78-generic-x86_64-with-glibc2.35",
+  "cpu_count_os": 144,
+  "cpu_model": "Intel(R) Xeon(R) Platinum 8374C CPU @ 2.70GHz",
+  "cpu_quota_cores": 18.0,
+  "MemTotal_gb": 1007.5,
+  "MemAvailable_gb": 878.2,
+  "mem_limit_cgroup_gb": 120.0,
+  "os": "Ubuntu 22.04.5 LTS"
+ },
+ "disk": {
+  "/": {
+   "total_gb": 32.2,
+   "free_gb": 26.3
+  },
+  "/root/autodl-tmp": {
+   "total_gb": 53.7,
+   "free_gb": 53.7
+  },
+  "/root/autodl-fs": {
+   "total_gb": 214.7,
+   "free_gb": 182.2
+  },
+  "/root/vgen": {
+   "total_gb": 32.2,
+   "free_gb": 26.3
+  }
+ },
+ "packages": {
+  "torch": "2.6.0",
+  "diffusers": "0.36.0",
+  "transformers": "4.57.1",
+  "accelerate": "1.12.0",
+  "peft": "0.18.1",
+  "huggingface_hub": "0.36.2",
+  "safetensors": "0.8.0",
+  "tokenizers": "0.22.2",
+  "numpy": "2.3.5",
+  "pillow": "13.0.0",
+  "hf-xet": "1.8.0",
+  "torchvision": null,
+  "lpips": null,
+  "scipy": null
+ },
+ "nvidia_smi": {
+  "available": true,
+  "driver": "580.126.09",
+  "max_cuda_of_driver": "13.0",
+  "gpus_csv": [
+   "0, NVIDIA A800-SXM4-80GB, GPU-91067e84-5516-8dbe-50bc-1fcb59229672, 81920 MiB, 8.0, 400.00 W, 1410 MHz"
+  ]
+ },
+ "cuda": {
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "cuda_available": true,
+  "cudnn": 90100,
+  "devices": [
+   {
+    "index": 0,
+    "name": "NVIDIA A800-SXM4-80GB",
+    "capability": "8.0",
+    "memory_gb": 79.25,
+    "multiprocessors": 108
+   }
+  ]
+ },
+ "models": {
+  "hf_home": "/root/autodl-fs/hf",
+  "items": {
+   "sd15_base": "ok",
+   "sdxl_base": "ok"
+  },
+  "missing": [],
+  "store_manifest": {
+   "written": "2026-11-22T12:28:22+0800",
+   "all_verified": true,
+   "files": 53
+  }
+ },
+ "lpips": "not installed (optional; setup_env.sh --with-lpips)",
+ "sdpa_backends": {
+  "MATH/fp16/d40": "ok",
+  "EFFICIENT_ATTENTION/fp16/d40": "ok",
+  "FLASH_ATTENTION/fp16/d40": "ok",
+  "CUDNN_ATTENTION/fp16/d40": "ok",
+  "MATH/fp16/d64": "ok",
+  "EFFICIENT_ATTENTION/fp16/d64": "ok",
+  "FLASH_ATTENTION/fp16/d64": "ok",
+  "CUDNN_ATTENTION/fp16/d64": "ok",
+  "MATH/fp16/d80": "ok",
+  "EFFICIENT_ATTENTION/fp16/d80": "ok",
+  "FLASH_ATTENTION/fp16/d80": "ok",
+  "CUDNN_ATTENTION/fp16/d80": "ok",
+  "MATH/fp16/d160": "ok",
+  "EFFICIENT_ATTENTION/fp16/d160": "ok",
+  "FLASH_ATTENTION/fp16/d160": "ok",
+  "CUDNN_ATTENTION/fp16/d160": "unsupported: No available kernel. Aborting execution.",
+  "MATH/bf16/d40": "ok",
+  "EFFICIENT_ATTENTION/bf16/d40": "ok",
+  "FLASH_ATTENTION/bf16/d40": "ok",
+  "CUDNN_ATTENTION/bf16/d40": "ok",
+  "MATH/bf16/d64": "ok",
+  "EFFICIENT_ATTENTION/bf16/d64": "ok",
+  "FLASH_ATTENTION/bf16/d64": "ok",
+  "CUDNN_ATTENTION/bf16/d64": "ok",
+  "MATH/bf16/d80": "ok",
+  "EFFICIENT_ATTENTION/bf16/d80": "ok",
+  "FLASH_ATTENTION/bf16/d80": "ok",
+  "CUDNN_ATTENTION/bf16/d80": "ok",
+  "MATH/bf16/d160": "ok",
+  "EFFICIENT_ATTENTION/bf16/d160": "ok",
+  "FLASH_ATTENTION/bf16/d160": "ok",
+  "CUDNN_ATTENTION/bf16/d160": "unsupported: No available kernel. Aborting execution.",
+  "MATH/fp32/d40": "ok",
+  "EFFICIENT_ATTENTION/fp32/d40": "ok",
+  "FLASH_ATTENTION/fp32/d40": "unsupported: No available kernel. Aborting execution.",
+  "CUDNN_ATTENTION/fp32/d40": "unsupported: No available kernel. Aborting execution.",
+  "MATH/fp32/d64": "ok",
+  "EFFICIENT_ATTENTION/fp32/d64": "ok",
+  "FLASH_ATTENTION/fp32/d64": "unsupported: No available kernel. Aborting execution.",
+  "CUDNN_ATTENTION/fp32/d64": "unsupported: No available kernel. Aborting execution.",
+  "MATH/fp32/d80": "ok",
+  "EFFICIENT_ATTENTION/fp32/d80": "ok",
+  "FLASH_ATTENTION/fp32/d80": "unsupported: No available kernel. Aborting execution.",
+  "CUDNN_ATTENTION/fp32/d80": "unsupported: No available kernel. Aborting execution.",
+  "MATH/fp32/d160": "ok",
+  "EFFICIENT_ATTENTION/fp32/d160": "ok",
+  "FLASH_ATTENTION/fp32/d160": "unsupported: No available kernel. Aborting execution.",
+  "CUDNN_ATTENTION/fp32/d160": "unsupported: No available kernel. Aborting execution."
+ },
+ "timing": {
+  "sd15": {
+   "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+   "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+   "load_seconds_cpu": 0.1,
+   "runs": [
+    {
+     "setting": "fp16 (R)",
+     "res_px": 512,
+     "batch": 2,
+     "tf32": false,
+     "median_s": 0.02596,
+     "min_s": 0.02581,
+     "mean_s": 0.02716,
+     "n": 10,
+     "peak_mem_gb": 1.75,
+     "finite": true
+    },
+    {
+     "setting": "bf16 (B4)",
+     "res_px": 512,
+     "batch": 2,
+     "tf32": false,
+     "median_s": 0.02575,
+     "min_s": 0.02564,
+     "mean_s": 0.026,
+     "n": 10,
+     "peak_mem_gb": 1.75,
+     "finite": true
+    },
+    {
+     "setting": "fp32 TF32 off (B5)",
+     "res_px": 512,
+     "batch": 2,
+     "tf32": false,
+     "median_s": 0.09936,
+     "min_s": 0.09933,
+     "mean_s": 0.09939,
+     "n": 10,
+     "peak_mem_gb": 3.6,
+     "finite": true
+    },
+    {
+     "setting": "fp32 TF32 on (B6)",
+     "res_px": 512,
+     "batch": 2,
+     "tf32": true,
+     "median_s": 0.04841,
+     "min_s": 0.04836,
+     "mean_s": 0.04844,
+     "n": 10,
+     "peak_mem_gb": 3.48,
+     "finite": true
+    }
+   ],
+   "assumed_rtx4090_fp16_s": [
+    0.025,
+    0.035
+   ]
+  },
+  "sdxl": {
+   "repo": "stabilityai/stable-diffusion-xl-base-1.0",
+   "revision": "462165984030d82259a11f4367a4eed129e94a7b",
+   "load_seconds_cpu": 2.6,
+   "runs": [
+    {
+     "setting": "fp16 (R)",
+     "res_px": 1024,
+     "batch": 2,
+     "tf32": false,
+     "median_s": 0.10078,
+     "min_s": 0.10005,
+     "mean_s": 0.10059,
+     "n": 10,
+     "peak_mem_gb": 5.21,
+     "finite": true
+    },
+    {
+     "setting": "bf16 (B4)",
+     "res_px": 1024,
+     "batch": 2,
+     "tf32": false,
+     "median_s": 0.10023,
+     "min_s": 0.10018,
+     "mean_s": 0.10022,
+     "n": 10,
+     "peak_mem_gb": 5.21,
+     "finite": true
+    },
+    {
+     "setting": "fp32 TF32 off (B5)",
+     "res_px": 1024,
+     "batch": 2,
+     "tf32": false,
+     "median_s": 0.6908,
+     "min_s": 0.69062,
+     "mean_s": 0.69083,
+     "n": 10,
+     "peak_mem_gb": 10.28,
+     "finite": true
+    },
+    {
+     "setting": "fp32 TF32 on (B6)",
+     "res_px": 1024,
+     "batch": 2,
+     "tf32": true,
+     "median_s": 0.22495,
+     "min_s": 0.22421,
+     "mean_s": 0.22481,
+     "n": 10,
+     "peak_mem_gb": 10.28,
+     "finite": true
+    }
+   ],
+   "assumed_rtx4090_fp16_s": [
+    0.15,
+    0.2
+   ]
+  }
+ },
+ "problems": [],
+ "warnings": [],
+ "seconds": 32.5
+}

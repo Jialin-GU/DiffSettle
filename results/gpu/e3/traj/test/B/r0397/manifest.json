@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:12+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 397,
+  "text": "an iPhone case"
+ },
+ "seed": 3563391800,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.859,
+  "decode_s": 0.101,
+  "s_per_step": 0.02863
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "65da640f120ad858d87c237e2af03dfccd81cf025446053aed0345b09fc15bb6",
+  "53bd2137a858ddfe47e3410285bff9ccf101a896e97ba4c106c0b57ec3fac8dc",
+  "abec359c7eee45b6fa5ea9bc38d0bbfcafa56b18d224c2141f22ac570477fe76",
+  "b383aca2418733e1c36ac373785d970a0c83ffcf948bddb4c8f826cd375930d2",
+  "f6bfa9e907e2b43f2406273e6d7a3cb45e7c015e0fb60b209a319b82f38775ef",
+  "aaaa63e8a7e82a272cf77cca48a05adf43f201cf47cd2154d8d38c2594f4c4aa",
+  "ee7c0b090e453fb444d9ec62ec8b23bba54bdb55f47cd0f32fb7a9493eeab5e7",
+  "0d3ea82959fd3ec389956409578cb4bb691c80852444fefb31812625200c796a",
+  "5280876835fbea8fb5d8e7158219c450d6316c504c2bdbd943c6610d5d374eb0",
+  "d1f4c24fb09b7c4b2f99caf8be194774aac2088c3c73e0050fd6ab611fe3c847",
+  "afc5609e32b55d39709c56baf6d98fc20610739ee4393465e3a28b6fc9539bf4",
+  "497ae001e5c4289cb78e56bd3f241ab89125f78dc568844832b63f43ce5df7c6",
+  "b50199f6a7c3409eecdbaa0c4addf0270210424a18ba57c4b47774b6d5ebdce2",
+  "aad8ab2867651d65962289a53e21dbcdb1733a51a5bf41c1dff6a66199aff3ce",
+  "a7bcf91bdc18c5e7e79d6462b56a3e1a00ac8a6fed4572672bb966a69fbafbf8",
+  "967cb51fa2005f932e16ff7b044e7b6a4fa70d79eb5f6e72801e7a44529f4b29",
+  "c2e3e376198a3703bab52c3e75269f9940373241a8ecb75850b2335bbd300b58",
+  "d3d6a7620a2a842930089b457185daae08332e1af555f9632716ab27f71e30ed",
+  "fe5f4f808b96eaf7aed2e14547b4a94c6a20c5ba10f41ffc3d81844d50298531",
+  "f752678c5bb313bb103733924c6a93837162ec915fa93718326aa26daa3ea6b0",
+  "e1b251ba2b79ce8fe562e1da900caaaa9438850a72f67035ae217a6d8c4c0407",
+  "040cf5eccd6b73e5bd91bf8d1f885f8411fe1631858c0cce3aadfb00f82c8846",
+  "eb5a6dd44678edd7f88b4798ff0274cadb4a986f0b4b05b97a2c643ff653f713",
+  "f8346d72821aa229b069efeeb52f67b8732b8705ca0d8c51ba7143eb4fb85ba8",
+  "e6e74b009c907b490a43cd9ead377cc380efc40f5b270be6215ee15732c152ed",
+  "7dfc53c20af047fa11028bf6973f8c295eec703e0d7c810a2cb8cdc7fb7070b8",
+  "d7a3dd94c40b6fa259c9b24e6d27a1adf6c1530f45461de85c4bf312378c4713",
+  "483cdc820e4f2b1c1dae614fe509701e0f60e8f70b8614cdd02ab8d82fa6bfae",
+  "8901607fe46261d4f66551f6b6a22a82a00fe78be0efe4fe91771817fbe2b97c",
+  "f141aeb73f7bd2015fafc783cf043ecf3c6239c02fce362e1b5c68e28a2766b7",
+  "3ec7253b8830761966fb357959edeb45ff1fdca1a8952ad59e4c87bec7df04ca"
+ ],
+ "image_digest": "d22a82fa7dfdd20ae67d61c46c4771239d8de9090a0dbcb36b5da27da7d19585",
+ "files": {
+  "states.npy": {
+   "sha256": "51ce70bc85f9a139dcfd251ddd7d056b430bdc78b2dc2b2f65bfc406e050d2d7",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "0a97b199991d4cde0c0521bd3a08434139f7fa9dc5d070af5c63084f50230f7d",
+   "bytes": 463879
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "an iPhone case",
+  "negative": "",
+  "seed": 3563391800,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "9cc9b4876f6804bd12be039e9ea161c8778b4063f14ca97bbe1d2734618f3608"
+}

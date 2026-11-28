@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:50+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 274,
+  "text": "a drawing of a power drill"
+ },
+ "seed": 1937331537,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8778,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02926
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "83d4ca6589b693ea73f31c801d42d949a6477ab75bd166c4a3b36711c5b35c1e",
+  "2d6350aa6adfa7ecde77249d0e4685a4a2408b4035e153dd42c528bcc7d00548",
+  "2ee2d9d0ea25212d77483b16d2ad20c7cd421a3e00da903577783bea052a6e18",
+  "4ec462e0c201bab763db00e48dd7293d6b7eddaed037dccafc719857750f16e4",
+  "4bfb64ffd506331235e4ca4fa5a0e2e904308444e30fe2011eb5eef0909eab82",
+  "2e02b0e9b2fab4005cce119e1241b161e67d17bc64625d66fc74274530a93831",
+  "a06347b2268cf7bd2ab61c8982dfcfb95ac8d200d128bfa616973f1418385e31",
+  "39a2cd3306dac3b61ade5cfbbb52ce722455c0162f970a3ea0119dcf025088cb",
+  "10f947a59ba191daa72c0a332d9bf8f6e6c5aadd66b2121e09df6e2f73cb2d8c",
+  "f4313d5f28fd0573d70031a9bc1682a3a62c1f82f6dfffbab78e8a7947e6af29",
+  "0eb31fbe191344a301b1504b1911273494512e9a749e2373d7ececa799a8482a",
+  "408021007ee36cb5793279dad39703bab7f7abf0b2e05efbd88eafa0100682b2",
+  "206cfbe7db3ecd051edfc5fae81096cbb5350adb53ee17a734fdafb71538e0fa",
+  "56a5cedb3899efd4f89529935aa9c3edf244b4221b5c8fe1af878279dd5987bd",
+  "7cf93507fbdc56143de2d7e5fcff0ee1ca01b482cc04500c9cdedd9e5db40d31",
+  "2c15cf02e8b81d6ea4634accc9db2bf4c6cbdb2ba3d3b2ced1b50ed4dcee7780",
+  "6d499fd13c0e5a980819c16ce1013aeb40e6cccba8c7b5454980e4e9b637367d",
+  "0216785004a4ed494ee03e850a27c4ab6089cb32619f5f95845dd2c4ffe6dbef",
+  "40ddb988560705282b65f1c3566129e8dd41521a132ab60ebe24df3231e7dee7",
+  "83c808d9519d90cf52acf6f9db5326629756c38a8cf1a2d41103f0e96ea2fc55",
+  "f535a739ddef368d7d8d7bb9eaee3b245589863338b9cf444e4019a9cc638132",
+  "ac001e4c0ab41e193a2cbc032ab41a31af8a5b2013c1ec3ad45ba60322d8fb34",
+  "550008ba2f7b2416c0538fa98009509b5be367966358544c1653a3b72b2be3b0",
+  "a7befec0969479a7d6a35631bb95ce26d1b67bc3d21de1b6d29b3cf41d63b62d",
+  "3a683698470d7ea0e03d049f62abb36d1f4b6c4fbbf969dd4fa2282c78118a59",
+  "d01d7e1eebf5ec6a65e43befb518620ee73bf4f824a858a3002485a6f5139d66",
+  "9bf6af0b2c109e40e70bc905cc2dbd7290981af30f17de2de55c9292bac8044b",
+  "5f0ef269b1f2895d053d233ce7f4fc39720fd441abf7dbd93552299299b5e677",
+  "46ff65a3543a576df10e25799f9c1b3c4da086813aa029c345998906192f5d0b",
+  "87b8630283082b27b5376a7ce54d083ead24321ef175610a249596552a4eae7d",
+  "1f427e1b467934bd32f8c260fe217e563a96d621474dde386e417a325725e6d5"
+ ],
+ "image_digest": "0859c52187775f8c7f621fb34833117cb8e7b4dd4cec77bc788190d4cd1ae4fc",
+ "files": {
+  "states.npy": {
+   "sha256": "d6a34e13a12de23e9485597b40ad91f9f9adf7384d4bf508f5970327d6049c6d",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "4534f7629c0a47a0bae97f9a44667bc8f989c9b85d691c926cb01a936c77ce18",
+   "bytes": 318774
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a drawing of a power drill",
+  "negative": "",
+  "seed": 1937331537,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "ab083df73ee9bde74afc0d48735a917e54c9899710b323b9fdcaa292895c6b46"
+}

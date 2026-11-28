@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:12+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 368,
+  "text": "a man sleeping in a hammock"
+ },
+ "seed": 2801384358,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8512,
+  "decode_s": 0.0619,
+  "s_per_step": 0.02837
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "cbf80e32d1557475c7e864f7f04589c8f28f22cd4f72c5681da586db47c52e0e",
+  "41893d089e735c08c3738013413ec134f5fb70edecc0e1f01e782066a582406e",
+  "c125b4818412608ea4f211942ac8fba5d7ead9ac96e05b7de0768c984ae0f899",
+  "355d49e41c0a6de23c323dcae6fde79a641c702c620033f9752cf36e31e80c82",
+  "317173192d48eecce99be8f2dfe3b9b654fb37aee42c0bc065f41432dc81a8f7",
+  "c6f16c0b0c5f4bfcb90cdc0c8e94c2c5315c53be1bfbf9d97b2864428e1038f9",
+  "e54e9441cfb04817c8fc00dc2fddec7890aa9e71c8eb022ee1b8b1fe5c422775",
+  "af110938b3404ca95c1f00e6741415810764cdb5365702cd7a1f8adcdfb1a568",
+  "0dd742eba11ede49eee679fc411383aaccead8ee90e200cb890e9a192046c287",
+  "4c124428a807018c0a373a3e20c6f4eb8f3ab153a970dedbdb7ee611235c8183",
+  "088d2c5f05f8296e806592aca2ec01559e9b0b3fc0c91e2951b22e5dc8c4fec0",
+  "53c7aa4d14171ccf9e69934eba2302071363aed56df5d7dd34f4c4181f42792e",
+  "39bd9b7c2f93ba47b63ff13b9b6401823f9a9f3e39326d3e79fcba8748407d5d",
+  "e300c8b32ea0493d7d8aaddbf68de277917de99ae90cc1d05a56b70137b3cbe7",
+  "f6b368e45963e6f01cdf08ab47e9f1d51740399f2bf48db32e28c36f72ee6a25",
+  "ab5c42e1874927d8f4d10d5837ee9894ad7ba3c46a5cdc2c5738e615ded36b90",
+  "817af8bb3387a32651e47c36e59ba784eb85676c1e94910c9d627151ba507da6",
+  "41b4774333675721f0941c82cb6f9000143e09ccec1803bb9e21316bce72de4e",
+  "69317cf080100cddaad27953f74d9fa965d2a9d0876be0caa8963e1f68a985b9",
+  "212a55faa83d3d1568fd103f51faaa46ba30c404c823d7f2eb738d36cc6c7f52",
+  "8edd2820e9fdf6668aeb9807e6fd958a977468ec92ed975b5888508a58e45a1a",
+  "371a95779f0cea598f61e064717b78b7c81fbbf012fa067d6fd938611f594b67",
+  "ca28a890b52599abd0c1d66d768517faf25e0199c2116fa0c3507b5ddaef6c7e",
+  "e24e5d9fc0ba6ff8c4f7a143b49769d4c6476c1471a1384a3d47ed5e6f4a9666",
+  "9b2106f1ab87ae08be0a2604a86eafcae4bd0556efbc4734e2adb379ba8bcde7",
+  "0ee4c23090423284ee41f9006b0e0f77681269f174accda66b828c17e7598ad0",
+  "bc03a8cd052cf119313b7f124c724f57105c6d8ebd2375bdf9f9655772f63f8f",
+  "ca649a8d8e16ab5c687e8f3ca0b9b88b77675cc8bf43c0bf620233a8a556f3fd",
+  "ad7fc0971c712c4597343221e752c15883303d68f2c3bd8c3fe39715eb50d43c",
+  "c5552b4083fc7c17e7c0fbc0e8d116b986909e3e076f2d8b1c1b8e77729f515d",
+  "621b0869981a65f2301b3a28471f0220b40363e33725ce13f655dc58bcd3132e"
+ ],
+ "image_digest": "74f061b72ac54ac65215323a203fb171fcbb64afacb1dd10df8ff17c31cd641c",
+ "files": {
+  "states.npy": {
+   "sha256": "a15209f7d983ddffe639bf0a7ee82865c359f7164e9b0583b6127e910df74fdd",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "7ad652a83794b64ba8e393217758fdf61b08b229b0c4d3aaf0b9f5ff90c2d5b7",
+   "bytes": 587362
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a man sleeping in a hammock",
+  "negative": "",
+  "seed": 2801384358,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "694280c46452e384583b0b8d46b59dd4a4f86d4b8c0d9426f2cea9fa120928ff"
+}

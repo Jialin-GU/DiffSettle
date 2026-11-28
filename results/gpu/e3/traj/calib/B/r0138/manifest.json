@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T13:17:20+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "calib",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 138,
+  "text": "square red apples on a tree with circular green leaves"
+ },
+ "seed": 703083563,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": null,
+ "timing": {
+  "generate_s": 0.8626,
+  "decode_s": 0.1015,
+  "s_per_step": 0.02875
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "459c36f7755c4dab96492c594e692e8b22cbfa46a056dbc4f0ca66d43b554e90",
+  "2c617d8903634ee71c278788c7a85de4617f34ab29737a143d9da5b9b59db3e1",
+  "84c2c85b9d0d8b292dc4bb0fe4f588ed12430d202852469fa5ec3cc42625d36e",
+  "84b9e9028d7cd6f1669f59906785af4ebfb0031f02691ad352a858f097557cbc",
+  "a6389e487304dc5f6c899bc9697f5dff7d30a0a5b50e3cb33a6017b5413b6a8a",
+  "a73894d25db7d7b3d5d556f791ff00eef3a45ac63810e4f6f032030fb122981a",
+  "8f8f06ad5d421647368dd3744f4d836902bf446f322f9fe95b447dbbffc6a84b",
+  "37f69b8c25220ca691545ee42780f6cf716360f87c46fab9030a16fa574141fd",
+  "a10756084734db7da2ff8742e49f1c569fbcc6d9f07b1d2da274b074152de88e",
+  "ee10aa0ba3ba10ffec4f23bba69a5b768071f91266eb9190c864c598f78857fe",
+  "91700e75fc56b492d913b21e65e3577c6643e1c143c6f7b54f6fd59842cf11e0",
+  "cd422a8595014780dd1ca7bfe0b72fce5abf21a11ee39dec915082526e3d3eae",
+  "54d5ee1f1202837fda802d720a1a5c1b1420a1ee273fd55fdd654aa871379494",
+  "ae14762c4a77946f78e87855c3cd52a3faa3b446ef7b68b689da4a4dd79a3976",
+  "bce6e68677268cd0e04e67b75aaf6685f54029763b5c1f99bc3a300cc4a2d321",
+  "2a7e32b94c18fea857a326219e9ad1d00ec0fdd9d886e2e20aa597c49217de75",
+  "b2315f3785e875835b69abcf91d3e72bf81b0067b74e8a2ccc5cf15a3fb4411b",
+  "5287e12429cd29f687d8978b6c4f5e9263eeff60e8ba10220b23d8bc449b8ea6",
+  "f290f909efb6ee057577999ce9433624efa8ec73e099506b1022ab1782fb19ba",
+  "e834e25a9c742d0e8f036789bfaad606afb515b0063d8b3639fe29531c78c773",
+  "76db0114f77638a868efacdd792792378302a20a5c7b96467d9b520a94f9fcaa",
+  "243a098fd29f31866fef4b33f5dfb5bf0e320d197a190854c23ae307e0426e8b",
+  "d01b356a066d6551a43e5a84318efa3fea4035e87765ee48776c40b2c508ce7b",
+  "fb9446e3f402ce73d8b226a7b74bf5f8321d7c23564ff4c315415fb39fb6e67d",
+  "1de9906061b991e423cd73a2d970cdcbaf1927a512ad325f1ccb869575a371ea",
+  "9c1c3b2185dc38718c1d2c6505b1416c624439bef07d91f3c1c7d71c722a2b07",
+  "7530e6d013085af9e72d121571a77b94f4ad3ff798da06ee9d06d8196ec84ab3",
+  "07a15223bffa7c3196de22f5b41b00c723a450560ba91344a1f7ca676d694d38",
+  "139d70b24710cde4bac3fe9e4ff60b21d6f5b69b537e970ff14ab302bcde54bc",
+  "732e40942d1d09aecfe74ebe092aa76d5f444f817c5bec7baf29d32d2b64c682",
+  "712e9cbc72162bbbaf0b76e77c3e7e703754d2d02e8253230be7de9035be13f9"
+ ],
+ "image_digest": "0a430cf9a57c0a315248885b9f4059f201a7e80d72209d06c9be9a5ec0176169",
+ "files": {
+  "states.npy": {
+   "sha256": "c0afb3bc1a9f277ff9193f15788c484f9cadbab9369cb5654a3ee50cd04e6371",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "7dc3558211cefcd00fe2fafe991fbd8ea5d9bbd76629187817bef24d73b8fb7a",
+   "bytes": 420498
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "square red apples on a tree with circular green leaves",
+  "negative": "",
+  "seed": 703083563,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "13fbd7345ae86713f5fff38432577ca624a126091c66eee20cd40cd9ea5a3427"
+}

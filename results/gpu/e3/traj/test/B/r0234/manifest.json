@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:02+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 234,
+  "text": "a red sports car on the road"
+ },
+ "seed": 3995208709,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8735,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02912
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "ddf513a60b425b0cd2798770561bfc6681507e75fb135ccf5cc0dcbcd9171176",
+  "985b886f6cc1291e13357c8d80452b7d1ec50700155de05ab788db9444395b20",
+  "6527f85c7239dc65f3f09f065694c1dc17fbcd4b692d2801fe0d5db5ef6e9b22",
+  "642d9ad6b68db3ffa8c2acc0010dc830fb1faa03b487791dafd1e7746f55555d",
+  "90b75c33e97b225f64725a1cc6e45c652376470df1148ef5cb7a531a8db9333c",
+  "b8125acaf361f43188d2e1c73b43e41d61fcf564e77325a94f52b3ea3894a516",
+  "69cec99353e38fb7e4407a7b435bea0cf34c97e0111d5b2db5c7ac4cb90395c2",
+  "a40104ab15bb5c85c93a522cd1f165ee027659680ee0de798785d1fa02d7d7fa",
+  "086b9a7d38ae9d0b63e9cefab2607bc07fd58490e53a813cf637dbf52555b6f7",
+  "0628b892be91cf1f27f0c87844f5a0c7607ac3b67ceb096786a23e478f0fcc59",
+  "3da6e1dfa92d4d7b0cd8429050a1beaa7c3af3e31c9d2fbcb8e84e866cdc7c7d",
+  "9c7c1e6632842c617f59a0c4090c02c1cde54cd918b9816175cfaf70ec3ce0fd",
+  "5946495db4d4ba17cb90bbf42e67a35b546289964474a954b51f691916d77e52",
+  "57ecfa151153d51b8e340b9b013e514ae9a50549cb4c2695dc56c6d8f538c877",
+  "e429ab6646ba8c75ce9f5ec329a5985b07101bbfe696c3e0e4a4b37987709c27",
+  "875fa1635e36dce785a54f856c95a3e88acb7b960627970ed04a429587a8ef02",
+  "8c4da44ea043a59a3470a592d5e3375e2bf1828f00d172776f999ec592cee858",
+  "7083c6d87351c99a981fc4f71f1332ffa171d586a3043360b6721ecc6844b3dc",
+  "107b6f65a1040f5001a6d0e873bf6c4e5934a32b1aeb3aa9062acddc184e0182",
+  "46c2ae3af88bdf56c76035811b5407b5512e4dc347bdabac7533905c35bdd4b6",
+  "ea5d2ed6b7dd169afd502a182c766cb711030f8e86438f0a3ce6b0782f359a46",
+  "ad9955d7dab0f50fee349b8f0f6f7b33680e5f30ca629d33c4cc96a51c181291",
+  "ed9b02035b47e95f00375e5636625342d1885703fa9e456a79dc4d45768492ae",
+  "52be1eb1487386e9683c5013d6aab77e6d9c740e5f075a9f219bc42706f9f471",
+  "0eb69a166eae0661bb6087caa9ad2f7347a2adf4e72901b641c91043199309d7",
+  "afd95fc1fccd78947b5dc0b95f6ad9c0a8fb5cedac6ba41848aae5d6b1f84367",
+  "1cca950bc947be9a86be0ac61c4799afea34704b6ef6192ca01278e7e2a9453a",
+  "a22b9749e6613e451f9cbf210dcc3cb5764dfb7c07369de8a8d0317e6fe14a32",
+  "bf48b5289a6eafdb1147df077925e8c6585bf3293c65901683b66f0496f27149",
+  "728406350e16e46cea74013250b183955880ec8a21462fba73e696c2eefa2d19",
+  "a6ca8b9cb6282257a2bd26c3db8e1a9139a94c4e7e8600f67bdabc1391939dbf"
+ ],
+ "image_digest": "a242151f040ad751d265488584f5829827b22e2edd46265c00acd6eebadb7fac",
+ "files": {
+  "states.npy": {
+   "sha256": "b8bd1bce764f4b29f97ed38631c5ec22933014afe8c772413e867254d93f7b35",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "a6b3158a7283ae6f1aad602c4a24651fa141482928f71c8b1a1a5f04e1df8bd4",
+   "bytes": 494788
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a red sports car on the road",
+  "negative": "",
+  "seed": 3995208709,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "7456ec60ceb7902ec7f3bd654802fb62d031533b82f3cec2c92404e55077c656"
+}

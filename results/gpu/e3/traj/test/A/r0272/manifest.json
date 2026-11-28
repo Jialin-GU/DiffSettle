@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:21+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 272,
+  "text": "A Big Ben clock towering over the city of London"
+ },
+ "seed": 3895315243,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8706,
+  "decode_s": 0.0616,
+  "s_per_step": 0.02902
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "bf47ea086489e0cfc98d7cd9e8e115a3204ccba90a072523bdfa95a3bf3b25b8",
+  "e358294bf124f59be548189aec2386b99065c0a3670c20959cad10497a71f628",
+  "7c91868939478fd8d09b3a53aa2a1fd7c0128a8687806ea3f1b3513bdb126475",
+  "a6aa071b6d849d67474579d3731b3f5b45dea13ce0441dae8db3738ae5f6cf4a",
+  "0f04843e1fef0d751d26bb69be7931ed078ec1c1365e6fcb06c564ad558209e4",
+  "e958527b9725beec2912e11d66ef058236733cf53d234b0d59c7f7bc9b90e947",
+  "b57ed44943b17cc1ef5ca59040073dc363bf3fcb2b293aa4eabefb419dd28a64",
+  "6ea193e2d65f3b2d1998ddb13826cf6fbcc7ddcb28d84e304b45b5c041869991",
+  "dc1680f3b12d51cfe77860f1844117b81240a82b56b035fd10c2becf8e725c91",
+  "94fd7919a399d42e0b3bd4fe20dd5a7540a4a7be25a19bb66171435028635eef",
+  "d78622df2d890e51c63aa7efc6d4ceb0a63bc3a9a1e74565a98302dd57e5db4d",
+  "ef7677c0eedcf8e25a6924cdb6c302d730377009b4702d18080df5929322ab3b",
+  "17c931ae62edd74dacf5f708b0fe62b789a19ed970b7c7b7941aa33be9c37c6c",
+  "88d3b009fdc1acff30c14b3396c1853fa65c715458e51dfa0f11f4071ad0e84d",
+  "05c7ed2cdcf853acfcaf9e7e0e740f980dac7fcd974db6cde515ddd98eaf4768",
+  "6c874aa020bc4db0aec1e58a68d80915681012dda90e546d24b635198d2b3644",
+  "81edfaada55f22a7f2197cef0d1b3b208e461160285d1a8f09e382bd18fa76d4",
+  "dc15ec4e56331c5bfa095e06f60a3ca98acbb2d4e3747a63bc2e449fe7d2f779",
+  "3dc784a237533438dfcbbfcc4f9adaf578936138b5907fc751645552d289256a",
+  "ca1b639e456b4635b4698f7d40bc934817a36196537ea43d98cc800c897fe1fa",
+  "95b8b64e7efae86e4fe3547027e3cb1a3c4eb786d44d07c79b47a7f87a725e6b",
+  "6a7ea4e6cff79a8e9e387b9446310a9e224e7760da0e87368e7975c7a40b1a07",
+  "2f11c7362e50bf98b6c200f13eb7faffa997b9d12f7fc73928dd4c422d330a20",
+  "c9a88e0a00d8f71ab70cb2cd2c12ff9b28b4b5b16e2972659c5aaf00ff5fa2d7",
+  "4656210f41763a475b95921907d24c4c706149bd62bfd0411218bc68095429fc",
+  "d42a9c410363c279cddac48c5b085c64f84a93c95d5a07ff8bf4b37d50addef2",
+  "0452b5f4f3b977cafbf2464c174247ee147639e212948f465d5fbba8cfbf57e8",
+  "511bd98654f6c9542ab91e5bbd7cc8def2f2da7417b16e4ba3de729f2d3451a3",
+  "c228989d8aed9427883f6f2563c2758db897e7bdfa8a18207c02737c7ed4a2a0",
+  "38d9abe992188c118938397e1ed1b51790046cd1029712dee32c1608946cd34a",
+  "71ab2d481aa59499f9a57d86f7c7d0fe14037bcf03724fba0f202fa889689f24"
+ ],
+ "image_digest": "efe9757519321595ba53c70c2c39de8f2cb4b2639704f51aabaa79462f1decb1",
+ "files": {
+  "states.npy": {
+   "sha256": "92a439d8965e0b76d71bab84c201c05dd1dcf562b5fff311e947159b55a9ef3e",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "94516857eef2112cb733e2862087949be50bbbac75b1735d47ec83de789af757",
+   "bytes": 449383
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A Big Ben clock towering over the city of London",
+  "negative": "",
+  "seed": 3895315243,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "70e2758f2c1325cad52d5bb7c8ed915e7e209ee35b8a37a634f4b7e4f5004073"
+}

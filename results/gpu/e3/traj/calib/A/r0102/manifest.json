@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T20:58:41+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "calib",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 102,
+  "text": "Fibonacci number"
+ },
+ "seed": 460741457,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": null,
+ "timing": {
+  "generate_s": 0.8384,
+  "decode_s": 0.0627,
+  "s_per_step": 0.02795
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "a4b836f3d1d054128f3771b2ab34f80452f7b86068d5f1aa2d550eebd9b5610a",
+  "3270cdac8d0ebbafcd16120f12a9aed4edbdf4a4a77f4c0c37f52730c85cddc3",
+  "427f9ef94e58879ea675fdae85c9fc85da51c98889adaec9d302fc83f8781610",
+  "c2c5adb2d0579323285e2139f0df8c5d3b4cc5874aa6abbe530689ce631dded5",
+  "c63add2fff79de44c3a3493a7621ce360395ae84ed9e61f165e9b1e0f139726e",
+  "a29e9438d2c7bc3d4ad7edc9753755c1821ccf9770cdf9620c510370e0eb56eb",
+  "67dbfd8d9b32fa1e148b6bc245f39a07dcd64af03dabbf17f8c85f5c3363a7e6",
+  "92a3028f2417fad46ae2246234cb9e0f5cf547452f6c4451c577bd04ea3af58e",
+  "c908699b85901ef41bcc48a0d9ac1b29eae7e534a7eda184c53f44556fd31f0f",
+  "5814bf3096219b4a8c60a082f78b9aced73a0e061ab2f578435149db66915954",
+  "92f936df8cdfee85172aab5d02c42fbd3b25756bd6c76ebf4c05c16588a8606a",
+  "749525724b8cde6ae0e0027d9cc0668db3aff7f62207f41957239cc8e02447d8",
+  "94aae3f7e8d708fae1b679200afac2ffe91852cad15729a9b072193d5ef3ab3b",
+  "50e8ab4cede6456e2bbd63cca3e4bea49864670baa5a6630bddf6d1e5481b48f",
+  "f256bdf41f1b78f444d86cf1b07af6f43bba338e3f8d181ae8b5097672bb959a",
+  "8ed4d882b5dcf8054aeed4040b5b83316597b801d61d88a07244a2ccd6bcc49d",
+  "1bb4d9c3d3c3c8912b3e777843b43a2c1d1722b883bcfe96ef4b0e4532f8d3fc",
+  "4773d764f28d5d73b7bc0a9423dd1b2c1caf8e2d2628a54b1bdb5d188c8f52e4",
+  "a8c3505fb6a4adb02da3c20ca9a6c66746bf5dac871823afe946fd2ecf108369",
+  "77100bccfe61ca57232b7bf0bc9037d381864e0f1c51969cba1dac2ee57e301a",
+  "b92e3e2d1b05b18d2f136d7a96f9b82f8270a3d7c5586e32d0ec6fe68db8b375",
+  "5d7b564a6854f7b9284c5e8de309ca146997af8152fd94f1fe07ef83d56bee40",
+  "213ee25cea1da163d163ec68fdad7697fb0a2f51395d19f799a0d259a38b0ad3",
+  "34084e134aa17bce57f9bbdc42fe996896828bed12a80858aa4bfa243e6394c3",
+  "cfb19131dfbf384b5a5df81441c0a914e50817f6237f68e0c2f8c6b5a18b0d14",
+  "b6be3f38bc4d38d0abb19708e6db5a88360484c14ae956971b23b85967054684",
+  "b29a08e9f6cbae42ed7be212b774f9dbed49ec11fe1d04e0aa4dd8c55164da4d",
+  "f978388c7b9ea3b7606292e8c1a18ca66756b93cce9fcecbb3c90aa06584b1c3",
+  "33ad58c8397ce563dfa442379553b0e86674305c7c9caa02d72978593a7d8507",
+  "431bce38e67067e9da4efd989d34879f06057a16e85b13112458da0ed8c929da",
+  "12ad25ab99a3849208da94443cb1d29238dfdd081f72c041f952da0ce330398b"
+ ],
+ "image_digest": "7aaed93781e15e5ae80c651a47619e452b13593404e92c70e4bd5fd82b01eaf7",
+ "files": {
+  "states.npy": {
+   "sha256": "f68a5aaf418f313ac4e04d327f23c842ce5601b1e9733052f86b22cd8515693a",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "e05b89ca304f9c861f9905a8d2069f5946266078bdbcac9ecaef1b4c3e2ff02e",
+   "bytes": 475355
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "Fibonacci number",
+  "negative": "",
+  "seed": 460741457,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "73cb6aa290c855074b51f7b422f426163f75f77a95d3ac3644dfe517fc761cbb"
+}

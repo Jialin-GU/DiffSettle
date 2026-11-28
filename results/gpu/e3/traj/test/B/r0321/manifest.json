@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:45+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 321,
+  "text": "Snow mountain and tree reflection in the lake"
+ },
+ "seed": 2036245115,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8618,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02873
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "70948a094fdedc907b3fc142ae6223f1da0c490d254372ff8f2af9b85e2bc482",
+  "bf56c84cb9a91bab93e3f198f2d0442d195393408076160fa5ce7d520e6995e1",
+  "f8b358c471b9785d7f1ef882c85cd48004e5e5ef0935f69fd88fc201f1792363",
+  "eda35dbdc48c595c5db6ce0a1f1d28a1ca034aa1423da80de2be59d24b9c6452",
+  "f8328d257321d7061cad2062097587cf8e60fe8d809005e21221b3fdf25bac7b",
+  "086aeaac76f5dda337711aabefe341fc6e962b447af3a070bb827c1af5fcc3ba",
+  "07c9ec113c937a5a647ba61a0edd8117ef4d8dcfe9577893b413447210f338eb",
+  "1c96f641cb24be249faaa5487e7911551fb84e32b47ac4da7a628d436399996d",
+  "5b376a4290ec7e47f02eea499ee3c39231d4de2a473a244dad476071ec342c0e",
+  "53e1abbf3e279559492c120dfab931ba1de440625762c8ca7a75954a59f0a094",
+  "07ea72007d88fd5bf9e55b1502625b9ecee0f888252bc07a47d6c58ec59441d0",
+  "e487738b2e3772fc0d188857ae8257c7daec1a84daebd9917d585b27023c2414",
+  "6b97275491314e3d088df881a2842240faede6eb9f32d6c3d4bbf81873fb3b4f",
+  "d0852d09c34af525ffda648a75dd69695579225e41216171d96d8324fd07158e",
+  "3934b2060b17fa9d4220800301202b929bd54a4b0d353c535fc82d5812172200",
+  "25f5503466f06c67e50c78916292ddf12d9e70a4534fda178f39f187cbaf94e9",
+  "07a53c909c1806fd1ec35b7bd83404b652a0dc789190b4b929e7773f06a706ef",
+  "01f0ac65ed019ee672c7b0b23881affd39292ba7f12524fc5b59a0d77adefb16",
+  "e68e20b1cc51e6d44d803710e4dfdf3bb23923d2c88564d98f04792ad09e6f1c",
+  "283cf772edff462f323776e11a1b803c7051e0ae37bc4dd78d15f2bf35fecd12",
+  "ec6fbfd55ea5625f983f45e65ee09735ce1f2d6b3959670110d05bae84da6192",
+  "5f5f4221036fc8a115b4f4c1fe9fe93088b02085da93f3a4cbb503628395b28b",
+  "b99a0e602fa4724cca4f865c8d1aa1e345ca0d02564472e4d9590ce708c11d19",
+  "4044d2c72f683d97a2f0b64e361d2a47cc374d0a48117a9a34ae45b9bebcbab3",
+  "feb5a79a1c8bf4e9999e8cc174145beaa3677efb685556579b928ce103cd4d9f",
+  "391e1c6f843557d1b1357248991401f652e5446b70e4f4cb80cdba5f56dbe871",
+  "4c5ba547d9f6938d7dfa598ff4264c0f0a99f7ca4910aaec0feac838905acbfb",
+  "e2db09e15d1ccbff841bb897164f871d02af44c613c957dc0a86a286a5f75497",
+  "57491e7afe97e2556e7fa7ed54f1e710eae719695600794540b1b629e29ecb47",
+  "7261aabf7af1030a8f05e1e92bdee09570829cdec2ac4a1e2cf1aba2376ece67",
+  "ee75e1925da6b4a687104145277ad0753a2936aa0bef0b3bfdec42f88017f132"
+ ],
+ "image_digest": "08e4da83c9db732ffb71e62ce07de6a9ae1d134cdfd52d882fc2d913942fcc3e",
+ "files": {
+  "states.npy": {
+   "sha256": "68030733e139ec6313399ee9e2cfa1a60e9ed678a4f456b35c64c3e0b5d1b3ea",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "8e4d310f8a43f4f4c1fa78b8722075f84c10219b2507e2023ba2d1294f2afc78",
+   "bytes": 476120
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "Snow mountain and tree reflection in the lake",
+  "negative": "",
+  "seed": 2036245115,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "c594a4c88599dc681c810d40f7d5d6335e717b82af2bd408364b64f364d1a8bb"
+}

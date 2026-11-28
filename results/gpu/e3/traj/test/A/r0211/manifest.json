@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:10+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 211,
+  "text": "a white plastic bench with a high arched back"
+ },
+ "seed": 3567691006,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8803,
+  "decode_s": 0.0614,
+  "s_per_step": 0.02934
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "d30098e65e6453ca64d83f26661bf4e90131ccea3422daa20300e944f02f92a7",
+  "28ba29d59e43de213a1724eace942200031be0e14516c62afb465b442fee86f0",
+  "0cd2f05752efb3bef6e721e612ef86ca4317e9e8294eeb42f237fda2f1debf87",
+  "44f4cb844bf6604722d0cd64685d6b63bdcaddd3c7f00f8a7aa9fc422f849de0",
+  "0d26f9e4c244e820f0ee6763907b8b2485e3ed0c88e65b8e9b5f40bdde60fe7a",
+  "149ccbbb0aa5106f3425fcbceded6c47b09fcff76802509f86440db26afe04eb",
+  "7dfecca5894f77807baacc8154a2407dbf49915106b85d00b5c61321317cd19b",
+  "11352c1dd0adbe6113792b17617050ddb077289e0eadd23d51ce8d09d5db0517",
+  "bc49009f4c1a9c9efd119df51096c624649afa44651eaa653f029f8bbc247248",
+  "7e4acd5feb2bff56e9655ef101e3d7286478012537e89063059ff2d8a75e2317",
+  "aa6397b83c60a60b16b5e58e60942369f2ec117e42c8954ad2e8d9b7a57f39d0",
+  "44b95aa4c2671ee4687be2ab5ae60d7078b06437e8c7cda0d044f4d5119824c1",
+  "d8820e571253346a7475bce31efd582e770f776adebc96ee79720730f5b47bc7",
+  "01be6e6d613e9d565a41ce0b81d479b6c4355216b984aeea8f8d2407dfc7ada6",
+  "2fc26b265d65d8ef9bfff86a73de27f19114bc91febf5b099b865cfb67c3bd00",
+  "2fccb7c1ea3cb5ce9829bfb88a7e4edf13431a06ad14e570ee55cac6e6cc3cd8",
+  "cd0c28008ee43feb64f8ac851c3a197d33fa0a465b86b7019911d86f7a2da06f",
+  "cc6f0affd1cc36c403ef40263a17ad567aed63de600771b38b5e0e08ebd7c632",
+  "13acf464b52ca81aff83ee8b237cfbda06b7b660499405b13a72df45ba238dbd",
+  "9501c329ea0a30f047a5fa279e1a034fab2cd21f6f6a375dfc135789f6b9c0f2",
+  "a69d87792b0bb49f6939d2c1087625b1b812e37d2fd368d0437b9c13c41b361c",
+  "cf43206802f1b06936e72df592987cf6ec4ff9ac11846eb16674abbc5cbe055d",
+  "25147719136ca1a32e68891da0cab20399c271d968908f7358814ea4c685f1fd",
+  "1deedd56426d58a726f0a685368910a58d22e1ae56c722cba47a290c7b143df0",
+  "2b395c238e55ace664c35c8ff50e83e891b6b1fde0b61488c8bd50b143402ae1",
+  "e7636a00f61e3f1a3ceac4ebedbad8cb1c8443d6b41fb295f525807bfdd09496",
+  "4d86da035c8e1fe7a9c466a03e55d0d0f8cdb67211f0dd2a2a29d9428bd3d827",
+  "b37311ce7dc88f4ce963843450798561e115f1da34c93c3900c0206349c396cc",
+  "0170601551d7b073a94811a650ee679b6e286954797156c2e4364cd11e0a8605",
+  "2ad6ae25367df8dcd9393202eda7aac8ee6ae12311369eeb1e3c00374441cf92",
+  "29c13412d9a416c8918184d6659d75a87cb72942a6b09735199482cf6b5812f4"
+ ],
+ "image_digest": "990d68a0714b1da53859ee2254b04fa25d7459254cbe715e6bd561b9854e24bc",
+ "files": {
+  "states.npy": {
+   "sha256": "da54be048eb7c15fcaf8999a21fbf9217a8599691b8954db8291dab3e3fe9f78",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "2cd08ddbef3ca98a7f1e022b4e2af4d7308c66d9b0fdaa1b3589e5e88eafdf7d",
+   "bytes": 372183
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a white plastic bench with a high arched back",
+  "negative": "",
+  "seed": 3567691006,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "97e4359aa5e0eaa2b1eddfd66930d23ecbb20ac2bc0a9e323326cfb2259a4320"
+}

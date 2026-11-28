@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:03+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 182,
+  "text": "a close-up of a blue dragonfly on a daffodil"
+ },
+ "seed": 3685844120,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8551,
+  "decode_s": 0.101,
+  "s_per_step": 0.0285
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "0d43b4944aca32cf140faafbfa4106279998a36a034a46f284734f1c96022a7f",
+  "231bc52a6f5046406c4e2c29267dc71f18f5c26236fab8462cbdfa0a4a0ca803",
+  "74c201768a3083eca1fcb9cc4606ad0ad950ca826702b8eea8e63a3e55d4a6c4",
+  "9cdc3db6299e24b8ddd89457a5d8a6b7e5153312fe49edc1effe67aa04a50002",
+  "d48a955f4479742b7713fad6c67c06f657d6c5910a97548101b95be19675fad4",
+  "90db5edaa7d811b9b29df942e0f14ad43fc2218fabbdbcee4f9f5dcd2bbfb5fb",
+  "4bbc3e150ef39bd2f7e9564a4cf3bf74476c5a00260bc3d33fc1d2f7df48c21e",
+  "c97400400e1a48215862c17bcfefb08ead697049d813709b30740494a8be06f3",
+  "b8b46b107bd5eacb0b299fad12376461023f152711900f2fb6b26cc894509bb7",
+  "eef6b5947b4a00785a84ec9d2f44bc2125381f14a564f8aac994c6f573990bd6",
+  "b59ffeafcf7471bb0e82d11c9d58ee725557bd7a9c8dbfe0aa2eaef2fd27eb70",
+  "e8ae03d5c044deddad49aaf99d7ef68e89891bbdf66937d8d37e00537cb36e63",
+  "39a9f991d60d4b6afb4e980fecc0a51c8ead8e1b22c8dec8f94046ec4b7d66e1",
+  "41b998ca377393141c88d341ff94158cf5e6f06943337b5da574329132489af2",
+  "8f8fdf07829e62c54c1ffc956c50f65e5ea89fd66bfc541f9b9eaeb4068b1d5c",
+  "64252336301caab44373b0488469d7dba596e166f9093899cdfc83f99b891988",
+  "46fc0a060db9ca2adf06105ad346a865528091aa0873c34aab363751d7f755d7",
+  "1f00b534408cae0cbc0b328a46a248f73ec1b4d27d4952941ff79c5312aacce2",
+  "b30c536e572c3bc1f9e21af1647ee8b85c113aa7f89999181b9658afce62169d",
+  "2a09920dc6925e21c9b8c95db766b0fb23688dc55509863862c0c6d4bbc74198",
+  "d5f85f7b01072eee17040c8e71e79b9b3b4d310fa0ddbb7a10a0aa54fde0a19a",
+  "021f53b6aff581ce2eb7094834c179bee8e0c3408a82c60f227eb8813348ceb6",
+  "e2bb2354ef6b75bd310a4e0d111bdf197429119ccb13e8bd8ac3852793e013fe",
+  "f93c64534779478c4fa42ec7c852127eca8493aa65a6fa409cb4ad06ea25fd78",
+  "93c4c0d31a918168cf1fe0c443ceb8be6eade56ed43757516ff526437eea8c07",
+  "484fb8fb80b6f474582ef6c91f14e0fbecf7c82fecc22a809e8b8bf51258c4c6",
+  "3a00b28bc072bd0c48bed2d7d12d3583447aac9057a8cdeb57a70aa7cf8dfa5f",
+  "55d74333ae17a7c113f51abffeefc5d708a02a9419e645caf8472e5065848187",
+  "dfbb7d399aaf17b749d81fc25e10021f8d8a609144c16a5c140e9f43cae2b388",
+  "377d1d9859fc97ff725650b3c2b100d9f36fdb871f5c72d06df3465c606fe0db",
+  "d75770d85c9e62fdfa99a1ff70fdc44a102bd30cd3064a6aecf40d1fb482d058"
+ ],
+ "image_digest": "b3bcfb5a2e0f377bd1c62a5a1fc6807f5a589588ed76c392bd054552594aa2c6",
+ "files": {
+  "states.npy": {
+   "sha256": "7e3cab31dbb32f4055340441f47e70d7ca9eb48bc77ace022f96e436bdffba4b",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "0e8da0b8bed85ee68ce63a0c5f0ccd29c2415eac1f2130d7839f8fe89c123bcb",
+   "bytes": 392312
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a close-up of a blue dragonfly on a daffodil",
+  "negative": "",
+  "seed": 3685844120,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "e417a67c3dff61f95668ec42c3697dbacea7903bd1a2e7e28b038ea15365fc3e"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:58+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 252,
+  "text": "a young badger delicately sniffing a yellow rose, richly textured oil painting"
+ },
+ "seed": 1496162569,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8825,
+  "decode_s": 0.0618,
+  "s_per_step": 0.02942
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "e395cdd9429b39574b73e05eb67575951d12574bd6941f2e5ff0f5b7a2128dbb",
+  "bd674a52f4cdbd6ec88602cf14913f8d0daadd5db37ef64e93c14bc9e1310c25",
+  "8967b8647032eb5cc848a4b8821a57b0051442d8e652dc676505ced055bfc2c9",
+  "0e3b175b2b8c51c661bc99249f932507f65fe76be5ecd5b77815d4194a77dde3",
+  "252a055e61f8bfd4bc0e4d1dacc60163f525a5bdd6b8a73e0c2ea3e18e9ddd7f",
+  "497215409d58318cd472034bb65ab92492a8ed0f58c67b57a20fd52aada7ad08",
+  "aa038e06423ca5450875a96796c132c323d9115ed6b03d6ee6d4b7876849757b",
+  "53211ee736c986957e8e12b32454a38557e66c137a2ab828d4b348916dfdfd37",
+  "e5f8e797a9242dabdd93d040bc048d65134e0f895d8bd65509ce1bc030e3deb0",
+  "93c687a8291368f25da8fb9a2744742a4afaaefc43a6a083e66f07c1fceb8d71",
+  "a4de5ea7033667255578ed990db176d3bdaea99cf8eddc228294a7bb5ae4b9e5",
+  "e1aa5bd4330bfdeb0adfc9ae34d446c75d6332736dc93fc8be1ab7ce08f0aae4",
+  "e4239bedf85380d1fb2031912fc8e55a3813637ab925c09d9841f8dc893fcc20",
+  "a6f4a4e24fea276fe136555c5ebb1433c19aed790c18f3e14c18f76cc918a5f2",
+  "8fcaec06a49bbf5786f3970276bd8e3b44853f7fc2555e4a01d08222732001d3",
+  "557bd98c479e01c7aec300b5afb4405593e5ccfd0d42f11d8c42a9fdc1b6e6cb",
+  "9dec31207d5c37b64c88a3a6aa9336f9760618cc5a8089687fbf64861621deac",
+  "4e0c9a01b4f8e89dd07a833f8157c7dcc36e37b0775d950f3151b4e610c06663",
+  "10057f73dd4adaddb694b58df5adff551034102cd3e42bc9d2c53405a51728ce",
+  "3435ba43525ef9d8e60d2ce3f7cc77e3d7b2529e280a7504e0a33d9e9d47042d",
+  "7f9c52f17d53f275ee3a5ae83db7021cf1109f801c56baf9491581c8f0d145c1",
+  "187d051a9e1a8cd11c9d3a71ce00f9fea4cf911cbad38b36ca3d3e3b288720fc",
+  "7f128e14c9c165ee0425cc9762f4c47e5088ab664a32046e4bc0d24308bab324",
+  "96baff68c0bf1351679633ba5ba820fe7945f2c01035e849942eab0bafa23b51",
+  "8cf1bf98ad75be8e31729f7865598f2237f40610d645dfc2e65ed1bb0821404e",
+  "c78bc16cd773d5cd69894ea736d50c7f9218c0cdd9a98a6f937d1f0da136f6c8",
+  "71c54b35afdff175561286204ebbdde36e491bc2d7aad694c11bfaab905a9e60",
+  "3d94f926206fb73e6109a18fdcdba933392f493321a1d044c98ac6fd65876f8a",
+  "1c0443d05f276cb9191040ca1f9de0879072583b199eb1c7f306c3fac0d26338",
+  "010aea59f40abdd93930ff93078e1ab1fa2c07c7d234e405c5d5f274cf5132a6",
+  "ff0749bc24886378f0b76b096a3a08bdabe458364625e608aa87ae106c30994c"
+ ],
+ "image_digest": "f18c30b242160545025594917d83487b069f39e1926331337d89402fc8ced7d0",
+ "files": {
+  "states.npy": {
+   "sha256": "0f253ef554ddda02fa8abd641f0e5511b0b2ddf81e672be0245c6b01332c2168",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "2a623ef78b229fd15d54fb48cc23e596784a59046b114482054be5bd1a9c8757",
+   "bytes": 516173
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a young badger delicately sniffing a yellow rose, richly textured oil painting",
+  "negative": "",
+  "seed": 1496162569,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "84bc1597e7cefc9889bb014a645f9cf2dfce326e8e98aad9c0891905c1f256c6"
+}

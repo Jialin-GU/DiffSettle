@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T13:16:55+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "calib",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 121,
+  "text": "the Eiffel Tower"
+ },
+ "seed": 2115881497,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": null,
+ "timing": {
+  "generate_s": 0.8277,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02759
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "6e93e86429f114237ac120947d55d4b2c979cf8f6defcf6dac66f9e2a69e0156",
+  "d3569e21957483e1e6bbaa980fb4cc611480141780442e4635f0ffb8f93dc18b",
+  "44703a876556a0c8ec4368a3bad687a5036156ede54daaf765ba9f2403a64197",
+  "18e29ae709ad11a66b3160b4574569d157a0a7bedbb59a30fd74679f8c962fa7",
+  "2c64889b4c374ab00f54bd0cd6c523cd83c4dce01db0bef36426ad0bdf187013",
+  "5be0922b3d9a5a63591e273733f3e1b8c55d7464445d2b52bb6f69f20085f5ce",
+  "df9fb796c6746a2850854bca34e5d539839518e069b14c0357963292cb49dfa6",
+  "f1fd6869da74b27092b741f698c8738b246d794adc10de956099c7047cd11e35",
+  "3e91fbbd7d64cee6cf8fd8e8939101e1bda2cb44f32139e0d29a2eb0af17ab2a",
+  "b86b8649c1dbe898cdc496992a1186d96bf5ebf825f31fedb42ccd88e92e4587",
+  "faf973ba041fbb16d3a2ecc217195916005ba9c8185f8aeedf766dc31f2c8145",
+  "1ece9b82c872ad5723c70754a58f418c3e410d4129cb4bf4e5957dd0018f2c93",
+  "4100e2592aff444eba64faa6488471e8044d50a738cd3d39341374324aede03b",
+  "18b59de54cda6e90da6baa739a318e75d565ec0c7a496654244dd71cfe59e54b",
+  "6818edeec72b0b9dc07308bc010a798f4a02729f2f569c20c570c34124e8bf33",
+  "3df3938ad8fa73327bd266888fb80880b381baefe027654f890ba4ec7ca8df2a",
+  "aedf45d99967cc79d9a2055f559dde8b3994b164f89076bbb8b61313f5f2dbd2",
+  "d873c16b2ebef540e6d61b2fa086fcd2f0df52f461cc7196bac213d965650cba",
+  "174d8dd200828c40474d350508442a42ff2d7a42f30ed97f9b2a53d5eae83046",
+  "ad64ee24c5261af05932eaf42dc51ca8f0212844f8881c13b2c8fa3eba385c03",
+  "71c0414a67dcd8958fdfaabc4755ad57cc08cd7e7752e0c25757ecee775a31fa",
+  "adb34f7caa528a5407b72007365463e9b6ca9366939810b9173c949739b12c20",
+  "18cb696234b546bee6b7a9c1d1f7c569cfdbf6277878b65464e7664a87f88141",
+  "7c4d0a0d2756bb5983fd69494c2f8091cbf2b85c99d2cb600b885d6c31dd7bb3",
+  "c5dd31ea4ed81fdec0d44fb507749a137e688b5118b70d4e612d8510d00dc49f",
+  "34376620fd20cb3c055d07613da05a38f8006ecb3f50ffdc912c1ca6ef46ac18",
+  "182f3087e7c6bbd8a486a381d7d961c431c2ecca999742a4d745ffbf4a6d58fd",
+  "1aa23baef839a8e7f60c05d2e0b525a104e2d307663c7b87131822965c64c4e2",
+  "66ef44f54cb5c5ed4e7fc7a118c60593860bc580637b7ac629bd3517adeddf2b",
+  "5240f71f16e93c41234f48887a38b719c43fb874afcba962de152c74b3e93003",
+  "025731ca8040ab46395caa99bfa02bc9971004c34f37e2e050fef08daaf0056c"
+ ],
+ "image_digest": "15c435c739e9285a8fc0b81b18283413ab55991aa33bd369328c9be90cf42a02",
+ "files": {
+  "states.npy": {
+   "sha256": "db1db3a5abacecf8283103f9357344811a19529241148e6fbe7ddfb16f6e3f5b",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "ac1443365f1a3016b4d68c7416870016d2ddcd796845d2d91c864b5cbf346201",
+   "bytes": 403653
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "the Eiffel Tower",
+  "negative": "",
+  "seed": 2115881497,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "38fbb6bb253c838371cdd1a16fda12f29c27c3843cb93a1e651cd34a62956711"
+}

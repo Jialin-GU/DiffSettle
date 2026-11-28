@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:28+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 204,
+  "text": "Portrait of a gecko wearing a train conductor’s hat and holding a flag that has a yin-yang symbol on it. Photograph."
+ },
+ "seed": 797151805,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8535,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02845
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "b1fc9e49ca01136ef973677c95362917a5bdbba9f97233e6bcd1d6a0219751a2",
+  "2643990dc7019318189824d6e3a0aa872902c6077b7b1b7c5df3fe39f25c0772",
+  "6a1f669dcfd252bfdb699a02987dd72db1a561768a0e0178e8f92767b0f74de5",
+  "b5395c00826c9f39c07ed384c6144a078cf08c4a8f1f2b34a778f28b3978d368",
+  "6bb59cd35fd0b635960e5f8a795a116dc7ce01b6267c88f5eb71ac844a421121",
+  "5e023be832837b30c106eef1738f5712d9a89edaa35b5904eac9f788a01f0a7e",
+  "f27f3e7552ea4cde9edbec5f4dc882bb95a8e7afab464c25efaccaceb4c30bc9",
+  "5b05c1d872ee44875d0aabcd5fd94a39bc82192c62a931f8dfe190ce691e918e",
+  "6fc204f404f96b8ba1e6064b5cb77dd6364a12cfa144d2e9c68b0e2b2d36a079",
+  "014c6aeb9e84210b22e4d0447b56257249f4e327a79e9c9ed44663bb2769a901",
+  "a390fb1fd1ecec826ed55d92bc11426faaeb5ca0cf5ff104d2e78f9a9faa0d55",
+  "cefe242622fac5255ed3cf224749eaf6ddc2b61239efce5a3e66852f3b0af237",
+  "882c6bfdf04b063c455b3b2e0f13e900a910d1cf09729ef05ed09eb78d68f896",
+  "7d751bbe33a23d6d4646d3ced8ecaa96d7e76aaefaa496bfa3455faadcb05084",
+  "e0a148849768807b4eece08e4cd2616f81aaac34f5896ff2991508eea4db9ae8",
+  "3026c54295925539a04864c07615b4c592c047b79f516e9b69cdcaf6048b404e",
+  "467b893890b98ad84b8bc89788303a183d81d4563a7126969d6b4816c3888cbc",
+  "8ef6ce7d9b75078025b5206fe680de9b9a04fbcaccf5a6a025e4e6d39a287f0d",
+  "a61e78dc80ad81c105fb8eb58991b2c64a9551bf107b99b0b40b6ca2e8310a19",
+  "fb68dc6c30e5bc3f8e1ae124e383258ae06d8b64eec646a68f9b1b2060ad44af",
+  "9f799cd0ea49ede73ba5051038dcbc5473137230297adc96e6336bfc872c125d",
+  "2af6ca86396b87d35b1c5017864e5b24b298302733b0635a475e43bf5c41bf0a",
+  "67053796b127c3f53a8b640b92217e1923f37e3ae05fe8297bd67dcb9ec214a4",
+  "eceb3c837bdc028ec071d98211669e6f69c5a83aa6a1cf60b56d44113e438fdb",
+  "26452a7090eb7e96df275718a8efa791c60383443127cf32d2fe9a875a87155b",
+  "cdd8d4c7484142a12ac58ec9ee74282e4824ab8b111bca87a6d305c97406e8b0",
+  "9bf34152289c92dd24f05c5683c4f8baeb7a2b8da1768439470bc0cedb14f35d",
+  "3cec1acd9bb8ab5d4502d1efe550ec93eb9927959e7ea6ae4453c6eacebc6350",
+  "159b69406946f599ff06da53569847f566b761b5f83fb598a8a3824b5cf175d1",
+  "15281b1899e5175fba2ba3299af6f597892e40f20aac2161b4b626a5ffc34800",
+  "50063c0369c5015e708147621caa290a1c6c2623ed63b23317faea4279cbf9e8"
+ ],
+ "image_digest": "78fd5dbbf66a54e3604f81a37bc5fb1952a3f556bcbe7ab46a7bc22aa1074985",
+ "files": {
+  "states.npy": {
+   "sha256": "eb3e3c208ec0cb9c038512f6efe72f3be61b5108f9c73e2502f8c9a65874eef2",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "6fbf4e0f5bbc4615ec030d599b46fdf5d6e6a2ebea30fe20ee30727ba82656a4",
+   "bytes": 339411
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "Portrait of a gecko wearing a train conductor’s hat and holding a flag that has a yin-yang symbol on it. Photograph.",
+  "negative": "",
+  "seed": 797151805,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "787524611817ae9ee49d0f7e59f533707a721bdfa134fd3d4a83909659f5a749"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:50+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 325,
+  "text": "a man standing under a tree"
+ },
+ "seed": 2098970598,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8607,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02869
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "b823eb0ac8a264befa42dd69d218d1ff1c18e989b866000be0de6c7f74853793",
+  "952f24f303f2f9868408539f23d18b881031731886f6597d7606f4b4ed266cbe",
+  "c97bc650594d990ce17fbbf976267884b392e57a59883f2fffbeea2574688ee4",
+  "10ab9bb8a9cfb87886e51a07c4d18fbdbda3536c90ed3ca93006e8bedbdfe4d3",
+  "afdfae239c4ffc78549bc4e45a020bbab2d4478be51bdbb1d7dc39dab0a2bb43",
+  "9f5f8878b035773869d0c9803a883e66a8169de04e30497e0d362adcefacbc90",
+  "c1b5016b98fe24e0c5e74557e0cf517b4d0c94bfe3fac411661e980c9ff0b481",
+  "e61351e93c8f1f1c7e2b910d1b71f6f1319e3e8c0e2c747bba2d081a1ad64041",
+  "8bae71a990814f443089682128c70760442dac07bd7e975214ff45992a157315",
+  "af0d44620f9183ee5340423e0e00d3c9846f89116083d8b94b67d62deddf87a8",
+  "2c8d398181fa8db9ec208b54f087f2b376cb47c0d27e5499b61c64a073dff926",
+  "bb8038f2636b4e501fb41ec1c43219e25bb17b8983a3026df1731a4cd1715646",
+  "5f50f2ec1d4b66257e4aa2ca1cb981581efdd7357d366603f5aeb750db62ea58",
+  "e7420ab8664526b80152a0e04f2184c04b116064ffb8f6b1b7c3365311b0b01c",
+  "01b5bc0947ecaab03cedaa71ae12ac5a274f49d41b81a8a334e99057b4cf584f",
+  "91d527ec061b217442bf7c0762ebb4d28a0af04f5a2d3c9ef2f78f12dbb2dae0",
+  "ef31bfac24134904128ed2a023785349099a1c170aa56382682c841b9336b027",
+  "6f9a403246d4aab626abebf63c1eb7d43738a1c8ec7a802a4802ce8b9b103f4b",
+  "62854bbba028f3fb5032f8914447720efd34007dd5fa598c2058f932a879d070",
+  "3a25472c9948ad99ac02a43dfdb57c79f52a3a3b0d03df259f7d76ae47249896",
+  "ba0695e14a7b0b1f8a9a955d0aff80f9adbf2ab907f0614f42e0d3543dafeac7",
+  "c9b2cabfa28be5c188ab174e529aed6323b1f95136635918492fa6ccc20e6617",
+  "0553927745ed8fc3b6fb228e8c25faa339926f69b711e6134be303d7652feef8",
+  "e61bd6160d272923a1a74375e24e5e349123ef9bb7447c613b588798cf7b77c4",
+  "66bd3cf39e32d6468901ca1e28d189ae564e6a60db76b4c870a0303d7a6110f3",
+  "368e505df0536f7b2a5acbf4e3ab7e7d331f593e9e03edc96fd9675264c282d8",
+  "1a4e24fc8c3d089bfe6a30be2196d2d92acd5ccda725f1dcd7023786e478ec21",
+  "fead747959058722eb20f2145a9ebe60269a9a9759f429d87017652ff7771317",
+  "abddc1053460077487d0ca83f5b9cdf736cb22993842e3d0496fd537a542bda6",
+  "29393fe1b9bcc40fc815865ea68ac72bf8a6b12545c05502a394eabb011fa69b",
+  "70a9bf4780a83cd152e78bd4252be5d5b7e88aff15eca3db3f6f5b423d2afcd7"
+ ],
+ "image_digest": "e38a9d97cd55121ddef4ca8ce3cb41bdf3be8a6b0b8e56862f301209f9f15b74",
+ "files": {
+  "states.npy": {
+   "sha256": "ab349aebeddb49e3d0841a519b182a3361e67e554cd5db746d8b5853766cacb0",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "7a10e8efea231fe2e3e00206fe910fe07c601a2fc90f95982fa6ee052542c093",
+   "bytes": 609844
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a man standing under a tree",
+  "negative": "",
+  "seed": 2098970598,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "acf9f9c0ceb88e959a2323fe230b5929527c1ef839306d8b7514664ccbaae094"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:53+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 432,
+  "text": "a diagram of the inside of the Great Pyramid"
+ },
+ "seed": 4287612490,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8767,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02922
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "7ac7c95f62c22e0320c58e29d1ddcfb3133395308a55f1821c21483af820ef0d",
+  "a549fa569e47ef4cd68df19b9a74bce15855e71a9b638e6fa00ea9d7f8d8e7c4",
+  "f653067d2ef72ef54a65e4260da99f57295f3e23f5775bd007b5bc5558afe98d",
+  "7811e3608aba8dcef0169178fb6543c38e809bd3db4edd0d719c7f427e4a81a4",
+  "f538ceeb2c1df9b5fe922eeb4ef855360a7dc6c5cf13fcdc2ce99bcb4a7d32f9",
+  "9798dba1546e91e158116e8b7c9e378650fcfccb48b96f2e3528c36b3e32d272",
+  "a4fc815454fb37b6c8c36708d339ade9fde14fb4de83441f959e317268b67289",
+  "e7d51c51dddd5dcb1117507fa46307f70e740227275e30ea021e735ad313e06b",
+  "f4ef4eb0b14c5b85b16e29e368174f6ac7b93ffb78308c397075985430b34891",
+  "169fec4760fe13e5ad16f137337bd4fdcbc24d8a116e1b554df1f8bd3df38377",
+  "7dff6fcbb979c6ab6245d88764401e8d3681ced003aa2c71fc5629997018cbfd",
+  "ad80fdea9ddaef56f81353fb71809e2bb86e50a28df12a39695c3e5014650d39",
+  "db1bad76b70d4dd93398e1b5fb745f85f380f84603a6aedfa06eeb5706d21e7f",
+  "ab6b8c337bcbac7aff724f2d13b3ff2e2dd5646fbeca8be9962b2a7462bf60d7",
+  "14358efad14428cafebd28920f3cfe5e4a37eb4fca9f55c661e15fd6b6f95fc9",
+  "5c7aec47ded1352939eef4d797de7a3c0eb4632782a47725e9428b2e9f7e72ac",
+  "ab7e9501e392cf34d0d7bb51672a07c4a6eb7495e53fa2abcb0614a52034ddce",
+  "7ebe75195491c16d3a9314b22762e107a4e0ca3896293f6483be0d241794223f",
+  "e745dcf30cd6c63d194d5e6754e90409ae7a10d0c63f608c516289fdc0d5bd8a",
+  "d0ae24ef12a131bf2b1d3e6bbef3f0ce949a56af4ce31a2de47d14f3ef10854f",
+  "a2735f16ab11b0f7f3d01c2bf9f7f7980f49549af0e451a787008ca24d9147a9",
+  "ff96b06f5a537f9d7c410a870daa491c0613173adf3beae602a9c74c22a965d5",
+  "4a397102f01a9683c70a2386166bfcc9ca80b95e8c2bcf633b2fd513d5fa2947",
+  "3f6758081dea57b70c765b85b9940a5927100c17b06f982cb35a7383dd2d64be",
+  "5449a4874b11d1ce6e96ae2dfaaad9950e8d13979c42505bc228a3f833bed647",
+  "1509cd64eaa114277577ee4e3b404a5eca4c417a79117b379b2335d05409705d",
+  "c6c57f1fef4fc87ef4b80efffce3592d1a321529e9840987c53edf18b8c978e3",
+  "e6a8696466a0a7c07e35b3d5362217b24514f569412e37bc8eaf9754341b523f",
+  "3bac7412d805a7ed3ca4689707ee9cac58bf1c69dddfa545afc981fff0483c36",
+  "0946ebca80a311a9b57368ba1b145d35a7e0f7a2e3b2df487ad3273d7b13b861",
+  "16a04c26070329732c0793724fe37071d96df998a88c9862fb9e7839f70c483c"
+ ],
+ "image_digest": "154c973b321d914300b07cbeafb8bc845595b69bdade9871ca34a989f3e7ebca",
+ "files": {
+  "states.npy": {
+   "sha256": "23a1b260f319132a7b1d783d04728acb14dd4f02beedace3c0bfef4e9bb922fa",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "249cefb6a73b58be77965396f56c59e5215e2312ebe9320b61d79c3109513fc6",
+   "bytes": 415884
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a diagram of the inside of the Great Pyramid",
+  "negative": "",
+  "seed": 4287612490,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "9d07e3d5e64d9be2d3c4b43a8433eaba30ce692c3997fe47610797a2722bd1d9"
+}

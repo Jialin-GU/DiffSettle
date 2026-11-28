@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:36+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 233,
+  "text": "a wood cabin with a fire pit in front of it"
+ },
+ "seed": 2574339469,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8856,
+  "decode_s": 0.0614,
+  "s_per_step": 0.02952
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "ebb0cb7833edabf24406fe2454555e30e43cf7ab7f3700476adb3af2a534ae08",
+  "33b42d36ae14a2c544f4c8f24245f80ee48178ec6322c9d9e15e22400b55a94f",
+  "5da51ee33efda70d843441268df1ef06a60c495cd787b6ed93c6537bca6464bd",
+  "d086e50e96842f0c3a8eebbc7a5ba1275e383761b6504e1a96e69580266d31e3",
+  "a1ad34a614782e68a4661231de2db33e5019abc711d9e98f673537c11207ce2c",
+  "be4687a1a35d0627c615916a50f8497c1f8b2ecef658b9991a9757dfdeba16d0",
+  "7eeb01138dc224a82ecdbb61f9cdbc3a7b7db101787238272191bdd77caf75d4",
+  "a13395861e711ffa838eb693fcb4085d38a357db0a80c86c66722a913de5e9c1",
+  "9460262760cc787e3b89c9a3bcf2c216db43a4ae8595fd2d0b2fdce1b7cea1a6",
+  "31c8d7a39d6401cc2bea4e12b8d2569593dfb994a11dc7edccdf8be7b791d4bf",
+  "114ce5182338d10979a917a667b7f4ccb8db2eb4a301b2f124aba88218e46a6c",
+  "e00161c073e86e428b270dbcd67991a04c26f2294cc9d5117591f6541dda4dbe",
+  "69eb5ec7214d702ff4002788c5ddab7d0eb9f95dcab7356e3c14662350d956d6",
+  "2a696f9a754b3d6be8aad6aeadbc7ed32e62700f3126afb7fad1a67c73fa3997",
+  "20317c7eaeadc5065f880fe1c741544addd801351dde8ccb67433c32acbd8839",
+  "db1e379c13e90e4b2d9a79d3bffb20a6544835a563dda1334fc1316e954ffa13",
+  "2a876e4a779d61fdde0976971b94d5e6f7284cff3963cabc356adbc44c94348c",
+  "1cec9246a750e482d319dc9be1371e69ccd183798b4886803f1087ba36608ebd",
+  "84887f9c24ff1c94751286766a8c1bb0746a00133ae851dc7d5d2ea2f80785d5",
+  "0794da56214dca069270a17f6c4ea15c0d28968b210477e7e2800ce5dd4f048e",
+  "266583ee15f139dfc1a6826c70f7b90d811943f4d4eb4fd709eea0eb6adc8270",
+  "eed43b083f8080016dcc4c7dd95942dca2d1c17508076b9d236cc10ef53fcc43",
+  "a85a343daecff5077bdf7662c1ca7cf9a77cda8988652d76f2124ba000616a44",
+  "3150564dfc3d2ab0f3505c2f8612eca859087c33d2eed1c5ccc2cedacbb826ec",
+  "f55ca2936fd1c480d067739ea142bc3ee785e88e803783cdc124effee5ac77b2",
+  "f1aaa008d41f178ceacc3aed5b666720e0ed9f4c4e51abda1a27273509efdc70",
+  "59985505de130965e52347ba5fe1e91ee011c5582ff90c70416aa1b5bd1ab1d2",
+  "c1d748aae97f7634327e14f101ad6e5329ef0980a0c30691c05051d43c6a20b3",
+  "ba317278f8c2e5cd5a0b7fd7a6eae1518dfdd1c1e591c5fc94298db4f21fc282",
+  "d659760c2d188c00381035ecd71467e8e44cc865d993daef1c73dedbefc1925b",
+  "4a02cc3976cf39d9d3e69641e41800561a861e9dfaef56ab613bc26b225c75f3"
+ ],
+ "image_digest": "0e43dae570a3fb9638bd4ccbdcab446cb6f379ec08bd1415fd5e5d6a7c80e607",
+ "files": {
+  "states.npy": {
+   "sha256": "cc2a6313626491b71bd088fe671ac96a5ca87ac4fa65d8bbf3713f5052a5d37c",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "f578ba2394f82417260cae0c5043f8419bb50028bdbd3de086934eefe182bc8a",
+   "bytes": 571692
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a wood cabin with a fire pit in front of it",
+  "negative": "",
+  "seed": 2574339469,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "fbe2feced36d9c1cca5d7f0f2fec8a5627d0cf099dac80d1e6ea24ac94ed8892"
+}

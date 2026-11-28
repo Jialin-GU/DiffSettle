@@ -1,0 +1,488 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T23:34:10+0800",
+ "experiment": "e4",
+ "role": "e4_rand",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 467,
+  "text": "purple lego dollhouse with a pool and a swing"
+ },
+ "seed": 2818898769,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "e4": {
+  "pair_index": 6,
+  "source_rank": 467,
+  "target_rank": 482,
+  "target_prompt": "a harp without any strings",
+  "variant": "rand_b0.25",
+  "mode": "rand",
+  "budget_b": 0.25,
+  "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+  "limited_pairing": false,
+  "direction_seed": 1520211095,
+  "direction_tag": "e4-randdir",
+  "steps": [
+   {
+    "step": 1,
+    "norm_eps_h": 126.71769997398006,
+    "norm_diff": 8.013135969689246,
+    "lambda": 0.033726133553756636,
+    "capped": false,
+    "ratio": 0.0021327099051959087,
+    "tau_s": 0.008530839620783636,
+    "budget_b": 0.25
+   },
+   {
+    "step": 2,
+    "norm_eps_h": 126.56147164416224,
+    "norm_diff": 13.254596193201214,
+    "lambda": 0.01931900919808356,
+    "capped": false,
+    "ratio": 0.002023251329545905,
+    "tau_s": 0.00809300531818362,
+    "budget_b": 0.25
+   },
+   {
+    "step": 3,
+    "norm_eps_h": 126.83145088515187,
+    "norm_diff": 14.609979896906003,
+    "lambda": 0.017853066882012974,
+    "capped": false,
+    "ratio": 0.002056532085882364,
+    "tau_s": 0.008226128343529454,
+    "budget_b": 0.25
+   },
+   {
+    "step": 4,
+    "norm_eps_h": 127.41198905062696,
+    "norm_diff": 17.00336089146964,
+    "lambda": 0.016163420850589166,
+    "capped": false,
+    "ratio": 0.0021570378110498576,
+    "tau_s": 0.008628151244199429,
+    "budget_b": 0.25
+   },
+   {
+    "step": 5,
+    "norm_eps_h": 127.09182879493397,
+    "norm_diff": 22.7105842685973,
+    "lambda": 0.011980910278185895,
+    "capped": false,
+    "ratio": 0.0021409202705413443,
+    "tau_s": 0.008563681082165379,
+    "budget_b": 0.25
+   },
+   {
+    "step": 6,
+    "norm_eps_h": 127.25713118349032,
+    "norm_diff": 25.137645295210454,
+    "lambda": 0.011401358371379205,
+    "capped": false,
+    "ratio": 0.0022521590731922085,
+    "tau_s": 0.009008636292768832,
+    "budget_b": 0.25
+   },
+   {
+    "step": 7,
+    "norm_eps_h": 126.8647992534658,
+    "norm_diff": 28.568515014349206,
+    "lambda": 0.009674529826754865,
+    "capped": false,
+    "ratio": 0.0021785944741079537,
+    "tau_s": 0.008714377896431818,
+    "budget_b": 0.25
+   },
+   {
+    "step": 8,
+    "norm_eps_h": 128.4930562524353,
+    "norm_diff": 29.78705054626517,
+    "lambda": 0.013183850197650997,
+    "capped": false,
+    "ratio": 0.0030562586312859637,
+    "tau_s": 0.012225034525143855,
+    "budget_b": 0.25
+   },
+   {
+    "step": 9,
+    "norm_eps_h": 127.18643611638574,
+    "norm_diff": 28.911997717500654,
+    "lambda": 0.012479521344478342,
+    "capped": false,
+    "ratio": 0.00283684254110942,
+    "tau_s": 0.011347370164437678,
+    "budget_b": 0.25
+   },
+   {
+    "step": 10,
+    "norm_eps_h": 127.22056436821036,
+    "norm_diff": 38.90894456057761,
+    "lambda": 0.010242427664265981,
+    "capped": false,
+    "ratio": 0.003132528550975627,
+    "tau_s": 0.012530114203902508,
+    "budget_b": 0.25
+   },
+   {
+    "step": 11,
+    "norm_eps_h": 127.14375806072151,
+    "norm_diff": 41.37711326225899,
+    "lambda": 0.00942060430535125,
+    "capped": false,
+    "ratio": 0.003065800612526202,
+    "tau_s": 0.01226320245010481,
+    "budget_b": 0.25
+   },
+   {
+    "step": 12,
+    "norm_eps_h": 126.83241311012556,
+    "norm_diff": 39.37074128636498,
+    "lambda": 0.010938175968510603,
+    "capped": false,
+    "ratio": 0.003395378875485461,
+    "tau_s": 0.013581515501941848,
+    "budget_b": 0.25
+   },
+   {
+    "step": 13,
+    "norm_eps_h": 125.3458999405182,
+    "norm_diff": 36.460066427334716,
+    "lambda": 0.012162421581229467,
+    "capped": false,
+    "ratio": 0.0035377519247084066,
+    "tau_s": 0.01415100769883363,
+    "budget_b": 0.25
+   },
+   {
+    "step": 14,
+    "norm_eps_h": 125.5068032976135,
+    "norm_diff": 35.47643263749173,
+    "lambda": 0.012742194456006412,
+    "capped": false,
+    "ratio": 0.0036017776837196174,
+    "tau_s": 0.014407110734878471,
+    "budget_b": 0.25
+   },
+   {
+    "step": 15,
+    "norm_eps_h": 126.00147928420972,
+    "norm_diff": 29.04273528056653,
+    "lambda": 0.01640006447803273,
+    "capped": false,
+    "ratio": 0.0037801360263824816,
+    "tau_s": 0.015120544105529925,
+    "budget_b": 0.25
+   },
+   {
+    "step": 16,
+    "norm_eps_h": 123.52359748121,
+    "norm_diff": 25.947632955751843,
+    "lambda": 0.017743978789637974,
+    "capped": false,
+    "ratio": 0.0037273384049408757,
+    "tau_s": 0.014909353619763501,
+    "budget_b": 0.25
+   },
+   {
+    "step": 17,
+    "norm_eps_h": 122.28992308508683,
+    "norm_diff": 28.724670366511997,
+    "lambda": 0.016673211431780847,
+    "capped": false,
+    "ratio": 0.00391636931520378,
+    "tau_s": 0.01566547726081512,
+    "budget_b": 0.25
+   },
+   {
+    "step": 18,
+    "norm_eps_h": 122.2126804628263,
+    "norm_diff": 28.862921396931238,
+    "lambda": 0.016885216088287514,
+    "capped": false,
+    "ratio": 0.003987774941853776,
+    "tau_s": 0.015951099767415104,
+    "budget_b": 0.25
+   },
+   {
+    "step": 19,
+    "norm_eps_h": 121.35687175008873,
+    "norm_diff": 31.70016155958776,
+    "lambda": 0.015783369581081466,
+    "capped": false,
+    "ratio": 0.004122843300586311,
+    "tau_s": 0.01649137320234524,
+    "budget_b": 0.25
+   },
+   {
+    "step": 20,
+    "norm_eps_h": 120.18980953296813,
+    "norm_diff": 32.84865624805691,
+    "lambda": 0.015689902108656943,
+    "capped": false,
+    "ratio": 0.0042881522396585785,
+    "tau_s": 0.017152608958634314,
+    "budget_b": 0.25
+   },
+   {
+    "step": 21,
+    "norm_eps_h": 117.68287806031535,
+    "norm_diff": 29.29778650821199,
+    "lambda": 0.018501043950804326,
+    "capped": false,
+    "ratio": 0.004605934565705502,
+    "tau_s": 0.018423738262822006,
+    "budget_b": 0.25
+   },
+   {
+    "step": 22,
+    "norm_eps_h": 116.15084864299183,
+    "norm_diff": 29.56214375361879,
+    "lambda": 0.018381025834830925,
+    "capped": false,
+    "ratio": 0.004678248453770886,
+    "tau_s": 0.018712993815083543,
+    "budget_b": 0.25
+   },
+   {
+    "step": 23,
+    "norm_eps_h": 114.91219417297177,
+    "norm_diff": 27.767987586446502,
+    "lambda": 0.02033661095203981,
+    "capped": false,
+    "ratio": 0.004914245738068561,
+    "tau_s": 0.019656982952274242,
+    "budget_b": 0.25
+   },
+   {
+    "step": 24,
+    "norm_eps_h": 112.6088123791167,
+    "norm_diff": 26.54201394220991,
+    "lambda": 0.02165530828868744,
+    "capped": false,
+    "ratio": 0.005104178637335384,
+    "tau_s": 0.020416714549341537,
+    "budget_b": 0.25
+   },
+   {
+    "step": 25,
+    "norm_eps_h": 110.17074424056166,
+    "norm_diff": 26.20561987284924,
+    "lambda": 0.02307330939536297,
+    "capped": false,
+    "ratio": 0.005488302537951888,
+    "tau_s": 0.021953210151807553,
+    "budget_b": 0.25
+   },
+   {
+    "step": 26,
+    "norm_eps_h": 108.05757186031254,
+    "norm_diff": 26.208638887054466,
+    "lambda": 0.02446513628319212,
+    "capped": false,
+    "ratio": 0.00593385462147568,
+    "tau_s": 0.02373541848590273,
+    "budget_b": 0.25
+   },
+   {
+    "step": 27,
+    "norm_eps_h": 103.81243254621462,
+    "norm_diff": 24.553995774347552,
+    "lambda": 0.027845292407507785,
+    "capped": false,
+    "ratio": 0.006586043456837855,
+    "tau_s": 0.026344173827351425,
+    "budget_b": 0.25
+   },
+   {
+    "step": 28,
+    "norm_eps_h": 98.84311609317783,
+    "norm_diff": 23.182290439902637,
+    "lambda": 0.03260798004182043,
+    "capped": false,
+    "ratio": 0.00764775225495146,
+    "tau_s": 0.030591009019805843,
+    "budget_b": 0.25
+   },
+   {
+    "step": 29,
+    "norm_eps_h": 89.6915327680956,
+    "norm_diff": 21.329628642937088,
+    "lambda": 0.04061695669114136,
+    "capped": false,
+    "ratio": 0.009659157069690236,
+    "tau_s": 0.03863662827876094,
+    "budget_b": 0.25
+   },
+   {
+    "step": 30,
+    "norm_eps_h": 46.10071080839919,
+    "norm_diff": 13.575724584792,
+    "lambda": 0.07889091533177021,
+    "capped": false,
+    "ratio": 0.02323177495543363,
+    "tau_s": 0.09292709982173455,
+    "budget_b": 0.25
+   }
+  ]
+ },
+ "timing": {
+  "generate_s": 5.8619,
+  "decode_s": 0.0617,
+  "s_per_step": 0.1954
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "61d4ef9db2a50eb623416f9d756cac5f3abfbb22242b90728dc6d227dfe886ae",
+  "69405ad254425d867724321389969058808fa181a08d2ddb39038ae4da6c1c18",
+  "8126152a4a02588bd58e3158ed347e38ca057616d8fc986385a082ba45854d03",
+  "e711816763a590dfe782e07726ff4ffb9d4cd348e0d1f83f1fc491be21758ee0",
+  "38b58131287106695c07ea07af92d7c8be8a325dcf70d032e32307c0085ad3d5",
+  "6ead2a36fc588d4048e1d1322aac1dc3dba729725da5ebe917dcb7fb1c0e77b7",
+  "be68b2afb98ad8d3cea8f8977ce6ced84290fa064d4ad0f27b4020981eca07f7",
+  "a83604a24e5353806380fb3362649527f468c0f268e7b3a75044814a3a1cf8e9",
+  "7cb057c76af2502207511cf8a66dd50cdcf3bc7e0cecf8d12097318101cda2d9",
+  "3ae2015cefd1f2b2b5ddd4e8006e9c4adf3b1949da586c16682be21650961504",
+  "da46da69da6a990f16ac7f9d92ed252da08d53c4932709c9ca1b543221c745fa",
+  "353b83282cc5f78874b48a176567dc6132dbc5379075af1cebec6176015ba3f0",
+  "4899389fc231ec9d3ef3872d5ae2d6560fec57ca9041971ca4810a21eb1c1a01",
+  "24172bcef855d45e5ba4c69b99654a48923a185a8a200d25d0975355a028e9d7",
+  "8923ac124b98718ae1ed5c21e065be2f3267a95c11114892ab0486bda1ee4703",
+  "387a2d46d9545164872ac40f43e6e6ddc0b5b896728c7f84ceb77032be2cc556",
+  "f8be9cf635a5acae89aa294c4818b6980f91c322b65bf7a51e4154f4b864a82d",
+  "b9bfba413c8e18d8b1bbde06b337a6e2b72ccc5c4ff6e4c0582e25b889a9f5fe",
+  "cd095b5e112acdd2cb8f6bf6013d189a08ca5e11aa5d52ddfc41b1acb020e5e0",
+  "e10e61d0c613d5262b1d90630abb44fd0a6f9a4215f84a4b06be46863a326b56",
+  "a4820aa9964135f0648fe0ab71ba51320ec3778a1e12196d5856a4d053221236",
+  "676b2f13dab992ce8e6aad4ba52dfd189f08a000428ab7b25bf89add6e27f9d9",
+  "123db16d03f5fafdab6318d62982a5942158a41800d6f70ab158dfefe480876a",
+  "f1eaf31aa7e3849f12577062895349abd967e8b179d6997c69865bac36a650f3",
+  "6d8990e5d08689db026297caf9a24e8c485d7b56887e66b90923e14ccae60195",
+  "048ece0a7e1d56d3143f50e53260dc418d0dc55e0ed161f7215c10f12076c606",
+  "87823e0e31cc4f69e0181afd878f1acde7c5d360fbb38d49289050e74303fe2c",
+  "14baf1c987e62194a0d09fddc8d9bc7fc43bffaaddb681653bfbd43f5402f7a2",
+  "1cf123c9b5665720df7cb08f6cb8f02b2cedb4c9e809063ac5f7507e1df1992a",
+  "ec87435c5862d0c06a6501e3ea6ef433effa2ae6a1086a89666047ce733c0991",
+  "f8968516cfd3c5acaa57d0c0e8819eb61eee32aeb6cda6fd1791dfb8eae67d25"
+ ],
+ "image_digest": "b5b13413b83e080c78078df87e5339a844ca76d1cf57d39fc82c6128b9de9178",
+ "files": {
+  "states.npy": {
+   "sha256": "6acfaa3ac755907fa124484333c183fe43dc3c84c23d8eba24c60bc71dc840c0",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "29f0b3f3b4349f227dbdfe3ba258ceac0df75894f51c898ae0cadcfc14cebae5",
+   "bytes": 377707
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "purple lego dollhouse with a pool and a swing",
+  "negative": "",
+  "seed": 2818898769,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "94aad96a9a05bf1a41c97267aff742961b421e84b98547c7ea7fb614455a5c8c"
+}

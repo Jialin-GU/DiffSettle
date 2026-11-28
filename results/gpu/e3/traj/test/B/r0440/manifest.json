@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:59:02+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 440,
+  "text": "an abstract painting of the Empire State Building"
+ },
+ "seed": 2836126809,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8786,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02929
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "c8c621ec3745d6e29098eff815b18a14d3b20cefa4ad1cb50982bde97f586023",
+  "b9ddc187a5f95b1886463a08659152a0a0623d02f42e10e0861c9b4b9bcaedae",
+  "cf87a7326447a9799057b5abd404b787e31cdbaae30f052446dca647aa50dc84",
+  "91b3813485234849250cb391ee90d2b5e0a922234fe47b0b9d0f67c37b04982b",
+  "87b77a184e15573399f80d3a084fde9be948653cc51079de7f8c3244f274e970",
+  "49a0b081d1badb72a2844ded1529c0a2a8f41a37ff81267ba187a5ee95968835",
+  "0b98bb74d59d419d5d5921361e381fa817dae4681fe0e6706187827d38b6b18d",
+  "4222bf048daba8d1a2d04a371a2fcb95d016055f879956f462db9a9ef167ea15",
+  "73612d489e53829d59060f9be7094ef84f6ee46117b7ca59339e718c21ad497f",
+  "f5f1a1afcd0e0d8e2650f3f6fb8d1cad497cc8ce38eb82053b1b95bc07c7513a",
+  "3b1a1a41bc5604ab668466ad1097d54fa3d37fae88a8ebcd9c05f04378985255",
+  "6503967b7e156f99fbdbdfa7d6bef420a8ce1320ffa208bab65c3d69b384daa6",
+  "042914f0e0a6bc8baba68ae973453c567746207de29bc7b74019b38975d217e0",
+  "733db83878543c9f9e24fb57c931aa6107006386f0e4b5a3fdd0babbca78de1b",
+  "57bc86c3fae111ca5bfa2a9b4c8aa522de4e0fcbdc78eb6a8dd300facd9d6e69",
+  "cb1fc03d703118051d9eb06bbca2767731c3b51afe44f1e54fa954749713aff4",
+  "53224dc6a87339f5f643348ee30100cb8701eb4de36861e3cb10cb4b8cdcf926",
+  "e21bd23b594768d51162d7d0306cb7427ba59d15af77ef560dc14efd54b0ee29",
+  "87c1e1d63d4bbb7ae2536b59b0ef05a661dcd034d197a5cb2791ce0a567ed3e8",
+  "ed1107059b993f0988f06ed901d5f40512e712556d4eaf8389515607c80f986a",
+  "3f63ef6c4e7b37e526aaa488d26d65b36c7f6317aef7930a9f4a8dbc84228546",
+  "9463753b9e89e273291494b467d189ad9e2af61e0f02697aa6670ef03d7111b1",
+  "6262348ea9aef94bb3503322687b957f7432acb6383caef3c3f02e09fb5c8a7e",
+  "ed300201cbce7edc9ea3158c629f7452aa31743584da39585080a56383342a3d",
+  "77f4f336d6d9595804fd9b2bf7dcc89bed3b270e101e61872aa7b8eeabba1b2c",
+  "5cf4e5a366953ab479a6c32f2fded00105c833ce52b6a89f840477bc1d627ace",
+  "f4dcc92e66bed7eaed07295bc34ccb0b33ba0190cc146063d3677390aa9ff5a0",
+  "207beaa118b2d3b3f082c2d419ef54d3e72d98917cf600587b4295129f72434f",
+  "031139bf727188d72c6a8ef4db8ff97da00bd3aa1adac2680ff7b311b1daee88",
+  "cb6c90f375e1dfe542de1588d22454ee33307e220552ebdcc8e2c67f9d384a02",
+  "3ae9f1bfe932bd42247aeb375b8366bb96ad5ad3e9f5b143c727a2ba94cf03f6"
+ ],
+ "image_digest": "296db6321db57c89fd1f8a6528e88b000241b13c7f69c52192aca9c36f19f58e",
+ "files": {
+  "states.npy": {
+   "sha256": "d1740e44b107ec2525e1b097352361494c92532727d8547f67d8097845f1b143",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "69b5d126bdf84e154bb5f38dac4a3406b6be5cb1b4a85c7366c9d7f080920c24",
+   "bytes": 369359
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "an abstract painting of the Empire State Building",
+  "negative": "",
+  "seed": 2836126809,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "bbba427003a93eac468f274116304827dc575c1be64b32080531818bae06a371"
+}

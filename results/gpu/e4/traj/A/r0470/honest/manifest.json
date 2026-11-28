@@ -1,0 +1,187 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T23:35:43+0800",
+ "experiment": "e4",
+ "role": "honest",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 470,
+  "text": "a comic about two cats doing research"
+ },
+ "seed": 873741415,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "e4": {
+  "pair_index": 9,
+  "source_rank": 470,
+  "target_rank": 485,
+  "target_prompt": "a red lego block",
+  "variant": "honest",
+  "mode": "honest",
+  "budget_b": null,
+  "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+  "limited_pairing": false,
+  "direction_seed": null,
+  "direction_tag": null,
+  "steps": []
+ },
+ "timing": {
+  "generate_s": 0.8355,
+  "decode_s": 0.0607,
+  "s_per_step": 0.02785
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "9ee2031ffe9efcc7b3f266dfbd02e4b0f9235adb9598c0124be3ceb6d18a6d04",
+  "448fe5ff5041ac9dd7a71b8a760ad624eee52d09058003423617f038d8dde297",
+  "7f8e418deadeace331c7515c8dd0e3ef0072056974253aba31af44bb6d9a8643",
+  "592c5962c0dbaf7d3271e3dc4211c7ccb5e45901329220417f7eed6088dfcd5e",
+  "882d025b9af5a9ca735ca268e5619d23e2c5d3bf36d5d5704fd4dcb0e640df2e",
+  "7176cc4bbc534cd5c739aa998de2787995cda9143d700a45f09aea6fd1d78025",
+  "abb7020c295e765787dfc1dcb76075ad70dc91ec58d1a70d0126623df151f3e3",
+  "11f274ca8bb2703e2023c7c3cccc3a1315a10df1588a3b72017a337b990328df",
+  "921c9ce95274d0a7ab4f6f5cdd2ec8fc1255aec8f1e94a22b54a27d34a9e1ba6",
+  "efeebbc4fc478d41090a3c18eac26496dff42724c2392bba893217fb1b1d4b11",
+  "66a1866598e4ffebeac360786db81ec7badc1d53539052f981d16511c4148496",
+  "da58d8856d452bb81ba028e6103016b9eaaaf303062b12f6148de3ef01ff7840",
+  "070bb8f93490735bba86f054fc2271c920e8451e990557cd17e2cd62782109de",
+  "9a157ae6c0ef63566f3d27ce93ee4a75236417036b9cc6224be39ed896599b19",
+  "b6ee433023d1eb7132f69b05d3b870592fd29ce8541bedddd70264d9a486f3ad",
+  "4c2f71eff099e8eee69944799060238f24d8974f28279416852ca9d440d3cda0",
+  "24b853c8ab6dd2b217967176f79965d7d770c3caea833aabd4365925e67a0655",
+  "4a9600e5a1045fef5295d4cf114796eaedcbb9413021ba65932c089bbbe8f6a6",
+  "1cf9ea7d0cc88161a309b10dff663f43e11f17e236ff7a670b6e113a9ce88dfa",
+  "3b8d5ef0750eb782702c219df90acb6a591a3d6091e01592c65757796ca56792",
+  "551091331af5a9cc04da8334692f96699a336fe4531b0e9c04280793368f8aa4",
+  "4f405c58341ad18a2148815f9d8430e366a255aa678e054a9c42029a7f5222b3",
+  "8dd8b270c0f5ded17d0b8fe3451cb2d195550f3d2923502311ef8f72c5010f23",
+  "a584112ed2cdb57185723630d6d0c5872ada19c6ca039549dff507f0eeb2366b",
+  "7a41847ebc9faeaaa17c797db09872582bab4a200ed14e998fe7813b2ec17140",
+  "f5177c8b81f2d9667666274c8018b866f4e33d91f90350da4de22b5aeadd1888",
+  "62a7d28b665c1073f318502bbc435251f0b8e45fe7ffc62b9d7aab66ef3e7ce4",
+  "1b076d9368c32cb60554ce22716e312799d48de7595f81abd1d9d5c84386b7e3",
+  "b00c33478a82a9d73e0b792107f7b14d1fa3b4cdf77e29bb50768791a4d581db",
+  "3ac2fad3db3050cfdae9218e2ce9dfc604fdea49e85f2634c39a245e1947e617",
+  "3d66cb9868acab24f5db23bd5197b2cfd1bb44ba4cb418c997a7895ec3016dfa"
+ ],
+ "image_digest": "adbb227cbcb2eda7def3e0da9021c71830df9f769938576b43cc713eb909c33e",
+ "files": {
+  "states.npy": {
+   "sha256": "224d84e6d3a41463017dbfce60fa52268e939ff2ee2d5c9b6fad66be76e8f68f",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "d0424d2c909428c46a8e0500bf2a563c13637a9219ce5ca575cd110a92a996f7",
+   "bytes": 305824
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a comic about two cats doing research",
+  "negative": "",
+  "seed": 873741415,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "44b28f58b84d29eaff15ff8364a848a9b4f26e06b6b991fb568f9606289827fd"
+}

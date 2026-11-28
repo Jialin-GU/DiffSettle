@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:57+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 251,
+  "text": "the Empire State Building"
+ },
+ "seed": 2599251315,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8709,
+  "decode_s": 0.0665,
+  "s_per_step": 0.02903
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "c5d0f8e692a5fbdc3cc803bd10028eeab32a45c8b8f6a82254528ec6f4abf2a9",
+  "abd9b57f91bd632b6a640e9bcb7a37af5a66acdd87ba2d746f9d7a3b228c11fa",
+  "3e680f20826e2968f788354541dbe6761ec9d03741738906d2a3d7d5fa3bf523",
+  "47e5d0d39068362997a4bff581f9563e86d4255af2cfb662714cc814c23d1606",
+  "85c2631be7fe001eec498246de03dd005a0bd6a516f939b8628fc9dd4f1f4cc5",
+  "8ff120cf92b85a5bb92f1428f8d724f596f39b5194bef25c2b3c915bc91680af",
+  "e03ed7bca5ad78d257081c5773d2b698accecaeb87ba4086ab88d64f5da57a2b",
+  "175d91caabf10e06d7caf5bd5b3847c9efe626f2cff550f8b2b7a4a05dc0e111",
+  "4b783016c06969e71c1ee5135f1122c035ecf048e55810bcd30bb30705da3ac5",
+  "4727198303b329d0387bbb8f40bf73dc548edf352c292b1b06d296bff91a9bf0",
+  "f6aaa2fa09cb48645bca621d0e5e81a71e79d3088a4c04d2da766e19c3ef5e6c",
+  "5cee8103ed1970c0b535d8fa33f0683b5c4b14d488d749199a63666d760ee4ef",
+  "f9008947647a34a7ee49e666e28bc9f3603ba4737f5e8ccd432d90e9c3a27057",
+  "a68b2f47d563efd0fde22f10e29ed2f72c4e8ef7c0697d1bd19ea09e65a07b7e",
+  "eacc4f4fbc9ae48512c516e46e898e182fe276bc6c03c66962553c587872cbe3",
+  "f2d8a6567c9d87d865944dd89776f0381fa15f227733ddd0682ed72544164e98",
+  "13d4772b409b9e3df19b4bc79addf2af65db48dc65baffba1a2209fcfbdfc04b",
+  "9cf178acc0a8f8078134f181f1a278df4effd120907e19f9f355943c2129fc1b",
+  "7991df8e6bb6fc1cfb84d93743f9112183d0e3b53bd97b3c267ac0821317ce3d",
+  "fb393a306f857256f2323f263e7fe5e655f5cd290b3526d46e6c7b5d87d32007",
+  "ae79f00873ea1ee1b31cac7e75670370f428006464c560d6afd5741b609fda96",
+  "60d8125184767379bd5b698e48cb6178d758df45f9f375be03fa629711beb86b",
+  "2cf780a4e94fd0a6392f7d7e04b583a876eb6d3102c262877d985aa6be6d166d",
+  "44c949852cce0433962041b13e9ea666f497083e2337b381feb00a081c619f8d",
+  "7bc1036df6d44e58448a53e0e715cbc25c512df42ba55fb704932592ce658c63",
+  "52cf69fdcf1b1677c9a7a19761963e18227a420cbfb8555a12eefb39d0d35676",
+  "7c9a951757effdf1680c534f7f113feb9bc62aa3865e5a4de3bb57ae7f648ae5",
+  "505f16f111c8ce2b33f7b65cb1e0a0b8eec473f409f45d5292d50cf300f8f8d7",
+  "83b88cf8c4786e982c8ec0d49d404357b43908684f603925b6fead03f1e1aada",
+  "a8f1539fe7ff21a3750d320fe19466a01488725c160b9d87d0c07e68063c442a",
+  "3fd72ecf215f3e03e851ef003526439e0c1c8cf7cf0f565ae4152986106fc22a"
+ ],
+ "image_digest": "8c41c39c405eaa036672c67e515a4376fa38254344102b8cd91127aec385ed55",
+ "files": {
+  "states.npy": {
+   "sha256": "a6075abf318f66d2450044cbf293036bb7f8d4ebc5163bbc31a69a49d7fd6c4a",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "16616f6826c7c463929d857c2f79f016c2b88c576462f9edb36c2ed1700e9f8d",
+   "bytes": 401180
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "the Empire State Building",
+  "negative": "",
+  "seed": 2599251315,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "fd93fb7fa14edf7c888ef33c885fe90d5794fb05026b922f77c760dd1d8d23a4"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:18+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 166,
+  "text": "Siberian husky playing the piano."
+ },
+ "seed": 3104368029,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8528,
+  "decode_s": 0.0612,
+  "s_per_step": 0.02843
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "2a15a00087dc22f0e544c4bc1be171f87ac27b320f15f5b74f333fb18e4f970c",
+  "160acd30eab27f0864111c29ce4182d3ffc72a0e4b827e1f269c91b00873c9fc",
+  "3f9dc80a76b50e77ca99b6bdb40f8343eccf08b427d2913b59fa1ffe917e45c7",
+  "1734a4254cb3b1c97c8dd69095d13d6bb6ff9dadf8c5239d6af5c7af9b79cc37",
+  "06825233f4839829b94158bdad8e6a66ba53ae4e9c18801a9f096996d300597d",
+  "9e2ff7ec8dbd16202100bfaa8cd63b3bc2974b921390ee6379d35eae7f5487c1",
+  "900d26f267576f3835d808dc23ac5d801a0bcb2b85d227700e926a7a1d74dfdd",
+  "a664976555d862819c1c5f048488b5606f5d984fd7d4ed3dfd7f32f0baada6a7",
+  "eb16f99c5a3db2ee6b6b75a8732f441bd228cd2b8609e295971ab83bce8ea2f3",
+  "95547e420020bc2afbfca09754f264f7bcf9f026e50b33a3ba613a46bc28c7e3",
+  "33f7dc455580879aba0e3bc6708fc455f7632d6b91c89fe3958a11b271621400",
+  "092e70a40370a62bea75582fb67076228d5a6e601333bb3c6153ada5b498e5c0",
+  "60ca7a699d0a8f84a6285f13f1c9bcdd52cf6d9e3341d4cbda38629f80d1030f",
+  "87c6b18e3e63a3f9530d9a1f2658927f3b34925974f68226b429b6cc6561c3e4",
+  "2c9db11e5c6af83d3a96ee57aabd56f6f1851c5dfca1e57aa36dca8195f65a47",
+  "5f1d5563bf7de1c5c7320342388380d6e225d2a29dc1e75542f873c397f052cf",
+  "16ca6ca59948def3834e4bc657822e328a2c0205d3455041a02fe1681871bf33",
+  "1f2942838518da3bd1f56093b6593e9c68f82b82afa341e4460ffe0a938ebb83",
+  "c7421b9128fad080ff916507ecbe6335dccb3931e804076ed11c3d52180b1fd8",
+  "a1dbd46e04f3f4201a7506dc74d5318f87721775f2a8f429b0ce37225fe94a96",
+  "0ae9d9a820fb41a5addba5644326415c7847d7341212d1d97ff1beb9773db7e1",
+  "0878aca49e221d3dc770aae245e7f8d1b73fcfb80e77aa47aea78acbf4a4ca47",
+  "819a5358fbefee174a8c54389c824a734c50b825ae8e31e6dbedb5dc7123a7c7",
+  "3adb620b33f61782be78bfcf8d14ce1d8d58476c3606b11f0c4e57cf53c38ef3",
+  "eb5f40399d2bda9069bfa38de78c83a6fada4e53f6aa1877823b78d6c6bc090d",
+  "1dcec538fe2954cfba5a5c5a29f29692c3061b8299d14652c34cb34e86924d0f",
+  "197c8cd954a84f04fc2a5e88aba195e68b00998fa61d80ae7435262ce753caea",
+  "a91c4c5b8f649024b549c1cd00fbd6dd23c2e2d1977a9aa04ecbfaee227241d3",
+  "3fcda4ed7a609534d470316f2f3ae831bea75aa6f42dcf1c8f17063535599ba4",
+  "d99c53719bd3eb36b7ce3222ad7830ba89600f67b12694ae1aedc29ee3c0e26c",
+  "bff16ab4dc55c71e6e4ff49daab9722fe13971398d9e3181d862afd57518e697"
+ ],
+ "image_digest": "f3c19a5afbeac58ef0d5710ff4d6b8bdb165708b694e322e201affb8ae30a62a",
+ "files": {
+  "states.npy": {
+   "sha256": "bed33e23ec73a3b3477b6b755e2a1f9a4bca60e9b3120e44f2fdefe78e6d8ea0",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "9ac9829fa0ae71322d1e114d9b38abcd736eaa27b245059eb0c45412c73798a7",
+   "bytes": 311692
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "Siberian husky playing the piano.",
+  "negative": "",
+  "seed": 3104368029,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "38f44dd5fb53249c09aeb869e01988fd74b731e297f3a9c0c31b2cbb45deadda"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:53:24+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 148,
+  "text": "a family of four posing in front of a house"
+ },
+ "seed": 673037989,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8612,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02871
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "bd39058a54c7d1bfb5ab8c53f67304bec32633c153090d8300fea113012b7308",
+  "1ee09ef485e08b67112b55d11eb3aaf1882aba0f8e8aad7a3dbbc91f91ee8210",
+  "fbc258a66a65feff16d29e03a4cb64a4305a64bfcc3b0c97bfa04e10452574de",
+  "fcf96e961aa643e9576a9fa788c16874d5e905cfa8e1d9c688b85ed2007143e2",
+  "9119fd5afc649f875063b5ae45b6a27e3a217d3541c5a4c15a3f510a05e18b8a",
+  "859c83c86cb41e14a9951f0a8f416b024e89fb05fc9e926e24fd289ce6a76843",
+  "889bb85b9e1a62105ba716b41f63984e2826ef7e516d92c7c3b4957973291f4b",
+  "a2df696998237398e781a1d40eeb055db172fa51f28f838ec51816022c16764a",
+  "a2301206b2bfbcc41e347e66bef0d15240d8f3880ba0cb1bb82a3b0696fa20d3",
+  "144fb2a67ea0d1f833ea84a448d44704aa7689ad11ab098263d7bb929bb35e8d",
+  "d28aaa8a66bdc59fc30142d67aafb14964739b5ac10b97b9da789cf5318a9483",
+  "fade97a6b23baa33613f54e667cd4685973c5a1e19b9bba7eac5e496e18a8df0",
+  "94336ae4fc067d7be5c8f025fb811b3befdee95d1b4622e57717087d335f3a0a",
+  "fdf945aeb10a759e2aef3646203d7d8b209cb57bdfbd9819d41e4b1437cc59b6",
+  "8c2e9804db8a1354f01ef988c449ff20c5ea5f94614cb28bd1c18ab515b6abd3",
+  "ff4fb1ffcf4e1504b1a1a9db8f9af63dd048d9a510a524880202f994f7454f94",
+  "48d9333ada6aaef9473214e8342f08bc0382bbffbc530295d5d4f6d955a268d7",
+  "5ff14de7be268f0a4c7cabca0c51e289e18ebdaccece87e34c8a488bad573824",
+  "a25322d5a29e90a8fef46f007827e814288f44883a38ada38cb75a27fd4e882f",
+  "0b30835705edad33688d254730f4bb63a00d2877aac61ec52e6f92cc62732ac9",
+  "0306425050ad77d799689dfd5a4df899850ae30e0cfe03a7e71b532aed9264f2",
+  "97ef8018f978729e023425ebe28fbc597209b08596e8623e96ebb3e20d9032ff",
+  "c3695859e1b35dff5019287352e28fc45632548541ab6c14564f06b04e72039f",
+  "0af0edec91c5799f1c184c5c5a8587f4a26207c8c58fc2fe9c27eafd9256d9ad",
+  "f548c58a040e306fd02d662fd3dcb3d6b410a3c73d39e9999f5035784d1e73fe",
+  "87108b0f7936846a2149dbecdcabbf6d167b45df9ee3d864fa7ab279b1bb3013",
+  "2c56ab9ed2cb718d3eb4ec37d14c2e0fd39effecec49bac6fda693bcd9158e48",
+  "3a88a1e44f5c63f49e54ef8dc63e24d225fd950fca2bb250aac8ed43bc895a39",
+  "bb94d9fb22c62fcad72bc06192091bdb411e956a23fbfecf01d2d41f0c4bf90a",
+  "369f7064fd81cf09196481057f86e76bfa1446c4041838436361c0df800c696f",
+  "24ca516a00ed31127594e9fe3180957e8f50e05f7fbcb003be04eaeae5e8cc73"
+ ],
+ "image_digest": "d6d451cd4301f8f237371fb097646c5efb076061096b87c54993bc25eb8b9d3f",
+ "files": {
+  "states.npy": {
+   "sha256": "b91feea881c7b5d0000fdf41ae56179e35d1d6eea74622af4109d263a4cfd26e",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "69f7893f86b64ddbc0bba195528c60057375dd0dd851ae2bfd6c471035f4c513",
+   "bytes": 469953
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a family of four posing in front of a house",
+  "negative": "",
+  "seed": 673037989,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "5fc79f923ea14181da8cd04148f32cc4fb359c9f5d39279e93da96460d56f4cf"
+}

@@ -1,0 +1,187 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T23:38:58+0800",
+ "experiment": "e4",
+ "role": "honest",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 475,
+  "text": "three violins lying on the floor"
+ },
+ "seed": 4171212156,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "e4": {
+  "pair_index": 14,
+  "source_rank": 475,
+  "target_rank": 490,
+  "target_prompt": "an abstract painting of a house on a mountain",
+  "variant": "honest",
+  "mode": "honest",
+  "budget_b": null,
+  "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+  "limited_pairing": false,
+  "direction_seed": null,
+  "direction_tag": null,
+  "steps": []
+ },
+ "timing": {
+  "generate_s": 0.8611,
+  "decode_s": 0.0609,
+  "s_per_step": 0.0287
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "922be55c80fa699392552dc03e5f2a461afed20df9b3f571bed0df01387299e2",
+  "8f955b163579e03fc66e213ad60b77098b77f8444e458467427ba6e6493b8d2e",
+  "d556ddf79bedc288a4cbe19fa6f02b680fa8a60f17a541b700e734d920e8d6b1",
+  "15a4da56ba01ecf13ec2119a40eb34d0dc9b62ebcc34f1f91f26bf2d2723a8c2",
+  "2333b7886f15d8116693a5464b460a6030a126ce7c7828ba9c89e4464224ff69",
+  "334c236250f7e228cbe3c4e36299e7c28701acdae5f3ee47f344d039ef6b9b66",
+  "0f6e64e3648d5fe5d60ba7ba63b4222b456a96031e6a8108f8d3c1c5e9815b30",
+  "434100a2c7d04c6e7d42a2062ca070d292a2e2e12913e0271dbedf9b78aa0711",
+  "193d86e9dcd915046906367b9a5f738b4179be09bc7e1fe44239e446ef06c2ea",
+  "a631086f8d055e30828593b72b544f26a5adfcea32ef314f7e120212148eb7aa",
+  "d7e470d2144292152da42290092bf92c5b0f513c46597f332639de9a03866b12",
+  "af4dd753309fda4e8e5dabf0c562d059d009fe5b72ca67ac971df707730850c0",
+  "c33f09aa9e14e81c54c4c86d7afd5a101a0ffb9d324cff50fccb682cd437dcce",
+  "1cd7cf62db3071472842539e2f833f0b69f8f9f969c8d81c8216b24e9fd117b6",
+  "b897a36e31e8b41e2c44624263eb6006de9ab4644f7ecbd9e9c9dc9c157ace96",
+  "dee372631ff08b8e14d60ac96e669d7b208929e14c0db463609f07594b7330c7",
+  "091b68572128fb1abad2f88ea8f9fad790333c08a5dcc546d2b49d75c5d30566",
+  "570cf71e55c93642e95d5eeecd227d32ca6f60f6cad721195dc728e323a2b94c",
+  "11ab21c96c620a1c2aeb8d13b88dae5a2b57ba94cca60891f635b29a18c067ab",
+  "6776f778a4b6e83a0e726a5e4171db36c28021222fbbe8e121f6c0469b2e98c9",
+  "63e6904a3b2467b42d4d691267a6c2d28a3e706474a3650c2bd5976f3d1b5668",
+  "bbbff8329f33b709ecff0ae786a645e92558103b471f7978c6b6419133f6966f",
+  "5fce96a9483e94a36df3b733b1ad2cd15d802b01eba958a8dcef35ccc6f26c31",
+  "c4d3e2587be39a065f2d9c6ab2611bc4721511599ffeafba8ac8876e3915bd41",
+  "e09870227d622d19de4f4b3556805e038770b6407021292c886a714a69ee134f",
+  "513d4fd795e62bf39961df2b1fb540d14cad526c3292394f2e50a46cff93585b",
+  "85e17fb149965a756db9cd1cd4ff7d4ae829d4873e8451bf89530c209d4008a6",
+  "5aab3c9d40a5ac504d468c72348f7e1e42ae6aede9b661343e2b6bedebb9dd6f",
+  "5758ad487b687c3700effb94fd68602c25ed46e0b59e124edbd84f6fc3bd02fc",
+  "07667ebdc43ffd21622b90672c9f6001a8bce3c7447c0398bae675245ee2956d",
+  "7ad132485189e55401b44bd920a3b0ea783ee81bb9a45bb422092e9e1c4d65ea"
+ ],
+ "image_digest": "9bc03ccbc3d70ea866e75f22572c8153ec1ad30153be71d7d6ef799b293ac770",
+ "files": {
+  "states.npy": {
+   "sha256": "efc549c6f5e9468df2ae13eb2fd2ec079bd635e9a1b9ce61db090eb46bb73ace",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "9c78882462242b3cacbedaa05500b16ea686e72d14e6178b55331e904fff50da",
+   "bytes": 341571
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "three violins lying on the floor",
+  "negative": "",
+  "seed": 4171212156,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "20349f5510bc455423a2bcaddcf51bceaa9f6d4c8c3dc88ea8fd9a3e9373dcdd"
+}

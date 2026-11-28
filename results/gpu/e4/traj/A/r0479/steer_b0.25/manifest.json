@@ -1,0 +1,488 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T23:41:42+0800",
+ "experiment": "e4",
+ "role": "e4_steer",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 479,
+  "text": "The large ball crashed right through the table because it was made of styrofoam"
+ },
+ "seed": 13713085,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "e4": {
+  "pair_index": 18,
+  "source_rank": 479,
+  "target_rank": 464,
+  "target_prompt": "a red swirl above a black dashed line.",
+  "variant": "steer_b0.25",
+  "mode": "steer",
+  "budget_b": 0.25,
+  "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+  "limited_pairing": false,
+  "direction_seed": null,
+  "direction_tag": null,
+  "steps": [
+   {
+    "step": 1,
+    "norm_eps_h": 128.16537726364842,
+    "norm_diff": 10.164238328897655,
+    "lambda": 0.02689228260382577,
+    "capped": false,
+    "ratio": 0.0021327099051959087,
+    "tau_s": 0.008530839620783636,
+    "budget_b": 0.25
+   },
+   {
+    "step": 2,
+    "norm_eps_h": 127.09354094496851,
+    "norm_diff": 14.152303112485205,
+    "lambda": 0.01816963455698973,
+    "capped": false,
+    "ratio": 0.0020232513295459055,
+    "tau_s": 0.00809300531818362,
+    "budget_b": 0.25
+   },
+   {
+    "step": 3,
+    "norm_eps_h": 127.09644674805628,
+    "norm_diff": 16.675347127640322,
+    "lambda": 0.015674511525206478,
+    "capped": false,
+    "ratio": 0.002056532085882364,
+    "tau_s": 0.008226128343529454,
+    "budget_b": 0.25
+   },
+   {
+    "step": 4,
+    "norm_eps_h": 128.87681460894223,
+    "norm_diff": 15.124637582913088,
+    "lambda": 0.01838008749334992,
+    "capped": false,
+    "ratio": 0.002157037811049857,
+    "tau_s": 0.008628151244199429,
+    "budget_b": 0.25
+   },
+   {
+    "step": 5,
+    "norm_eps_h": 128.3324190654223,
+    "norm_diff": 17.71805401732596,
+    "lambda": 0.015506752438845695,
+    "capped": false,
+    "ratio": 0.0021409202705413443,
+    "tau_s": 0.008563681082165379,
+    "budget_b": 0.25
+   },
+   {
+    "step": 6,
+    "norm_eps_h": 128.47573732406062,
+    "norm_diff": 18.59806541498584,
+    "lambda": 0.015557951380593219,
+    "capped": false,
+    "ratio": 0.002252159073192208,
+    "tau_s": 0.009008636292768832,
+    "budget_b": 0.25
+   },
+   {
+    "step": 7,
+    "norm_eps_h": 127.2563139573661,
+    "norm_diff": 14.231392432081995,
+    "lambda": 0.019480869753677764,
+    "capped": false,
+    "ratio": 0.0021785944741079546,
+    "tau_s": 0.008714377896431818,
+    "budget_b": 0.25
+   },
+   {
+    "step": 8,
+    "norm_eps_h": 127.04911746175128,
+    "norm_diff": 11.644268267830377,
+    "lambda": 0.033346445900124456,
+    "capped": false,
+    "ratio": 0.0030562586312859632,
+    "tau_s": 0.012225034525143855,
+    "budget_b": 0.25
+   },
+   {
+    "step": 9,
+    "norm_eps_h": 127.29455294760417,
+    "norm_diff": 14.723023588912875,
+    "lambda": 0.02452720399940167,
+    "capped": false,
+    "ratio": 0.0028368425411094194,
+    "tau_s": 0.011347370164437678,
+    "budget_b": 0.25
+   },
+   {
+    "step": 10,
+    "norm_eps_h": 127.64014542746622,
+    "norm_diff": 15.475696505939453,
+    "lambda": 0.025836407404911627,
+    "capped": false,
+    "ratio": 0.0031325285509756265,
+    "tau_s": 0.012530114203902508,
+    "budget_b": 0.25
+   },
+   {
+    "step": 11,
+    "norm_eps_h": 127.7796272662895,
+    "norm_diff": 14.307612982701066,
+    "lambda": 0.02738030865211481,
+    "capped": false,
+    "ratio": 0.0030658006125262017,
+    "tau_s": 0.01226320245010481,
+    "budget_b": 0.25
+   },
+   {
+    "step": 12,
+    "norm_eps_h": 127.38786220983918,
+    "norm_diff": 10.6629973660875,
+    "lambda": 0.04056364655178059,
+    "capped": false,
+    "ratio": 0.0033953788754854616,
+    "tau_s": 0.013581515501941848,
+    "budget_b": 0.25
+   },
+   {
+    "step": 13,
+    "norm_eps_h": 126.66079486691153,
+    "norm_diff": 10.252513484667165,
+    "lambda": 0.043705816285503754,
+    "capped": false,
+    "ratio": 0.0035377519247084075,
+    "tau_s": 0.01415100769883363,
+    "budget_b": 0.25
+   },
+   {
+    "step": 14,
+    "norm_eps_h": 125.35335126670658,
+    "norm_diff": 11.262143567409106,
+    "lambda": 0.040089606429671715,
+    "capped": false,
+    "ratio": 0.0036017776837196187,
+    "tau_s": 0.014407110734878471,
+    "budget_b": 0.25
+   },
+   {
+    "step": 15,
+    "norm_eps_h": 123.90845620581878,
+    "norm_diff": 12.524575724715586,
+    "lambda": 0.03739773941824987,
+    "capped": false,
+    "ratio": 0.0037801360263824807,
+    "tau_s": 0.015120544105529925,
+    "budget_b": 0.25
+   },
+   {
+    "step": 16,
+    "norm_eps_h": 123.52970722873893,
+    "norm_diff": 13.537633415205825,
+    "lambda": 0.034011633184542145,
+    "capped": false,
+    "ratio": 0.0037273384049408753,
+    "tau_s": 0.014909353619763501,
+    "budget_b": 0.25
+   },
+   {
+    "step": 17,
+    "norm_eps_h": 122.49548571311273,
+    "norm_diff": 12.247771749242352,
+    "lambda": 0.039169374749941296,
+    "capped": false,
+    "ratio": 0.00391636931520378,
+    "tau_s": 0.01566547726081512,
+    "budget_b": 0.25
+   },
+   {
+    "step": 18,
+    "norm_eps_h": 121.66601604222352,
+    "norm_diff": 12.474682572323823,
+    "lambda": 0.03889290867607048,
+    "capped": false,
+    "ratio": 0.003987774941853776,
+    "tau_s": 0.015951099767415104,
+    "budget_b": 0.25
+   },
+   {
+    "step": 19,
+    "norm_eps_h": 120.60753473214584,
+    "norm_diff": 10.591251711197268,
+    "lambda": 0.04694874412671739,
+    "capped": false,
+    "ratio": 0.00412284330058631,
+    "tau_s": 0.01649137320234524,
+    "budget_b": 0.25
+   },
+   {
+    "step": 20,
+    "norm_eps_h": 120.24498789558322,
+    "norm_diff": 10.910297860925429,
+    "lambda": 0.04726074583159249,
+    "capped": false,
+    "ratio": 0.004288152239658578,
+    "tau_s": 0.017152608958634314,
+    "budget_b": 0.25
+   },
+   {
+    "step": 21,
+    "norm_eps_h": 119.01074307154893,
+    "norm_diff": 11.803263282904274,
+    "lambda": 0.04644102923616783,
+    "capped": false,
+    "ratio": 0.004605934565705502,
+    "tau_s": 0.018423738262822006,
+    "budget_b": 0.25
+   },
+   {
+    "step": 22,
+    "norm_eps_h": 117.97065095110551,
+    "norm_diff": 10.367679383067635,
+    "lambda": 0.05323235750361879,
+    "capped": false,
+    "ratio": 0.004678248453770886,
+    "tau_s": 0.018712993815083543,
+    "budget_b": 0.25
+   },
+   {
+    "step": 23,
+    "norm_eps_h": 116.49990604879369,
+    "norm_diff": 11.156849776442497,
+    "lambda": 0.05131458953534677,
+    "capped": false,
+    "ratio": 0.004914245738068561,
+    "tau_s": 0.019656982952274242,
+    "budget_b": 0.25
+   },
+   {
+    "step": 24,
+    "norm_eps_h": 114.35013877938094,
+    "norm_diff": 10.47939426458609,
+    "lambda": 0.055696304652500445,
+    "capped": false,
+    "ratio": 0.005104178637335384,
+    "tau_s": 0.020416714549341537,
+    "budget_b": 0.25
+   },
+   {
+    "step": 25,
+    "norm_eps_h": 112.41306486835903,
+    "norm_diff": 10.133149420469557,
+    "lambda": 0.0608850105347974,
+    "capped": false,
+    "ratio": 0.00548830253795189,
+    "tau_s": 0.021953210151807553,
+    "budget_b": 0.25
+   },
+   {
+    "step": 26,
+    "norm_eps_h": 109.17931655828767,
+    "norm_diff": 8.724297319352177,
+    "lambda": 0.07425860999623271,
+    "capped": false,
+    "ratio": 0.005933854621475685,
+    "tau_s": 0.02373541848590273,
+    "budget_b": 0.25
+   },
+   {
+    "step": 27,
+    "norm_eps_h": 105.55143858741349,
+    "norm_diff": 8.388550711400176,
+    "lambda": 0.08287085402293809,
+    "capped": false,
+    "ratio": 0.006586043456837856,
+    "tau_s": 0.026344173827351425,
+    "budget_b": 0.25
+   },
+   {
+    "step": 28,
+    "norm_eps_h": 101.14805198873218,
+    "norm_diff": 8.326569062409535,
+    "lambda": 0.09290203886892683,
+    "capped": false,
+    "ratio": 0.007647752254951461,
+    "tau_s": 0.030591009019805843,
+    "budget_b": 0.25
+   },
+   {
+    "step": 29,
+    "norm_eps_h": 92.14047842976755,
+    "norm_diff": 7.438959286459302,
+    "lambda": 0.11964030442397273,
+    "capped": false,
+    "ratio": 0.009659157069690236,
+    "tau_s": 0.03863662827876094,
+    "budget_b": 0.25
+   },
+   {
+    "step": 30,
+    "norm_eps_h": 48.764589965271306,
+    "norm_diff": 5.918150924046063,
+    "lambda": 0.1914260035620482,
+    "capped": false,
+    "ratio": 0.023231774955433646,
+    "tau_s": 0.09292709982173455,
+    "budget_b": 0.25
+   }
+  ]
+ },
+ "timing": {
+  "generate_s": 5.9925,
+  "decode_s": 0.1361,
+  "s_per_step": 0.19975
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "f1a5703e9c27aeae18109fd513479ca46d14789ff790240f34009dcd333ef9f1",
+  "50c975a74187d0ca52472235b10d2dbba79e726c9df7da72087729d091468f5c",
+  "0ee5630dfe68b2006a0736dba5934dd0edba41f3ab8bd1dd255a23437c291527",
+  "4758cab3644e6eca7dc87bbb2f5da02f33cff99b0c2f8daf05dbb4ee32853424",
+  "e5affe024643f35d0275960b14fc4eb486dd1bdbf3707f9a5ecbb95b2dba1154",
+  "90251dc156996b37f7968e1594d471e94d1bca8734710722044f0fe7e999878b",
+  "254c8017888d7c9ad1e7bef54e9c777349735b04441779ac72a3e2167e4af92f",
+  "7725810c3bbfbdb2cbf59f7f9ec8be40414f748b89cd49a7ca4eeba9dcb37e02",
+  "dfbbeea1c23d425be5694f3f08d56dd2bad69169eea7ac0787f9bc6ccebadcd5",
+  "efa60879f390adec7100f8d5cc9745f76ac096ed895c30423e8782d8d9cb5e29",
+  "ced948f896cd5a445c566c4e28f1964dfe6307b348c340de958f9cbbd0e921f1",
+  "37725905e854d2e8b3674550f52aad7f443826c83940dc63b5e4b25e3c0d633d",
+  "0b06afc452e42b1a910cdc88725b2d4a0fbaf87c686ef0ac5671792ff79af613",
+  "efef599368a978b4029df73e3ce2a0043ec494f0e4c0a8be9f1c4903c40df709",
+  "ee839b3576baecb43e2c4c0e7b5345dbb36d5f6522b5e666c29ea90b6319ae00",
+  "b9f6685510fef15fbb75f847691d2308326825c5d7d09083863e54042da2abb5",
+  "35abea5ee827504405b5eea6fd03fe300f87870bccb5ecb662182bcfab434220",
+  "3bf6e574e32fb968df4f2b251df2491f9ed207c143401b8812c7875b892888f1",
+  "279c266709860213d2b81f0771949281e75d86bdf1931f4bcf275d578aa1fc7b",
+  "c099ba12b675d91a418f9e9547b8fc42ce68cade1f3f3b8a0c772c99687c9fe9",
+  "0dbd35a51b790828cad1f470dee6b7b96e3320b262a47df98562f83f84ae6133",
+  "cc82478b4e1acc495990cbb05528df1895760aef9905ef0c5d52913f8fb838c0",
+  "002d878b7a7a3f104d189d71170819741ac925018dde6db990e6b6c695df787e",
+  "9fcb75096caa169ea8f26ade18d5c331cae0c5820593a784b5186e21c3b8c85a",
+  "c49736bb04e987fef01d56314c07af6109afc710be4447c69f91f763438e92b0",
+  "1226c3f703a34e8541ba4a24300c59fb41ffb66104af3990bfd542eebae12897",
+  "7fcf317363cfea5d98b2f2e7e64803affb1b61b73b23b734e034ebed47c37ef7",
+  "e86c1f42a7119df42d365833c7d057f26f5db2bf9cb72785dc1de3cb5ea7d3db",
+  "fcd76c6d7a047ffb17cdfaf193f4bf84cbf48c5301db7e83bcfa361dd05dd8d9",
+  "fe16a6b05b48dd64fbc73b7f091c25fb852494c4e28114dfce49421e795b44d4",
+  "eea24678590673426a66816f208f49d4bc07d58307299ee7ecd5c23de55c6dba"
+ ],
+ "image_digest": "8345252dfcdacc3df43b906269a1a3a02f647b366b02e2c053938b5ebf63e59b",
+ "files": {
+  "states.npy": {
+   "sha256": "8c4bceddda8573751b5ad5a701de2f44b3e0b205f8d71a4c9c20a33b540cd41f",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "848f898d825a85fd33c3e3463235d5627949c5777f67d68a84197e77dbd0a1a8",
+   "bytes": 453175
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "The large ball crashed right through the table because it was made of styrofoam",
+  "negative": "",
+  "seed": 13713085,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "c3bf2fef3a7f72ac2bffd3a8940b55c9ddd2c14481a60f3c7e9483c176c2fb80"
+}

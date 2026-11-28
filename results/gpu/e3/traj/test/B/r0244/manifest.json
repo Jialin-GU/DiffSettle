@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:14+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 244,
+  "text": "a crowd of people watching fireworks by a city"
+ },
+ "seed": 2214681436,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8879,
+  "decode_s": 0.1013,
+  "s_per_step": 0.0296
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "494adc198e666b0932539c233141a1f44d5fd0e1a46cee010bff896d61387fd3",
+  "450f2c600278f2b27bc74f01f54c58f49c7936640fe50fc2f0578bb7cc81804d",
+  "d59fb504165da6a63493dc28c57c3c387fea8c799a749dd8d1c549ec136d4120",
+  "85f8621743f95d8165a06d861697a642b569d25fe28a5d4a5e617c77c58ed784",
+  "83b9e0e8ae6df0a419c44af951b69141884751b81233faa353396c8885164dbd",
+  "dccc8cc1160f46661762fc190b528f52e23e7df1d65846ba131bfe802987789b",
+  "1e622c967503725cbe512ac3d88120162deb6f26a5b6ad3b573dcfeaddb8af70",
+  "2500d6840522355362dcec233bbe1a336815c7d4c40576dfb8e62c479440aefa",
+  "c008a0e3e8d6ac0c83a3b99962f318f4cc82eb28ca61b26917935228b0590d77",
+  "a8e5c94b1dd9e83f884eff6ef8f125cdb70f963aeaaa8dd73bab97843b61ee94",
+  "1ad7200e5a8945e24c5736ef0a1da54124e2763d05b04132ae49c11688108f99",
+  "2691ac91e2bd6d7e0c308da11f5d7fa81e9c205992c67df8c5e49bcc9235871f",
+  "b3ac4335f44b07cf2b1aa3e607e43bef24dee8157737cbd849c38b4076661942",
+  "c5224a0671abe5360a2f58cb0a337dda6b49c856f25313c4b8e100dbd074566c",
+  "7b447327ae964ccb228b6bcea2fa84c3919d4ccb85185548ee6171475fcae7fe",
+  "892e11c7639907bc5fcc078e6c43857555b2aa7a07f27357c4a270f33a475e90",
+  "92fb991e43d8110b8c6b08b33e911d50e564a8809a34d5c655587fdb743758dd",
+  "4dd10d64e073f943a588b24afe81a97ad79ad7d67b3a4d1c5f6527c65a874016",
+  "51dd213590f0f455bb55f17934f1bc626a07f7e52d7c519f0ae546e15bdbd0dd",
+  "558c58de1416b82a7c20f1162a099fd0c456b3aa822d7eb3f4163436347b4e64",
+  "30cc46b162b867c9ce964017ead52a391eef75b6811d3d04fd142556eb21c80b",
+  "4bbfdc20aebac11430f2b0815d8d29396b30d9d84fe26d3baf64b459e97240c1",
+  "13caf0b5b665c288b8ee243e4513acb2214622d04d044537345e55a437698df4",
+  "1d07bbc03930e9997dfcb224b334a192a2dc11deefcf9b4ab5e53e192301da21",
+  "f4eced7061139d1c85030f0f7292204abd5ec5e150ad6a7a5a99ae45348a73ef",
+  "9dc441a1618f6fb6207d34faba56159d31ffc5256a9a3baadd3ec82a33dabe07",
+  "e19c1e45c4133edb5bb35e487e0f05f0f1684fe1bf695531f21abf5db1548b7b",
+  "47e78082c7745ef507ee6111656a4df53c429546337957f3d4834274548f4393",
+  "37d1f9fb344861343314a435beb66e75258d1324322a009aa850d3d74f35f250",
+  "1f9046b4da2d69cef20da5a292ffe6b1d75f228b140b19667a1bd8b80cd9d48b",
+  "99526e95266b1df1d29f6ae7ed970da7f1982e901b51ff40cf2be7a3ab2d79d0"
+ ],
+ "image_digest": "8252566fd0aa26406fc823117b394680d2cae4cdd8852ccfa83c27650a3d5206",
+ "files": {
+  "states.npy": {
+   "sha256": "70f8daae34e0d75e70e7694a58480bbbd234ee69fc8ff52edb8b8f93c733b89f",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "d434ab4ab3a00ef423e8fcf25823287f7a03ce8872c60dab34e91fcc4d34d35e",
+   "bytes": 488326
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a crowd of people watching fireworks by a city",
+  "negative": "",
+  "seed": 2214681436,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "dcedd0b058dbfe237009cc7c79c5167a892b89176d1243c9060ff23402f175b3"
+}

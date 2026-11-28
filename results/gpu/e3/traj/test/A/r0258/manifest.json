@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:05+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 258,
+  "text": "milk pouring from a glass into a bowl"
+ },
+ "seed": 2680874626,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8675,
+  "decode_s": 0.0617,
+  "s_per_step": 0.02892
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "8381bcaff1e0723ec454b450fc9290d63ad08dabe682eb4609249eeb40ff36f3",
+  "9a76c2dc37ad0ce3b394fadb66a23a289f6094b6f019d8f43fb128298ad335db",
+  "bd25ef5765757c44ee6c8a9fd825a6402af20bd39f76213fc708818a9ce195f5",
+  "02a4f1bb055d03ae3b043889abfb4c0fc2ba494f0b67a910bf2e55e82b537120",
+  "709a8c6c90686f0eb3ace27aef7d4e872e63ec0a0234b63534ccf891fe92ba30",
+  "6b8bfef453868fc6866841485d8d65b6c9a29399d5776228a0a472c9dfd2ea8c",
+  "87847ed8bdf1fd02034862b7109a13c4a0f6cad6d70568a0d8899510cb76e5ef",
+  "da83c55dc057415f934e41fc9bdde1ac70c86794d7d734e6fbb129b5ec3d99a2",
+  "b4e2599da16c42b41258b1f530ce23155bccc66d570b2c499568c0f4490500fc",
+  "25a977d668eb2e859535eb63c38e7ccf08d6ea31f5a9e64efaad91c806e5aa32",
+  "9b85c270e656919749c5a97c37a4c950373a12f38b3ff7298f1062a37ed9f4fb",
+  "648abc1351b16da3c8ad1f19d8164eaa0e02ee0119e10a177861d1994e9c04f8",
+  "f09c6b425d0be9598d88901f5e127d49bf54d3072a9a8732b66dccdbbff20bcd",
+  "4afbce2e8de20b923e3ea57569ea883882d698fd0b99a9e718fb368fa133e203",
+  "fa75f00b0c61befbf86cadad2c3b28187ae166bcfc825893ae0c33746ea3282d",
+  "c039c185897304c47e103de749f6bfd01ea022ee21315ece187b5ae1836d36b8",
+  "a0ae7fcef62868db18a44db935fa65fd7c4c00071aa147c1b3fb8057bf984153",
+  "aff73452b31eda10a72fde3ac58f55eb71df934eaa6c19bc0e16513e4b3e1b26",
+  "2751c3bcba4eab098a760e6486a9ef222db7669676fd92e6c3ba95423ad72af1",
+  "95701da47c454b5ce7899faa721581cf0a379c4a38239afa16cf0289ed9f4dc7",
+  "34214645e5e635bc6b50c1aae115aa0db1f4136cba3f69f78ed15441af9c8d24",
+  "92ed6c0c9a99faf8438271cfc05e928f0baba00476e5e16599dde10d10ecaf87",
+  "ffde0942a39a426802342dc1186cabc3205e10d923faffc2369b05ba6c53fec0",
+  "82374494ba94b550fd18b8cf398e287cc67dfe35f34ab1f6108ef04eabb09cb0",
+  "6f358ff3836447749a5025b7863214b11ce758f8207edddf9d0ac1dff9abdf3c",
+  "a0b77ed6eed99979819d7aee2828787386aa4418e0007d44ca3bba8425f59c49",
+  "078ba0d929e3376647d9f61e80cbca46a2fa8e75dac1b70c6ae84404ee3ae1c0",
+  "a92493af32ead8c55bfc12050436fc61985eebaf12dec89a3c6ab297eb8a3da7",
+  "92e307fb55f7652f080c0e2213fe48a4b47a665e30957132f387581c17a504e2",
+  "1b54e9c203c4e1b3fbe6515b0b93ac8ae93ba36d0053032388aaa2306534a004",
+  "b0ac854cf0f3ac36ec1aefc671dfeb161cd6a19b915b43170c4c41507795a110"
+ ],
+ "image_digest": "29c2d81b4d95837f298b91a479e92bd7b3c0812cc2691bc2f4362f0fac9ccaf6",
+ "files": {
+  "states.npy": {
+   "sha256": "faf4e1aa677d60a10577a335b8f694747900589f30e31083ae0a305ab933e8b2",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "c8b43003fae6d9fa36732b07569f354566b9fd627ece218e704117e8f291ebe1",
+   "bytes": 334939
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "milk pouring from a glass into a bowl",
+  "negative": "",
+  "seed": 2680874626,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "a8fc5a2c569dfdf935496ea8a0066f6c0f00d63a766faa47f71201c480c9cf17"
+}

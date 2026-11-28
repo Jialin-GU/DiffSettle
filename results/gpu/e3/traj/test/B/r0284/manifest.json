@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:02+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 284,
+  "text": "a snail made of harp"
+ },
+ "seed": 1204371545,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8937,
+  "decode_s": 0.1014,
+  "s_per_step": 0.02979
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "898363cbc79e0610774a6d8e8f26c44f0df8b27fb3defca1d1c00ef8cbad804d",
+  "98bc081e1886661a5c99a4c99508b7d055414d05bf62e980af5b97cca450adf8",
+  "b91ee2c235ad1182aba6c94b43c6c5b1a43354d06e0c63935384ebfc96a97f15",
+  "c602c318acd38ee65c41c43c47c7a020ad1215ac240400b01e2ce34c7ff39915",
+  "f423af84594b861b0408808f7c2f05e6bc22af8c967434bb6c50fb5edcc46e31",
+  "aadaa24318f51225bd064b91c0c1338bbc23b696e2d2e8b71ef3073fedf7c0f4",
+  "f2f7254eb46e2bc0fccd17f667dc6d1aab79f8779e262b88519426d8a117d499",
+  "5a3ac7caae8224763ad1da00397f372f8d0e4e5535a1cd03f2691b5a61a0fbf3",
+  "802f75e96b278ee515c85a453171f0e79bee99e64b4cee82dba1626573f78ead",
+  "d7057bc2b5c04f7c7568fcf00c854a78519db1ae2fb3ba5d9a0559686db5d8e7",
+  "2bff3baa38e540e2069d604ed0fe0f97476b5cb8653a90895aef51f486386ae4",
+  "65085a11a47bed3cb0ab6999ea2740f6ba459a873263086a2e5df4e2dc2b1943",
+  "fb2add18a6d2f257839547d62dc51998598706fede7c3a95cd1dc1468c32b4e0",
+  "efba2109e50e9b7512a18e03cf78a601799ca53c1541b0460949e9352c789c60",
+  "e0cd1cf14ff391a2ed85016d00b493af30ad4c375c9ef1ce8deb95b6f57e640e",
+  "0cc214c507a23f31244b7d33f55069823237367b02a30f27f2b3a0dcc6f838d9",
+  "ff19515f0d53c3d502b42cf1f492b38cd7626b5b8813160d819ab3a74a27f7f0",
+  "b4efac4c898a555684ebf16dd3a03c848781510a1d36771ff9eff1f15c5e562b",
+  "ec058332c2c741ac611fcfd51cc4a563d5b41235fa0d61a92398c49b5476e1fe",
+  "8038d4f2abd7c6ba9d96e9652fc89a7d031e643da4f1ea8b40c6376c933bdb45",
+  "ee80f76a11769bc649ab1da40be9fc17cb780474f1b22521457ade1e524aae5f",
+  "790246ca9268f024bffe6d76b630004d2abccee55d04a82404906f29227af255",
+  "168aa8def68ce5cbc2b71a5b4e431e5421676ca5a5a9ad619ca6efde403c33f6",
+  "c2c5827422bd369b6c03611f76242e47d23235906cd6ffa87a5a109ac356caa9",
+  "4682ac8cc8ac5cb9954803c32cbe943460365055ce122e1d860cc798176ea984",
+  "277a6751561ebbc8c879c03377e963f0555b30f23eab6d760677ca1ca23541e3",
+  "d2521fddc8692380dd98cf15afb6a176fd227fc52ad87d8f7be971c20d4a136f",
+  "33ce06d6d7847dedd4b53bc655ab1fbbd2dba197fdb427a5784c04ccabbe608a",
+  "dcff795141191652125c5802fc0d886492d0bc294504fb13bbfe77df952e05e2",
+  "a0c888ddae647983be8c97969fe73cd6f21e8b1fe07bf1b4924232a0cf216ab8",
+  "273012eacac9bc325e384c826877df83398925c8e49ee455fb1a3d775e132bd4"
+ ],
+ "image_digest": "0dd4f24ecc4cba1dd3e6f626b99d2b52ec3f5d266238ca31d69cb95a1118a09c",
+ "files": {
+  "states.npy": {
+   "sha256": "1afa951834e49116e1057491cd1535916ea7e7bac86910e1ecf7d0f6067f82c8",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "5e0c0dadadd672a9a09b63f7e6d55ab02468af63c79e82b394cd1a4d900f446a",
+   "bytes": 488147
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a snail made of harp",
+  "negative": "",
+  "seed": 1204371545,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "0bab67739d71cf261716ba3c83b61c7aad56efbb105f1f725c0da5f979c9b399"
+}

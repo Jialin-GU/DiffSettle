@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:41+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 237,
+  "text": "a white towel with a cat on it"
+ },
+ "seed": 3932311626,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.866,
+  "decode_s": 0.0617,
+  "s_per_step": 0.02887
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "546ccdf9f5bd1e0fcc9db6c6702548e0c4ef20641ed4e1598fae549873307ec3",
+  "aa5372beabdda7107dd697e732d80c9b32e580d87ad7a685cae39b615bc769c0",
+  "78154e7158b35f703f7b498fbf0ae9a63fa3fb50ac5c9b8e7ae344f07cada31a",
+  "cfd3a298890afd6b622909e4776f3fc46214c7a066c461b018ae601a94873efc",
+  "32d9e5f7ba43d7e4567af5798f7dd4569fe063f87b6b6ff28083a2b71a1a8154",
+  "5ebf3a46ede987557e13757f78ff9e30fa5dc5fee99ff0499891531583a9cc26",
+  "a5d4dc22c8174f6c6dde4daea4667c0bc76f498eeef62db7529c532b8c413b76",
+  "ab9c54d1d97983c8d6d82dcbffdd83fafd4121f4210a2ed126286f0b93bf018e",
+  "65db3119bbc4e74614c41628e910a5fe240cef9f23eb8f334434c0b7956e8710",
+  "3cf1a956d25002fbc4cb3dcab3da5b991ef656466490caa75b658ea69c73d336",
+  "04ab1c4235a8f7e260da38312c3cb84b96d686b07c55c66cde3ab36934aa9291",
+  "73d69d4e94ad6805b4e36a4b5b23975f753bd7c9865d882b35889c59fb4bce57",
+  "0ffabac9463f2804e790b8487d230385a82f928661e5261eb4cd8d2998885017",
+  "21f36f833cd160dc6a0319ffcdf2f9103a646b19eefd52cda76c3928f77b4c0a",
+  "3da90fc01728d0a3a11ad42c2213193c276f5fe51dfb4ff57153245b29151fe7",
+  "c9e8f842e25cba0bd80d278bb30fbd1747f0b87665fcba418412a7aaf2c101d7",
+  "a9c6d3557ed2f168c63ea20ee9c801ea65853d9c55d01812166c9ffc044fb4b7",
+  "1b254587c8dab702567b390b2a36b132d0e6f6b7aef8ff3c17e2e7df522cd3dc",
+  "5db5c5b05f888fa75c894523d9672cf3d24d64819156023bec7736c9ea530345",
+  "884e14428f61c97481417279b27f38fef736f54bdbbd8aebaf4b2a222896d4fe",
+  "05049de8a73bf5c811bc883dd80fe45eced204b31bc42efa3ca69405fbd7fb16",
+  "a52fe3eb67404459bf3f5b512d7af3a370b3abb3ae4250d5d7221bdca68e2c8f",
+  "44d439decf52b2dfd6191302a1e948efe4b29d834fdad0f2da5105fc8d679477",
+  "9aaab0d12925c4982afe88c404bd09ea066f95c301023c45b2b3988f4f38a84d",
+  "be4c97d89ea34011aeed0bfe283dac3c0bdf5f27d894b037df3a1fad88e116d7",
+  "00ac126ecb9daad17b5ae89d0819d7bce104d7e8f076a6de735f6468e3082eb0",
+  "b61a281c5f1938f9b9c5838506412c0f019e55d0afbc872d7246997379c0f053",
+  "9ed54f5e47db4b1b66848dca725e108cb16f7c4ec8c8ad0d42704347849b9af5",
+  "b45f388ac08e89f82dc1e7a81f5ae91f6fda02540711ac5a7177f9fda751029a",
+  "26db73a1245a2a98ec896c41dffa87397e1a2e34ba3b8dd765d2b52c2650d311",
+  "a2f2113cdf20f7c4bcafef455dd443aa25c2172c952ace7cda48d396164f4215"
+ ],
+ "image_digest": "69033cf2596e590d405d3876bf0f8814a3a1e4ab8ad8edd724c6636b66f095df",
+ "files": {
+  "states.npy": {
+   "sha256": "67518572ea113975d3742ac1e09b5f42a8c6b9f7a620aa42e01cb3b2a93eb9e4",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "a3f6b426d55b86df4c7def78092145b72f23ac50941153128e871c63b2dda791",
+   "bytes": 423089
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a white towel with a cat on it",
+  "negative": "",
+  "seed": 3932311626,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "d531452c6abe03d36f1d574215956045888b886b4618e9b13ef549482755f750"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:21+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 405,
+  "text": "A rusty spaceship blasts off in the foreground. A city with tall skyscrapers is in the distance, with a mountain and ocean in the background. A dark moon is in the sky. realistic high-contrast anime illustration."
+ },
+ "seed": 3583071212,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8891,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02964
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "50042a693367526bec70fe1ad8f14265634c2ace5b11cb81bdb8b62b88f107ef",
+  "d2be60954024fab5ee32196eac92047eb0dfca5fb94428e9ba3f8ea01f0ac511",
+  "67e22a07897b06640d4920f6100dd2b904394d754dfe5956bdccc694b5af7d7c",
+  "eb01eee570a6aeea00ba9b750d105118232385afb296b51b8f367f8b01f418dc",
+  "aea21b896ea27b31b702d0ff6e70f112bbd22368fb964dbde8d33f46fb1e3713",
+  "f1c512b7d9aae63639d18ccc845dadc4c3a60dfbe0fd1af4a1ce3c2338e5604b",
+  "da82d8948b28050236b05d3e32234d72963b410847b35ac9cbcf014042d52029",
+  "3b4dce43d0c63b324e80c323ae7a518174eb7da226c43190216301ef56254ba8",
+  "d8425cfbf80e313a360a347f9586aad58fea2cfb9d0f4d3335c593263572934b",
+  "62bc2f7b2bc80fbf9d1d21458babca0060ad97d280b8e83fec5eb9d491efe501",
+  "45320578afc6095da236a7e88da4a3ddb64ce4fc265c7e6b85e580957728f100",
+  "69745147f77db653a695c13127e6229d8552b1b5330d5beece609a6e8bf79e93",
+  "61b4902d1a2cb8d6bffed883f8a6fd27abca841503453584c49392466cb0dcd6",
+  "f8912488f6cdfd19daeca38f76d71f9afa7f96daee6f66b4986167946ec26f9f",
+  "51a6b027adb09fdf0dc144992bf69c0bef75adfe5333b74555f48e8d9462619b",
+  "c44b089cf201443e40bfd69ed283021454409956bcc803fd01b0ebb5105c70a3",
+  "10b4eccd569675cf4200123d0316a8f4788dc187d71dfdd82235ad93bf4bcb8f",
+  "da9e06f7bb07afe3cbcd06ee520fc2a8f78fd3deea894e8029ce22c66f6748e5",
+  "6e769121eb21f1884d35e581f21fc148671dc36f34cfbaa17713923780eb7358",
+  "e299a5891d258f87ede9349abf4095098fde01101a7e387a58bce41827df5383",
+  "9c5ac8ac97dc87c9ecbce6a8867a13e6bd7b92794818785e091208d293b903c6",
+  "6ce4e128326c27701e1ac7db1c56e76fe1303e9a09bc3232e8a24f00f76c3244",
+  "5731201e04416a1e9491dc072403e4649857a5f287141a89446800caae83433c",
+  "7ae2c85dc52a1f247851cc3a7d973b584d8b3ab5e34d18492061a6fd09cc7a13",
+  "dda085c11f7a18a04fe2ba0dd785d185688fcd9dd1336470b57c1dde77cc7f80",
+  "7a171223c99eaab0978cdbcf4b7738c9a217928c1b8491ccb7496f4b0e778c68",
+  "48e6096718c668bdf1d7b22518d4d4fea93e279651f5eaf60d4d9f7c21b8aa6d",
+  "3e885130ec68fa7b2e2ba1145ce6a88cccb8a7cbc9204a62676ae0586ad3ea0f",
+  "ea18c79e9c3409c4e97c2f0f1fdbca5f449bd83b9db7eb7806948bdaab96b314",
+  "c7af335c89646a61b96b42ca9f53f2318cb52142535e3cb5f019c6bc976a7314",
+  "86ec8c4e12d6417a04db7bc935b2429d04328f986622594a252bf29fcbcf1cd8"
+ ],
+ "image_digest": "670eee78d0619681a67793a935017039a6f8b49c431a53e586bf35184df8f787",
+ "files": {
+  "states.npy": {
+   "sha256": "1c391a06727e0509f82be0c803800c8d6038e27b40e41d35fa2675e686158e7d",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "81093b313057f65acbe72a412fb81f6f5f51a87d426217aff205209ee0f3cb61",
+   "bytes": 472317
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A rusty spaceship blasts off in the foreground. A city with tall skyscrapers is in the distance, with a mountain and ocean in the background. A dark moon is in the sky. realistic high-contrast anime illustration.",
+  "negative": "",
+  "seed": 3583071212,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "b795c448c439eaad4d2a0c95e0fa4422eece0e0df5ec7a9ff0e5af59c9459e5c"
+}

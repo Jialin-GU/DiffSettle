@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:14+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 370,
+  "text": "a subway train with no cows in it"
+ },
+ "seed": 2248153226,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.846,
+  "decode_s": 0.062,
+  "s_per_step": 0.0282
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "64580d93d0ea4973c2cee007a24c8da8701e8c3cce4821451427bbcc60444266",
+  "1ebb966103f6a0d7986e63262f3525f488010965eaaaad9ad53dfc872acb1ce1",
+  "c971757dcc12ef63db01eab22b839e286051cfab97e5c002d1eb8150c29b6bae",
+  "ce0395e20c62c944b34d066cfc1288d866ce2815455ad54615a385178aa6c5b0",
+  "4aa71233d766fef5bbed5acf8a1e26f4bb99f51aea5d0a3fedf2faa94b2588bd",
+  "ede9db867622417e57ca42eb50af48397effabbb508ae692774ff886d77fefb2",
+  "c3c742c3273ef6892aaf2252aa8f1685dcf1f30c1166482995f0f624488fdd31",
+  "b376943c1c3544118ac22dc5161992d928fb3679add17a91818f5e2045bfecdd",
+  "eeb472d76d1f5b42738fe553ee380ff40215fd6b283f757a3dfb054364ef8da0",
+  "02886cd40177d5f1221c176b90fa16187f3efb0478035de47883b75b20eba67b",
+  "6c810057f1591aa6ea26b5f695c826a2934e27fff75f88325ea9b0ec4ddfcaa5",
+  "35e534ffe3d53de93886ec777d44f879813c602c8a08c49bbf9f0169c134b897",
+  "74e7354f42d6005b700a14ea04cd4c10fa1e33369e56978e0f0dcc2cac2d10aa",
+  "b2efbba3150d744dd86a65a25e39d93b527e59e408a621fb068c330cf9fd78bf",
+  "44f1050847535929f52450ff211733e0edcd33cdcf50df44ff3576761b35f65f",
+  "9eca7bc9143cea8926cda06be84a4b5e84a4c5e9947b1f713771fa618d9bdebc",
+  "8f05d34306f8c6a01e4b2378076f7f28f16fdb4eedcdf4725442548a28613ea5",
+  "66f7680336a300482b15594114b53a62d8082f6db63cdce8834ff5e5f032f9b1",
+  "36581b8fec0bc160ecc46891bc410808b812aa2146466460276bd48601f52243",
+  "4dc43a206dadbb7cdde30e41229830babcd664ddcd8560f3c41e8c33dc8a2679",
+  "0a4a5bb2d537d1426bd2b83e385933cbfacc1c9b655ce1153bf85595c0ac3e77",
+  "f332236f617e28c14bf30493f877f6c8de5d67ba853963b86597de5650cc9e34",
+  "a3552a15007f21560245a77aa4680b8130176f9bf012ec390ccaac55da3eb9bc",
+  "9f73c455d1b4063ee3eaa08672afb694b4f6c385fac6c08f7c0cd8cf4b8f8570",
+  "c0ee31bf4979e68b8e81245ad29828b9b3de73fed37e4ea1439b24c7ce7a0368",
+  "e48f133789e5472176a03af78987299632623b32963504e45ffa12d0759bc1b0",
+  "48441b2285b17e18ebeda5706f7059aedf46ac2fcd228671760a923ecc5d12a3",
+  "892e0b0ee4005cc85b13a6a544eafde2dd0ed796e13097c5014e03d29f4bdb80",
+  "927cdaebe3089bdb8e40806b797878016162338717828c8273ea24c5a45ea2cc",
+  "fbef7b5ebded1e79fac71c3f06ee61ece774d0af333430dae424bd5ec6e55323",
+  "3b4d96e4a590c72c90a5b26f6f1fe1517ae3e7e9a1afff909671e0210bb7b45f"
+ ],
+ "image_digest": "faa03b73856e7d3ed3ecf96ec19da1445fd24eb8c03f25b4c31cf5d94bc05810",
+ "files": {
+  "states.npy": {
+   "sha256": "deebd3357e0e676cc387dc0918ae3fc8d44cc034e630aeaa16722432f2bc3a4d",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "cd76cbf07aeb3909a5e07fb9cd9019ceba1afebb36904834afe8b5b77becab10",
+   "bytes": 392313
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a subway train with no cows in it",
+  "negative": "",
+  "seed": 2248153226,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "ac7a4b7ecbcb649c45f799e387b2b61bc101cb608f0badec8996cc33eb599ae1"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T13:16:33+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "calib",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 103,
+  "text": "the Earth"
+ },
+ "seed": 2351755467,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": null,
+ "timing": {
+  "generate_s": 0.8337,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02779
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "013ca28184bb04b10ad9ef420ab24766bc995cb8add5ccbd25572d2a70e2546c",
+  "f9944e5c6ed308da524ad0004cac83323dbf59d042ea3fef172b7e1fd8448cf3",
+  "e99b83a50a04d4d7f513ea895c9a431f9a35f88102a83e388b6e9135b701d116",
+  "3d1e3c721c3748f9728da0b2bd431d30f78430f4855d3358de5988d02f5e66ca",
+  "38a1a922f1befc83647db6f3531a696bbabbad5d3ca50ab93c785862c8b379ec",
+  "ffa9798f449efd7853a31a2b80e7e5d670a31ddc9cdf4c2d8b79036363d4e7b7",
+  "fd0f9f17aa6fdd54d855fd6fd6c9b12e7ccf46ca3d68991c0ef4c062742c79cf",
+  "b86e5607d8c44378ab0fbab2958ebe071dce4c9f795d8118c7f6b64e45647763",
+  "ed9953ee214661093ec112115c11beba4de76f5da63690eafd048fc8c3828dbc",
+  "814a7128cdcba2771f178ec211f904b95fb60b2743b95494b3f3ded8ab31ee2d",
+  "a86f0b5bbf5d4e928ac6ffaa50d51d752f2f23f07b4283b0789d5627765e81f5",
+  "4297a35e6b6f6a84a2fc37d0e94dcddd04109637302f17564837d59d0f90b967",
+  "4d8caec7eaa43cdbd19b6d7c76c56fea8d28cb7da69af45d342bce7d61473558",
+  "9d6425b0877803892e3f6046f2bcfd3759af91cc257ef356da124c07d643c4aa",
+  "97d10bc0af48ada998c2e683fbd32681928ce441e25fb6eb10afd210820218fc",
+  "531ca03ba57e12583e359f0550ef6f9849a7628687eae1b84cc42aaffa8185b4",
+  "62fdd3c19f946fc246f0a8da73b3736b2332cd46ea6c574961f1fc2dad1da99d",
+  "9e4074e32d3e0918d496e77f05e50874ac352cecf4e13a177f9e1295d7017d68",
+  "785fc618b34a8a3863592658793e0bd724952e193968303d40bec9aac932d399",
+  "2e759d1a02d937f7450fb7397fa511ba5501d86ff0821a8321a5bee6f8b8286d",
+  "4af083e419bc198e4b23dced4522e9e7cbca75e22bd0192b056b6f1e065f23f8",
+  "532addeded06310e11effa689279268dc9aecf83d683c4dbe55ab7e72d4c69bc",
+  "0226b2cb7655b74b1d5a9873c6e4c487ce48259fd08045580badfacda7346381",
+  "b7a7c23a06e459eb7da8a118f0be91c739d42dc93f9b5e796f6ea87dfce4a166",
+  "cb09b898c3b5456d51d89c255d1435748561dd6916b5a289aea526dd516f4c88",
+  "e93cec89c5d0b6a1c05ac9dae57282f6ab7e6b813d769fbf2068f0cdfbaba86a",
+  "8d2db6c97e08064076239daf05503eeca74957f14d5d581b979d45007931f06f",
+  "9fb1736aa099cf62e2d03f4b7008ae11c3e387a728a736eba1f036271bc3d982",
+  "c815b5bf5055987acd3235063b3ebea2c26653b007801f7cc72c23d4d93311a0",
+  "0ec747116bcd913740a0c0ace50225c35989259f0f9c15ca41abba9b96152083",
+  "afdb410244c293a93edaef009e237fb4bbe545be263544aaa1062067217ee301"
+ ],
+ "image_digest": "60d03385a5f646c3535138d235556c7c638f13e369dced670f5cadd6f5a78ac3",
+ "files": {
+  "states.npy": {
+   "sha256": "8bbbd1efc697768118a3fdad4668441b4f65c9cef5a9b6b97a053e042ff510bb",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "c0ca3ede8c2164892d2ae13de5cbda81fd368f63f57329a05ddae0c55e7ce2b9",
+   "bytes": 570897
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "the Earth",
+  "negative": "",
+  "seed": 2351755467,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "befa176d639ea6825c99a7cb3682771ba5cc59055a76e386a91478d675e1d25d"
+}

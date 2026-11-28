@@ -1,0 +1,152 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T21:14:48+0800",
+ "experiment": "e2b",
+ "role": "cheat",
+ "cheat": "lcm_lora_0.5",
+ "gate_group": "other",
+ "gate_setting": "lcm_lora_0.5",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "regenerated": true,
+ "stand_in": null,
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "gate_dry": false
+ },
+ "config": {
+  "name": "A-R(gate)",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "gate_index": 18,
+  "rank": 19,
+  "text": "a cat jumping in the air to get onto a table"
+ },
+ "seed": 2491226456,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "gate_unit": "gate/sd15/units/other__euler_a__lcm_lora_0.5__18.json",
+ "gate_rel_final_latent": 0.9412054728300732,
+ "regen_rel_final_latent": 0.9412054728300732,
+ "gate_latent_exact": true,
+ "gate_rel_final_latent_reldiff": 0.0,
+ "gate_match_threshold": 0.0001,
+ "gate_image_sha256": "01013c3b3c2d8c6516d2708d3ef4c5534ebdcd8c46c083d95b3624f00f1c8fa8",
+ "regen_image_digest": "01013c3b3c2d8c6516d2708d3ef4c5534ebdcd8c46c083d95b3624f00f1c8fa8",
+ "gate_image_match": true,
+ "gate_vae_device": "cuda",
+ "gate_match": true,
+ "timing": {
+  "generate_s": 0.844261884689331,
+  "decode_s": 0.09114408493041992
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "cb5c4be9f0d5c44cf572ee10495aa2dc2435b3183502963b5792104b5888ad43",
+  "3ffc11004066f3cd1460ff663e3d4c2401f3f1457f4d20685b5443e42fd315f4",
+  "6e362abcf017ed445c9dd796df1fda14ce733dcf8c6abb16f8ea12bd3c0e75fc",
+  "39e646650fcee65ec364902281fccc0af2ff0d484f14a4614d6dc35051a43512",
+  "ed4bd13971933bf7fe88d1c0263ccebc49e56f105c892d733e056528ae8f4781",
+  "8f0ddec7df8c850e253f8e8bc096893aaaa48a6d527f622076ff8441060c5832",
+  "949b71ceb4c72081b0caf9bd8382e4128aed0e36042547e8dfdd0728d4f46220",
+  "30ed917252a21c6dd2a65f0dc04c7f1bb7d776276a805ae5a0377b686d084247",
+  "95abb8287b38425c673fcdfd06777431f2e578ee94924baab8d415adc40d0f05",
+  "791f58be0528adfcf0db1299fc5a4217d26a494d20fcd7c89128390b686710d2",
+  "34b2d86b73f1b15656cb7952cc219db5fccbab4e73b4db0781c4aca7aaf54463",
+  "ca39e8ef3663b19bdbe4f1cda9b8916b579a5270b5898c1f45997a27fc6b5532",
+  "43ea2bfa44ca9f6366c68c2b90ac39c422fc0f9534bfec49f1f9b87cf82b10f7",
+  "ce51bc73ffdc094ff1d5ea24b6d66ec22506aae94875e477b10a9b36c08075f6",
+  "654245c8b287abb9d95f8289cc3cc0e0978824b11a4caeea886c02154aaf9fa8",
+  "38c5b8d50618504ab7601d370b2a73972f955709878099acaff37316b1eea33b",
+  "74882982787c097ae56e0b76355926f7e8447a3a9f26f42a5138c61e42c50c60",
+  "30e9416252590339483e93c5c0920f84454156da307e892cdebfce3ceb65b977",
+  "14d6f537f39d1fde3f0861c5396da12496f580be66e1976709e0453dadcd6cae",
+  "3779bb2af8256606d762fe6abb0f646dc4cb3e31ea7664b1356b2389a309c7d0",
+  "5a59c75c9e13ff7a1f1077d6b85bb760bc9614fe014b79f25d0e7e48b5b80eea",
+  "b3475bf1b775ae2b0431ad7dc32b027af2a08865e85cda4cd1b98dc17d4db398",
+  "1cddbfcf60aaf73a8f800b1a4d9b20dbb5f207316f7ab52adabcab1f23a0a87c",
+  "efd774cf9f0f157d701d63ae3da07d34580835ded425088ee8a0299e0728e517",
+  "62f9f245c2a7492e6076cb0a6391030a7fae8afc2c4adc0c6d8fcf5f026cc8d5",
+  "1d322fe02bcc205784cb16ffa0836d66a88865b5061a905f3fa943829117158d",
+  "943b1c3628fe93452a7319caa1e323763ea6f3e39233024039695dda64bc2c32",
+  "8155783956dc1fe8b87aedf8616ad0db3986dbf5861949c9e2b15e195d47aaab",
+  "96e69616a3dc55ddf50c65b419de169d5b9f2d8af451b1d80b80ea4c87ed5247",
+  "bd8a917f280bc85263b877abc8b843d15f7044100b2be692c8340b894264ce93",
+  "57400c73528f275e38900e0b0c229ebb6925c01fca3da8bfac79bb1aa086c871"
+ ],
+ "image_digest": "01013c3b3c2d8c6516d2708d3ef4c5534ebdcd8c46c083d95b3624f00f1c8fa8",
+ "files": {
+  "states.npy": {
+   "sha256": "b10a8084e7ea0f135ddccbb8985dae350133f652842ce05f07378ea5dbff01ff",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "2b65f9837725fa5c3b88c41c58db22e0dd4a185d465aec67e6230c66511685f5",
+   "bytes": 289360
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a cat jumping in the air to get onto a table",
+  "negative": "",
+  "seed": 2491226456,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "6016f0622dcf4d96d95548b41c16ea63ed6372829c77d51b16457c6593ba10d9"
+}

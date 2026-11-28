@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:53+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 328,
+  "text": "300 movie titles"
+ },
+ "seed": 2982587515,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8598,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02866
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "ceaa011eb887253fa5c913d12bb169c6bb7ab78cbc7e40fa87f9cedfbc761398",
+  "23695d9ea1858b52bb0d87281287652e87d77ee5d31970ddd0fc35166f3f7aa5",
+  "704c7c71eff7de63bcf37e3b45df509942fbb374fa7cf7ba366c2c49ce11814a",
+  "82bdb18cd909358956632ce65dc13ad070bf66897a3ef371a664efea1a4160d9",
+  "aed04316998c2691aa60110ff4393c12c1c68f45324a74b4f82868a5e8735444",
+  "8f610de496b555bbaac3511d2d126f257b032eea9c38f516cde8c77837efc6b8",
+  "fbe1b8a8bcfed01967d56b021e43590fe46ee28acdb2f724a83ad2fe71d26d8a",
+  "f1915dc31278ab4db5d7dcee116d78044d40294e7c11a4d33a3cf3035fbc2b01",
+  "8c3e9cf64d81d48136e136dc0a29b18704f570d921456fcbea2bd9b48378c873",
+  "5ac4b1d9c35eb60ced7efac7ad0d4e2896e6b4b56ca31930eafceff98dbc28e6",
+  "ffbde0d98cdb47ed64c5af39c93dd5a64f8de945daae5768b6a3ee6a3ce91e33",
+  "1fb12ff63c042d6b440194aeffc353cbafca6362aafa9d4fe107d56a1cef741a",
+  "dffd41bfc66f50215cdc1446791a037f40e51d049aa14bada2681edce0b48fe1",
+  "9dbd3af51a751176bfa8ff62d02348ea4c9ba265914708e59585f210026217b9",
+  "76a70f541c3cc6938ffea84e5bb88d9cd0aaba378aa830eda3d06edcfe77267c",
+  "9e33c7a3756367b00d7a4f95637cbbe6e477da3e66e1d44c792a5eac3a2e4c49",
+  "6cad55b5392d27b8f9e5b797db779c0c18e5f7c80e8cb45a59c646933eace384",
+  "ebedf1e9891b75a963f86bc40e67eb7fe18d02e2197f4750c6820f62e036e904",
+  "28759f1b615c09103055e176cb31b86dcd6521364cbb1535cd4e5b829c17fd06",
+  "9469a5a301d37639a402efaef6c4ee8ca684c023e7a03a047dead8405188aaa9",
+  "60e90c375a91c9d3af297169cd19173f48b8e2b83800479f3898e4742985f275",
+  "7e81468c52871504cd57fe1f3f4141692b488f5e2b913f54eb2694ca26a1101f",
+  "e54a5c53cf3d768d48766598020a2099e912affd162524ecf7ffa26b96f5dd98",
+  "62e691108b8538a80a6d919c2316d8927cfb4f4926aeb2eb8bdfbcea260d10fc",
+  "df6a2dc5732de740d1661e918c21c056b613ecc884ee4c0d52f5b9b03765232e",
+  "2682f75169bea78d05c87864d4e03492e4b5577aac01ee101eeb6da5bf84d801",
+  "df88d85aaf1d8d9e9b44a2295e083a0ac886d3d60d5303ea9565caafe741d7e8",
+  "8f96fd715242bdef0b9c7128894732666173ec0a73476181db74eea4b0743739",
+  "84a1bd80ddc1070d11d8e83233c4a5ca4384f3f143eee374dcaebc86312602f0",
+  "32a5b8d235250cecaae56a3de4360d46d83e1cf2ac9de12238f86278612ecc45",
+  "3edfcf450bd6002ad47e1c5dd3b80a4fcfbdc32aeed7adb50f143f6641b1d1dc"
+ ],
+ "image_digest": "8193f75705b472acb8b94e6fe76fb781f92f9ca88068061c7f1d85e189a6ee54",
+ "files": {
+  "states.npy": {
+   "sha256": "8bc599de03180c8214834f3f84635eeb207d1f9ccee0e08ef80b1e5725953936",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "954504c8a9c5f71bf0522ff84e8895ecec86ad652981392d2b20b2a3173d420b",
+   "bytes": 531522
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "300 movie titles",
+  "negative": "",
+  "seed": 2982587515,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "02f7eefe51f63ae4ea82f4d54f59883adbba95c3a3310e5ae46d231fe48b1fcc"
+}

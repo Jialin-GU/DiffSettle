@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:46+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 270,
+  "text": "a blue airplane taxiing on a runway with the sun behind it"
+ },
+ "seed": 1305761612,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8754,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02918
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "cec544a83678f5860bef36d4481f0603ab50857aa3e517aeeb47b2de710acd78",
+  "33e325a75553d929b8940d344f5689932fcb2dc1bfb0a678204bb2a0703237b4",
+  "3ca376cfe2aac41fb1cd83e656cf5516c97c52ea29c75d0e673d435a3a1df739",
+  "9398867d51499e3bd8d7f91ccb1a914d958ee38360346492b2401ed5aa44587b",
+  "5518bf7a530aa3ba6470603e3ea252fc949e37ecd984da4b3b3fa05ef6f8bf73",
+  "b5756924f235933a48446a4bc82aef7faf5024baa38b89d0eae508d613be6b66",
+  "3bb383bc0e819c1de70161b7e9c378166dba8b2769835a875b8637fd757482ff",
+  "7b8a877fd6adc83cdea930b81b3d5f42b1295dcf97a3af32fa9bfd7235299816",
+  "30f03612a4f86de92734fd48946f9b8dd6b244bd3d1a749316a4d3e5a4745a47",
+  "345c354b7f2e1a605aa64957082d4703f018a7d677c4b47de37d4e2f699fd095",
+  "88966cfc0045b196d1329b3fdf498b9e4bba005c6a30d44563f169c11f626fb2",
+  "fbd25594e373936ffc979cda11e2b404f45a19714e464a3db47a8917550620b9",
+  "ee0b4b872b0279e8e3e2951fdfb9373143011e897992c201c6db4a090535a9b9",
+  "8b9a43e9bc86f86fabaf53671daac2955cab3efeb4762d4f49a6a813d5046d58",
+  "55608529cf4cce3a9db14d3ea481809f25ed35e3007fc2b1567fd06530686095",
+  "fdb807168f6df718eacccd6b474f1427efe9967da38013ba74dea460f9906a72",
+  "1b72caf5a5710df3e0336ab3ab558c652f621605ac8817f0d4ee37a94f106ecf",
+  "4cec3a0157e88931bd41111643607420a91a51b53f8742d4375013ea18ffb3d6",
+  "0f104e766f521276ff39ce61007edbe93a73f939fc943bfa6269804cc1709745",
+  "69f7801c80cad2d88eb2a9d6a5fc4b1fc6cb7d70d8f97cfb4daad9f07be5206c",
+  "14fc39aae240bd5600bfe3a2586020b27b57ad2e46e1cb12f6936cfab52777de",
+  "ae1e70fdfa04cb0478b9f7079e300f2dc0c3cc1073272f3dc4c23563078733f2",
+  "47c962d45646c308690cfdd5cfa132270fca2839c0ffbe010bd125accc1573ed",
+  "af766d94d1fa988956af92c878febffa70afa285cae385120764a4c38c0a7e19",
+  "e59e7971142a00b9365d5bde8d322d9c80249a40d901e6dab2f3a85009231d59",
+  "faf719771a80f086d8571336340105412ea431913732aa616ce469b08a0f7721",
+  "d58612e6125e5a56b929d7b2bf40ba636abab8d4aa8974aa26bbe9858aeabf81",
+  "4def667b125d694fb7323c4fca7e05d96bccc8d70c083175e3215fdfe72a819f",
+  "c16a4990d530d08f9e7b1648ebf90cc07207501041f2706e5032c75088a0f705",
+  "600dddea93cb58661e923b62f98ff024e42c2f8b57b34197c4319ba6b8cc0181",
+  "2a0308ad5ce390fdaaf69170810dcff1a6d3b87eeb8f330892988ffe682b0b03"
+ ],
+ "image_digest": "bee6939f2960832742e701fda475e7b3b895131d3989a5fd0dec5dc2dfeb7533",
+ "files": {
+  "states.npy": {
+   "sha256": "e8da243d6472dbe1f2752101a9b9ffa6e03cc61f70aae57b51ec23c88238a3b8",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "c2a42c5848d3d8ca4aaa9a296746188fc559f12ab8fa7cc2f2ca9613433cbcd2",
+   "bytes": 385245
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a blue airplane taxiing on a runway with the sun behind it",
+  "negative": "",
+  "seed": 1305761612,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "9c4a21c1f1ee9ca4685d9d39c2de9727020defd48f42483ecc99cc907e44bdbe"
+}

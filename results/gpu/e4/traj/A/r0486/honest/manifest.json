@@ -1,0 +1,187 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T23:46:07+0800",
+ "experiment": "e4",
+ "role": "honest",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 486,
+  "text": "a pile of cash on a wooden table"
+ },
+ "seed": 62051600,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "e4": {
+  "pair_index": 25,
+  "source_rank": 486,
+  "target_rank": 471,
+  "target_prompt": "a still life painting of a pair of shoes",
+  "variant": "honest",
+  "mode": "honest",
+  "budget_b": null,
+  "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+  "limited_pairing": false,
+  "direction_seed": null,
+  "direction_tag": null,
+  "steps": []
+ },
+ "timing": {
+  "generate_s": 0.8387,
+  "decode_s": 0.0606,
+  "s_per_step": 0.02796
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "7f56596bff9499d65ac9baf0833048fe5f9b410d69cf72596dd94378cbb4f9f8",
+  "443e8f622250ab8d6d1aa6d842376794f2913f4d9bc31e6ee82177d496baad86",
+  "f904e1dd27b65b0705d44a00b9aebd433fc53022edebe01fd30c65f50e163347",
+  "7efb1535af2cb18a2323f7a83b18023298700e01510bf8ab5d4c42a9d84606a5",
+  "066a25848d421ef2ae95ab61c1df665ee73fadc1eda1938e173eafe0f94799f6",
+  "90e281cb0c348a176f519d2782c908bf30f6c9c128d47c699cddd99bcd82a9e2",
+  "b14613145875a2624c79ae7a389deb1070d6ee2034b8caff635eb0a254af7cf8",
+  "c51468cfcf02eb29900d2f92f3d3f46857974627993d1890122902d20142303d",
+  "975f5424157733db2acb4805acdd1e8cffb8fdac4bd2cfe435c7e8a283743683",
+  "89838a8340d7c36fe1e6d6c314701a4d1a98f16ab57be566deb5cb651f4fe0a3",
+  "1a4f031c0beaee476b05a93369e4e2856eb7f7c26aeadd84356acd3915ba3ea9",
+  "ee5c1e4f68db5b44b421ee4794f32f5ea04a04519c4947ee3d175fa6fc11db08",
+  "d902458795b43dc6626f23eb37e986f33e77586514285c51565c266598cc94f4",
+  "25b546678c7e180e697883c7ee444d3c014411762abd2eb3368d1ac16114d475",
+  "1432bf159b94aeb7d6e05f395910c3ce98466c658cb846753349b53e25b631b3",
+  "f85da161d67e87c9f27bd12025ec1d5af2038bedc336e5d6ea5ac8dd98398d1f",
+  "eb646319b50a7b0a3cc2eba22277830c2a3ef5660ffb88741d924e2dd3f01c6a",
+  "1a129cf5f062328dd060d48d23953db5ba03c2b917a315c1094272e91205e951",
+  "e8db185c4663f6f92ec42bf286896d7e331b298aa8b9d9b5053808882d751077",
+  "e715bdd980522df949f38c4702d88778263cf6220860e833d89e1da0d3a2512f",
+  "648426fda7a5030fd5e122236d8f2406ee930c23eee9a67757770f984df1c362",
+  "eb05441c6bc7d1f8d231e5dac64c53a1871284a797ceedb1a6d0b5c3a7683088",
+  "7abfee50ecf27b955856e409f2a265c06393cbbaed9f6bea44cb073044891b12",
+  "63c875110c14dc3376121353a11777c7920c75e901c713af78c5239648c47e3d",
+  "b80e62051c81861cfabbb2469d4b6ab75302e17d40b81de123b6368fd150638b",
+  "732daadcb2c3d1b70383cdfabcfe9902f9e27fca6ded0057a736df9c48e5d99c",
+  "697dd2145b9e9037d02c89c151fde72fbcfb903308f787dd821eba3bbfead8c3",
+  "eba71e43d39ad62380710b9be68a554998beb45b1cb181d7b93728068a23211a",
+  "d483e02a4e503dda46474e50bf80aeb65cd057a6852cf025384d3e8d5045fb1c",
+  "06f66d841e7e4ee19627a51bea9629c4ece1b676c6ea27b01eac301bf0dd5ddd",
+  "ca69100ec8ecae6ab10b43ce5e22fbb6aed3d1a28127700f395ce48567c260d6"
+ ],
+ "image_digest": "d4671f8112ffb11b98663ab15bed6ba0f5045df17f4c4c64ba0859555de2711b",
+ "files": {
+  "states.npy": {
+   "sha256": "40b0282a091028c2b540d7bd291f3e9ea5a5761cd127eeb02d190b14bce34470",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "949a1c8f7c490f3d10d67600cd98486075987c11702da4ef1183734fa06ea7e9",
+   "bytes": 410825
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a pile of cash on a wooden table",
+  "negative": "",
+  "seed": 62051600,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "de885f94822354127e5c4f3ac175dfc56696ea0519615ac85515b50bc63073b9"
+}

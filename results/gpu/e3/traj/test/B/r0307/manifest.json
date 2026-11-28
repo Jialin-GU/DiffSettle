@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:29+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 307,
+  "text": "slices of avocado on a piece of toast"
+ },
+ "seed": 3561859163,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8801,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02934
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "dfe304f8ffa9031890387a8829bc85b2d019405f9f02d8dd62b8bf2b88e305e7",
+  "101f0135655f93c50e89c883e74a80252f57fea28d75d662d98f758f0bae4e27",
+  "f67e5610b612d537a11762d89163d83ca9292c95df9522547a92ca0b639c0e82",
+  "51786057ad48aa0ee1ff16be446c2ab6ba5f80c9bfc2697b107e3a26febff187",
+  "2eb09c5d56ca9863209c10964784228b6e23f3635a5d975690f88a01ba5ec40b",
+  "951608a1adf0a36b57a2bfea1eb2d53222487691d9ebbd3df4b803aee734ad2f",
+  "86d2edc99818022a7d2c50b297c456be598c51618e2132fb242c396912b7771e",
+  "ed7ade39d0336d4ff2e6ea442e4056ad82621a2981c3d5648925e54e7f32ff39",
+  "4f25d52cda407220b582b2ebba7ef0e2db95a0ced10df46574602841c3648519",
+  "2f4ca9a366b51922320b143eeaa109409ff5dc1c01d2573ecb172da7be54ce1f",
+  "311d4cff2937dc5da4f679171417ea6e8a69cea8dac2419ba2c91b683a462a68",
+  "107ea2d658072f4ca545d7e5013ba34d70d4e1bc9943774197ff3dfb82ce09c6",
+  "75cc3e1b89b9f5cc1d6982684ae7297ef94ab2337a799c2b7ad0f8b4e52f199e",
+  "6944aab205facd4ec563f97144c654b1fd1c1012dd6a379002f895a18861491f",
+  "fcb96db41566f76799e77831c466962d04619f6e04089350058a18f20c49e486",
+  "ae9038cf08543818eade2f0928bc67ae4ce80f4cda8b495f22f2d3f426c403f5",
+  "1ef961feb1a92b68953cd9051deaefb62091947f5b86b13e0999c9ae902e333b",
+  "888c445351214f858e822590fce190f1431151f8a6bf5a172295b255bef47fc1",
+  "2bbce992934a9431024603091b8e82db8f060b921990ef8dd093b041ee0d7712",
+  "03486998443aec13cfadbd0515fb151b33f1aed19e2ede6ae13a3aaa27fcf45b",
+  "d4c25a43983b479f9114b89e99a5a23795ae5f520966ef26a51f016b1fbd41dc",
+  "26883c939deea3daeb7aef4aaf47074679cf50961125c08e0b9023fd13ffcfc6",
+  "ebd86edc0d7ac2482c0dc075c85a9fd0f521c4e28de3fe4540fec7efe82e3223",
+  "5ce661bff7485014c477d32541514207ec44f294bb86bd8595c1ed918e805a02",
+  "9bbae1e2108aba4f60919665507bbf1c0c9eae1ac907fcc46349c4904dbca069",
+  "aa2486213c10dd59cbeaba84aa38edab02b9ee0dc8c31bf0dacc6b8553c48644",
+  "d669ac1dea04e071ebd41ac525a5386ba98984a81c55ad173d649770fd81f75f",
+  "6be6bdc38eb66076e5d081da0b196d19268c857640c6eb9d643b06c0e9764b95",
+  "e3990d181838a79a11b53586d83f38ff10fad5f664f1c71f527afc1e8eeb75c2",
+  "a9fb1a0d9a3ea5260f86dcddf4af7362f92df6dbbd3f4515f6f5164bf8815ec0",
+  "759242cc687b99eac7fd22027755e19e7d2ba301b30f7425538f282cb7da2909"
+ ],
+ "image_digest": "10f27ce53791e5dbd69037e27743bb03b02c07a2d76b2d7a2461362feb15e155",
+ "files": {
+  "states.npy": {
+   "sha256": "fd355754618910bb97cd792cb6b577aa9a03909722687553c3793ca0c60be497",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "c96926ce878b293b1ea4b1336c967f5db4a0a858d6c487a049c20420abe03bf7",
+   "bytes": 483928
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "slices of avocado on a piece of toast",
+  "negative": "",
+  "seed": 3561859163,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "f46bc5f5d7111a1bc6c90fc0cdd340c1350f0be8ea50ff96623fdb30edf945bb"
+}

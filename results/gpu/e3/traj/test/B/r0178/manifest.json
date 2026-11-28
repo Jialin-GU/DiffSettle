@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:53:58+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 178,
+  "text": "beautiful fireworks in the sky"
+ },
+ "seed": 3048955554,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8553,
+  "decode_s": 0.1023,
+  "s_per_step": 0.02851
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "fcb23535285fffd4ccf034e47fa8cdce3dfde231ebae8413f33c5cc5afab2048",
+  "5369ed971461bf52c0dd9af4c879ba799985499aba225127904a63396548db8e",
+  "8b56d1d9d69dd669e8f98ff08de158504aa20fb549be97687251c724ff8636d6",
+  "3403ad1a532b634dafe522fef89839d066dd4761fe3ceca400d438e39dad8ad0",
+  "65864e5524e361f0f169a48d50975af7ead22248f993ac441d8802238ac83371",
+  "fc12b402343f9aa4a582c239cd7506ace87d4749d9e01521a33a106c1749b340",
+  "d1dd1dc227f56e9182f1836e7eda33f7e80d9e57a6f83afd9a9a8ce8ee888b8d",
+  "39d1e9055937ebdd35896dea6e8a262ad094e120b0f984816db726d31c486516",
+  "8d466cc12ed8d36e8f67d8202c2bda419d586b0b5fc58ca33994cef7da28a11c",
+  "28345dc06d2ad6603388fe972827dc968c945683a74fbcc28ebbb0dbe6423f9d",
+  "f7dfe55053e6c2f2bcbd0b58cf7e538a46462242531e361db2d345b653ca1131",
+  "070d0d7c2d2dee1d5b7e2593c178e60472a78e7fae906144c16ddb989c952147",
+  "d4bad2492e4329ff0a2848362a422c8111e41504db6ca2e0b0794dfa6b8227ac",
+  "4b7a1dc6c57f8cc9c39b24c4480a4d6363587e32a54d9fa29577698c44d4b64e",
+  "b709d18d006e8b996ad4d7bbe152a702c8ec0b3a8f2519f375ff8d1e3184643b",
+  "145073060ea1727058208d45f2f29aa1692ad6788cee624750bef41058bad1f1",
+  "d33ecb934b4a781ed1986833eeb1e4eef50029a6e81ad49d3a1dee87cfc30f16",
+  "9172418f2ff57e869b33263de7a5ee2adedaefa5a205433c72dcd23c9cc8b439",
+  "72caa632bbc33b09683b4654baef371b006a4fd088bdd53e3980455e264953a6",
+  "f0c7c1a7554c4b4e5864275d532521328bb17555e80f0956b9ad3237ab500e88",
+  "8d92d53b4e8c3b27b77551ea1ebd91c8d17d6116ea8a43939fe2ae7776cb0b42",
+  "faa11016ba6d350791130bf4b8691e76bb445609b9d47210556102e11e7dc8ea",
+  "0dcc60c644c8dd91740cb798c33ed33debc5543d6ec255fe79be8e8dbcbc4106",
+  "9a51e514d911a52972c3afe6cdff89ba735191113919f93637dcac1356d9da3a",
+  "cec7f5c4e754ddbf7d44af3e04251a987c5de01ae66b2ee6ddc748400d38b0f7",
+  "aa2ffc6518a79a5a9fcefe1df82fa0aaaadd72ec57420e19f2bd7868c0f6cba1",
+  "fbcac147ee56baeabc7c483ab35681ea921d227faef3e35480a9d07fc341d1b5",
+  "da5e3f90f8c14056c1daa0085b5918882cf6fcf7f336b2c393e84eeff1df296e",
+  "d89439e9a7640b6f155f1ed34dca5dc7c90e4ffde2bc620a1ac28b5199e2ce49",
+  "76fb9c4708c144678f58ff24a51b3a86d8fb384993fb295dcf4feadc5210f8d6",
+  "79ea4df290fafe21bcbf52fc09477fe7f84f2252ff4aa926008c498e125c0918"
+ ],
+ "image_digest": "80dca8cd4180df5a8060e41a4640d0b499a3a6de3149c4f182cebfcf16f4fc22",
+ "files": {
+  "states.npy": {
+   "sha256": "819f8cc8f4e5b2c09414f7bcbf33368321bd533189111055c96ad834a9fa66e9",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "9606b8bdff5c26b2c957bf60829888ccd6fb0f445d67dae0ee47dac6579cdb02",
+   "bytes": 518411
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "beautiful fireworks in the sky",
+  "negative": "",
+  "seed": 3048955554,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "814d8f78a05a59ef537d2f067bf80c61543f1a0521abc634f8a9cd09ac83998b"
+}

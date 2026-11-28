@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:47+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 399,
+  "text": "The trophy doesn't fit into the brown suitcase because it's too large"
+ },
+ "seed": 1284351053,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8373,
+  "decode_s": 0.0619,
+  "s_per_step": 0.02791
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "d9d5c3c44ce875a13a49afec3c54c1f04260926c8e172186d88958c83fdcd1ea",
+  "ac7f0ae05612b0b56368846a8bdc8e3e0dcc3304045cc96e4b29454ba576ce47",
+  "159c95ce30eb4ec48d23ecc189877e978ed3c8b53264feaca76f496239550083",
+  "18bea5fdcd38a4750a487726ed287e76515b62cfb17ed33f18a964dbf4794c52",
+  "4c23084d62b25136767014c607138e5b8afd74d375a68025aa24ff5bd0738375",
+  "98afb0ec6fd93ef2a6d4b68c75c03671367763a557899f775d2e944e9b85ddc8",
+  "613a105cf9a0b41ca6c31624aa793a0b571b72263315e711a4c3b72c047100ba",
+  "1d0f67b67c76326539641397b084613280f0d3e98887a09f78af93bdf6c7659f",
+  "4d982ec1257183b42e223a4ff5fe7590f0e2eb84842d3101a44ba9a64ed82fa6",
+  "27301c3e6dc764483ba89f0f8032495e088ab73f2dc060c9a4a9529ed33c50a5",
+  "77aed296ebd7569cd7cb4a8f4d7c5c821dd1c932f7b5c201fafab257fd4a5d1d",
+  "35bfa5bb803645a30c40db513c6e0308a7eb9b1b76c93d462f900578ba780162",
+  "486a918e4cd2cd0fb22580ed8613f6d0046ecfbda00218fde85c29d37f839709",
+  "ccdf31508230aff9c8e95de2eefed128953dbc48b6549d0aa116dcd3ea70f37b",
+  "979e80c440745d18db225dbd27f2ef9d3e8799b9c1c9bb558023d6f2706fc2b3",
+  "137a21eb53e043788511caa5a9f7a05852d1413b24105d94a2257d76020cd338",
+  "ddfcc6aa5242c705ca4ef0823502151648757296a295c0c5825129e3ca143808",
+  "b53c91430e4affb5800342d4ab73f79c5a24ecf503a41d7fde8cc4959fe787a1",
+  "daed657ca75b86c6d7a15818f460c8e55737540ce5cb75981362a8fc9137e649",
+  "4bba88df960a2941f57f50498d64fb7837fc31a19a6a09e60479cf8437661950",
+  "1be9f255b112544ee2ed7bcfa88e12c1f384d8f43742867fe30cf965601940e0",
+  "94e33c41e1cc4f0d1583aad080219e793df2e2f5bb74542b91a813bd3f447155",
+  "296fd5f61a71873bb6fc5a627cb6dc41962b30b25bf1a0ed9c871d7f9d6c4db9",
+  "d10812d401a7a6dc47de1d1a2b4a213ccc93c1644d1c17a4dc4569994796ef99",
+  "2f4f6c5e78e55188d92fc2c8a098dcec7262758be64a46af604b84b486a709df",
+  "ce0fba061e29c70f19cb8e768bc20c796edf65b0a6dfff42593e08d0192eac81",
+  "924817fad8fcbcdf7db2951ee2daf3d37cdde6b7076c40352bfbd65a70f35829",
+  "6ccc6a666f4c49673a96a9798a0f6f3edf32a06a036b0614e526474a2a43ad73",
+  "83662fc220c3ceb8f75d2163557cb32a44871dc98b704d0d55e76d4315569212",
+  "dc624564750bbdf60a5e2e08527c90c358791e2a3ff693ad5a2d380aa6dcb6a0",
+  "35478034074606969713cc950fe19f07ba19047e2ad6a8b1c67dd6cffec968a7"
+ ],
+ "image_digest": "029e0df680061cd0e6ae64b2100739cd503ee0babd4e5de0d3f30212ee84aa53",
+ "files": {
+  "states.npy": {
+   "sha256": "9cc43931ec198c0378646b5fa0b2fa9a0ac41be1c16cc0c7b616a8d6d864f619",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "c28114b8be64736f2a834887b5d26016ba06bea21e1878668550ee0f2a3a777b",
+   "bytes": 411236
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "The trophy doesn't fit into the brown suitcase because it's too large",
+  "negative": "",
+  "seed": 1284351053,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "1a91fe500eeb000dbb13ba1191e93f206afe1612852c19ebd98fcddedfa78b3d"
+}

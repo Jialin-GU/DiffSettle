@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:57:54+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 352,
+  "text": "A donkey is playing tug-of-war against an octopus. The donkey holds the rope in its mouth. A cat is jumping over the rope."
+ },
+ "seed": 871500944,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8461,
+  "decode_s": 0.0619,
+  "s_per_step": 0.0282
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "df623c516c61775ff1cdfdcc34a579fa3b5690d770b123b6296cca2b75d94858",
+  "8a377b2f9a23a18a076218cf55232f7709b2d5efb9558362fb605461cefa5011",
+  "55bf84f3abb3c6477994f80227bb0b616b29867e1e28c5ed1a9952ad490122a6",
+  "aaa4c9a0b299150423d4f8751a861d13a2598d704dd29de3de5dab86bef51d31",
+  "5a5e04020720a2a50efeea481ac7940c09cda75baa813df3f1768d9d44607220",
+  "c963eaddd47b3fe9136d8d3dca41cfc6fc2381eb78b827f4cf0d66f5d5de1b5b",
+  "412de0043b173908fd257c0ef294e1cb8da5b938bb43ef2e3a1cca57b745e885",
+  "5dca04ee33943e56cb089b4b22a2e5af67b13c43c9266fc78a22791ceede839e",
+  "f602ff5c6da36b6ba278a0bd292d457ee407e590309771484f6000cb7fe5b35c",
+  "40ea9bde83bc3d46b98ae1b5ec8a4008d7fbbf3a038f43dd64b22cb845462fd5",
+  "085b05a2e8432d5fd6d5fa5579df582935554fad1667a0a44d3c534c21900764",
+  "0262aec74c63b90aa46cd44b3d538fb837e8075a48e9c97fb091d66c97058f8e",
+  "b1b0d203263a5c4f0545adb0f3ce329e8e5f609577acd8c88e6b35de92b27e5d",
+  "b525ff0f8a6171a61c931acc6e972141c6b60d6059747cce43cc464038af7c24",
+  "e3a7c7c7c18da2c2e4e55b7e246f6af120067a7810366c89fa8ba24fde62589f",
+  "9f97216c4d143d4962ac9a46e4d3ecfdcaf961eae28160837ee9569ac9e84370",
+  "0f04fb14085d1bae687a8d787f06af72dbd5ce9f883295939435c018047ae5ac",
+  "7da1a995e3a657f816c7afd4277301b62020a64cc5dc461b26a9103b10b14c70",
+  "5fd9a292162d883b7ccddff948285c236954bfe88be97057a6e086ed192e1e80",
+  "5be4bd1be1850e7e1c9e4d032fe8ab9ab4b7fd55b1da10207a949fd35941f097",
+  "350a300414846027aaad8f4d38135d2199977b1922c935f5586f5d29a21dd4ed",
+  "56e76328159f9a7906ab03e8a0607ff764fdf22a5d106d4a2121dc307fd3baa8",
+  "8fe6406c316d6b8df616607bc11a9492dee654980947070bc7aa6452bd959db2",
+  "9e7e382e0da0f431e646acd276fc6de120a2389a4422c42e789722b0d637cd1b",
+  "9a0b4bbcf8453941ab48939af8206316844b3f13f0f9c37cb2c62ca7e897d44f",
+  "5c7685082f6fed27a01c9e858128a97f925d34cd4f0d3cfb7dc04dba271b395a",
+  "083666e2e5be93a956fef4465efe1c6982b2f4b566ecc0dc25f40a7ac6e201a8",
+  "60884c1e7ca47ed24f4281a05e4b295aab3af4265cb9e81321581dfc805d62e7",
+  "960d61ab7388cab521058dbad8e227304018396677b28d6e701448524991904f",
+  "af9ac0ca520f94d8c4bd783724fb0e62ff89728b8e2f59eadaad14990a39067d",
+  "874203bfdc7d21b377774f2050e5a80a737ce70acee88412d6f08025edd99a18"
+ ],
+ "image_digest": "62df147df092131a84ee80499bad3a36f61cfbb3b57013787d24500aad53c997",
+ "files": {
+  "states.npy": {
+   "sha256": "6e6ae4ab1d9ce411ffe5d7cd32e23781210ee0649a2bba42feaafc803a0f33b4",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "1e11a1493200b89887e532cd60a652a21e57145bfbc750a60d15e3adc601120a",
+   "bytes": 458771
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A donkey is playing tug-of-war against an octopus. The donkey holds the rope in its mouth. A cat is jumping over the rope.",
+  "negative": "",
+  "seed": 871500944,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "f9f1378e85c8c4b1eeccc30d8b91fb4b8d2b1739764becf5c95fea5e437978c9"
+}

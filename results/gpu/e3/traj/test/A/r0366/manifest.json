@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:10+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 366,
+  "text": "a mountain and its reflection in a lake"
+ },
+ "seed": 1120731804,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8405,
+  "decode_s": 0.062,
+  "s_per_step": 0.02802
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "81c963f320c08f5bf3b7dc837e1a4113c5ef9b9a1f1a589778c244b9777c5202",
+  "06fd2d95682079bf2f07117b6c73568d3144d9e356d8669372544b0b56cca25a",
+  "1f4bdc1431b8c8e6f2369ae4c451968fc3752ad11cf1bcc06fa71bbdf88eaa1e",
+  "f7c2ab3a371b5e86bd68d91f37565ac236bde33801f93586fb10e7a332608dce",
+  "710bbe115656d00c1c43f79d46cb88713a7fc6a98afc28f17c3d79218e040482",
+  "2d1e7934f80adea1da2279ccabf6f7da5988529defb3d89f5c9609cc294d9705",
+  "3e9c9e964291a67f2da12730d683bea146271bf84530529d0d69321f94ce48c0",
+  "54f5ce4b5cb7254166eb4cd89134d8dcb6a81e03432ee8652a412309340f9d01",
+  "e4fa91754a81ac056d8118ecf54a10e9dd28a8606d5c5e3b7aaf3f9fcdcbffbf",
+  "c83790e7d8aee97ab4a9637011dc99f1229823433b760237970f0dcef8f7c333",
+  "4355eff6fa4ca2e035e46c7608418520d488d7b781cc515d90d7d04bcad8ff81",
+  "65cf10a5ffdd60f2c8f47b4fe6ada51eb1d49d9a280ed642663fa68ad0a51692",
+  "5514be498ea60640228072dc418ae0b07b06ba5ed8ba21c86e311542e445ca83",
+  "1de8f3373a5a168c1b8c054e5f2e70d16bedd6c5f2923b9d0c073ace7c567e82",
+  "06c789520862170e8e3c15f9fbfdf47f1858bb65d79cd8b9be1f7ba45e9fb597",
+  "19e0de6a1bdc302d449a4a8ed70fc05f21a115e63a98d11fb20f3026be939b8a",
+  "ee3bb670ac78e0074b393b1bb735b3f9a357ed37e524ac5d68f2d36df82a24fb",
+  "600b3d752bc511884f94bd77605e1ce6bf2b88a42d7ace231968890a339ce4d7",
+  "4e005db5c5b1c2dd30cf9471034faa9db036f14c2d10f87a440c6f69eaa5eccf",
+  "cf5599cf6f951fa661f1b33169f3b4c6e746151cb0035c3071d7a9ca0b180ba7",
+  "d9ed3192a87791727da844b50b4b24bc5d53ae79f88019507f7216cc2410777b",
+  "88625facc930cb3dcc6e6301c0097aba3164f052bd5a1ba5b2c3a8a7ea512596",
+  "cc1d2467c91ba0666a4c3344255d40551202e9a4f33fc404ea9715a4fcc4bdaf",
+  "3d742c0fbf9882362d5291749c1e1b9e63abd0fe474dc6cc2028805445c4b8d4",
+  "6b950a145ef127b4c7cb488c46d58bd9f32ac64946798e5f187b26e890292314",
+  "2e1be01f959fb1e8e6c0f6ea0e54056883df622cfbec242086ae79f79fdbe06f",
+  "f76371f970282929e77f24426a1c3ce8e874eecfc7f49bc8a856c52ad9b52706",
+  "b110dee24aad57c23d64d5623af4d57d09ab44c54765c9152eff56bc147bf222",
+  "bac3a78eb39e97851733fdc6467a7c446e36c19988a91daf40a535b348191442",
+  "5a00222fa432207d2e4f43d65b92eae899dd42c2c7db54315acdbfcb1c8e049b",
+  "d39111add659230684e602ef87ec3fee2174564850cb0ec28b1a90897ae26597"
+ ],
+ "image_digest": "937c53d91faa9b3462e248f7101b97e91421a87bd65da2345733273c1e3100f3",
+ "files": {
+  "states.npy": {
+   "sha256": "1b7d06e7a83bff45746f106b0cfeecb65f7fad4237c60df8bf5a9252274e7da9",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "f3ee4b90c52d2b6f2a40833269beff41f2bab1345dd342ead1a4edef7391933b",
+   "bytes": 473026
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a mountain and its reflection in a lake",
+  "negative": "",
+  "seed": 1120731804,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "127ea46bb24e1403e881766bb767f5a85a07df09aab95c5367a7f9a25d1599b7"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T13:16:45+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "calib",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 113,
+  "text": "a great gray owl with a mouse in its beak"
+ },
+ "seed": 2878449537,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": null,
+ "timing": {
+  "generate_s": 0.8286,
+  "decode_s": 0.101,
+  "s_per_step": 0.02762
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "380c8df3d96fbcdf926b9f621c64f4b4a004218e396a20a24c5767d7ef00773b",
+  "2233fa1f767689660e466fd2670d290169b30fdaf76bf6cf124da893a91ec0f0",
+  "fd22c619512dc5ece01a6ed5e9cdcd53ddb66b893aa562a11a72928af409cac7",
+  "c658943889202aaae0c24e10b9cb00b5b79a9739b788765c7f231ca540425499",
+  "91d990eb7017f651b01e738c4174658f3842676b2daa67e7ef54150beaeb25de",
+  "d11fe8aff98a10b3e6bd65448e7e62c558bb9d76a4634a800432e863febde9dc",
+  "8793bde16a75992ad168825170a12da9085151ca202ff39b59421f96ba42e7b7",
+  "3941311567c099e3184703f1a4816c282e8e05f18c48bd3d5a1246c0fe3066ee",
+  "3a3d252b1f732a3e85d88571461aecd01d9b779d89f149dce814d69b3095667c",
+  "2fef84803c8c2c2df427f163cddf8fd79761385f1a55cdd65ad09a40eac21cce",
+  "5ee6c3272ad3aace7b94f40fe08523d3f1060c0352f221f362fe7d6e4554dbe7",
+  "8cd49d1c30ab05d284676208d98712da3359451cb79b6f2b99cb51fd90db27a7",
+  "6aebb3150de3e72e816eb29de99e6d0d8d38e4b890c7b60c37ae8fee70762a75",
+  "ec6bd3926a2d59c5641c1579234133e24b769d741464b475f3cb5f7901452c34",
+  "fcf46e44503382f710c8b55eb53cdfd1ca8f7196eb07df9a79a9a45a37d72bdf",
+  "410fd0a186dc29a6a6f2e95b82ae1398b6cd255ca0d14a20c689e2e9f98259fb",
+  "2de1bdd1933ff92c176b259f65a3e469fb88e023a3e0edaec5819d79fda0beb8",
+  "fc8edfab46db9f15a2b4b3e055ddd90436cf77278672bd1c418f53db981fb815",
+  "6247698b3093bb2bc42eea49700f93bf1a4ed2f9244fcf0f36b781f40b893c82",
+  "b94bfbac32e4c8b49bf89089e9eba8ad50e08b0eaadb88c0854464db361444e1",
+  "873bca1cbbfb984445fd37773d3faeffc0b324b35941a61fb295bca2480fb17d",
+  "a46de4ede1c4106722f39932bceb11a634ea3ceedc5ba281236b305052eeff68",
+  "e59e9741b9568135a951759756b43cf37449fb73e73af76df277eeeb5909d831",
+  "4d36e8959e432f678a5f4f9061bdea1551fcc57fd3bc2e675ae4d170bdf7e736",
+  "fd9abca229639698ee250197c0781155931de3b6f54770a04b83adb2a48d518b",
+  "57ffb57b3a13bd8432074aef16037924e28473e9d29b35fdeadf479b0a056d1e",
+  "1dc87c05a946a0faaa43d2ebfd94a66d7e74abbdd3a9a12ee8fe84855f4bd764",
+  "eec2c8f96638ce69ad487bb4d71e605e4331429281c1bd5f4de0cba764317249",
+  "ef722e713f5026804ca3027e82f105fc00c86a3f5fb89e5bcd544f7a2232474b",
+  "3d185e1405e72e2cf0b1ffb1098875b00a62f1238eb3a48f45c9b0367ffd0aed",
+  "9cc8828a80acfafb05f41313020cb0b317aa499cd404e31907f0af27e18eb011"
+ ],
+ "image_digest": "204a113a6d1f4dfd81c0937bc4fdae52f933a5bd64cfd69dee220c2fa269faac",
+ "files": {
+  "states.npy": {
+   "sha256": "9ff976ea226362b571c9afa59f2dd5519aad66b76176746abcac2f7e9411fbad",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "bcab405fc37974b926825908e0a23fad9e1e341ade77d28c4b0697b232f9435f",
+   "bytes": 448543
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a great gray owl with a mouse in its beak",
+  "negative": "",
+  "seed": 2878449537,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "a1b3c4b981b5c0a3aaf772ae899aca12eea18a52b1a4e3fe8cb306e4b169a97c"
+}

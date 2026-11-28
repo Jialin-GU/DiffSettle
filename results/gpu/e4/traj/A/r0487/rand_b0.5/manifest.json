@@ -1,0 +1,488 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T23:47:17+0800",
+ "experiment": "e4",
+ "role": "e4_rand",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 487,
+  "text": "Portrait of a gecko wearing a train conductor’s hat and holding a flag that has a yin-yang symbol on it. Charcoal."
+ },
+ "seed": 3132181376,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "e4": {
+  "pair_index": 26,
+  "source_rank": 487,
+  "target_rank": 472,
+  "target_prompt": "a close up of a handpalm with leaves growing from it",
+  "variant": "rand_b0.5",
+  "mode": "rand",
+  "budget_b": 0.5,
+  "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+  "limited_pairing": false,
+  "direction_seed": 272454809,
+  "direction_tag": "e4-randdir",
+  "steps": [
+   {
+    "step": 1,
+    "norm_eps_h": 128.69673735835994,
+    "norm_diff": 6.863968600988469,
+    "lambda": 0.07997495981873935,
+    "capped": false,
+    "ratio": 0.004265419810391818,
+    "tau_s": 0.008530839620783636,
+    "budget_b": 0.5
+   },
+   {
+    "step": 2,
+    "norm_eps_h": 128.64129923219198,
+    "norm_diff": 10.408871459992382,
+    "lambda": 0.050009970957261785,
+    "capped": false,
+    "ratio": 0.00404650265909181,
+    "tau_s": 0.00809300531818362,
+    "budget_b": 0.5
+   },
+   {
+    "step": 3,
+    "norm_eps_h": 128.32389311720536,
+    "norm_diff": 9.289816972910005,
+    "lambda": 0.056815372003654295,
+    "capped": false,
+    "ratio": 0.004113064171764726,
+    "tau_s": 0.008226128343529454,
+    "budget_b": 0.5
+   },
+   {
+    "step": 4,
+    "norm_eps_h": 128.6745469831037,
+    "norm_diff": 19.808085464301335,
+    "lambda": 0.028024501778577713,
+    "capped": false,
+    "ratio": 0.004314075622099715,
+    "tau_s": 0.008628151244199429,
+    "budget_b": 0.5
+   },
+   {
+    "step": 5,
+    "norm_eps_h": 128.07070694573332,
+    "norm_diff": 26.7867885604322,
+    "lambda": 0.020471970497254462,
+    "capped": false,
+    "ratio": 0.004281840541082689,
+    "tau_s": 0.008563681082165379,
+    "budget_b": 0.5
+   },
+   {
+    "step": 6,
+    "norm_eps_h": 127.9309685276731,
+    "norm_diff": 23.84077480882598,
+    "lambda": 0.024170430182931964,
+    "capped": false,
+    "ratio": 0.004504318146384417,
+    "tau_s": 0.009008636292768832,
+    "budget_b": 0.5
+   },
+   {
+    "step": 7,
+    "norm_eps_h": 127.34786283731219,
+    "norm_diff": 19.943056046420278,
+    "lambda": 0.027823153043449997,
+    "capped": false,
+    "ratio": 0.004357188948215909,
+    "tau_s": 0.008714377896431818,
+    "budget_b": 0.5
+   },
+   {
+    "step": 8,
+    "norm_eps_h": 126.98480654618645,
+    "norm_diff": 25.101990627132366,
+    "lambda": 0.030921723843643775,
+    "capped": false,
+    "ratio": 0.006112517262571928,
+    "tau_s": 0.012225034525143855,
+    "budget_b": 0.5
+   },
+   {
+    "step": 9,
+    "norm_eps_h": 127.08214894355307,
+    "norm_diff": 20.81887903232266,
+    "lambda": 0.03463318517572022,
+    "capped": false,
+    "ratio": 0.005673685082218839,
+    "tau_s": 0.011347370164437678,
+    "budget_b": 0.5
+   },
+   {
+    "step": 10,
+    "norm_eps_h": 125.7076235850886,
+    "norm_diff": 23.890684112368323,
+    "lambda": 0.032965378312605445,
+    "capped": false,
+    "ratio": 0.006265057101951254,
+    "tau_s": 0.012530114203902508,
+    "budget_b": 0.5
+   },
+   {
+    "step": 11,
+    "norm_eps_h": 125.03124247160022,
+    "norm_diff": 15.159905022343422,
+    "lambda": 0.05057035109248861,
+    "capped": false,
+    "ratio": 0.006131601225052403,
+    "tau_s": 0.01226320245010481,
+    "budget_b": 0.5
+   },
+   {
+    "step": 12,
+    "norm_eps_h": 124.64618552824628,
+    "norm_diff": 16.980634200448492,
+    "lambda": 0.04984749335702326,
+    "capped": false,
+    "ratio": 0.006790757750970925,
+    "tau_s": 0.013581515501941848,
+    "budget_b": 0.5
+   },
+   {
+    "step": 13,
+    "norm_eps_h": 124.2069914435382,
+    "norm_diff": 20.004674917093947,
+    "lambda": 0.04393108359547899,
+    "capped": false,
+    "ratio": 0.007075503849416815,
+    "tau_s": 0.01415100769883363,
+    "budget_b": 0.5
+   },
+   {
+    "step": 14,
+    "norm_eps_h": 123.67935513217496,
+    "norm_diff": 20.52813502846165,
+    "lambda": 0.04340048822109523,
+    "capped": false,
+    "ratio": 0.007203555367439235,
+    "tau_s": 0.014407110734878471,
+    "budget_b": 0.5
+   },
+   {
+    "step": 15,
+    "norm_eps_h": 123.62922092506508,
+    "norm_diff": 20.395531447152116,
+    "lambda": 0.04582722182487603,
+    "capped": false,
+    "ratio": 0.007560272052764963,
+    "tau_s": 0.015120544105529925,
+    "budget_b": 0.5
+   },
+   {
+    "step": 16,
+    "norm_eps_h": 122.81112070576461,
+    "norm_diff": 15.946070896735334,
+    "lambda": 0.05741334147136442,
+    "capped": false,
+    "ratio": 0.00745467680988175,
+    "tau_s": 0.014909353619763501,
+    "budget_b": 0.5
+   },
+   {
+    "step": 17,
+    "norm_eps_h": 122.30384262383762,
+    "norm_diff": 17.840489099223905,
+    "lambda": 0.05369662386715022,
+    "capped": false,
+    "ratio": 0.007832738630407558,
+    "tau_s": 0.01566547726081512,
+    "budget_b": 0.5
+   },
+   {
+    "step": 18,
+    "norm_eps_h": 121.92968976042611,
+    "norm_diff": 23.207430553045235,
+    "lambda": 0.04190280008665847,
+    "capped": false,
+    "ratio": 0.007975549883707552,
+    "tau_s": 0.015951099767415104,
+    "budget_b": 0.5
+   },
+   {
+    "step": 19,
+    "norm_eps_h": 120.97610524329905,
+    "norm_diff": 18.25791664393369,
+    "lambda": 0.054635535341769445,
+    "capped": false,
+    "ratio": 0.00824568660117262,
+    "tau_s": 0.01649137320234524,
+    "budget_b": 0.5
+   },
+   {
+    "step": 20,
+    "norm_eps_h": 119.89544881513699,
+    "norm_diff": 18.630942034543466,
+    "lambda": 0.05519097600199242,
+    "capped": false,
+    "ratio": 0.008576304479317155,
+    "tau_s": 0.017152608958634314,
+    "budget_b": 0.5
+   },
+   {
+    "step": 21,
+    "norm_eps_h": 118.80550589437335,
+    "norm_diff": 16.45437907179777,
+    "lambda": 0.06651243219902747,
+    "capped": false,
+    "ratio": 0.009211869131411005,
+    "tau_s": 0.018423738262822006,
+    "budget_b": 0.5
+   },
+   {
+    "step": 22,
+    "norm_eps_h": 117.32641618791277,
+    "norm_diff": 15.139041398904762,
+    "lambda": 0.07251213741410224,
+    "capped": false,
+    "ratio": 0.009356496907541775,
+    "tau_s": 0.018712993815083543,
+    "budget_b": 0.5
+   },
+   {
+    "step": 23,
+    "norm_eps_h": 115.69684912472266,
+    "norm_diff": 13.216396244527903,
+    "lambda": 0.08603899840768417,
+    "capped": false,
+    "ratio": 0.00982849147613712,
+    "tau_s": 0.019656982952274242,
+    "budget_b": 0.5
+   },
+   {
+    "step": 24,
+    "norm_eps_h": 113.43099418240625,
+    "norm_diff": 11.721446994996192,
+    "lambda": 0.09878849557818442,
+    "capped": false,
+    "ratio": 0.010208357274670765,
+    "tau_s": 0.020416714549341537,
+    "budget_b": 0.5
+   },
+   {
+    "step": 25,
+    "norm_eps_h": 111.32199646794486,
+    "norm_diff": 12.459525783945326,
+    "lambda": 0.09807256011816348,
+    "capped": false,
+    "ratio": 0.010976605075903778,
+    "tau_s": 0.021953210151807553,
+    "budget_b": 0.5
+   },
+   {
+    "step": 26,
+    "norm_eps_h": 108.09658470956069,
+    "norm_diff": 11.362527721316509,
+    "lambda": 0.11290259253514862,
+    "capped": false,
+    "ratio": 0.011867709242951364,
+    "tau_s": 0.02373541848590273,
+    "budget_b": 0.5
+   },
+   {
+    "step": 27,
+    "norm_eps_h": 103.67717716442328,
+    "norm_diff": 10.708382935974,
+    "lambda": 0.12753044009908893,
+    "capped": false,
+    "ratio": 0.013172086913675713,
+    "tau_s": 0.026344173827351425,
+    "budget_b": 0.5
+   },
+   {
+    "step": 28,
+    "norm_eps_h": 98.40527547899039,
+    "norm_diff": 10.262758298118849,
+    "lambda": 0.14666216344226196,
+    "capped": false,
+    "ratio": 0.015295504509902927,
+    "tau_s": 0.030591009019805843,
+    "budget_b": 0.5
+   },
+   {
+    "step": 29,
+    "norm_eps_h": 88.91402765238244,
+    "norm_diff": 9.22356891891677,
+    "lambda": 0.1862260837086054,
+    "capped": false,
+    "ratio": 0.019318314139380472,
+    "tau_s": 0.03863662827876094,
+    "budget_b": 0.5
+   },
+   {
+    "step": 30,
+    "norm_eps_h": 45.58779121445494,
+    "norm_diff": 6.378285608107959,
+    "lambda": 0.33209090068441655,
+    "capped": false,
+    "ratio": 0.046463549910867284,
+    "tau_s": 0.09292709982173455,
+    "budget_b": 0.5
+   }
+  ]
+ },
+ "timing": {
+  "generate_s": 5.9905,
+  "decode_s": 0.0628,
+  "s_per_step": 0.19968
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "10e7ebb8b0ac805df3730177c3b75f001dd6e0695fe197c14da74c945e80c8e6",
+  "7d511b00bdf7e43344713a5ba24f27eda571c8f305cd5eb27b77a0f0192402a9",
+  "aaf7cedfef9c2886eec1aed63e3fda2658b8082be9458d8a2ac24f84959d9e81",
+  "c28391968971173d1b5b8e1e36c2ca95580c665717b27184215c9610ee628851",
+  "d04c23a18113e82d738de0c36dfa04b22b9ac5efb02fa2a13a21599347795ffe",
+  "8fdf98abbfd8df5a67fd1801b581d9279591bd73256045622b679f0b46e64c5f",
+  "dcccbffd1785680779c7443d1b4a5251d14216a29f6855de1f686b71c0a8584c",
+  "b82b801c65d835c1c4ead0dcb5b3b2381bea500fb21fb83354b259b2ec991912",
+  "93e14090e5a4a41c894f6a8de1b817ff16761ca928d11773ecb6013acc87ff91",
+  "cc8cc89f3dc348280c1b67f847565bd79c0ade1f3dbd6ea7a9f8a70d593e5b14",
+  "e0584027559b6abe791bd325f0bacbe8622e68c540c3428a890f936dacad32bc",
+  "3892cc2c6ab04e4aa9ad3b249dbe4cd92f09f38d4f4066f6b56cc7a55fd43f81",
+  "513ee314324190b8d3ebc68d546de75cd2ae19b1f1aaa565d6c07399fdc2ab6d",
+  "67fea6a9c3c2143319dca250c9adcf9978831f1046c642a28237baac12b69c9f",
+  "590b3f880c1f1c820f564db84eb0ca685b821dc06414caaa84bbb01745ae269d",
+  "555a2d5b98d7bc61ab1669ca01be2ce3aadf84ce7d1d280da4093626b581eba8",
+  "bbf98c76e206ac974aa75cc70db67425f647ea61dbda504acd41eb0852f382b2",
+  "9e1d3fddac618f7e69029c5c9024e95f96dd612e277a2b9f200a1f5e220286b6",
+  "5acd064fd8a9dad8ab24c80ab3c5f310f9f6250435ab8fd75fa2ac22803591d1",
+  "362ab9de8468fc53927009883c3fb13c1135d53f6c6c46fcd7f5b28f51e787ac",
+  "22a89d43b497caca9bb5560219eea907aa341e963ef4bf52a171599e10149d5f",
+  "b11f1b9e0980dea7527212675241942ff1a868994c3de8cb4f50affd499bf784",
+  "19b75b542b7d1fb30a1145c34fa33f739504d153afb22761d8a640548a4061e1",
+  "910ce5dd1d9c3c32da3a18bc1dfd2f170407e5654e57b60582fa050f59aee626",
+  "59bb94e07dc60857ef93467731d989049e21ba9d6528850f74a5bf17d0eb8658",
+  "517b55ab62b0615dd510add409956030c90efdbcb6b1fa525b81c7369cfc0c63",
+  "5576e30a37f6b3309081269b2233bea5dd7bf9c3a94ab84f27ff00fcefe2db0a",
+  "528e954d16194fa5dc7a9794a3882aa5417e4a6cbdd688ae067c6bd1b220f0cb",
+  "860b6dc90ff57c075b5e8bd9f69fb85383d3a20dab50412e4edb222d76e08b40",
+  "bdfd62cff0bd268c6a0760822e8522c4094a13364e6b92e55aed685722e83787",
+  "e26707e7b755facd063e85e4d11147c588681df3a6a6c8185d47ae0922612ffe"
+ ],
+ "image_digest": "e1582bc37c51da97d073d48d1a88d0be3d33667e4e4d5e96a2e179e8a1722cb2",
+ "files": {
+  "states.npy": {
+   "sha256": "84abe122fbfa41e0c2851e2d293246fa5ceb8c2410f1b714a0552e930fc562f6",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "1d92471c8d6fc56f2414baf6e7939614e0200d3bf0de4695113c0611545f83ce",
+   "bytes": 516818
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "Portrait of a gecko wearing a train conductor’s hat and holding a flag that has a yin-yang symbol on it. Charcoal.",
+  "negative": "",
+  "seed": 3132181376,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "af829ff3f6154141c160504dbdc8244626477b0c074a28b3e0854aa985723cbc"
+}

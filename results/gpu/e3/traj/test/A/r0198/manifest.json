@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:55+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 198,
+  "text": "a baby daikon radish in a tutu walking a dog"
+ },
+ "seed": 1340114965,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8919,
+  "decode_s": 0.0613,
+  "s_per_step": 0.02973
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "61d4f0a467fdedf0474acdc8c942be6c0ef171fd020d68d4b68c9bf1eb4af1bf",
+  "034bca4710ed87753a38709df9053baf96d86295bd68135dcaea9e859e3cce02",
+  "5c689f903cde3cccdeb08c3d51d05f7298917074a586bf85b8b3af9251bbbf56",
+  "02acdd7e12bb009d4d679a099a1f51a6777c3b92665ee1a7ec04cd8810a4cbdc",
+  "e7afa82c2b9f096918eebb25549915ff16bba42f6235ebc175527cfe263726bd",
+  "a6d0cb43b4d8dc6092bf1a8ef613a52fbc0483df87c31a9a07c4d9ed537ccff4",
+  "a0db1f2b74563ebbfef78831089fddb85c653ba8bce11eeecc63a97d73a60de5",
+  "293773984629bfac88b6e2caad13be4e42e11f983b5b6a3931b818c1d0f8d5bc",
+  "84f7246d308b42db9290d548159fc370f8fff44dfe89e72c3e6fdf925b3e9c30",
+  "55b7d8f73249a6bd68976c6e49c1cbac29a60df96ffe6f17a86fa32ea5b92cf3",
+  "1d7748292089eb8ba748fcbfe1b06591468e15c6ef59006b44c41a642c71fe25",
+  "9156faf7a4a8d53ff03ab2f15809d30c5f74ae93bd82c8ee9b8f40262ea2e5b6",
+  "425a83c72158c6db696043174339ae86fc10bf7014b8038d1678cab8534f4dc7",
+  "425ce5394e2ee3d1c68e7c1b08820fbfaa0821c3365f51996c8147ff339b1964",
+  "fdf91f3a4d48c3b36a9b24aee2f98f8cd4f97ef2db3993c11d7c36a0f3c7ae95",
+  "994267ca2c4afd60f3b14099680f0b0cdf2d1f065946446006fffd242e8b320e",
+  "39c9317a33c94c4cc9894da36683c172c911c0e48cc9a0005a7d8f1c222fd7e3",
+  "56730e01fb442a8546197b0ebc2e7f26d6f80fd9697f07591fc97a1e91f3f5b4",
+  "24521f35cf6e56d1eb5ffcee9a246649da9493bb5e6565ea9c5219f54e9934c4",
+  "b7f0396e266bc6824bc028feaff582095ce4f37f19ff8de7121701ef64e60c6c",
+  "f610f10e6c0a385be26fa4fbce28726089017e3aa36b2827989bd297ba1ea8d0",
+  "463e975717da857fb99c932913233be6fe9f4af13b8f1f591177ebd8f0bcb528",
+  "4ee95a01314bf5b29198e803f1647fe8eb1398a41c1ec55efefb6d49e1f014bd",
+  "1463c9cdbb787cf055c7357d6abb217c232a8ebf13dc8169996ae00deb8fc191",
+  "95d2153a17b1d8798daa3f3ece0b6dfd866c72f0a16f6b26fc46cbfddc2e6ccc",
+  "004311b397d6503d53b0e8823f252967f7fcbf239ecc93b56be12d30c96e2ddc",
+  "b6057791522226708376571c403fd5d0bbbd1030412768a6a478c274b895a066",
+  "0b06a394e707832a2ea9d17f9cbb2ea6afb19c5b2d9364cd65728f74c678d9c1",
+  "93cced15f9c06fd8a952f5b2f70e5fd908083586066725c162897828604c0c87",
+  "e810b87844c12bc11b1f68f4cc2485b10b9e16653a5ce1181e3d8b7399e37325",
+  "2f11b56226ad55ba460eac976ec1337a1a7d12bf74ab223d038db75eaaeca668"
+ ],
+ "image_digest": "a5b41699beba6c2a58fbc643dd87ea37a58c064924eacf9c7060230477199294",
+ "files": {
+  "states.npy": {
+   "sha256": "242d951958721527968514f36aaec22c0558d602c06d8231e942c51cd028f6a3",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "95e6f38d7e3f64547d37c0772615a1f3aa7768fba1c6937d6bb0d0c86eb67419",
+   "bytes": 486411
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a baby daikon radish in a tutu walking a dog",
+  "negative": "",
+  "seed": 1340114965,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "4c07ce545bc0bcf9b2e6bcbe94d93ae475859d73249af6b37cd1f4fa2bc3bed2"
+}

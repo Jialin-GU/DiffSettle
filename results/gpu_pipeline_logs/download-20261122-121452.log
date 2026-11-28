@@ -1,0 +1,93 @@
+[job download] machine=A host=autodl-container-94c04983bb-7c772eab start=2026-11-22 12:14:52 +0800
+[job download] cmd: bash deploy/download_models.sh --machine A  && bash deploy/fetch_prompts.sh
+设置成功!
+注意：
+1. 仅限学术用途和加速访问github/huggingface，不承诺稳定性
+2. 开启加速后对访问其他资源如pip源等会*更慢*
+academic acceleration: on (http_proxy=http://172.32.52.144:12798)
++ /root/venvs/vgen/bin/python /root/vgen/deploy/download_models.py --machine A
+[12:14:52] metadata stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113
+[12:14:59] metadata stabilityai/stable-diffusion-xl-base-1.0@462165984030
+[12:15:01] metadata Lykon/dreamshaper-8@a7e52b98680b
+[12:15:27] metadata SG161222/Realistic_Vision_V5.1_noVAE@1e9f017a7b1e
+[12:15:39] metadata SG161222/RealVisXL_V4.0@26dfe4493096
+[12:15:50] metadata Lykon/dreamshaper-xl-1-0@41e6644752a8
+[12:15:52] metadata latent-consistency/lcm-lora-sdv1-5@cf2fced511db
+[12:16:03] metadata latent-consistency/lcm-lora-sdxl@a18548dd4956
+[12:16:14] metadata nota-ai/bk-sdm-small@572238db7ed3
+[12:16:29] metadata segmind/SSD-1B@60987f37e94c
+[12:16:40] metadata openai/clip-vit-large-patch14@32bd64288804
+[12:16:51] mode download; HF_HOME /root/autodl-fs/hf; endpoint https://huggingface.co; expected hashes from live+plan
+[12:16:51] 53 files, 32.51 GB (30.27 GiB) for items ['sd15_base', 'sdxl_base', 'sd15_swap_s1', 'sd15_swap_s2', 'sdxl_swap_s1', 'sdxl_swap_s2', 'sd15_lcm_lora', 'sdxl_lcm_lora', 'sd15_distilled', 'sdxl_distilled', 'clip_l14']
+[12:17:21] [progress] 0.00 / 32.51 GB (0%), 0.0 MB/s
+[12:17:51] [progress] 0.00 / 32.51 GB (0%), 0.0 MB/s
+[12:18:21] [progress] 0.00 / 32.51 GB (0%), 0.0 MB/s
+[12:18:51] [progress] 0.00 / 32.51 GB (0%), 0.0 MB/s
+[12:19:21] [progress] 0.00 / 32.51 GB (0%), 0.0 MB/s
+[12:19:25] ok       stabilityai/stable-diffusion-xl-base-1.0/unet/diffusion_pytorch_model.fp16.safetensors (5135.1 MB)
+[12:19:31] ok       SG161222/RealVisXL_V4.0/unet/diffusion_pytorch_model.fp16.safetensors (5135.1 MB)
+[12:19:51] [progress] 10.27 / 32.51 GB (32%), 57.0 MB/s
+[12:20:21] [progress] 10.27 / 32.51 GB (32%), 48.9 MB/s
+[12:20:51] [progress] 10.27 / 32.51 GB (32%), 42.8 MB/s
+[12:21:18] ok       stable-diffusion-v1-5/stable-diffusion-v1-5/unet/diffusion_pytorch_model.safetensors (3438.2 MB)
+[12:21:21] [progress] 13.71 / 32.51 GB (42%), 50.7 MB/s
+[12:21:47] ok       Lykon/dreamshaper-xl-1-0/unet/diffusion_pytorch_model.fp16.safetensors (5135.1 MB)
+[12:21:51] [progress] 18.84 / 32.51 GB (58%), 62.8 MB/s
+[12:22:13] ok       SG161222/Realistic_Vision_V5.1_noVAE/unet/diffusion_pytorch_model.safetensors (3438.2 MB)
+[12:22:19] ok       segmind/SSD-1B/unet/diffusion_pytorch_model.fp16.safetensors (2662.8 MB)
+[12:22:21] [progress] 24.94 / 32.51 GB (77%), 75.5 MB/s
+[12:22:33] ok       Lykon/dreamshaper-8/unet/diffusion_pytorch_model.fp16.safetensors (1719.1 MB)
+[12:22:35] ok       openai/clip-vit-large-patch14/model.safetensors (1710.5 MB)
+[12:22:51] [progress] 28.37 / 32.51 GB (87%), 78.8 MB/s
+[12:22:52] ok       nota-ai/bk-sdm-small/unet/diffusion_pytorch_model.fp16.safetensors (964.7 MB)
+[12:22:52] ok       stabilityai/stable-diffusion-xl-base-1.0/text_encoder_2/model.fp16.safetensors (1389.4 MB)
+[12:23:03] ok       latent-consistency/lcm-lora-sdxl/pytorch_lora_weights.safetensors (393.9 MB)
+[12:23:05] ok       stable-diffusion-v1-5/stable-diffusion-v1-5/text_encoder/model.safetensors (492.3 MB)
+[12:23:12] ok       stabilityai/stable-diffusion-xl-base-1.0/text_encoder/model.fp16.safetensors (246.1 MB)
+[12:23:19] ok       stable-diffusion-v1-5/stable-diffusion-v1-5/vae/diffusion_pytorch_model.safetensors (334.6 MB)
+[12:23:20] ok       stabilityai/stable-diffusion-xl-base-1.0/vae/diffusion_pytorch_model.fp16.safetensors (167.3 MB)
+[12:23:20] ok       openai/clip-vit-large-patch14/tokenizer.json (2.2 MB)
+[12:23:21] ok       stable-diffusion-v1-5/stable-diffusion-v1-5/tokenizer/vocab.json (1.1 MB)
+[12:23:21] ok       stabilityai/stable-diffusion-xl-base-1.0/tokenizer/vocab.json (1.1 MB)
+[12:23:21] ok       stabilityai/stable-diffusion-xl-base-1.0/tokenizer_2/vocab.json (1.1 MB)
+[12:23:21] ok       openai/clip-vit-large-patch14/vocab.json (1.0 MB)
+[12:23:21] ok       stable-diffusion-v1-5/stable-diffusion-v1-5/tokenizer/merges.txt (0.5 MB)
+[12:23:21] [progress] 32.37 / 32.51 GB (100%), 82.9 MB/s
+[12:23:21] ok       stabilityai/stable-diffusion-xl-base-1.0/tokenizer/merges.txt (0.5 MB)
+[12:23:21] ok       stabilityai/stable-diffusion-xl-base-1.0/tokenizer_2/merges.txt (0.5 MB)
+[12:23:21] ok       openai/clip-vit-large-patch14/merges.txt (0.5 MB)
+[12:23:21] ok       openai/clip-vit-large-patch14/config.json (0.0 MB)
+[12:23:21] ok       Lykon/dreamshaper-8/unet/config.json (0.0 MB)
+[12:23:21] ok       Lykon/dreamshaper-xl-1-0/unet/config.json (0.0 MB)
+[12:23:21] ok       segmind/SSD-1B/unet/config.json (0.0 MB)
+[12:23:22] ok       stabilityai/stable-diffusion-xl-base-1.0/unet/config.json (0.0 MB)
+[12:23:22] ok       SG161222/RealVisXL_V4.0/unet/config.json (0.0 MB)
+[12:23:22] ok       SG161222/Realistic_Vision_V5.1_noVAE/unet/config.json (0.0 MB)
+[12:23:22] ok       nota-ai/bk-sdm-small/unet/config.json (0.0 MB)
+[12:23:22] ok       openai/clip-vit-large-patch14/tokenizer_config.json (0.0 MB)
+[12:23:22] ok       stable-diffusion-v1-5/stable-diffusion-v1-5/tokenizer/tokenizer_config.json (0.0 MB)
+[12:23:23] ok       stable-diffusion-v1-5/stable-diffusion-v1-5/unet/config.json (0.0 MB)
+[12:23:23] ok       stabilityai/stable-diffusion-xl-base-1.0/tokenizer/tokenizer_config.json (0.0 MB)
+[12:23:23] ok       stabilityai/stable-diffusion-xl-base-1.0/tokenizer_2/tokenizer_config.json (0.0 MB)
+[12:23:23] ok       stabilityai/stable-diffusion-xl-base-1.0/vae/config.json (0.0 MB)
+[12:23:24] ok       stable-diffusion-v1-5/stable-diffusion-v1-5/text_encoder/config.json (0.0 MB)
+[12:23:24] ok       stabilityai/stable-diffusion-xl-base-1.0/model_index.json (0.0 MB)
+[12:23:24] ok       stabilityai/stable-diffusion-xl-base-1.0/text_encoder_2/config.json (0.0 MB)
+[12:23:24] ok       stabilityai/stable-diffusion-xl-base-1.0/text_encoder/config.json (0.0 MB)
+[12:23:24] ok       stable-diffusion-v1-5/stable-diffusion-v1-5/vae/config.json (0.0 MB)
+[12:23:24] ok       stable-diffusion-v1-5/stable-diffusion-v1-5/model_index.json (0.0 MB)
+[12:23:24] ok       stabilityai/stable-diffusion-xl-base-1.0/scheduler/scheduler_config.json (0.0 MB)
+[12:23:24] ok       stable-diffusion-v1-5/stable-diffusion-v1-5/tokenizer/special_tokens_map.json (0.0 MB)
+[12:23:24] ok       stabilityai/stable-diffusion-xl-base-1.0/tokenizer/special_tokens_map.json (0.0 MB)
+[12:23:24] ok       stabilityai/stable-diffusion-xl-base-1.0/tokenizer_2/special_tokens_map.json (0.0 MB)
+[12:23:24] ok       openai/clip-vit-large-patch14/special_tokens_map.json (0.0 MB)
+[12:23:25] ok       stable-diffusion-v1-5/stable-diffusion-v1-5/feature_extractor/preprocessor_config.json (0.0 MB)
+[12:23:25] ok       openai/clip-vit-large-patch14/preprocessor_config.json (0.0 MB)
+[12:23:25] ok       stable-diffusion-v1-5/stable-diffusion-v1-5/scheduler/scheduler_config.json (0.0 MB)
+[12:23:26] ok       latent-consistency/lcm-lora-sdv1-5/pytorch_lora_weights.safetensors (134.6 MB)
+[12:23:26] manifests: /root/autodl-fs/hf/models_manifest.json and /root/vgen/env/models_manifest.json
+[12:23:26] all 53 files verified
+academic acceleration: off
+PartiPrompts.tsv already present and verified: /root/autodl-fs/vgen/data/PartiPrompts.tsv
+PartiPrompts.tsv OK: sha256 fab29e41bb512a169b56acab4cf2a41dcb675e285df2efcde6640c7dd3c440eb, 1632 rows; manifest /root/autodl-fs/vgen/data/prompts_manifest.json
+[job download] end=2026-11-22 12:23:26 +0800 exit=0

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:53:31+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 154,
+  "text": "a boat"
+ },
+ "seed": 3470734629,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8615,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02872
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "8da564964ce6b1ad69036161e371c42fb4e1edd7c6976b5a5d653b10de477c16",
+  "6d1dab6538ddcc9dfd6e5b9dd006cfb24405f573bd4b346552c3bcf14a68b3c0",
+  "ae2d1bf12afaa183851a88c7404555432c603f4e828602e47c8625adbabab4ef",
+  "b2100f4050dfc444baced6d418b96320f0a9e9bd0fc770835675c726e1b80ba1",
+  "ff96be7a04669d9a0f94e0a9ade68bf7847babf5b0b9ae3c389dd3fe710ede0b",
+  "5a0cf6f7d4b0f0fee13e0fdc1fec1d80e312f0a052b891b0261d355aeee772d2",
+  "ab85732d6020b866958d0aa95857324a97f3a9a628b5f0369e8d1e5088e1841f",
+  "49408c696ec2f9c479d55fd9b0e93092ffe68d379f654394af81d9f05cd96d1d",
+  "ee427404894892ae59e2dec0f6a0e3b0ee63f1467f2065b55132e7e738fb6c48",
+  "4703005427c21cc2389f8c588c3cab635236acb9f149348f0a5df5c000708f7a",
+  "862cfef355c94c6263ce0a1c65eecf64db2f7fae6e70a1f890ec0fea07a3eb35",
+  "9d5675a4656ccfea37a238b6af551a1215f46884c798e54423474963d5db5742",
+  "6537d5e99348864941d17816673695c0a2720e8b61b7739cc75f83bc2ed007c5",
+  "086d773b0aa3fa27a52e1da3b96ec4d03f360ec946fd8e8ad6afffdc1878e4d6",
+  "97b0bebc8ed9c8d832d48f7511fb7b64d7a7204701bc590cfd68188b34ba0eb9",
+  "1076b045e3d6d74937b3c9855fad40ce7ac426b49260ea4cf6079fc69da23509",
+  "7dc4c0e1690323b0099e5634caf3bfd01e744c81e137c7288a05f8e0ae05401e",
+  "a2261da1e1f0803e45b33f9613346a94e54698e89127b5956b7db480d7f457f7",
+  "9711831a283f45a81a3b440b14d48c88a9c66b6dbb7cbfff6b148d56b01e6796",
+  "3bf34ae45880f3710a320d752c5893803a852b1d20064ce0df3685f4f67efdbf",
+  "01d032659d1eb8d1cac7ff65f0de521e11272a58b6159b9f96864c3f339ba079",
+  "760cff7393ffb4fea0693740761129fb4121e140a8a697f6cc380353a7a4e044",
+  "39577ec7d879767869c8a91ad9a4cca515ea99a84a949bf9264d4612337d5f3e",
+  "7007360c225335b5809934e3e2a8f2275e0fa599c1c1fe97c076cf5fa82adf0a",
+  "bb79c9975db6556f6eb7f60b1c8f7d6f6248b848f11ff6b830514d72c367cbcd",
+  "32d3607068e57bc2a9fadc0673e01aa3405a5e7fcc9e161f773dbdad06865063",
+  "1d4740d4592c3f45563c19f148f12af91a08c0f538aa8ebe48c10b6865c43f96",
+  "68181e13f975d26778100c33218819122c9944e316f1b5081e2db9ba3331fe7f",
+  "4b5c8b85a73bd262219dcafdf0b33276eafc6437e7951d55d13a421c2ec01041",
+  "dbb88221021d223499764e58b189513d87be8593dffb66ee0e035ff54ebe9b3b",
+  "a903b00a00be312aa4f5d615ddd009d03d357a77c2026c3b5f7526723a2e59bf"
+ ],
+ "image_digest": "c932075a261ac80ee926524f38b423faa1467aa41da930449807230f9c35ba02",
+ "files": {
+  "states.npy": {
+   "sha256": "3ccfe7d6b6a6b98924c9d734d676d7ba6a10764bcc2c99c7ee232b8e3ca21985",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "bd3b05488d0012f4e688dea969e49ba33dbc7234f70cc8a7180e7bf323f1d73f",
+   "bytes": 515642
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a boat",
+  "negative": "",
+  "seed": 3470734629,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "e6a165e5b69e8e5918417a9bec74555cc539df94cc2846fd34e6a0d845966559"
+}

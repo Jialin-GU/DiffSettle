@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:08+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 289,
+  "text": "a view of the Big Dipper in the night sky"
+ },
+ "seed": 1299023929,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8747,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02916
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "cf3d464281b00e337b90773d0a605b1eaefb79bccd24c28a245b0a07af5bc9f1",
+  "db30fca8e279147135a396514e5deaad7db98f3a70d8a80df8afb28c7b44eec9",
+  "b94883f97ea0dfffa8fb8c46d1f5fa297e60551cbfef37e5258eeda0734cb3da",
+  "eec117d02ac86a249391e0a1748af2d9d702f60941fc0a302d770e3dc4dd97b9",
+  "d9dffeeb0a27951b324eec63341c5137da6c397532d7e42bdbcb9d0d3e43a863",
+  "def6dbbb09008e3dacc2852651805aa9ee82e22556749385b26c49a6e973a7f6",
+  "e30165fd6d1237350ee22c089f35b3ea4178b9b35db6f6d46b72633763414794",
+  "ff3032a88a62fec7f429c7d79193f6b2be36ab7014d18f16a2cd8a0fb2b222eb",
+  "a3d1c74cf3fe6a244def2b7a0db49eec8479144474056f44f2510e03a11f7fa9",
+  "f810f93b9f23275d5924b0ca2eae4fe5da0681f467cc8e543efeb45cff7c96d6",
+  "a1bc171f6f54f536a36ae10de5d57af7599c0a517d21b8fb8218c31d6f2dcca5",
+  "f958780ec4897f79c195f83927dae3a16902fe4d80bbe1ae355239100e7bbf7e",
+  "ffac5e50ff237f19404ac19f433f9372c321176fb0925fcf3586033ef7660ed3",
+  "5a82121f6b50fce76ecf29911daa46686f6b242836812f27cb15a70992829a6f",
+  "40345d70a213ea2ae5736d748fbac86bf24e61cc2a6294667ce13ac756ee093c",
+  "c1939b98f9668834074facac09294413ef4147a397cb4488797ef2726def3a24",
+  "03947245941086853d067fcabec51ca7e0632cd958dbb629879da64e5b3e2dbb",
+  "5112b585de8846f9a32fd9b25176eaf540ab6a8cdd17cae0a57551e40e96804c",
+  "8c5ede74739777ab3c72eac0e46ccdbbf7972ba154b6b2246dc890d1a84617d6",
+  "12d5571824d60368e4e54fa64fc12b8b36fc245cb035df2edc868fb2458aa377",
+  "3d83d4d549538366dc7e397aae4305710223129403136b38a5291705b7fcb4d3",
+  "8016f081c610caf8ebfcd997f2b97e4c85d89c512ceb1e324010e780444e6a0f",
+  "aa2d56c6ec4a734c241ed98d8fee131ad4a4745228b314e7ba86c679c617cbea",
+  "7e82deec4ce10258b5dd227278aa206dc98e05735d4389cdecf4b50a6d8e6073",
+  "b48c151b0160f91437712cffea302461ea15d7e4ae5ff1934b4bbd141163443f",
+  "5dbd514da988aeb40253def988f70d8300c681dc4bf2a0bfcc40ee00887f38ab",
+  "1d8404486c3c391aca9bbd7d211be15ad7d4e10e684092a3a7d3a36a34b28261",
+  "2013e7af843b329d1c321f364e68640bade142f82eed32fb00e545dfb7ef7710",
+  "bd87c23b06fae9000db26018471746de849061f1f690e9fd58596ead8c089a7b",
+  "0d4e5156738f379ef555048f50b4e7af3b23985099e8ec905d352911bf7db212",
+  "e08d1304469e9d7d3f640d7e804e42b70f323f8e43c2b97cca432e248a4fb310"
+ ],
+ "image_digest": "47e36253df721d32f0b6eed94bdaf946b8f2250b2c8bf2e4b37d7170fedfbae5",
+ "files": {
+  "states.npy": {
+   "sha256": "bd54a6bfe4d96bf820ed061683d6eafddfed4afdf15b0623b79f538582d8c662",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "f03c41d5672465034d7db62fe7f9b136e72b7165063a21b948f929409cb816fa",
+   "bytes": 552116
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a view of the Big Dipper in the night sky",
+  "negative": "",
+  "seed": 1299023929,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "fb1dbc1230eef8d185953934140581c7127faf3d0189acdb0cdde96357f165a6"
+}

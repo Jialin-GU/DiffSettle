@@ -1,0 +1,173 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T13:17:54+0800",
+ "experiment": "e2",
+ "role": "honest",
+ "split": null,
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 452,
+  "text": "the sun setting behind the Parthenon"
+ },
+ "seed": 3296841035,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "timing": {
+  "generate_s": 0.9005,
+  "decode_s": 0.1015,
+  "s_per_step": 0.03002
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "18dfdfa7208f11ff963cafb5f4f5623ffd080250e4cac214eee5a9e681b3b492",
+  "84dd6ce9609c2099e2e0dfd230fd7a91e90ff8c00178004d77c9c078c4606591",
+  "270f9e34e81b9435d0d3c3b6f683d105c19769cde9c7d1ffceafd647280b1fb4",
+  "f84be241de7bbe09c21533088229b41a1b51a5e7aae650350bad3009b5a75b2c",
+  "6a076744f43dcd268e84a80e2fbff8107de466aaae64378cc4236c0261a76536",
+  "dbc0299de54634d79ca6f28905e3b8abe5476dfb50ab82166c8b076bc63c893a",
+  "7a77aeb947657a7efe699c88d0782c78f4d66fc91ddb32b915d86486fb012c9e",
+  "a237955a33a5776ab9fc89e1e2e0dedb9437a16a2a83b550142f3a67b99830f8",
+  "e4563f6166656260903368b3e036a252270bb3ddb4f31fab5084e7467635886a",
+  "882c2c57d566d3842643de94e2651b3728c464eb5d42f518eb3932d7d4a5e1da",
+  "a392fdebc4fa628ac37969fec2758fda735c67ae7ba034101a83cce101364701",
+  "4986aeef2f5a175e05d8017b7f8bfa0dde4de9c8cd588ae1373c813af5955b2b",
+  "92b29d7db3c5b1bf299c84f0beb374047b453f541eeb69cc18589b6d6db4d0fa",
+  "663824b5e19f5d3946ed357adbd661618e0a84bfbaafca91912ebfd410e1bdd2",
+  "71c0339f45d87b05bed0ad4cf2e18b9c83f57cf5aa03c4be8e67d0cb12967107",
+  "7849cf3ec901424a51d5f86184ffd1faf6b2e7351628dff73c4eb8e89682b211",
+  "d38d7846bf5e404ea85f802a2d554ff82a4367b7b79ff824da4984b1e03e5943",
+  "fbd018faf18538612bfba1ea2d662797756305315949b630fee4d04f4eff575d",
+  "f66137ffdcae889e0733438199c685e8c4357fe4b6910b51ce075dbcd3f2f9a8",
+  "d2db56f77ed5ae14be21f7d8ed3314487a5bc18f6bfad1833b3468f549880610",
+  "f77acabab95dee112ad30b784f4dce4900a654a66b3bda6d2dd5547d7530be75",
+  "7cca8cecfd4016a49cc185f4ee806762ca8dfe8c6bf15be25b9922aa3d61286a",
+  "97bbf40d73164fc115d2b09215f2c75caea95b051e1f6c7d08c98acf3bd390d8",
+  "7bd15d17093550d88f17d3ce27862be4442e1c938030a5049af86b17c56eeeab",
+  "ebad147073d542513cd1d6b1be0f7d896dc91e7a0a15576c09960f5168e90440",
+  "ed0b701212523ac922e300e530d560176e1a6cfc2acf158747ff5d054747a5bf",
+  "9f7794d8a005565451248bf8028fab61c88216883926145ec39e05266006f6d8",
+  "01e370b34391b7b5d847d27e7ad9cf56ff721246b3e0d096a8d2914989e2bd48",
+  "d4a5ed032d6670be416a812ad06eebfa3c8acb3a916032cdc78c266513effc5b",
+  "be32200cf7c088209f755e1817c518688bfb736c87d2ed420cea5d012bd57130",
+  "86c546b52e401a854ec017f22001f121b06bb4bcbfbae4c57331a149e3a29fd9"
+ ],
+ "image_digest": "f2430e3960b752daad7c873ae953e5260906a54faaf12bbb8567d51b9717e8e5",
+ "files": {
+  "states.npy": {
+   "sha256": "bb777b99b49da9509c4d380fa5d0434c95a785d086c7f0384dd602fea38d155a",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "a46a95cf97077fb4bc51e0bec67cc76e91fbcf4e133860ece352d1c9da94b46a",
+   "bytes": 414544
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "the sun setting behind the Parthenon",
+  "negative": "",
+  "seed": 3296841035,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "02b8d68c7427c4436fb13bbe53102a7376c3f717b92c6e345f91287d88d93e7b"
+}

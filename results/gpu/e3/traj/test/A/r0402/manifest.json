@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:50+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 402,
+  "text": "the Eiffel Tower in a desert"
+ },
+ "seed": 1585673116,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8356,
+  "decode_s": 0.0617,
+  "s_per_step": 0.02785
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "1e6e74ce10ae9c4034b491bf823b50e7c6814f974ef033dd4b44d94cdebcbdc5",
+  "a149879e326978d6b4834fefcda5cf1f4988e6b74cb587fd8b84aa6018ba17d5",
+  "327c52e1417377d94bfd79bd5ed973d1587859e71a849139788b6cfeaac3146a",
+  "598f813aa475ac868d12ce75e53716889f4f687f97b75064708f9dfef5529d2e",
+  "8bedc9e6739753d99c65cd081f15aa07b9b5332cc106a57c942fbc10419b915e",
+  "3d54690713a5088485eabcfc51f696e7d81ea6239bf566c6f8e805fd01123440",
+  "a735848a681fe437a7db329af2cfde9ff53ba304dbe5dba4de5ea4bb7b687d88",
+  "6136a84dd393960dc9937ddd8c77275938dcb8ab24d5dd7addadb517784fe684",
+  "99c4dc018fddcefbec53cbc6d0b5bb408f8af00c8e9fdb1fbc730efb1ea430b5",
+  "def5e72578c4e12345ab924e3ec701ade371e6f1af11e6793f300c237d909288",
+  "6bff0e90a0009b48a8b4f8ebd752650d571eec390088cacd0eeb93840c9eca69",
+  "aa7737ffd3903ca99d5cd6d353d7690ecfc7dc1e14b2ac5c08fd9123cb46ba83",
+  "cd2e71efb114754ba72b933fee93078c4945c39b36aea761d9b60c68f524bab7",
+  "2d097bab33f6cf344c0248e36222087971c0bb507a1e54aa3c41a438dfe5bdc5",
+  "39d61990ae868116a47a00216005984092c70a0c3e19d79859319414984c0353",
+  "a8ee071f31999d462bc9a272e7fb7994a189989796f9410942357650b2fe2aa2",
+  "970aa74a62b97081db15c10e9c6ed32fdf1ea7656d66604389502d2c6313a945",
+  "18b9b605458bc1f70993ef72f1f19fb4f2e660815cf9be0b7fc68ead213778a5",
+  "d860d93adfa8f462af9607ef7830071fe39e24fbe17f556cd20404d16d2af9ad",
+  "f88e11fddb4897adec8b05e9b46be8b6fa65395aacb2bbb3d493e8f76e87f78a",
+  "f5eab255b972bde18fe092ca778d2b09b73ab68197dd3d3bee28bd7e66868b4d",
+  "4b53434740bd01452f819269316be6ec7b879537ffd9ff068202b4758bd0d556",
+  "95fce13fa1ced07d891dd7d58ff6059c4d4fb8d9c51c65ed00a032db16094e92",
+  "0b76fb93aefc12d784305230cf827084ff0d8c24cc8f6ff59c8cee2bde4e10da",
+  "ae048245af0f6fecafbe17ce880ca784743de0f01fe916ae3c4ce96ed0209fd1",
+  "2c16501f91b36e103f998b5d56842388783882efa9a390fc98aa8876c6704bdc",
+  "64955ee685162ba7c0d2f3f3ee220adf49e83feb18136b2a1e33c75bbd0215e8",
+  "05aa61e0061b330a2e76eefd6049d7a0b34a17b62943f84c9325017ba0b18f5e",
+  "3fe448482cccc8fd284b7534f896eb5101aaae81db48aef2503202fc97c00616",
+  "622d735314297bb71844bf9969dd03a55dca6d9154df26d4c3055fba434dac4c",
+  "1a28301ae35ca02a886d5fe16c79b9d9dfebaac8ca4741dd8fd90b4ef95e0ab2"
+ ],
+ "image_digest": "a5f1449d82ac74653de7da646925e7829c90e68b3fb69be41ec6dd455574efcc",
+ "files": {
+  "states.npy": {
+   "sha256": "07b253633fcd2790ff3243a6e8280ab3ae758232b694bb167a704aa469a237df",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "d03f968ad50306f77ce8e1df91642e3ffc92775150e7768ea19890adbdd273ab",
+   "bytes": 272696
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "the Eiffel Tower in a desert",
+  "negative": "",
+  "seed": 1585673116,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "ea5a1cb8b5c792c82ee7a36836860fd6f943eaf699db5b17172155ff0e6fac2f"
+}

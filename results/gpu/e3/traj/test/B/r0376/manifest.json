@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:57:48+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 376,
+  "text": "Portrait of a tiger wearing a train conductor's hat and holding a skateboard that has a yin-yang symbol on it. woodcut"
+ },
+ "seed": 830753692,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8589,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02863
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "da1980f87ef89a534f15ce85cf61f072cc6483eb393bcaf02883e5579d2a0fd0",
+  "5414d64ee06cbc54f5c227fd98b6341d2ca5e337bc0a786dc7ed147f6702330a",
+  "db9bb2fb82c8a82432cc1670a8662ad2333ab7576b51cff133a0afa560f590be",
+  "b4b1c0847c2aaf76b6fab353fdd41736796bb95adee1be25e7c54c1ebba45c44",
+  "0fc7c40135c2913ed3a3378db1fd570277a2d2a911bc8e084cb75ee059324eda",
+  "1efd56831139777ca48ef2acef565806d063803272a5bf1c2dbfc12cde6cb0d6",
+  "3e822a9fd1c2832818827c565cf8b4600b9d47b0aef5c7993d70b1f2b2d91e22",
+  "39abf5d16a33932a00212fe0a139840bbcbce0b52dcf06814475ade86f8b9f62",
+  "6aac39383deb150ff2115daaf35ddf7382662686681d0d6f16292901660c7055",
+  "26f7afe98d67612b38eebfef70a551cbfa35a71c683e5ce85288a5ed94772a42",
+  "43d96da0a948ec108a8a9562410004c3ef0cbfff1e9de244fa2bf80bdaaded28",
+  "ef3a2c0fcac9347c272bff3f5b342e0f2d37224ed930bbbab0b51b0f0c149bbf",
+  "e527005300447efba397c687bcdf0e3e95b528febc34d938690d7a825def46d3",
+  "44e1777d27c9f87ed30217c1d60014b2af7d00a1159046a6c4342dfb4cfb8331",
+  "9c69bbc68639aca17daf3eb29b3aa7fa9a02796f69a2cd07956780177b8bfa9d",
+  "f758bdbd9eb02489e142d631a7b65874997e94df3335e11e9f98baf6fa37330e",
+  "99e37b06c9ba7272a2e7b33ae5876bd35bf457e48bc93fab08e6d1436f35ec4b",
+  "704dcfac58d6b08bedbbb23e397162d5c0e5dd7be5679fd905257670db783848",
+  "584936a6997cea43237b07ba7e9d4bc08cbd505fbd7ee3aeb55043549cd37830",
+  "95db67d3de1ad35fd75551c4570e590a9adee340ccc8c8b253af3eeb52112e8a",
+  "060fea72e122c39757815d0fc6366aadc481f56914928d801b8457307867226b",
+  "987893070178f1441ee14a52b607f01a371c26b89c6782c77a959296313eceea",
+  "773c51b452310192c748ce625da56f30fcff9514f1c84cc276524eb04d4581a2",
+  "b3e82e1a52d38792f2a6adba3174b9c2a9513dcacc66137f8f07848ccba7ecee",
+  "16b30a2ce55ecacb6d5a70b8099ba945ef619109d2c2e7db9b1f20c4e9681b31",
+  "4ce348beb9953cfce6ffeca4071d3176549befb2c5d723911120cc5caaf6df45",
+  "c00595c685480cb92151d518628921ad78d08220139a60e965960ed64cfa8015",
+  "5f7e697cc3d42d0892aaa4e7699714b4e26de02c4a76341c019645c48f09ccdf",
+  "bfc1bf831019abe4856f9a41df4c6e583541bd4f19cf62a08d43edb59d3678d9",
+  "2bf6933a0ef6d44fe84768eff0033d8a543e71a58651a7a60fe9bea7573bc917",
+  "657e104bc4be5c74c5290485c6b28f11c73835fc8976e354e10cf28a86cca192"
+ ],
+ "image_digest": "2b493c836ce8721fac8b9d9339175f3c518cc00bddb5a0f601019006a127e8b2",
+ "files": {
+  "states.npy": {
+   "sha256": "2851d4f5483e9373308a0bf93e9b6a4257baca06aa4dacca6154afbed03b9e63",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "6231128de621afb98374006d42df7958ed5b0b51bf859b983af41f50f67e152d",
+   "bytes": 647621
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "Portrait of a tiger wearing a train conductor's hat and holding a skateboard that has a yin-yang symbol on it. woodcut",
+  "negative": "",
+  "seed": 830753692,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "dc883e312ffcff58c664de068efdeeafa37f5bbfbd16b8c0b7b4f60b4338f9e5"
+}

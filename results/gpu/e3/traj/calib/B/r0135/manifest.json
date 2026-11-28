@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T13:17:16+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "calib",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 135,
+  "text": "background pattern with alternating roses and skulls"
+ },
+ "seed": 3340687926,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": null,
+ "timing": {
+  "generate_s": 0.8634,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02878
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "e20f2f7d41cd0d371edf89a7f216157059f14be343cec772023701926ff3e75c",
+  "42700657039b47c57ac4f5535c443b9b38abb293e3a766809a04b853c97340fd",
+  "a4238900d18715ca2dea2c0c92d5c60a449f0403e6c044366e40d8e5ac93d6b0",
+  "649f18a6befb460f0162d21da03a4230a56a67f97ea5df475a5b3a8e27eb5529",
+  "5c67c850eb441589b493efc5f203e07f428e0ec3bab838abd1e4d0df7af8252a",
+  "0273b62f11dd48aa1730a4ea930771c564394cddd71f365de0e6ed3a740ac80e",
+  "ac02b7b909cd4e138dc3d194e64fcfc250cc81a300deaf2aab34205a1d3d4f9c",
+  "d6ddbc9c1f23e8430b16b5d5745c21ecd4f9b66ca10a42fe9b9bc51af7d59e20",
+  "1d685b6274b4dd6d26f2886b74c74da0b9636bd5e6deb4f5b5525303172a78ad",
+  "6e7231af40e5a375eec9d594479b3184f196300c534656a30a65a770a43d29e1",
+  "e212b79a09176c8f1b4130919f8cfa9b7fd4a613605271ec82713b3714174c8e",
+  "cba0af720eed0630b8ed1db98f17171dcb349ec0d13af2d4d073cd2454d749d8",
+  "1846e2f296a912bcbf58aa737cb41cf445471d550a22e8f28ff157134c614338",
+  "c8ea2b2c22d2981354461157f44c6d90c16fce1cddf99a4a4fbf6b0e69789afe",
+  "a29294fc55ff91d4a64656d9f6f27fdd14a13732b88b9fe97e5f2b76a9d6419f",
+  "cbd4b36a05698a6e7410ed0be2f14a32c2b496583ce5aad9157a636dfe4ca713",
+  "5020a75b38fcd90069c8cf83f70c9894a3ab609253d5014c9f7960306be15086",
+  "7892e75b69ce382e6bd13847476fe888d5abc643f33afbc87a90199677c06060",
+  "73bd454ca8cf1e55a4d5f54ff860f95f306d7250d05adb8bc478972efaa89feb",
+  "c3548c3ffc7feb7e9024151eb69ec8a0171296d5e67872da0a1d2b8e0a1413fb",
+  "7acf5c85587eb37da0c2ca76222a49150d4ac82d2113449a8c761440122eaf84",
+  "769e6cc62e28f76b1da25c880312752e4fb3d497be473bcf521f098a0d23bc2a",
+  "48b5b0735f5c2a96ccbae6d553b44427762cfb4e294a0e5c198735a822ae27f6",
+  "9af3831aeb4f727b78fd30a6c58389239970e53477aa8aef656b1816e70f3750",
+  "250dda3c47927ddfaec59e4eabf8265586108b20ebc83958b670ac55f4958575",
+  "fcda99fafba754a22dfe1eaf331b3d44a819aef442edd74a16234a2ed3c61b56",
+  "9c63ca7ad8ae09b1879f0cdfabd644c8e92e0dc1c6731e16e80f4ddb012b8897",
+  "ac1288d1c9c042d3cbdf77c0cf121ad57d289211277493de96568fcb8a648cfe",
+  "c6c51c111146e506eb2707be15e415e4b96b519b84e8caaa47ac1340fd356221",
+  "74756909b783921bf790f9009c610b9c1da0ea15dd43618c7720ab31a62c56cb",
+  "2ea8af4935d9b6a16d7fee63342a62eccfd964b723f7f24f79e0edb62c4eaae2"
+ ],
+ "image_digest": "04214f33b67c80689528f46580780b754a9dd8636b7fd87fa92d6aa26c36e6be",
+ "files": {
+  "states.npy": {
+   "sha256": "1d73acbca04422d1b1f365df08daa55e7e39872b769bdc7e405c51c19c6b1b8c",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "a1d2f7fb960ae3977237481fc0c1a772b20df6df7a188a10bb3d7fd4008d3bdd",
+   "bytes": 562407
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "background pattern with alternating roses and skulls",
+  "negative": "",
+  "seed": 3340687926,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "9b7131d6d87b329a7e26a305769d9d48cb2796cfc62119297614bff0d3763c15"
+}

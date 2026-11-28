@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:03+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 256,
+  "text": "a yellow sticky note with 'BUY MILK' written on it"
+ },
+ "seed": 1765729004,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8727,
+  "decode_s": 0.062,
+  "s_per_step": 0.02909
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "2bb110f167fe71f07e66b1438fcaede90c08fb88f972492bb9acc4f2a706223f",
+  "ff9efa1117ed40e7625f708a265e6a8644d3255fae8e2f37fd1dde51098a0a38",
+  "f109ff796e9f4d01263da6bdcc907def8e5141151217a6b8c9e1a364967a8349",
+  "a770fdf43aa2e2f7e10b0b496c73a68e067674576609f90d2544273cb9d05cf7",
+  "3092c1a9d3a38c66b624f5afadfd898826212bd3a0451038d95f777e75ed27c1",
+  "c8d36a1bbc6b30917c518585f251001739611079c22fd0fe80467e9d8678da5b",
+  "41049be8b20850126b9a6f5065ba5f0b671988e6aead2992ea93bc11e7be8057",
+  "f84466cdfd014f5f817a162f65c037638988cd554cedac2fb7531510937fad1f",
+  "9452991594a429207ab6a76025117fc2e63e8dcb878c36559f9cb3ca65b581a8",
+  "769b0c7f7b06c7c9c5069d57519831fbb510dd7f961d2a920fc9ae087cb4563f",
+  "e92b4933bfa08ec64fa9cc786fc5b514526a722c4d46c4b5ec59aedf74067780",
+  "48f22010e59199a428cba33e1ef1ee74b9c15aeea1ecd5a7973ff6e30fc81fed",
+  "84ab11f00d5cbf1b983dc465562b0bc1e992a60259a9a75ca937754a630713fe",
+  "1dfc58bbddfaa7dd56c439153a752c78024eefddc53f13efd4f1bb013cfd2dcb",
+  "9fa297d4508de4fc91d7f94e45645a50e5d55b59eb6f2cd9f8ac6f84f7253a80",
+  "1d7d379c782026f3445f9a333de11774adca89fdfcb7be7d72075900719dc91c",
+  "4ae51751857daef9a6cbbad717aeb92c0f9ef8fae40783fee73a14dce502d9a6",
+  "f290408a61a970846591640d1cde9dc00235189d986d259f2e3de571b7ac9e5b",
+  "f9e1396bcbb5abdb7155b3bbe598771971a3dd23c7bdf8879ebc50b939c51528",
+  "5bf1b33cb0ae42a8692b7de192d0e8f7c3196e9debb101ec6b335b10ee09d587",
+  "a51cd162d938d14618dac667eeec21410a3f65e815cdfaa3e4786fc4fd381315",
+  "de40970637a1701943c2925b784b2b4a508c5ab2809484eb3ba048ef20859053",
+  "635486ff7a20fc0d8da327af3840d404b15e7d0daba660ee6d45e9f3555aab58",
+  "6c8edf9166c6765efc04f9f9ca684b105289c4df6cf9e18c6fc0c06491fece63",
+  "033d7bd7a414979be455c791338a66e74d9f1037ba2b43a341214face022b09c",
+  "949343b9fbfcf35d8d5d85c29ad81fc74f8587194a59fd22f6bb255069b5292f",
+  "268d270b9884a75bb91da862a704d9fed641923b962160e0017f848ca115c2d1",
+  "07b6440cc89507fffbd2d5fd180a72557c135cbb5ecaecf661136324f89c7272",
+  "c7f1b1705d5b44a5f6978af19348db2cf1731546cb491d673e7d2ad63135dd4e",
+  "4ab00d7c4bfad0f9cb13b2aa9b7a347d31bdada41925a0e81eb84e29a82c8cf7",
+  "aeb3f24968c8ef78742385fdfc1ceb5cd7b70937a345f2d380a95cfb9bef532a"
+ ],
+ "image_digest": "d76fd3fe5f57b503d2cae246df4eee044766baf414b97338d7f36f0f9598aca4",
+ "files": {
+  "states.npy": {
+   "sha256": "fec4a5e652c4d2e2926665907c1859c6dd229d2e3d1b135e2f60d45b3cb166c9",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "7c0645c94ffd4c0ea2ea9802363e55eaa00e448f0d82284c0c635dff1948c6ea",
+   "bytes": 397182
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a yellow sticky note with 'BUY MILK' written on it",
+  "negative": "",
+  "seed": 1765729004,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "a9de0673836cc8172fe42af128fe64289e41efc7baffdf509a4055ed437b4fdf"
+}

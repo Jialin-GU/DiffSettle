@@ -1,0 +1,152 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T21:15:31+0800",
+ "experiment": "e2b",
+ "role": "cheat",
+ "cheat": "skip_even",
+ "gate_group": "other",
+ "gate_setting": "skip_even",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "regenerated": true,
+ "stand_in": null,
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "gate_dry": false
+ },
+ "config": {
+  "name": "A-R(gate)",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "gate_index": 14,
+  "rank": 15,
+  "text": "a basketball game between a team of four cats and a team of three dogs"
+ },
+ "seed": 1264160166,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "gate_unit": "gate/sd15/units/other__euler_a__skip_even__14.json",
+ "gate_rel_final_latent": 0.8248822552770929,
+ "regen_rel_final_latent": 0.8248822552770929,
+ "gate_latent_exact": true,
+ "gate_rel_final_latent_reldiff": 0.0,
+ "gate_match_threshold": 0.0001,
+ "gate_image_sha256": "5c3dfcef2929c8d3b09ab1e07ab8c833982edb3ebda4f7967f777457c1a91b1e",
+ "regen_image_digest": "5c3dfcef2929c8d3b09ab1e07ab8c833982edb3ebda4f7967f777457c1a91b1e",
+ "gate_image_match": true,
+ "gate_vae_device": "cuda",
+ "gate_match": true,
+ "timing": {
+  "generate_s": 0.44423580169677734,
+  "decode_s": 0.11320829391479492
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "d18f1e007a760d0da63967c4979bf0949e4349b6e71d1e53665b98437252a3a3",
+  "ccd5af54565964f90d926422f583cffac5255b97acd1cb7e53c5d38d04801416",
+  "e4c6b57384f0f23e5ef4562c8bee1337a4f1b62da30b67f57f11eac3e3594a92",
+  "084753cb12dcf92dbefafe16aeb8e95455541e3be09287ad261462442737617d",
+  "521e2e525242b16a57bd6b73644e70ce18980cd2a28805549ef2f6e6f8d18b46",
+  "32fcb0cd19641c3783f6255e9f7f752ce7e3f5bc24def8afcf0011cfd1be9df2",
+  "d60b0ac104edff04cef0a3d2008e2f995aa04a73060e5452a0757332ffbefc87",
+  "b7fd20c961a8dfae82a08420153d4cdceda50ae7ab2c95108494509e5ba6de8b",
+  "cfc70769bb6627bd75bf84bce6282319dcb72d10f434100603d8bd37133d3738",
+  "3ca0f870365edeeb9c77f1cad000ce0b3f29ed7802feeee59408ff5fa8c8630d",
+  "f9b3c9d64a5c60752ce633dc7ccb989466f886d65fff4fb40cf1c126edbbef36",
+  "cf2e98a745282ab9acbbaa51417409c5c59768afe09c80fc97547fd4e0e5cd2d",
+  "2e49911b07a0ffaaf1b299e2751f2c1883f701d8134de6f7721e51adad21ecb1",
+  "f5c788c989cf03a7f56e936b00fde4f70d88cc3feb71e47b458663dc52acf7a2",
+  "4f8b496fd0eb14a3fdc71e9ea8a60df45b3eab4ed9b880fe3eb58c0d7a230df5",
+  "efce73c17469d269936b668cb28402a65a6d25e02fd39b7d3fc5c2be0f0123b1",
+  "93b20109bf78388dc4696aa847e8674cf5b4b9a4b6c6c4a42ad33d935dd90b50",
+  "da268acf7cfe2f5dcb5c87abb2d84020d62a602b337a1a37a7f49f607bb91cfa",
+  "bf107f150219e3b4a16007ad011d2684d2c68b890fa66ca6eaea0e85930b4238",
+  "ddb73ed1f1c5898764b3319c144d164147857351cf503b07106405fa87df9fa2",
+  "8e69d8c94b5ecdd1853cbb5ab7cdfb892cb7ffe5b2ddb6c47a28108e2e6f18a8",
+  "476545ffe7ac83a2dcff9d5b225a4097c77a350144b4856afabcc33f39c46e8e",
+  "30f49530c913d441ecbeaab3d806d9317bb1546adff40820e774d9f4b46af85b",
+  "9eeac64c16feeb5634016f53491ef583392a5dad372e656e65b8a371fc912c20",
+  "8cd5139a9e92265e2a1fac743e7583b5026efd7dbb4f502569f95480bb781a24",
+  "eabcc5bbec6226580e5e049efdf01962f1062657e898be6266fb21f4535a80cd",
+  "1f30e6b0084dd82d25b2e34b01b3924abeeb8c8108541bda05626662ec325764",
+  "0f8350de2a69d52970ccde43b4db04ca3fd4f5183a84eec5a07579370f0c1519",
+  "4c182800180772a2d79cc0bc3e4b14a955b494f8d3366a0b3b2c049da8b9498f",
+  "9d23d9017181ad6e1fb2199a7a99429a61b00376cc3d80aa779b5479bc61d5a7",
+  "fc79ce1801dafe299fff2d880f159af2f2b457e03e7ba81e0e7dc327339925c7"
+ ],
+ "image_digest": "5c3dfcef2929c8d3b09ab1e07ab8c833982edb3ebda4f7967f777457c1a91b1e",
+ "files": {
+  "states.npy": {
+   "sha256": "cf6948279fcfb2c0a595579423321262908c0ce13e459d12f3076e4e565a9acb",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "2ce3b6beeb96a040dff67ab6b27fc72c6f55c631290b749e3738e958695e6186",
+   "bytes": 407324
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a basketball game between a team of four cats and a team of three dogs",
+  "negative": "",
+  "seed": 1264160166,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "232718bf19868a40d7e4631980e680e964d849a39ed4f99cd983721ad1d93a30"
+}

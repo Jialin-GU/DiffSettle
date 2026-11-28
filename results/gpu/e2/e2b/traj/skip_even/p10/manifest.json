@@ -1,0 +1,152 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T21:15:28+0800",
+ "experiment": "e2b",
+ "role": "cheat",
+ "cheat": "skip_even",
+ "gate_group": "other",
+ "gate_setting": "skip_even",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "regenerated": true,
+ "stand_in": null,
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "gate_dry": false
+ },
+ "config": {
+  "name": "A-R(gate)",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "gate_index": 10,
+  "rank": 11,
+  "text": "a diagram of the human digestive system"
+ },
+ "seed": 908100960,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "gate_unit": "gate/sd15/units/other__euler_a__skip_even__10.json",
+ "gate_rel_final_latent": 0.9236464826711116,
+ "regen_rel_final_latent": 0.9236464826711116,
+ "gate_latent_exact": true,
+ "gate_rel_final_latent_reldiff": 0.0,
+ "gate_match_threshold": 0.0001,
+ "gate_image_sha256": "bdc1528cdf5b0e0614b511059ffd4c9b3e2d3cf1ac35266a06777e71cb49d02a",
+ "regen_image_digest": "bdc1528cdf5b0e0614b511059ffd4c9b3e2d3cf1ac35266a06777e71cb49d02a",
+ "gate_image_match": true,
+ "gate_vae_device": "cuda",
+ "gate_match": true,
+ "timing": {
+  "generate_s": 0.45951390266418457,
+  "decode_s": 0.07795333862304688
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "9d28d81d9b3efbd2a98346e391709e13e6ad90cecde97d3c1a11f7b1a5d38265",
+  "71b9590a017d819d1e1831aae4cc10bd3c6e6fc1505c78d04e19837d3f640d82",
+  "c1f35be96248c29997ed99c2f7cbb31e6c131b5f2cbe0df4abb118cda3a00e81",
+  "9798bee3f34958216f701a0573812f4388a87aa2a66625515d1e80f54f869d57",
+  "afa54e4dc3ffe1175c8361a12c4749ea68b4367c4942d1aa707b0f69415e60c9",
+  "9c2a880143c316c992799bab5a6f85797dd09c131743d31167f26f02e47ff6b4",
+  "677dff1d423f2a06b0eba4ec455a7b5b6b771d25d74291d7962d62fd22e05dff",
+  "9c1e92fad66550aee6a90132ccb03e7330be8994fb0f7752cec155ca0be03dc3",
+  "d2e1b4b5d553ae61b76d7753702f547ee0b2342ff71ec2f8813074902a6d4d64",
+  "b697db7c13abc16a32dbb1175e104532eb622733f8e9ae21baede5049ebee910",
+  "2640d7381fff24b4fba3dc7f49ebcf4577c6b73d3b557ade1536e423a94c3c9e",
+  "103618ccccd416626c61090c61232943fa8c1771ae6454210cff643f98448ac4",
+  "fc85a73d5423554f4b2ad4c8998d929ba47446bc50f2382c6a32b116ea326bc6",
+  "3917319a54b2729d356777d85d07ea9283ca984cdd1c0a6279fa5da4c7e381f8",
+  "6d1b0a5f8984231315a9f8e4464b3d111a023ea330f4f4ef717a780a4749794f",
+  "2fe44cf8015daf6f8f58a9bac96b7f6c9e26efefeab627d57340740f2d0f33d2",
+  "60d7aed9eb73a487964edb5adb581f15575d949007c6fbe32725f72bbf28246f",
+  "603e4ae336fc040899626448a56917718a2971e96689e4e61112da7bbad4bce9",
+  "df3cd17cef4125bb0ca19bc923b4577396084464719162283c3d8ae952855c1b",
+  "c7a26d5791c33c959511d77f9fe2115e26f7d36711418b5e11aef86a9922ccea",
+  "4dd6fc454f3371a0ffd5a448cf50265485f711c7f7d26c34db42bf0c0d61eef8",
+  "0a4f5f054b7a53ed3fc311c21d275bbeda4a63a92c55f3bc90a08c4c8970a58d",
+  "ea023fb6df72e932c7e87c4ddcea2e34f581eba2eb6fa564a39479a952f66aac",
+  "d2ac492febdb28804ce3a34f0a18508631ac0d96feea0592047fc76d7bcfb20f",
+  "3500d6a914c0349360863e2695b1d91f88f617e730d8d0ca50b122642790a6c7",
+  "233fcacc8d80b66b017860ba3ca10e84f0ee19a0b1c2361c0b34b10a74d74b8f",
+  "2e83cb8d6e41c64ba494be6e73bc5ac4eaf2f5e1bccb73a8416563bc9f2741f2",
+  "e3e4e8f7d718ee1cdbd9311fdce15bd2be17c962695df7df29a6f52846bd9013",
+  "f7971a167736ea6fdde416b306ae285b8ba6bd75a035dc3440b658085d669ea5",
+  "27ac5bd47a421bcbc08eafd24d6581bea14ac1b506b1d2c094c807c7c46d4158",
+  "095223ac648929d895a0a81b36744faa358c0e96a6602e5bb7d711f3cd06b6bc"
+ ],
+ "image_digest": "bdc1528cdf5b0e0614b511059ffd4c9b3e2d3cf1ac35266a06777e71cb49d02a",
+ "files": {
+  "states.npy": {
+   "sha256": "ba968f9c393a250f1d18520fb24b0ccac603472d5d87c12073ad8115759685d9",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "345596d5fe350bac234158befbe0b5b0dc5ab26ac78491183ebd2ed90c03f0cd",
+   "bytes": 438076
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a diagram of the human digestive system",
+  "negative": "",
+  "seed": 908100960,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "8084b8d9061e2884524882732f88cebfdc5e88cf9678e93dcdd2c389d2455a8d"
+}

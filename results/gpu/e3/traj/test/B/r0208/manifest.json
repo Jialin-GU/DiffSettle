@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:33+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 208,
+  "text": "Painting of a panic-stricken creature, simultaneously corpselike and reminiscent of a sperm or fetus, whose contours are echoed in the swirling lines of the blood-red sky"
+ },
+ "seed": 1530515456,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8542,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02847
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "5dbadfeeb6f79c61fa4b3ced6620ab3608afe85e5d2e0f8c0d4bd3dfc3577cb1",
+  "31252c06b18875328c5ef090c8535ac67276e309943f3324d5736b775eeed524",
+  "31276a4234c5de1f244b22836a7bff4141b0a536c6fb887595c3c0c498768242",
+  "2cc2fee0fb393bfa80b89f88554920e859dda3cb5a863fda0efd13ea9858f961",
+  "9dc80efb154ea961d5b014e405b0253906c7a65652a4c02b08515175d9f48428",
+  "ecebf562d24b4ae52f76c33c32ab03567ffc1c04f82cea3846150c2c2a705cc5",
+  "ed50e6bcc95ff0f291fcba35192fbe792a45f6b34cf214a09f3600f9d2c90a91",
+  "bba690c910e46e76a54d1c933d54a9f165bf4ca94f1f39d758885a839c6249fe",
+  "0576796283a3b5d0cb8893d7fd2b1fbf7ca949362708b0045ba6af5e49238626",
+  "620eb511d57d14e854ebccaa98342518c64a4172efbfc9259af417c44733403d",
+  "1a9f70bbb0b343af1e2d9269306680984e3585b9234c7968a0c833c93f3ee24b",
+  "6e73107c62858c606fe57e4f5dc8764dce37fbf64004c05051c8eef9bfec7287",
+  "ec97bf1c0c0920723a49f68c015bf4e08258660ae4e42c84503d19666253d4da",
+  "c9b0b7af0d8170e8078280a2e56289527d511865e6481e9ff98a251aebaf3790",
+  "f9dcf1be4a6e3dc9fdfb4ed98ab3f7abddb76a3090198c063e542739098ff55a",
+  "f700849d7cc18822e4616f96adc0992e4f844baf45eb70415549eddaa049502a",
+  "6870c4ef09d66cf63de02e3d93faf7bdf420d3c2fc93a0ea1a91a65fe6580cfd",
+  "648057ef905fa1a40485501d49bfbd82019abdec2d2047f7893bdb54f8f35018",
+  "a7920606a23ac774121ab04b8a29f24f1758ecf523524b099a280df3cf3cfa25",
+  "d74366a203e2685e8d744cb675768bf684107a79031dce051217fc0d1cb6ba46",
+  "bcc2d87b8391dfb97c16caa496272bb874b4dcbe057e5573bb10a9ffc0ee237e",
+  "283224c26b234283c4beb97cc19dbdb9a0c4ffa3fdd5090fd7663c09a54bf0ea",
+  "ca57dd805c103bf6a7e9a2af281f5933c512b24425ebee736f7f5f6250bdf13f",
+  "a01d658d38ad9fe05f006ec8be09884d1008052ad242b622f2ba4c729210f1e2",
+  "6765eb88d36e72971219fddf8855a5ab65085466eb2dba28102a2527901d4475",
+  "8b3d25a45d47394d55f1138f975850e40994e0e351359104e79402e95b3dff01",
+  "5849be39de2933a38003cc01e5d97bee0dfc555865be06c17dbc7f84888f916f",
+  "72201f67e5ef3f762ff19270c012372ca9df7f4bc696f4ff748a4ebf0f6e3df1",
+  "e38a6de163be5a076f215766a72a049d4e9a9e4e1ca53ebebca44672afc657fb",
+  "ec31a354ad4d41f74f7d988cb969381d2a7b55274d693529fbe51af1a634db6c",
+  "0cb58b515296665f9f4c9e2b520efbf640545b617b9735c1389c36b84cd65f7d"
+ ],
+ "image_digest": "91b9b62516ec42d5bf1d53008e8ecfbc910e99ab378aa24a9b5305ff8086effd",
+ "files": {
+  "states.npy": {
+   "sha256": "10a1d1e48ad0fc6cb960ec26b897b88201d2731ce0d2faf1f53a5e51d5fe609f",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "aaf573ecfdf3d7cff251a3e7c8e792fa6b5f8beede02f39920c4411cfed286a3",
+   "bytes": 550977
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "Painting of a panic-stricken creature, simultaneously corpselike and reminiscent of a sperm or fetus, whose contours are echoed in the swirling lines of the blood-red sky",
+  "negative": "",
+  "seed": 1530515456,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "3f00af71e5e91a36417f4dd32946481ae70c79c9e6e4246c408c86e033a604b9"
+}

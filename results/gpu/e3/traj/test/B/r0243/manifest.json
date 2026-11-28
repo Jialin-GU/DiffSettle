@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:13+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 243,
+  "text": "The buildings of downtown Manhattan situated at below Mount Everest. The Great Pyramid is in the foreground."
+ },
+ "seed": 78032553,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.881,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02937
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "f5655984489cbe4813159b51021c11d01d999418655fbec6fad1df8ff4134d8f",
+  "d75a6ce7644a2f9c927caac663fe206896977444f7c4998d51009b05aa80c3b0",
+  "55b153528f7d01a21cae10761a4b89bdd5cbc4168435f7246557bd8347edc005",
+  "5e5acf8b28f678cdcf6d8a91dae9f575038de66fd7e1a66490ada6b2d9f9e4bb",
+  "f77e205d66e3eae078e272e66fd0c950dd90340aa70d90ed7b6beb19d0562373",
+  "79b9fea3b38ee2e25c657308cb0e4b01071fb08ef3b4dced9a8b8398f45faa0b",
+  "33733c80227d4a2797b8e2f42c5a7137ea7c45bb972afbb92592e9a061b386bf",
+  "05b95b61361ac66066e7570ae57dbd6644e84068bec8da6ae333d7a0ae816b5b",
+  "3ca10cabee982559683bb846ac927ecac7c80383dac56e738b3f5b386eb25e6f",
+  "73c3a1ac8ea54cedac9aa5e8f9021fdfd38ffd8e8786ebdedd89bb9d317f4e9a",
+  "90a3bf62f0aa9b02b63eeffdfe08a12a123efb2c15eb9637677c905d9a1295f3",
+  "6ccfb427bf9a41eed1b09fa0db756ec25c05dda36096817cfa2e67e8b5eeae5b",
+  "37c833f42a775d63144c4201823eb3f6091dfe95abac7e75ee64a8bf1bd72010",
+  "0a347594a6a5c209141f60b1cb5ed24bc100317968386c2e00755fc14b201fd5",
+  "83bc22cadf03460af7984aaffb022fc6e918f364796125c4ea84f510b4326643",
+  "78b393709b62fa4667b1ced54d6445fe30536a44ed234d2216338c5a66f72c06",
+  "b3bfe40dc4958f940c3710b8aa1073f052c123603d5f71a5b93bc8829033e4cf",
+  "55aa00363899f83dd9b6189dd4ac50131782d9171165d73e770a68b2e33d59c1",
+  "91c27cc0fea5cea2adad084279460c47d44234b6e7e2ed369cbdff03ce85933b",
+  "e78b82ceb8c1459ad2d96db13e6d77878e4b63a83df2a8667c13528506f070c5",
+  "4be3c1d2d948ebe960778d3268fc98e8627351251e18727e5912cfab082cbbac",
+  "e2e992008e2e02ff1b70b27f650011b11141436f0f395e6ccba51e87e002abea",
+  "3a6093eaba7fb991ae4c077dd9af4ac6693782da6b4678f5e67fe8ddbedb627f",
+  "77e29774d74bad80bad0b87ad6c4c3df59f614cc2ae5730ec7ccc58fcfddcec4",
+  "2406e5c3fb29968246103004a0e5c5046ca2d5edc766899e3b887e8b64a58e73",
+  "09bdfae67819a9c8e79a7ebc7d045916b889fadc817d998a1ce49ae2f6491d11",
+  "96d88f4d46478f87f535f4b4ccb33621924dac7c00e6c30babe926fa0e20ae2c",
+  "e7384106acaf4315f41728c5b2dda3938762fc097963c095fb97117d2c910427",
+  "3a53b550bae078836b67230bbca6c967a7f7700769a02566b81fc16cb49788ee",
+  "3bab7a8481d7de97a01f909f5a951918ea7bd28028bc2329391991f8c7c309af",
+  "5521a9b7caca9d51117f20a4574a120a69dd557d72078af5562b206ce5ce047b"
+ ],
+ "image_digest": "9096b411bf2ac4a6300ee789b20a74f532d0d3913d8310b59daf13dcca0f2537",
+ "files": {
+  "states.npy": {
+   "sha256": "0bed903cbff5c92e36ccba3313f7fa0344b9cd80bac236c669c2dd34a858c3af",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "db18b31a484df9e0a6b6bfa2c356acdadab09b6613df26da3bacb13febea7e67",
+   "bytes": 563379
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "The buildings of downtown Manhattan situated at below Mount Everest. The Great Pyramid is in the foreground.",
+  "negative": "",
+  "seed": 78032553,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "c54b121d1763a673ddc87ebe30cb820582dbc9d2580e27e87292e84a2a36aabb"
+}

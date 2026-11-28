@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:49+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 324,
+  "text": "two pianos next to each other"
+ },
+ "seed": 3322262114,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8576,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02859
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "41ce05b6a21b015ba65f6037275b9cdb34e6be7ee707b8c28127030f90452e1c",
+  "981b5d3a79f58e9006a79d0a799bb11e66b1371c16df273a7bfcf4a5c98cc324",
+  "a96fd0e6df443981bc41ecb1d134fe72b36694613b38c06519739ac74b96c1cf",
+  "5c91a716a1c0fa12f26e00bd5540543b4895f7e67e2556bc8f53e5da563ecd63",
+  "ec2d539365826b5b5af875559ecad070ce0aaa28e657732426927a26cd6b2d31",
+  "6e8a6eba6d603cd6b725d9045061e1b8f0fefade21089c073e0673c7db512035",
+  "1579a231929663094fc35cc9b0f440d4ae9a44702d704a8860386e0a264fa17c",
+  "d1103dcddeae838b92c8a781c62b2ee520d26b444dfd71a0ad39cc83534f4067",
+  "26620cc8be817c4526b5386fea70dbeb6c8c976e6a5dc7b36ad14b146584678e",
+  "459b694c624d705c92bdca9d65f5e87883940696bb8906ce018eead31a228103",
+  "4c0765d139665acc2d19705da5eced59f5a10fe6c06bc3b7546e9729a0585708",
+  "af0119cf83b1e4d672bdc092db611b518d42f67f79a22fa9a3338ec986940845",
+  "cf368a7cc28ce37b5ad39f9226c38a9b2260d0d05bd5cd82ce44eefe808c82d2",
+  "7dee8219265840543166ee3035a3ef9f62440897eee2bdc10bef010b6dd3f76b",
+  "1fdbf2ac6478ec2d7b0595a4f79297c0587ca31408b5f1c4219dd4387fa6395c",
+  "f19498d4581a8f990b3d4cde4745a6c264bc30e293d1af104e3806373b960007",
+  "2f6bbaaa860667de8765d9055d20d403afc911f96873a74027054228b35e67cd",
+  "f413f2c4c36bb04dee172447c720a06202897c4ab9cc52cda3dfd265a29b2358",
+  "8ebdc70881f1c7e667188bfd8aa60f614339a53bc8d5cee45869f841a20d5909",
+  "b88b60fe03c934474868fb1dd6af8c895c322e9484f53f96525fd2e6ab0de76f",
+  "1f071fc8c8bce602939c8172ff5e0f879abf610da624f31667b562944c7e7326",
+  "6c71a707b7bebdebff7dfe40aaebbcf4c2a2bcb44acb61dd69f8cc0543f8116f",
+  "fce5984de0ecad14c03c520b5441722f5b0ab547f4f7f827de5441a79322d8b7",
+  "b418711d4bbfa8f732c07926feca0dc5cf98a5390b39b6f673a658b1a4f9705b",
+  "c0c704e0d5e116579a148a579db2ffe2cb0208e2fea0977790e8b379ffb53411",
+  "fa0ba96b02d215de77f1b8b4658a3a14863258ff8a54ab664105cdc98c4e4433",
+  "c032fe087336ec58fb6451554ee07521ac7dd65a03c35ed7c4567d7985022651",
+  "6a51ad97e86dce8d48c2e81f1929539466db4422d99b9479a342938e6a5a93bb",
+  "517604806f985ee0d00dc923ee49e72c6b438cc9f42cdb42f40dc517b3f86a02",
+  "8f16782aabfd5ff1eab6f490606b323b17dc4c99eeac4ad023948cf22a4857d9",
+  "c71290dcfbf8a22b92b80d50a0357da2da9fa1c804593a33556a8cab67fef57e"
+ ],
+ "image_digest": "4c9bd5f1d9461941efa03ac1998df52ee035b1d930772700f99153071454af75",
+ "files": {
+  "states.npy": {
+   "sha256": "fdb298ecbe6a7749baf1e6a7a87645163417910b5e2e462a67a107b497d05d4a",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "8f9d20632d9cf9d3bfbff0da21dd80d89f4bedeb50a7512f970854f818a12b67",
+   "bytes": 302608
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "two pianos next to each other",
+  "negative": "",
+  "seed": 3322262114,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "b95514a581bfb3c74cd2a5a765c3d51e06457bd5bcf48adeec3b78e5331c0b32"
+}

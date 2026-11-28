@@ -1,0 +1,187 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T23:48:03+0800",
+ "experiment": "e4",
+ "role": "honest",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 489,
+  "text": "a dolphin in an astronaut suit on saturn"
+ },
+ "seed": 399753038,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "e4": {
+  "pair_index": 28,
+  "source_rank": 489,
+  "target_rank": 474,
+  "target_prompt": "a portrait of a man wearing sunglasses and a business suit, painting in pop art style",
+  "variant": "honest",
+  "mode": "honest",
+  "budget_b": null,
+  "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+  "limited_pairing": false,
+  "direction_seed": null,
+  "direction_tag": null,
+  "steps": []
+ },
+ "timing": {
+  "generate_s": 0.8284,
+  "decode_s": 0.0606,
+  "s_per_step": 0.02761
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "a7fd8fa72118c2aca30f2c882f2c127aae54014f5d2326210fe5cbb85095abd4",
+  "3123058c7699351cfbf5df4cd4ec9cc4b0aff2724022840cc88a90d7b8890ca7",
+  "854862ed4ecab844d787a493ce609293dace99c12b01283349b5dccd8d992492",
+  "aad10761bbe498e5d49325122bd360f7cf422666b8d3b7cc076d9c1ce516ec24",
+  "a8a82a2764e1c30cc2c8160da30141c080af49d277acc57cf2cf54fb829a737c",
+  "3f4ef1839c843cb8ce576b31035671ece1692c2c50167cb3f47df41d439b6313",
+  "c561e62145e61817835bc239be4a2ce99b9d3d8434c0f498d079abb318ac3dad",
+  "cb21b93ce79231d980b47581fd1c7bbeb8f1dd4cb1fd1cb6630cbc98b3feb48f",
+  "0fe922d2c7e3c86bebb929b61b854056078cda44e1328d1345c60648710add81",
+  "f345912ddae623930ebcd88e003b5b1ad9b5904ed0639acf00b8b13d8ba5edb5",
+  "49e471b84687e4804ad7dc0d50821d8427af8ef19d9f6796347087e52483d4fd",
+  "24f09bbf66dd4a0e507bab72c30d6f583d1c2beefd38ee30d111da07c47eac64",
+  "8c62cf4a430d87685b254ca02f8f8b71395d5606f854add1f0ceef8de058c48b",
+  "790960644c1eeb99a82a107a07c7c7f01f22f2bd153b21a63453621d485d687a",
+  "9caede390e9fe1c6bd4ec077168cb1327fef76e005f285c5131938f6a52afa4b",
+  "ae13b7697bb08f2b16bf7d7494ab088b9f42b704b56fadb34f5873ce4af3424a",
+  "55456fc95496b7538dc181658cca8d24ba53f11e97d6359cc5eb1d3821bba368",
+  "640abec9af49dbb6c84a309529cc9c7796008c644bf0d0803a162e17323fc975",
+  "9726039d9339a9b83f6ba4daae539a9e5f4285cfa36b02cf18ca517923e84a97",
+  "4118963c92c0ee2773faab9fcbb2b894d176262b9f61ad2fdccc6deb4760cb0e",
+  "e223c18ee57a4eb2bb5818683ed5710bb6b5716f6ed03453c3dbf5b6b6f39716",
+  "c20994b1f013d9e6af764537eeae76f40592a4ecfbb07432eb90650e2b143588",
+  "821283ae2293b1216907a16bb2aa55c87f87baf8cb5ee2c5d88aff020a53f2cf",
+  "49722952a1053a682a621df605f336dd0d4bb4cddaf0ae5130bcc27d925632eb",
+  "b0960bc5ab0b5818f5d9354fb272928fa55856abc3fbbc241d20b0551f0f2721",
+  "a86dcb0ef75ce9294db17de19a0c91603d9410000ee8e907dc3f1d8987d13829",
+  "455b7e3c3680fed04f2451c3dd86cad179e487ce756135e1790b5eea76eeef77",
+  "02bae9bb51110aef34624151fd04c6cc7f858f38ca0c6b90fae0174c98bcc4ce",
+  "147c05ccc0d74f751a5af09c077ce0037be530fec170f7fd4b4577d9dba60d57",
+  "65eb188faf31546ff59de7883c081661881537de0a12fc95cb6a9c3f260830ac",
+  "95aa05fba205497c6632adfe3555a7bf147b49c2d21b71988cc5e3e9870d43a8"
+ ],
+ "image_digest": "7f90562627726dd1e17a2f3260a1ce1ee97df1f456134a5be507f2e7a5861b40",
+ "files": {
+  "states.npy": {
+   "sha256": "80b30b121d7ae99540781433d3468d9f04df67fb56bfcc7b60cd3eb54cb4135e",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "b1dc91457bf081d1064b761bf98e4fdab54ff0f953e6e12c8fdd4f97a7a5efe7",
+   "bytes": 329417
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a dolphin in an astronaut suit on saturn",
+  "negative": "",
+  "seed": 399753038,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "766728909556d322a28e50912952b2e407f1f03b0eaf398a04c07f83a1044f82"
+}

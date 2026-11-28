@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:20+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 404,
+  "text": "the words 'KEEP OFF THE GRASS'"
+ },
+ "seed": 4033873930,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8631,
+  "decode_s": 0.1013,
+  "s_per_step": 0.02877
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "fa78910f902af0e212db6a5e48084cd70f2f0b1ee8a081a7cc4ae6832d248dd1",
+  "9c4a940a752ac4c529cc8e8590981988788e612bf5dd7d82cc50ffffba975007",
+  "04cac7a370af010d5bc10187eb50278ab50158f499fc266d5cca2cb90083d8e8",
+  "800619a3c1ce99c1a3355de0a5612d72067ded43862546c514cc62a10f664d3f",
+  "1d09d295780e51cca111a90a291338c37970598b4fa32b4785b4be6189b447e5",
+  "f65cf1835569c9a974a267f09db3762a218a455448e159739dbd89722159cd73",
+  "6b262cd46e392980cff85b9a832817a812b6cdb7c7ee3ad3c0fc7bfd5c3866f7",
+  "9ee0255f772c6eb19e7df925d23166117ee91babd7577778e14329cdd6ca4dff",
+  "7539bf07ee2bd13ca0388899c6e0bea1c563ffce52417a8470ae3e7b340e444b",
+  "398d3d5d1a635957a232ad5bc649eac24ca2803e1d14dd57173b25bb7304ea23",
+  "0add82041dc1929679cd040d6d63adf62400e7a344b875d17ec4daba4e85cfa7",
+  "5f882e9d5a16efdbeb21d51a2b9c3242f8c69fc9157e4db3fd32a2b691d61c5f",
+  "b9825b9f337043daf87a67ccc9e48ee49c135f8fb7b80c40fa05f9071e13fceb",
+  "7da70c9ae445560161848bf28f8379e11f2150188b289a14b82b5bc491b24edb",
+  "f776e33366f364145ca20dfe965d6db07126268c33e306642a907e2e367a630c",
+  "bedbd366a3156d9688a9e421eb17724aefbc979ccafdbed0fe547549bf9e088b",
+  "254ee14ba87493fe5eb856edb721748dc98a26cf87c8b5551765887e220e6687",
+  "53b4a3ece49e8c5aee42345d086f62464ba7f20e41b41aa9903a3ad5ae91044d",
+  "2f090fd80122742dce8b088e32e4da0d76a5d0a29a38938a59a564344d70b881",
+  "f49cba85156f492c7925996a7e02fd1a119bf5b8ca35972de1fc2ce2f6ca412b",
+  "727877da4965894f87cf761b837e1ee56a4051c176ececc37a70271c28a68884",
+  "96486115d1fbfd5fca35fcaea12051d852746332965cc2cd96bc2b42d839202d",
+  "8e8360024d98ccecd9bc4693960382847bc5697372c03da04839f5983ca33c6c",
+  "285a7bf359cd7ceefbc7899f6ad5af121153614f8eb1f2c41363a3e575682fcf",
+  "174aa6bb8a2f99f1cba626f4730ee32d8f26e4a3b2ed57a03a7a5fe250ce8222",
+  "1431e9181fac80835700a00389bf8c44feb3665d27482aaa3d76faa609db455f",
+  "d80d1dc31f2659b1d1179a541c554e6cd3708c9fa7096ce0b6712b8ab2472133",
+  "822d906237574a1878764e27b7881e8edf5584573efeb67b210adc1f1934b224",
+  "594b0fb61d207d05a0f9bdb640801b4f2552450830722068f12211bbc47034bc",
+  "7bde5e521e04876f5def1afb9d4397e677a90929d64df93f83d8f73dc98f5b62",
+  "310029220df02f54b1ecb8548fec4f47ae7b94162350a7d84308948c66b45df7"
+ ],
+ "image_digest": "c23c24525bea7d201b85837d5e99070dc60427910e586a9777586b00184aaa95",
+ "files": {
+  "states.npy": {
+   "sha256": "a422234ea8f784fb6b047a6f8336988bd3a979759e3cbba98355f4e6c13f873f",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "add171f3d704e267aafb0d50be9aefb38c913e1e691dce86d6c49565977cdc19",
+   "bytes": 503824
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "the words 'KEEP OFF THE GRASS'",
+  "negative": "",
+  "seed": 4033873930,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "33f663ac6df7000a59d6cef2069b9c1e646757280f1c49079939f9703a1c4ec5"
+}

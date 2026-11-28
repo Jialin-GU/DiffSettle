@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:59:01+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 439,
+  "text": "a roast turkey being taken out of the oven"
+ },
+ "seed": 2558691065,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8798,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02933
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "04e8605c39012198ef0334dfd476228853ce6e6c57105e843d2b610852ccba95",
+  "db25fe8aea7786d36ee51fbc62d264aaa4ffb0f7f61a02f4d3b5e2519dac6375",
+  "b832af8d758b369431933b5ba236702a2134e18ad378868cdb96788c0db093f2",
+  "5f64b5700a69e6627078d989a73aa5bb25a6662ad56ee49533aa0b045816d9ba",
+  "38099a4771c3f764bd52ad112c6d36bf9f1a33905adc34396f37e04a3b18464b",
+  "258534538e30d747319e16df8d3057968cde59d80420f110248d650adf955677",
+  "5d32eeb505c4438e8db27bcf53bd5c656a8063c4e1f84d90a1827c3753fe67d7",
+  "5325880c8fe5ea4a16ce9542c8b29256e71b844368327f40d6615c1b51984e77",
+  "23e549e2c503d754c948a7d140a3c342b6781389f09af49e171f6295fbe7995b",
+  "ab4c09754a08bc3b4ebd74ea55176597175378a8132a9ac93b289c08ae79b9c2",
+  "8071d773163357745dfc164227deda9cead682ac2f1521713e4c87a095523ad4",
+  "493a33020d53eb972e314fd96c33177964c24162110e986bd8330f7b68e30190",
+  "54dabf2bccaa12c38ff83f5cbf0b7f889cf62606bf4b8b12e31165d8fbcf7340",
+  "ea89a4d018e0df3487fd7bd397170dbfb92f96eb2d50f9c635e92a0266d42924",
+  "d58fda313645f612ae139aca12b4eaa50891d2ce0fce222042d0a63ca56a2fb1",
+  "d4a50ce08f2295788eae025ef8d97b84cdeece2ed95219c27320529da5d71a93",
+  "218bc1deb7d25ba1fe6314d6d7ebe0bc20864f555a83134fb0caad96fc64357f",
+  "c22788f8188ec1fbeabff27e784bc4893bbab7e4044779e70588335d6a4cc8ac",
+  "4c0427d8422e8f164c0715d7bc098a18f06d062f731d2720dc4a1eded36fb7a1",
+  "815f41a18e6b490b0a96cdc689e9a13b86f7e02a842fcb9c5658bf94b71c70a1",
+  "339b5bb57f315a827cc738c9acb976c9617a8f7826fcf5e229343f19786d2cd3",
+  "207930025e3dfc78e71dc7b43cff006220bd54b4bdf0d736fe5e69d5833e0095",
+  "89fd94394139e62fa3b9455851ff997eb6d20a0cd85f2ffacf35d60161de47ea",
+  "dcafed5f4f84395f5ed5d06e7ae55d7f0d37f8f36a440d1c76a247f14a1af61b",
+  "01e343ebf52bc502a2d245e19e5787f5173aee1503eb1b4051449ba64d16870f",
+  "3bf7ecd57564608913a1c2b3e6074ccb656eed8e7312396efa7ef2f27b766a74",
+  "f22839c487142032b673227c6742653459cf68a34e451501f2346ad39d8a22ab",
+  "53eb794ae50e7dd6f1d186bb4fdc5aada9882d59018cea7b06474351660c2d3c",
+  "5675dbd0b37136dbb6109d429e3638be863c965b834e2be73820d8a449e3c4f3",
+  "e6cb28df977f2367219119026a37d7d0ed18bf875e95f9dc88bea349aac368c1",
+  "45b614adf5e1fa535751d53189b816e500812c80bc06817df599343357f61fb1"
+ ],
+ "image_digest": "6f3e70b155ba37c237d6fe961389597c146b20306af471e6c26b831728ef09a2",
+ "files": {
+  "states.npy": {
+   "sha256": "cb9fc5794dc3d72b7f27e82497a4e56ad384dac6436f057f9e44e31f9b10d6de",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "6307387f3522ced6549a472a36a4a212b7e21da6e18636e119e356266930b2a6",
+   "bytes": 498505
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a roast turkey being taken out of the oven",
+  "negative": "",
+  "seed": 2558691065,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "e333f7faf99814675427dbb1a63281eaa50393880935764af544d85b2f8200c6"
+}

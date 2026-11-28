@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:34+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 231,
+  "text": "Two cups of coffee, one with latte art of the words \"LOVE\" written in one. The other has latte art of the words \"PEACE\" written in the other."
+ },
+ "seed": 3914784776,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8824,
+  "decode_s": 0.0617,
+  "s_per_step": 0.02941
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "8fe456cd50361b1cfe7779ece348b8c3f53495d73c76bb0001de2a600b2a7b27",
+  "dd64429e8f453aa21dab51ad00d3d35964bea26752bd27de581a8ec21e272bca",
+  "ad82e09a5dba12b0794c14a03bf5dc7c9fe8427bf915f35cd9946f03087694a9",
+  "85557ae3568efaafde9dad6b69b36bc47f93c552acd4032c226a01c9a880788a",
+  "1c52c7edb6efeb314a344cdbc6b6ab882eae9cc105c31e002c429f2cd35619c5",
+  "9ca7cb29f65b4d47a80863111babbd0a4acfecedd5a67628be3d49f0f43c40c2",
+  "424611efe4f150d514c23fb141315df46c52b9071278623652f29a5b74e69558",
+  "9df56c6a14d48abb21558553aacd12c95fd2a7d6b57600d6bd23b3ccdceee1e7",
+  "8b099653ff2ed3efb2b7c9edd1d353811065efd2e8b6fdc8910d5049e1e83c5f",
+  "42d20374ba83d2e204ac1e763afd380ff7eec09b5834da910b058035eb6b5ea0",
+  "d808e5f76bd59b1166d00db150e8b0efca8881541d9fda2cbcd8419aef2b0af3",
+  "2b8b53a3b829bfd7d887b4a113335d7be5215165982d9b9de3670f10ec7c38de",
+  "446fec88bda0568e7cff9e97112aa6d82de30de696537e747094727f4bd211ad",
+  "72f095fad1adeb5b0eac7eb12e02b5082495032f24ea0473b6dd319aa1e03144",
+  "2a34fa5238a4cba5642421404222db769553d0380ce3faa5fb4c0d26e91119b5",
+  "4bf328396ebbdf66a64270a49b13a4b55114d49073fc9ad1163d7e9af592a431",
+  "0d8f31827e209e5519ffbfca449a90b832bf9624e3270331ab717cd80c8e7ad6",
+  "9edb69a686003e5418b8a89fb1ea135c756866e9a4b936b87b9169cbd8b290d9",
+  "21a7f2bacaab13e792222b73796115f1044d2b7e7ce358127e2aa91914d2cd49",
+  "d0afd8c5204abed999d57baec71510547a1440835b77987ca41f13d01b141d44",
+  "fc3b7a6095b9d7c6bcde9d1d52738942535fd345f6e3625de3e534b539780a4a",
+  "f87d40454c9ffc5b145395a20e24e02cfe93b7bc2edc03368f3b44cd90982f00",
+  "c540ac923de9fe07a3ec705454d8b0bf81805864db03c4558080a6d62d64a79d",
+  "07453ad3ca81d1029623c264abeec7a99fd5b5638d7188975f401dbba630fce0",
+  "59d28b1960c77902cf225dd1b500352a27547a7cec542c5b8906ff8701015eb1",
+  "f36c1b2c493ea6f5e2d9d480f508c23e73f1541a7dd3302187e879896b8c2770",
+  "b32315b60f2e7aaa1a223d8ca02ab2ac32bc704a9bca4dd90e1d861f5fee390c",
+  "646584996706887e2a253b2f4485accdb1e0722844b3ccd05626c88f9abe7256",
+  "36f634b6f68d63086c899074e70c835a1c287d5be64f4bfb42016d28e6c6fce8",
+  "5525a48b624f1474a06ab7835beed969adeabcb4f22c14a1503e377fe0fcbdd2",
+  "b44b00f0ff0b6b2d9b82d55d10e3df9e8d9340fa91d33195258a4d457ef4a56a"
+ ],
+ "image_digest": "86f8889aaa78b4afaf44d82bb2c7275c07a0275d69796aff8233b73945119342",
+ "files": {
+  "states.npy": {
+   "sha256": "f86d80ceaa53c3f4250dd6e60e057b716090bc0bd3bd7992525cda5305014d7d",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "8d30c4c10f336ac669e7cde6a2ea4b33668a16bda573060b0d6efdf50e91a1b7",
+   "bytes": 368336
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "Two cups of coffee, one with latte art of the words \"LOVE\" written in one. The other has latte art of the words \"PEACE\" written in the other.",
+  "negative": "",
+  "seed": 3914784776,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "36457e0fe9c8f2ce114dc6c4c249b1f86aa388b0631cb36b27917fc85814d983"
+}

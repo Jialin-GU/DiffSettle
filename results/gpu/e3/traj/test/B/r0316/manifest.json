@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:39+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 316,
+  "text": "a cat coming through a cat door"
+ },
+ "seed": 1323027016,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.873,
+  "decode_s": 0.1011,
+  "s_per_step": 0.0291
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "28d54991d329b4122304fe44a4e624714d12d0ab66b5a49791c3ffebfb54b0fb",
+  "cf887c1c12f64f2f656b00796b76eb59aca6bd9707ffa67efb4562cc03ff729a",
+  "283b5479b637ba3647cb932a3d5b3aa01bfe2c096d719757728e5ca69ed08f29",
+  "5cf508974978b0e3d436bd35c049faabfb769a24d12e07690a2b1c6f84c33a90",
+  "06e337f663c001b844ee8fd162b7b84973d2fa664925eff49c8dd7aca821bb8f",
+  "2f09eccca774e769b6ca84f647d80d0ca3aef6c05cebbe320ad1a46c3e494246",
+  "ba16dda4bbccf269ffb86707a0436934a1f45849fd4dff0e1ebb42dcfdff6360",
+  "da30894ef6466ebd410f4cdf6ac0e8e48a4355b9f8430dc596cc8ab417428497",
+  "13d9f20ede65b3b696d8bd87ea5a650c465c84b8b6449b8f3be5ec3de3c50eac",
+  "0ea80e746567111cba1256a33de129ec28623e95203998035d7911f0a746bc9b",
+  "5fe017f601933e637f32ecb8e2c239cde71bd6e4aa912e62450c57db3f945f1e",
+  "dd1f69026c87633c48cbe5257b8a2401f8d749735c272f884d1e8141bdd18980",
+  "5fd6749092cd234d90a97bd4b49c9c64f309bd3d03df85dbb906713592d6c133",
+  "fb9830d50647c7a7aecbb34ac39f9b4bb323eed48dc96cadfa83b58b61ecc724",
+  "47a81cad4378dfbd3be6e9cb54700d6985b39c9108bb1bf9cbb5011c10a95b65",
+  "4bae8ed9f16ed3e688c3a7c072d491b2e750416d28045d8f47f4b002a071d3ed",
+  "c865695fb292831cbeaff921b759f825d754f94ac9de9f9666df7325472da3fd",
+  "564418b2f668373ba2174ad408af27643ecdaebea0a1350115dab67adc53d75e",
+  "c2b9ea5c5c7b13988340d1fe29f957f91054d9893c11e71e8ef26c623da23252",
+  "8a0ccbce69698f6e09dc7a0618669cb90dda0fd3251220bc23522fa076434f13",
+  "490440235c2589d06ec1319f1016081af5f7401b8567fcb38f1a88ebd9d70010",
+  "4cfd45506f7f9cf9ef879812c2221e3208660ee8ed09534ed71f4219ca784104",
+  "e9f71a49e64683c4caf5d8b367db1a790b7aedc2b5b91249e61146db83f845ab",
+  "2621bfc383f705aaa78539c98bbb7bfd5b25bde00405901b093d562f2267988c",
+  "8a775c3bbfbb3c2487ee571a795d10018bb724c965be06d56098544c662a22d7",
+  "a750cbfcf45a191293a5af05f75b8ae8c7762673c34caacea4868bd701b5f802",
+  "90a417929e1d71ce0b071289c1496723ab4bf6093260bc257de45ff129c28637",
+  "b194fa892ed30bd74b763538f5cc29b6d014ba1c6ee346faa94598b99be331fc",
+  "8880b0dfe28876a2b7e40876fbfb1360e692f6178bcd129bb1aece6bfc702159",
+  "3e086852a0d80854e5e02a4b47a4b17feb4597b261b2bc83bc06620de95576e5",
+  "d22a86f7d331cd3734b3628e6b40811e65b7b41d47b80b764c38eacd5ee2d57c"
+ ],
+ "image_digest": "883dfcc9fdb430f3223df36dda79e2ecb217235127373b4fc8a5ba618f992377",
+ "files": {
+  "states.npy": {
+   "sha256": "9e3f5ef39d437b01c32f75f67f03375de7b5c4aab498edb52b28a8fd20bea089",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "200b05af7043915b2541f47f99aa45f212a9b757819cfee100b1b4c2ba621b51",
+   "bytes": 400366
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a cat coming through a cat door",
+  "negative": "",
+  "seed": 1323027016,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "7ed8840653715eb99e49c150e044a95518e9948c5f45fdc17f450f7e9f35bb62"
+}

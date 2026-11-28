@@ -1,0 +1,152 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T21:15:22+0800",
+ "experiment": "e2b",
+ "role": "cheat",
+ "cheat": "skip_even",
+ "gate_group": "other",
+ "gate_setting": "skip_even",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "regenerated": true,
+ "stand_in": null,
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "gate_dry": false
+ },
+ "config": {
+  "name": "A-R(gate)",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "gate_index": 4,
+  "rank": 5,
+  "text": "a family on a road trip"
+ },
+ "seed": 666971742,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "gate_unit": "gate/sd15/units/other__euler_a__skip_even__4.json",
+ "gate_rel_final_latent": 0.6391183758477258,
+ "regen_rel_final_latent": 0.6391183758477258,
+ "gate_latent_exact": true,
+ "gate_rel_final_latent_reldiff": 0.0,
+ "gate_match_threshold": 0.0001,
+ "gate_image_sha256": "3c0dc4d9a8de6da6e0bb84b07b6639b0a4c6d761cdf417c1ee1f07e42250c31f",
+ "regen_image_digest": "3c0dc4d9a8de6da6e0bb84b07b6639b0a4c6d761cdf417c1ee1f07e42250c31f",
+ "gate_image_match": true,
+ "gate_vae_device": "cuda",
+ "gate_match": true,
+ "timing": {
+  "generate_s": 0.4586067199707031,
+  "decode_s": 0.08697700500488281
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "54a814d3e1ff259e2f187a6a1dd824d5b2ac78a7b2f4ad4d133cd34a0b8ddc9b",
+  "a9209ab6b7b1ae3fd73ff99855ecbc53e008a5a7eb1a91a2f8c3738dc3541f8c",
+  "d55f4e705ed00d3309b5a04cc391f917b4b8001b916e4c55a2aa841478941700",
+  "ef372e555b9691b57133034a768ae8228cba411fd56a83f8b275ca5a0e972701",
+  "4a12f754e4ffa3e7c6d581d52bb033272a9cea0c741601f4820039607bab7a9a",
+  "43b56bea216c8d33f91f2534350a3feec39f095f6b2365ad133813a5e7f0d147",
+  "a25db6d8e684c09e512672293cc64e030ce8fbc231ce87f831b7452e2126427e",
+  "ed4d940de027cc6a0202fb6d31af67fb7564fb850f3235640c52b3854ab66f25",
+  "8e34f913f0456e56b557a8c0ed89ec14e3346de198d219591cae0aa6aa75342a",
+  "542dd7921f56f2ad4fd067f9ac7184cbdceb1c3ac0ee2713ba16f1a2ac0ae8cc",
+  "383f52261391934460a7ad7796d61b7d1eabb50b6b711a313ebbec3a5e2a75a3",
+  "91077514093ed44f74b6bc49f00bf803650f83bb2d49c88d2f0a774e226f1616",
+  "10a232c3121b1141606b6fbb5ee0b4c5592ed15195fe0736950fc12f7341ed3d",
+  "504c62bb474aafbf460af025e9d392240425560fdc43d99ffa055985f56ca046",
+  "b0079632bfaa4bd303b39b6520ce2a4f0a3d0aff908d66bd71cc8ab25a93b8af",
+  "4b5413eb3fe5bfb375a18f509f5ca1bc00b7c6c85b377aaf37b8ed8b8bbedb9a",
+  "cd94924fb81cd2f14228c3555f8aee01f947a40795153dc97a6548c8a5fbbb33",
+  "08754f05451a8879e063d48a2a2cb223b4967161f984db2a13040792febf7735",
+  "b78eaa973aacea39d1b22303c8481a60f0bb3c630a47e1f02192026e9f071243",
+  "d9cd6edfad6009eaa4dfb4e55a8b0b6e9da90f79d79d79144c6d08628f9f65c3",
+  "67f2d0343e0e0579e9f1f43dcbebb34573b147d65411f3b3d1cafee3f944dfc8",
+  "d32f16fb8165a280a73fa6e0a19098e632b9ce6381642194491540d9a7ed63e8",
+  "188579d0d5b6854299f24b3355938dda21acf98463991990ce744fd5abdeaaed",
+  "8af20f6c26e8f3609273b738ea86b770b5a81d1fc8cb9bb2a65443fb524e8f0f",
+  "e2e4ab5c192ac317660ca2ad134a158355d5d787e5263a58b7ae98d249297fbb",
+  "12b995583574aca1f9bd21ed0bf9ce219fec9a1ea5984df0a8de1b87083059b1",
+  "4aeff171b67727eb737c8b4ef4ea7f78b83177ada5df856e05fc9a750e0fa65a",
+  "98eb6d7699ac6a9a718072f30e125838fd8c4bb40c0e8558c773d94d9cb1a668",
+  "e696f84d7bd2de775b1edf51aca20dafe26d1947726654cdbf2f84ab8072d297",
+  "5b3c0ed1b72f0b68cb992b2a94d2637bb18744ab86421587e55181eb484464b8",
+  "3cf9e4c228339a6aa87282f41f2896105d5b7f61012f870334f242ff1c717417"
+ ],
+ "image_digest": "3c0dc4d9a8de6da6e0bb84b07b6639b0a4c6d761cdf417c1ee1f07e42250c31f",
+ "files": {
+  "states.npy": {
+   "sha256": "991d44288dffd70739a65aa9ebba6b47fc0920e2423c96180b4d3e0af6839930",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "98371999b897570e552be987fa0529f072dfc14860b6a6533cb6537909dfa5ea",
+   "bytes": 559918
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a family on a road trip",
+  "negative": "",
+  "seed": 666971742,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "71d4273fe486d3e4251ce61756f5824b3e51ae11449b1c3a92dec935b45fc30f"
+}

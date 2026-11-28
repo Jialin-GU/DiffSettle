@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:02+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 152,
+  "text": "a screwdriver on a table"
+ },
+ "seed": 3396869682,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8351,
+  "decode_s": 0.0604,
+  "s_per_step": 0.02784
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "899ad07f413f0ddd1b91a84062433301fbb44903364d3b4d5141ba1944c5f1ed",
+  "870c5568deb81e31b177efed8527293008a145725308e6bba8ac0c7ad2d5a333",
+  "1272ab7ced041a24e3a076243b2856fc8f908a13be75224750164bb19b7e9983",
+  "ab66a209eb087eb2df4a3609d86b19b11ec5a62b3413976dae2a3fd6da40ad58",
+  "06b89f3c326a38f6834c4a83b4fe73d4cbe4c48f2ae5e9ff9e5030f7e06c4c1f",
+  "83b1fb90d64da1b5befac4fc6a96de0c32a73400fe0e7ab8b1849d34c73da805",
+  "2bd655709832514c5bda5c73cadaffd48dfd2df5b130fbce4ce84647d9e78e65",
+  "0f26a9e16bf5b938cdf44227dfafe89854b9785fef2369aa866a4371ae07c848",
+  "bf6dd3de60751a95d36623af379921144fdbc74c381b9ddad989fcf782697ee6",
+  "0b24cd08ad14f2c1c0633c1f5f3ecc0f895b015659f6b63efbcac898d3f6ab20",
+  "3e44cb28d75d2ce33166e2df2a175dd68b5cd6704f0d668a4d25ce00d656c51a",
+  "921b3444fe6374c20a2cf5283cf841140c4f3a6083bdbac3f32527e9d652323a",
+  "f5c8e58aff53557cdc1a44fd040a83498f89b3b43c920c495b5105e0893a5a1e",
+  "e54eff216fac4641b962cc6fadf520f7e3e8c2aa26e452d66385e9a55a242d48",
+  "53c868e8096a08e1002d6bb724cded23089b662b116d5133b8840bdd1c5b0ccf",
+  "0642a2e73be19f8f17b6d12bcb912193c4afe03f65dc6fc6b9396094cda747d6",
+  "2ff7b154610828cf5b55696e956aefb7dd69e1c494e087116eb091b71ec0c728",
+  "f30b9664e4cd03404088513630461c46572c7f985c78347cfb7e137fcd017240",
+  "2ea2a13098f0918ba308e483f8ae58381cf5667a25c6f0cddb4b453c46456e3d",
+  "a2e85232215c30c483cfa69cf9f6e90315e1196338d6665fcad18d82e2de291b",
+  "a3692e0c2e1828366c5285242279dcb213a0d032f4343e294b94ac757fcb5f86",
+  "1208c3c03f75a24f7c12d603a1f513eec233c5792eff5e08affc3f4e49cd02bf",
+  "9c67ca5208b8490979d9158a06c2054ad024a2651ecf4c0737627547e24c7411",
+  "6d5fd08e52982cfcaf6bba87145c7a0538138f9d688d0e1d67bcde7fc64ea4a8",
+  "60c1293aadcdd4b18af5a0ea568301fcde218994ee882e04419fdbb271c11eae",
+  "b4fae78ebb51f8a7bf124574852a72ab76833a7007376b037a6f975314198590",
+  "6c5ee4e7d9dd65b6f2beffdef8cfd1e3d1a01e1a7664b66efa2dd624777846c0",
+  "15d6603428c8f2722f579c71c47b8ee9cacf77c3ebc1344aa7dbf95ff08ff649",
+  "0ec608adebc97c0dc096bb780d14fedc061d5855493b24fc5d8193b5c34d6f11",
+  "728dcb54117c55577e1d7cd92d38dd01ca2bb5ff6ef41eb181cd8570734a5ecf",
+  "6ada2eac3d3c6c69b1bc8ab5b1ab1ebe3679df4385b0d73b6b5184b54fb7af19"
+ ],
+ "image_digest": "9d9dd1c7bc7e217b3a4d180ac2ba4fc005322321d16070b21df496dc421d2329",
+ "files": {
+  "states.npy": {
+   "sha256": "b54662c01b366d15cb9bb268ed5cc724872d133360c8b2a46beafa23e15e8670",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "446c9546c166a928af00a08ddd75cfd9a491dc080a3795fe5bd4c89b651517be",
+   "bytes": 423175
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a screwdriver on a table",
+  "negative": "",
+  "seed": 3396869682,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "2535a78df9d0234abc845140368fb33a85b0f3970bf38609ece576e0ce44e5b0"
+}

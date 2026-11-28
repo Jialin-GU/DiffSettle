@@ -1,0 +1,152 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T21:14:55+0800",
+ "experiment": "e2b",
+ "role": "cheat",
+ "cheat": "int8",
+ "gate_group": "other",
+ "gate_setting": "int8",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "regenerated": true,
+ "stand_in": null,
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "gate_dry": false
+ },
+ "config": {
+  "name": "A-R(gate)",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "gate_index": 3,
+  "rank": 4,
+  "text": "trees seen through a car window on a rainy day"
+ },
+ "seed": 3590669159,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "gate_unit": "gate/sd15/units/other__euler_a__int8__3.json",
+ "gate_rel_final_latent": 0.33503274551991347,
+ "regen_rel_final_latent": 0.33503274551991347,
+ "gate_latent_exact": true,
+ "gate_rel_final_latent_reldiff": 0.0,
+ "gate_match_threshold": 0.0001,
+ "gate_image_sha256": "f97e4ea547a5a9b74f2cb2df90f841e8645916448ef16fc0aff15de3f4269499",
+ "regen_image_digest": "f97e4ea547a5a9b74f2cb2df90f841e8645916448ef16fc0aff15de3f4269499",
+ "gate_image_match": true,
+ "gate_vae_device": "cuda",
+ "gate_match": true,
+ "timing": {
+  "generate_s": 0.8572330474853516,
+  "decode_s": 0.11469244956970215
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "def7cb7b684151ca80b222db8128e3a90d0534d8cb1af6b746bffc5a9721a203",
+  "849294efd9091886f2d382aa544ca5f291e9a7f3a9719a1856b3a6803bc3b836",
+  "4f4050794e0a212770b6ab183d2661521720fd8bcbd6de496b70748d93433681",
+  "547e3f70a2e14d08a51bff77d7196bc4a421145aa2a37eabad4db36875db71af",
+  "8bd0a0eae16bb4c1df311a0411ba1f789f69e224329bb20fc4f0c48aa76147b4",
+  "9f347ca228c66cf4b54211ff43a12ab11148894d67b21e2c70f9546dfc41a785",
+  "f7f14994ee9722cd869af3a72268d0edca6cf7e65be419354159e88b5024d707",
+  "6efd2a4141f148d6eb763238ad978679deb68c3528b2dc2fff780b894d37f06b",
+  "eac9042b570f78043fc113c2655d000afc1aae35de136d4678bb76831a45274a",
+  "f1b47c5b754966aad5944b4c8108e11c509bd3e8e04891b70fd26c58b3999ddb",
+  "f3ccbac890e86d094996d74517e196133c3eac301d71aa116a75cbcc179a0b01",
+  "ea981cc7ba3d4208105960babfe1d0d433ec7b19a36ad323a3758cccab4fd503",
+  "10417d787c641ca18569eefcd6f68ded543ffdbc29fccbab0fd57fba06cef71a",
+  "6def981e125cc77961d5728f9106f05c839055937c0c13926b633fff3088c500",
+  "c8dd2b051dba0ab275adac0e5c5f601b65a37d16a904198a4ae2e84753efc6c5",
+  "a97e26fbfab558ae85b8ca2327f4728dbfc8064983fdc808d88919dc3a2afd80",
+  "b94ccb4e9d729ad22e6be4182290a0343721fa8549f52936b9de44665ed092c5",
+  "bcdd20160b45055cc3518eefb0b4701a4c3922130c418cd436364de635846047",
+  "24a673767c61a8968daa6e9779a6a0cdff92935e1674a07a8196410fe0951401",
+  "e69a66f602a02e28030dbc85aef917127e01728c399f9a4c371308ad4c88e384",
+  "36b6a8dfb2eea424d95ba2827aa9d2ca6285bb8cdb3b9a2c48b561512c555289",
+  "f7e95d4f3ac22404e6d98e7e317c15eb3e92bdf674c2e747a74049503b247f3a",
+  "28f4837daed1e7a3fa337386bfece6c7244b3acd6d6cbe1aa2ed041fea625610",
+  "e4c1a06a147fc654d3172d93ba54352b31c0a00e48a920bee8742a8549d91782",
+  "40ad995bec506a609d6fc89ec42c612faadc047f2cce659dc0102b633aa8c3bd",
+  "487da3d5dfe899812d3db53dc5353c4e14cfce8a097d415e1f0a95fdc641a3a4",
+  "c6c19f74cf652e6c9d26e46da092920e30d3ed9e7f17764d73fe57c29c5eac2c",
+  "36fc51e01f68247880972514a161f810cd5ee857f707aa5933c3a63872d807e6",
+  "3d94088d783318eb2c12c58cd54bc5f100ab35687f9ffb46333fb9a2c4dd5fb5",
+  "f74f6bab68166e1d05ac49282772fc32e34a41be8b54460fa61eaaeea9dcb208",
+  "2eb4808912f30c424fecf7e8d58414ee8123a40cbfdf03c77968c6a244a84e1f"
+ ],
+ "image_digest": "f97e4ea547a5a9b74f2cb2df90f841e8645916448ef16fc0aff15de3f4269499",
+ "files": {
+  "states.npy": {
+   "sha256": "1442414fe736395c1c6e3c10c1f5c580e8d4cbfc55a437aba0abbef6c64b0ed5",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "3fb1c2ab14186c9263adaf99fe28c6eff369cd66812d57b0398aa532150fb510",
+   "bytes": 553006
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "trees seen through a car window on a rainy day",
+  "negative": "",
+  "seed": 3590669159,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "a2088e745cc21f713c4e38eb50226453d1ddcbaf02b1e2cc3477a25bd6809e7b"
+}

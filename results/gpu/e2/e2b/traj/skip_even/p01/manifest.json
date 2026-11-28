@@ -1,0 +1,152 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T21:15:19+0800",
+ "experiment": "e2b",
+ "role": "cheat",
+ "cheat": "skip_even",
+ "gate_group": "other",
+ "gate_setting": "skip_even",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "regenerated": true,
+ "stand_in": null,
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "gate_dry": false
+ },
+ "config": {
+  "name": "A-R(gate)",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "gate_index": 1,
+  "rank": 2,
+  "text": "a racoon detective using a microscope while riding in a train"
+ },
+ "seed": 3402301500,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "gate_unit": "gate/sd15/units/other__euler_a__skip_even__1.json",
+ "gate_rel_final_latent": 1.0274138244466389,
+ "regen_rel_final_latent": 1.0274138244466389,
+ "gate_latent_exact": true,
+ "gate_rel_final_latent_reldiff": 0.0,
+ "gate_match_threshold": 0.0001,
+ "gate_image_sha256": "ea4af0cabf5dcb9a610c7f94201609150adb99bd667e49f93e766661206aa399",
+ "regen_image_digest": "ea4af0cabf5dcb9a610c7f94201609150adb99bd667e49f93e766661206aa399",
+ "gate_image_match": true,
+ "gate_vae_device": "cuda",
+ "gate_match": true,
+ "timing": {
+  "generate_s": 0.45350217819213867,
+  "decode_s": 0.09579205513000488
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "52a59a62595a5e27ddd50b290c916255c0a19bbf55b31659a3f2cc1b133b92cf",
+  "db92c3f6dffe767d8698ce27087e21608839b427aa50fcef6e1322979e3c8ba7",
+  "7186320b3d1d74b727479edb68bb605bc821d8003ff59125dbe75355d554b671",
+  "6ee3e6af824d912d155a6e9fd4e8e3cb48ccc3608d2d5fef6dc4cf5b73b0ab71",
+  "7a72925e39c33e3509e02ec7bba51e9495fcb67178fcebd44c2a62d511020e85",
+  "8a64452aa81984ff2c976514c9a9ec165550f404c2796c57ced18d8366a8ac6d",
+  "fdf8b3d9cde8b2bb94ff22538625ab6924674e661fca10f2330387b41ef01bb6",
+  "5fe7729fee45c44e28ca4262e39224039319c6c86e6d7a6ab4da263a493e7042",
+  "faed2d368fa5925ecde36a15345becd6012b8901725b59819073f2d338e50555",
+  "8e5cffcc088cfc9c646f8c27d17d081de5c2479e393b5f51690df7ef70ee5fe4",
+  "30b2497a766234aec909c6e7603af9f6bdad8f5da2f77e7919bcf82b9a7c042f",
+  "35ae40c929d53bb0b3e324f3c9956a7acd6aa4f4daf8dadabf0f448455abe105",
+  "10bfe0a70956c799a90dc7b56952fed0f1ac197940918a6c28846aced636b39e",
+  "beea802f903c69400ac5eebddf68bbfb84f9d8360e81735086d4a2630692801e",
+  "00f844822fdaf814843a69bd07a1f082d74026cff75c7f17b916af5c73a411c3",
+  "d8a33002c57c92a50f1d77b07cc9f4ff2f0e002252a0fc2d8767e70d5fcb9229",
+  "6931d63c78ea4f606147a9dab70767db16492efa91ee044c2559351f45b79f45",
+  "d7583734bef4338f8d5ce2b13b4480dd1b3e3a7a4c748508d6d40c9fdade7e94",
+  "4e3fc824584b42b9e705c73ed4671a1c84bce5ef5a1bfd45f06998065cd9136b",
+  "8c41b795b456ab0e9256e8d5a2c123a99f4e142df5260ec991f5527f49bcce21",
+  "e9a7dee4e34e009941452a0ba54d9ed436d11f9814f205b662e09f428573128d",
+  "c58e91127f164f8b3e1be780818b3afec43e41ed803fe9cf8726e998dff098f8",
+  "64feb4d037253769a08378191f7992042ee2eb99e909c7d58d8102364a424335",
+  "848045d008c2858e601974e47ec1d9e7c53cf96036da4b43bb36c535ea83ede7",
+  "01a18cdddba5df4cdfedd319dd2d348ae868379c49eec373f6bb3c03753c7652",
+  "217e613cf94c44891bfb66d59907f9e1d4c2c1e93dbe6a17d965a5b1f8b59801",
+  "76c4a3f7cde56c2701c76d7c29e26ec16bd28e8851d11646f15392826e1fbbad",
+  "b06980929ae24f1a4ae15d1b6fa71b0088ed573ddd207ffebb054d4b8c77bbcc",
+  "62e1a82616b3434507523816779e40964906e3418042dc29dcfca144f8c22ec1",
+  "eaa805048f8cc743a2f2c2124620a4e70c0d0e95e0bfccee5b15902fa0b57f0a",
+  "5efc248568da5085204a5b5c5f586e4c60e205aed0ec963ff85ec19145d3b22a"
+ ],
+ "image_digest": "ea4af0cabf5dcb9a610c7f94201609150adb99bd667e49f93e766661206aa399",
+ "files": {
+  "states.npy": {
+   "sha256": "89f3bed91ea73cd9815992dd59417ba1243b872b3472e594cb922693ec069ec8",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "f414ceb10bb119a9080866960028bb3ee2bac091066f051e1f3171709a6c1c5b",
+   "bytes": 380165
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a racoon detective using a microscope while riding in a train",
+  "negative": "",
+  "seed": 3402301500,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "7894d4a742f1f895441e5521faea526a2d280d7b64a79831210af5017266ad40"
+}

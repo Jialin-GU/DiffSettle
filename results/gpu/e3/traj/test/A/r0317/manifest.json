@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:57:14+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 317,
+  "text": "a nerdy bear wearing glasses and a bowtie"
+ },
+ "seed": 3901776138,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8851,
+  "decode_s": 0.0617,
+  "s_per_step": 0.0295
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "4a341f0096563db60b1023c640923f5dbb3266c5d50a8b631fdedb7cb2f54a21",
+  "aaa8ad394a467ce80c2f294c04af4aefaa8f17268ee4b78b8e4d25216559506e",
+  "dcc3599cfaed7c835fcb35b406e7c072a494513f0e055af090c358fe08ddf373",
+  "40dd698b4ff84bdc67b144d9f2b53da3513ae121f78465b7e3c7108dbcecb268",
+  "a9e42e81ed0a168a7e927e72edf4106aaeca8f19a93df87befa6bf11c165c26d",
+  "7e32edbc0a297f260dcc916447f211307b51705bf01e7d38087dc908134b5903",
+  "c83e6db2766582a13b7d4a954f3cf5539c21739958fb9b39085241d797f61469",
+  "b1791272f2a0999b0b85e8836345bfe20f9925db7ad52e00f0896670ff8dec17",
+  "4ea42c78b581c4ef66a19f19a49571cc731603a63a5acc75eddfceeee463c1d2",
+  "3c61397d63dfeb9465ec784cb0e4a389e66725dce771573d62816679cbfc2ebe",
+  "a7d8ead21b75b99037e74fed06138d7b12742f2dd664d62b7d90f660579ae86b",
+  "066eebb7efe1488b1140a8228da276c67a57a4c569c586e4dcd6ce6fcd2af93e",
+  "d9070c32f148e11da66b531cfab52927ddfd7a2b3bee102ebc697e9c321775b1",
+  "117137d4d3fa4505b16009c028f76d419b0e597792a10c8bbfcc0e5ac8687f34",
+  "e5c092b7e052949eb5a52cc6325e0ec945943608fb8e91cbe249a01a53cab878",
+  "476e73c4a7b3887e6e96c1520599d6bcbf50ecb737a2ee86da2a8cd119cae5c2",
+  "6c91b97cf36571265215ecc09edfab581e6143609b331c0835244bc2f659a7b1",
+  "f5ee5e1711beaa7a97e16d88b920fda2930cee892ea8a2c57e609e3bae7487d8",
+  "ecf5b12acb94183ae3cff05b44c59856bee74a542893b8f3a291ebe2a8925bf0",
+  "dfdf0e9b1168c9a74da7b722042e94910c6179c150c8aae3a343583923b916c7",
+  "6811a6d7b393866bb8c229507c49f8eae0a54eb935f016949175adb660eea38b",
+  "0b7e3092a6317ca73443fa29ce949d88fc54793d7c23351c214fc3ff741ede13",
+  "e794805f2d383623c4fb14ff4947175172fe97b6b5349a8b60b0bd6bb61ee329",
+  "1897a5505eefbaf9f1b7e812acbb735fd79cf8ab1203362861b3b5fb31804784",
+  "b863ace9d59057e823458ba1f82ce5b1604c16f000df1ffad722a51a99b63d07",
+  "5071a2b7368c7198abeb70b90ca8a9daa6436c4f15b47cd41dd29cad1e5fba07",
+  "6a792049415bab9725c6397c4baf43501504ef816e7121344662935ea51c0704",
+  "4a6d86ebb2fa5a7fe58aeb120a4ae0efb430baf9093e16fe8f32ae73af9b62d5",
+  "2fbe5d5a34752f166007d469d1b342898417f100033a8318b08e4333c5da761f",
+  "e6290f497c8da91e4d69c2b3af5372ff920dc52778ab7602235d495d96e94aad",
+  "7d515333555b27e99b8923438e7beae19ad3debefcc628b22c162ce139ec7d9e"
+ ],
+ "image_digest": "08295ccb8643a404de7c5e8bf6aa1f3317f1ee550e582f53da277121e2f41ea7",
+ "files": {
+  "states.npy": {
+   "sha256": "cdb3466353ac1ca95d38288407420941f598e32ec72743dca7fb5dad28d40c14",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "111672af11abfad74e847dd2db0afd9c041ff1fef5dd1075fb8859e47e9e7ae8",
+   "bytes": 432861
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a nerdy bear wearing glasses and a bowtie",
+  "negative": "",
+  "seed": 3901776138,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "4a178aeb6deec9a73ebd30009d7b7135f589e5143eaebca227da8395bf90e638"
+}

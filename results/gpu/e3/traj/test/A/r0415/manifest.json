@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:59:05+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 415,
+  "text": "a piano tumbling down a hill"
+ },
+ "seed": 2233541999,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8733,
+  "decode_s": 0.0617,
+  "s_per_step": 0.02911
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "c221957cb8599837eb9f3422bbf71c1ec51da2499791c78749bb0e2a05217db4",
+  "ce453aece0acf1b50bc9117bfe80a4521878998f39bc2de19ce87aebccbc359b",
+  "522353980051b868db62d362f37be1a38781d8c2be8b117ae571600f0eb87367",
+  "70ac7b1a9bd74ccc8f20dc132f2c86f1c0069d16eaec700c67441f2d92f6f038",
+  "3c681ee727051a6dcb01cea39fd0ad84b3d7168f6bb50b1f077efb7955ac5b2c",
+  "9908eed999ed95cee480ea46efe16f257f00b7c499c3a1a9210d8ee39494b2d0",
+  "212fe94e009ef31f0c33bcde0cc5c55de5977a6c19dd1371828358bc01b4a49a",
+  "976736b1a2edc3522d77c651f8f696ee14bbba4fa9741b0219fa02821a3fbd5d",
+  "361f0ba89e2145edc22942c894dbe210a76b51505c7bc1888586ea89f6c78c2f",
+  "74b02411e3258a24ab2935222d2b851ce04a4806a5d510c80999d719e888b92d",
+  "33873c3860963142e00651327d81a60e0165c7db060be118719a75ba9dbdeb8c",
+  "5fc1348d7657dd9fff55e563f2e20432411d2856558bf971247b70eb56ca7d2a",
+  "2e0fccb20d2bacb4a165267009128f62bbada1573b20e6008722820aeb768ff0",
+  "1b5eee982ae8253828559e988e462e24a694cc9530227094e6a01724b951fac3",
+  "07bfc6a1f3a98762ba756df90de9728d6ab122515d6c933a4c1fe2aec3d5d1fd",
+  "b6217f72503a99fb37c4c68b86c783b0f171b45d6cc3515311e85413b7c7da20",
+  "4c96e6ec702c214c5afc1bddf5842ff1d7e8cce2f3e6271a0185a40e42d643e2",
+  "d8b9eb157580c199987c7cfde4bc1a01446b3ae181dcf67129ce8c4e53bbe980",
+  "23c17c05495d398b0b52468f68b890980f251f01adb36145c824e1feb2a7e0c9",
+  "521d347e45be6612c264b751db1cf5b08c017078802ea444e3f02c0f76b1245c",
+  "4fe9737c613d7feee499ffb0e2cec5e04fde3e5cb485dda52421b3947e75c932",
+  "0f3d5c39ce52921940deabc23eb29704182e73f1c06a8635e2928a5b0c32adc1",
+  "de9e07cebc135c50872b52cd0519d0dfce2db30ed996a04dc39cd213cf12466e",
+  "3f55553d56d309c936612816144eee9ccc38a1c0e2908cea325ccfd204ad64a6",
+  "83bd130265e88d2a14ca21904a67a22d7f04ff90cbec0f43b10d884091206a29",
+  "63909d4f23ecc76bb27be8a070fcdf48fd3ad57209d1c64285b8c0ee46e5d2a8",
+  "d2b73c5da2c4dc3397648cfadcde7cf4d12d8b2343e3e245b5b3526a7572a89b",
+  "d2f37d47a38964bfbf18d9ad9eb71d13b6f5c8ead6fb010e11b2671d7b3101cf",
+  "f84bd55f2c81aef07af2d4d6ed8841e75ad8854f274c9044c09d13692696a356",
+  "3870584850bcdf1d13aff6f72a12df2f3a620b4fc9b34fa57c75b85f0525dbef",
+  "69a9592fab0ffc921c284e7a8ff44004a7a129bb108f047ae647548ffe2b2660"
+ ],
+ "image_digest": "1f446d5014fc5d252674c516529fd4988d6c7eb064c55d41f1766162d7d83dfc",
+ "files": {
+  "states.npy": {
+   "sha256": "69af23e096364d3a0f14330b232520eeb47f686be4b6dae05b0a57e6c02fe00e",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "372cc629a44e58bdbee03c8d981fb04da6187923089c1c4152d98e4e9594cdf2",
+   "bytes": 634094
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a piano tumbling down a hill",
+  "negative": "",
+  "seed": 2233541999,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "503eb3f56512a77545eb0e63436f9172fc87190c40ca81c7f2db17233b432c35"
+}

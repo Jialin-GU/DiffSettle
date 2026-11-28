@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:56+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 250,
+  "text": "the flag of the United Kingdom painted in rusty corrugated iron"
+ },
+ "seed": 68510212,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8797,
+  "decode_s": 0.0615,
+  "s_per_step": 0.02932
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "61c43bfe35e898516d8d6380c5706ddc68b18b2afa7c16c93db4c3738fd2f9a8",
+  "191f307ab9d85ca759a7ca84eb6977268a56936cac77f3e42e6816bf98b66f71",
+  "e56754e9549e5252c85064612d7fb9a829bf5d44a1e4c21372b18e591c4bb9f3",
+  "cd3e29df125a075a669bf163f89c0fa470ceed0563a19cfdbcdcd406aa97d080",
+  "9f7483a28fe94e109a3322c1d037c3ac99bbccf4de9939a6e7b35c2bb5a4d6ce",
+  "985f917c44ac2fbc2320b1bfebf34c62a5f80393af7e893f4ef7c18edd5714f1",
+  "01c568eff8ba04bcd4727c4c0470ea9f1363953db90747b229b63500e2ae6cfb",
+  "2adb945c4ead6939b9a60043d9e57ba83023c73b30e24f9cf9d7b47e6c293917",
+  "aac4d9dc1f276553f9f7b3b7ab53238686ce96e0259708448d78a0a2764875f8",
+  "0235daa79b449c35de814eacb004f52f1276718a5c4825a8d5a860abd6e15075",
+  "c5e064557c73bc3141568e995fbed3ccbfc217d9a7993ed8631c1f24315f21b2",
+  "6c5420c658cb7d9540aecafe4927a2e682f0476264eefc3179686e514f887c7c",
+  "5c574e34c87ef12f73b5ed312f54e4ad9025d1cfe1eab01705f88c8e60fe6180",
+  "31d89873ad77e0af7d8cbfa507f388b2b61eb48eabf8216f1772bbc6226c8f24",
+  "ed95fbf85c6fac4b0736078efb9e787e24c2f35857ab23a628b8098cbcd2a6b6",
+  "03377112484df5a331ffc63507e6c63adcfb5770d60d2d7113ac69492bc05610",
+  "a192fead4862f075d2b4764fb9c06d1a3da552b61ff6cd817bb4b69631108835",
+  "9164a63e094fea2a7da9bbf014c172496595fd7fe5e40cede20d6be1d8e05bc8",
+  "e6ab134d9baf9e68254a293aa629703317d449ca6ff5b450ffd59f898d7d8c22",
+  "7d20bd2d57da95ea1b52b0c0c936d6b6e50483481cd5bcfd9bafa082e34036e6",
+  "89123b0d6b4399bb1267e45039f5142bb4916f3ea1159fed9b32df0eacc974ec",
+  "1cb33aa1905cfaa0054dd27645da56f871f4327e032df30eb6b6abfb972afb59",
+  "f2ee24834e3807fcdbed0a04136aaabe36743b43c7715433355588ac81f88d25",
+  "92287e83a7eba50e2412f55cc1e969ee6725b3ca57a97df84e14075582fb0078",
+  "6f42861fe4cda97bb23e7a3727822d35b3c63261058c0ea6fad095a2bb290794",
+  "85b3683953d1624445b73319fb22b77032d7d7ffef8314a04c36d4ae3f543f12",
+  "643b06140fe5013e1722e2a844b88962fca63808f1207d9bad7dc4674f4edfc3",
+  "1a9296feeb0c15bab8bcee6a612e6083d3569cf629fbd89869377b6610918813",
+  "8703de27b92ca2386ad970933b76bf9ad6350d43f6f0546a103681697c2ea05b",
+  "d0fe5f494b088a743fe700ba6be69d02fa4f69c29c04fb313b381895ac989b83",
+  "1400654ff166fb90be8df29721dcc5c8c81242cb96618dbb04c7add8e1f798de"
+ ],
+ "image_digest": "944bb79f5f4e2d885d4072e52cc8a4c9d24ad84abcf3ff6ab26a7005d40ee6cc",
+ "files": {
+  "states.npy": {
+   "sha256": "463842a498e2c819fa8cc0d950e67cfb534281066f41d3ebb91099157829eec7",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "ab058e65ab0294f45923736fa2d62eb745d926767ee923872bde0250b7147ec4",
+   "bytes": 479499
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "the flag of the United Kingdom painted in rusty corrugated iron",
+  "negative": "",
+  "seed": 68510212,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "6ca04cfcdd8ab906ac8403583df86c80d7d3beee1e1cdabd9d26261b8841770c"
+}

@@ -1,0 +1,44 @@
+[job queue] machine=B host=autodl-container-bp79n9ktxr-f2f7f16d start=2026-11-22 12:46:35 +0800
+[job queue] cmd: bash exp/queue_B.sh --env deploy/queue_B.env
+2026-11-22 12:46:36 [queue B] queue start: env=deploy/queue_B.env results=/root/autodl-fs/vgen/results repo=/root/vgen python=python stub=0 code=40ebdb408d18d3a8ba82b45834cf06977472198ef02005a1f8bfe7e63c0677af gate_vae=cuda shutdown=0 only=<all> skip=<none> force=0
+2026-11-22 12:46:36 [queue B] skip smoke (marker done)
+2026-11-22 12:46:36 [queue B] START prompts (attempt 1/2): python exp/common.py prompts --tsv /root/autodl-fs/vgen/data/PartiPrompts.tsv --root /root/autodl-fs/vgen/results --gate-prompts /root/autodl-fs/vgen/results/gate/prompts.json
+2026-11-22 12:46:38 REFUSED: /root/autodl-fs/vgen/data/PartiPrompts.tsv:1562: a field starts with a double quote ('"G I G G L E" painted in thick colorful lettering as graffit'); the TSV parsing would be ambiguous -- stop and decide how to read it
+2026-11-22 12:46:38 [queue B] FAIL prompts exit=3 (attempt 1/2)
+2026-11-22 12:46:39 [queue B] machine A's gate_sd15 stage failed
+2026-11-22 12:46:39 [queue B] BLOCKED gate_sd15 (dependency ref:sd15)
+2026-11-22 12:46:41 [queue B] machine A's gate_sdxl stage failed
+2026-11-22 12:46:41 [queue B] BLOCKED gate_sdxl (dependency ref:sdxl)
+2026-11-22 12:46:41 [queue B] dependency prompts__B reports failed
+2026-11-22 12:46:41 [queue B] BLOCKED e3_calib_produce (dependency prompts__B)
+2026-11-22 12:46:41 [queue B] dependency prompts__B reports failed
+2026-11-22 12:46:41 [queue B] BLOCKED e2_produce (dependency prompts__B)
+2026-11-22 12:46:41 [queue B] dependency e3_calib_produce__A reports blocked
+2026-11-22 12:46:41 [queue B] BLOCKED e3_calib_verify (dependency e3_calib_produce__A)
+2026-11-22 12:46:41 [queue B] waiting for e3_freeze__A ...
+2026-11-22 12:47:41 [queue B] dependency e3_freeze__A reports blocked
+2026-11-22 12:47:41 [queue B] BLOCKED e3_test_produce (dependency e3_freeze__A)
+2026-11-22 12:47:41 [queue B] dependency e3_test_produce__A reports blocked
+2026-11-22 12:47:41 [queue B] BLOCKED e3_test_verify (dependency e3_test_produce__A)
+2026-11-22 12:47:41 [queue B] waiting for e2_produce__A ...
+2026-11-22 12:48:41 [queue B] dependency e2_produce__A reports blocked
+2026-11-22 12:48:41 [queue B] BLOCKED e2_verify (dependency e2_produce__A)
+2026-11-22 12:48:42 [queue B] dependency e2b_regen__A reports blocked
+2026-11-22 12:48:42 [queue B] BLOCKED e2b_verify (dependency e2b_regen__A)
+2026-11-22 12:48:42 [queue B] dependency e4_produce__A reports blocked
+2026-11-22 12:48:42 [queue B] BLOCKED e4_verify (dependency e4_produce__A)
+2026-11-22 12:48:42 [queue B] START package (attempt 1/2): q_package
+2026-11-22 12:48:42 find: 'results/prompts': No such file or directory
+2026-11-22 12:48:42 find: 'results/e4/verify/B': No such file or directory
+2026-11-22 12:48:42 20 files in the package (B: B's own outputs)
+2026-11-22 12:48:42 light archive (everything except *.npy) ...
+2026-11-22 12:48:42 manifest (hashed after the archives were written) ...
+2026-11-22 12:48:42 43f8980537756ed8beacfa83bb40fc4b19bee81626d7bb23c959ea0984c32c6c  MANIFEST_B.sha256
+2026-11-22 12:48:42 97a15568ea1f5b7cfae29f935d826f92b757a578531117b5294edd819c6634bd  results_light_B.tar.gz
+2026-11-22 12:48:42 512	/root/autodl-fs/vgen/packages/B/ARCHIVES_B.sha256
+2026-11-22 12:48:42 2.5K	/root/autodl-fs/vgen/packages/B/MANIFEST_B.sha256
+2026-11-22 12:48:42 9.5K	/root/autodl-fs/vgen/packages/B/results_light_B.tar.gz
+2026-11-22 12:48:42 pull back (local Git Bash): scp -r <host>:/root/autodl-fs/vgen/packages ./results/cloud_packages
+2026-11-22 12:48:42 [queue B] DONE package in 0 s
+2026-11-22 12:48:42 [queue B] queue end: failed=[prompts] blocked=[gate_sd15 gate_sdxl e3_calib_produce e2_produce e3_calib_verify e3_test_produce e3_test_verify e2_verify e2b_verify e4_verify]
+[job queue] end=2026-11-22 12:48:42 +0800 exit=1

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:51+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 246,
+  "text": "a chopper decorated with the Stars and Stripes"
+ },
+ "seed": 2022440435,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8722,
+  "decode_s": 0.0623,
+  "s_per_step": 0.02907
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "16a3e1c219de4484132e1a9ad7086361d3fd72e76c54b1498fb5aa977a177ca3",
+  "264594f9df752c5f7e706824d5b95b23a6355c048d963ce07eaebd343680692d",
+  "a66e811ab4f942c6f62f1d3dbfc5a54a1001652d9c22f05b41a07b9c6d2e4ef0",
+  "0f107e5cdbc65a3e1177eae3da7dc8d00eb7d70f4e1dee14b8c8cec104e2615c",
+  "f4f81e13c7d3f7a862a2929b21ac93a65b87b2b025b22dc7ab194caff7212dd3",
+  "fa0d0d815ef6d5ecc63c3848c4f2c56766fd8b6b1aae4522b190aacc8dbc3e78",
+  "4275aba8c30b2795c339e26db39345f4358a010907db474ac8854607e84751de",
+  "53281a7fe5d6b243f42ddb07aeb6aea783d4ec14bbacbbc9060cc08e999a9874",
+  "f2c2057e3188b778db609f3bbc5fd433635426d5aa1ce6ca05fc415bf328a78d",
+  "2acadd6353f186bd07be3c7e5d05249950eed25bbe2bf56c9bae1b996e7dea0d",
+  "bea4c9cc4f8beef00cc460e66e0ef4c262b319f449efabf8e5c901611a12f701",
+  "9a52b20c3b593d4a557f10ae76a4589ddf4fc1cef47f89f04ed141f3e857cf57",
+  "3cd0595d0b9b9ef542ce0fda0e10213775354ca7ddf70db7d26e4f44bf4502a8",
+  "00640bf7b6752d348882f57c7f6f936d3bfd44b7545808246880e3dc90160f94",
+  "fc1c3ff6c56a5c1489d2b0a20d7bb6f6a19a4947e4d0f05fd3f20ca0818b698f",
+  "68669d36fb6fc83aacf8df3e7790634a0332f7337d54411aa3716d99cbd449b3",
+  "a4170553d227d0642252ffc7022fdae4fb81c530fd4b0fa268848f8f9ed83ef0",
+  "c1bcb902e1a25b4546bce3398c5fbbf0edb9137093c7f646e24a202494e65748",
+  "15f5b0bfdf275b6e6962ba2ffb98051c150b473d278cd394f612bd35093bdb4b",
+  "f50ffc938aba4fcb893aea61e36fb6105d705693c12abad56f5e1698c63d789d",
+  "0c00302795c003c66f8a8d2fa485e4e268d2cbdcc897b0345ef99452463c1bb5",
+  "f75ef3f35b4d14d719d2f004e2c3af9d14b8a844e6957f449566cb99c2755bae",
+  "ad10dda115471fc780cbd34fcdccbef39622568157e1ce21a6557e128da6e1ae",
+  "4b69bc6d3676a841ce83b61492062935980859adbd2b8df99088e975938081d6",
+  "c810e61444d1577f82dda369e935317ebf191e9d51714a8282e234f1029b7607",
+  "8e799e63ce8b9aee525f9f0abc8f407c82c7a53eab5893973e7cc7d9b185f1bb",
+  "6502dc4a3a53309ffcf9aee4255b7959f703e7e71a0e07c3042c206c05fc9b52",
+  "8daa41039d32574743e99686d86bc712137b6cb9b274c52c4c561d3b46f2b03d",
+  "4152124fb4646afd04f44137edb6709267c7d34252cc230f77d7e1955e7dce55",
+  "ee9ce14cd3ac89521e1ade941043e2aa311dd012b8e95cb0efd75cfc2d033eef",
+  "b598d114c2dc8fcf0c2c3e3567c2540c2f46513e18c468ff76426990a9288f8a"
+ ],
+ "image_digest": "f9ef9b4af9d3276874d311c282814c85c8bc4a39bdce37ca93c3527d14ebdc3a",
+ "files": {
+  "states.npy": {
+   "sha256": "0bb2a214ba29727f463a0cdb7f8afe56b2f016b57c9a931b1c88b5290e7ef314",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "a2f333f85ffd234cccd2c08aec75cb6ff080957e167004c5ceffb8f20d3e14a6",
+   "bytes": 416706
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a chopper decorated with the Stars and Stripes",
+  "negative": "",
+  "seed": 2022440435,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "64f619b609330a63a246cac72d0ab7b1acf6eee0485b807050fb4d4925bbd977"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:24+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 379,
+  "text": "a beat-up truck at the base of the Great Pyramid"
+ },
+ "seed": 1468094032,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8452,
+  "decode_s": 0.062,
+  "s_per_step": 0.02817
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "3821c3c30f97a7fc894146c8be46723c3bc6d373e6e561b56766b9b2d5279f3e",
+  "2145b79f3b8a0e0af62cd3104f8153cef31774c58cd859ca93b8d69f12982ef9",
+  "14d8af186fd7be834f726dcb368450add56ad2b3ea694faeafd7c499ed25de55",
+  "79b481340da5cba6f81e64eea43a5b92239c971aa0dc29146e6835dfcaf51958",
+  "f686fbdfa39285055ea19e83c24efebeec9998b8c4da19e3966be1540646af95",
+  "39be9cf9178c778648c9ad71fa14018841a1a5f54b2c726ae5a86c3f116cd7e1",
+  "84943872dd2b357bf7fceff058fded2597d41baec316e50349d29fdb84e4d068",
+  "349e8fe4d1c0f86782f47a77a287a8c58b51fd5df05e4bb4e506abc59f59f0aa",
+  "4011263534bf80867f082b58bb04c896b5b1b503fbee52b750c0bb94a2452623",
+  "49f9845f06bec3a6fe4ed2e311b47542647e02d87aff1291a23179bac851676c",
+  "30fec597e9e0b171acb2b5929b0eb87dc27b9588ccf6ed2c1c7a77f87afe79a4",
+  "f60d38d59eaa8ba9bc3f6f9e927aa02ac732b63ccd137fee9ee2aadeb31b3b3b",
+  "d25ce7c52acc29cd50da820f04c2fe1b737d28c1b43c2a6a2f58824350700138",
+  "3a0f3a9397298e9ce349da1cd24e84d6b16fada9291b65bacf3b45af6727556d",
+  "4cf039a0e78fba9f328723d920da4ca47f2edad4643faccf3652d3586f2fcfa1",
+  "4d5ac832f195b1c04a6961e30d1e1de58e0906e488afc52f79fcf942851a25d3",
+  "195a2bc03495d781975b997f793f09751b5568f4d0f527ca4f0ae7c1cb3f3fe6",
+  "59432ede7157f234e7649712bdb4a2b45863babed7a81bca72486cc188618298",
+  "ec6a1bb06e9b4d9e659f6dbc006e69e4d8fea6653d1bd17518c8899f3c0fa390",
+  "5cf0eed200aa807f47fbeb23e8c05bbcc0abe698b1135bc4acf613806105664c",
+  "5b5cd5b9c6a885b1a49167caf44aed96a05ee3063be58845e9ae977d4d892d06",
+  "ff7656ce6aade41ed5c0dac1cb5e7ccbfb91d9c20a92679e4c5a2b50a477a1bd",
+  "c1b661bd469965d4735a4a061a1f0076702cb8d0d349aa4e1abfec549e5601c6",
+  "1c0d71c374adff31833d354982eefeb78d9ce2480bf008bf066a8293f20370de",
+  "4bc9f8cd4b50c4f69f71d17075ec4eab62885b4c29bafc276f11eded95dfb3fc",
+  "aae9e16674ce59c2064e125d202b4d8ab07af120628004d624955d8f3410812d",
+  "2c47478b5995a1e4113243c83fb31be8f4d0e420bed650e5872c35f5f97ff714",
+  "88305a1701eec30043430607bb7c33f4be2d6715985f583894b91854550a323b",
+  "7f43ed4d7197fcf9d2fb66778bcf6fd08d245faad8182a290997c9250cc59e54",
+  "e5cbabf72870e197e1f089aed9e1fbbf1e2b13eeb15b9a0f1f6eecce70290347",
+  "f6156f44a6cfeddee094ae0d66ac7d75d52644178e7555601f80b3a6912458dc"
+ ],
+ "image_digest": "a7896e485b8508fac53f08764ff730a56f90bfd6306107cf297f2473a81ec111",
+ "files": {
+  "states.npy": {
+   "sha256": "75486c48633deae756f08402875f21dde47bc40e8252cf40fd4b5b1489a91f4c",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "04b2c99a39d5d1e4832d92ba4f754b4d99a4fea9ebbaf28719382757ba6eaac6",
+   "bytes": 438084
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a beat-up truck at the base of the Great Pyramid",
+  "negative": "",
+  "seed": 1468094032,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "1fd76e9c5617c2a9df83d1edf2e437a44fec9e5de2b2b4c147ffeb37bb240537"
+}

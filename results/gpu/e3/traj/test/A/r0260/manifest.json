@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:08+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 260,
+  "text": "a full pitcher of beer with an elephant's trunk in it"
+ },
+ "seed": 167801492,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8575,
+  "decode_s": 0.0615,
+  "s_per_step": 0.02858
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "6dce109a9f6296d48cbc3fccfc9062e291d1de202d3b153abe5c25cb1ecdee83",
+  "14b2ada79b69f2d4ae9bf5aa3bfc68d89b1b7ed12b2ee65b82889ccc9e2eab14",
+  "6e19642d59fbb5600568ef57a863dcca2c0bdc8a2e4c1924fc5f46f9b126d1bd",
+  "3a3ec9f2ef7f25749c98ed05eba098578584a8628849627f7ea8c5b433bbb9d3",
+  "fd41f2ce7330bab77f192c5d314df0fd8aabcf2a36cf82662f1deb3e61284e8c",
+  "84389e51be3b1d83f362c2786a3fe306710a39b4a9a2f68cbc8b3ab311572b81",
+  "2e5fba56cc1af95365d2fe927580e5aa51f64f1d1778c8725e8207672abf78ed",
+  "c3a562396fa234046119f8a650b27d5e40708c0bce0c47a9aa14d51f6aef7140",
+  "889eed1cf99210af45ee7717bb656a2481808875c5d1feaba660c747f10ddc30",
+  "211792f9935290857ecfba9aa52217d40196ca496b3795090b5003538838ab85",
+  "deda5a5c49a0de898f12eeedc8e8e11057ff665228ed59c9fa126fec4f72ba80",
+  "3e30738903f61d2bb9238345dfbf87c76e80b066fa18b152c83877de8cdcc58f",
+  "8e848745cf8437a71f6d3298b471cb0d110338a742b732e22b55d7a968cd52a0",
+  "ffc5f7d6e597d72af8c7f375087cc52580ad20accad8019a649010688e59b96d",
+  "787d7d722206a9e8da2de2c9f428edc72ed797c17ad12573c1b16f9912f883b9",
+  "22493e2061826937c4aa534b8cbb133bbfa23cd892f8e9e089b781c889f08c7c",
+  "80d5b33ece92d90d4e8be3753431de59a4f7b617c3033c7d9d47be51b0d14fb6",
+  "d3dbe0f6f65f35e4c58631221a9ca87abf36bcd1c77420b80814825cd1d0dab7",
+  "7409d95f4d9aafc523a291371e59894105def066691418edb14789fa7e6c06ab",
+  "899b749bf474cfc0255be59aa00e95fc23e5772454401de66d16ab1f24f947ef",
+  "68f3f56629ab56458153caa46d41fcca625bbc92cf5e98f892917b9cd4763df9",
+  "568a7603072f4bf5eb57f891a6d75ccc05db14d75c883109ec41a0e4e5df8156",
+  "a474bec7c30fda4ab77ed1209aae4735f6329c6d2ce98a53b93dce4751dafdf0",
+  "a872600e46931b2036fab418b1a4ea5d40742ed1490633c02482b6685c6daf9a",
+  "fa3b6deda1118ff37320d9107f03d1e018402b4577de70fc20d7786e2e895d8d",
+  "343efda96f8d7391703416dc0a52b1f4ba4379a25e483e4333543fe10ee62d1e",
+  "8171d17611dd6365d1c18c7b5a9fbbd013ae4397c5a528ec2620098c8c42151a",
+  "861702b3831a0e744801e0c57c0e7b93c86062028f81aafbb84a38be0bae630d",
+  "57be85921685165904dc7c5949db57e655b5a85d647dc6db6c11b6ff46fc40c9",
+  "4fb6cc995257d31e2b194f37977bbd3cc418a22722264adae462b2529642c19c",
+  "9eeecceead2ed5416c67c7d305c89505837a467e3aed7f5fc225888807c65a8c"
+ ],
+ "image_digest": "5ebfab39cfbc9fd087ec29ef4733b1733ddc7707f044c5a5ba49e92faaa5029d",
+ "files": {
+  "states.npy": {
+   "sha256": "40dc1f7ea895c1228b99a8395e56642b60942b4e6eeea73ef1c8568658d8cd4c",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "da6b085cc92cc097d9fc11cc2906a9910af6eade71f7004bc5d15dba6e1342b0",
+   "bytes": 405202
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a full pitcher of beer with an elephant's trunk in it",
+  "negative": "",
+  "seed": 167801492,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "3eefe127d50ef379135add796890ba8928f8e52355aa87587c9d636d08a6fbfe"
+}

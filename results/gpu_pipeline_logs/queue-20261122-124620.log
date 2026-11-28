@@ -1,0 +1,85 @@
+[job queue] machine=A host=autodl-container-94c04983bb-7c772eab start=2026-11-22 12:46:20 +0800
+[job queue] cmd: bash exp/queue_A.sh --env deploy/queue_A.env
+2026-11-22 12:46:22 [queue A] queue start: env=deploy/queue_A.env results=/root/autodl-fs/vgen/results repo=/root/vgen python=python stub=0 code=40ebdb408d18d3a8ba82b45834cf06977472198ef02005a1f8bfe7e63c0677af gate_vae=cuda shutdown=0 only=<all> skip=<none> force=0
+2026-11-22 12:46:22 [queue A] START gate_prompts (attempt 1/2): python exp/gate_run.py prompts --tsv /root/autodl-fs/vgen/data/PartiPrompts.tsv --out /root/autodl-fs/vgen/results/gate
+2026-11-22 12:46:23 Traceback (most recent call last):
+2026-11-22 12:46:23   File "/root/vgen/exp/gate_run.py", line 665, in <module>
+2026-11-22 12:46:23     main()
+2026-11-22 12:46:23   File "/root/vgen/exp/gate_run.py", line 635, in main
+2026-11-22 12:46:23     sel = select_prompts(a.tsv)
+2026-11-22 12:46:23           ^^^^^^^^^^^^^^^^^^^^^
+2026-11-22 12:46:23   File "/root/vgen/exp/gate_run.py", line 99, in select_prompts
+2026-11-22 12:46:23     check_tsv_unquoted(tsv_path)
+2026-11-22 12:46:23   File "/root/vgen/exp/gate_run.py", line 83, in check_tsv_unquoted
+2026-11-22 12:46:23     raise ValueError(f"{tsv_path}:{n}: a field starts with a double quote ({field[:60]!r}); the TSV "
+2026-11-22 12:46:23 ValueError: /root/autodl-fs/vgen/data/PartiPrompts.tsv:1562: a field starts with a double quote ('"G I G G L E" painted in thick colorful lettering as graffit'); the TSV parsing would be ambiguous -- stop and decide how to read it
+2026-11-22 12:46:24 [queue A] FAIL gate_prompts exit=1 (attempt 1/2)
+2026-11-22 12:46:34 [queue A] START gate_prompts (attempt 2/2): python exp/gate_run.py prompts --tsv /root/autodl-fs/vgen/data/PartiPrompts.tsv --out /root/autodl-fs/vgen/results/gate
+2026-11-22 12:46:35 Traceback (most recent call last):
+2026-11-22 12:46:35   File "/root/vgen/exp/gate_run.py", line 665, in <module>
+2026-11-22 12:46:35     main()
+2026-11-22 12:46:35   File "/root/vgen/exp/gate_run.py", line 635, in main
+2026-11-22 12:46:35     sel = select_prompts(a.tsv)
+2026-11-22 12:46:35           ^^^^^^^^^^^^^^^^^^^^^
+2026-11-22 12:46:35   File "/root/vgen/exp/gate_run.py", line 99, in select_prompts
+2026-11-22 12:46:35     check_tsv_unquoted(tsv_path)
+2026-11-22 12:46:35   File "/root/vgen/exp/gate_run.py", line 83, in check_tsv_unquoted
+2026-11-22 12:46:35     raise ValueError(f"{tsv_path}:{n}: a field starts with a double quote ({field[:60]!r}); the TSV "
+2026-11-22 12:46:35 ValueError: /root/autodl-fs/vgen/data/PartiPrompts.tsv:1562: a field starts with a double quote ('"G I G G L E" painted in thick colorful lettering as graffit'); the TSV parsing would be ambiguous -- stop and decide how to read it
+2026-11-22 12:46:35 [queue A] FAIL gate_prompts exit=1 (attempt 2/2)
+2026-11-22 12:46:35 [queue A] dependency gate_prompts__A reports failed
+2026-11-22 12:46:35 [queue A] BLOCKED prompts (dependency gate_prompts__A)
+2026-11-22 12:46:36 [queue A] skip smoke (marker done)
+2026-11-22 12:46:36 [queue A] dependency gate_prompts__A reports failed
+2026-11-22 12:46:36 [queue A] BLOCKED gate_sd15 (dependency gate_prompts__A)
+2026-11-22 12:46:36 [queue A] dependency gate_prompts__A reports failed
+2026-11-22 12:46:36 [queue A] BLOCKED gate_sdxl (dependency gate_prompts__A)
+2026-11-22 12:46:36 [queue A] dependency prompts__A reports blocked
+2026-11-22 12:46:36 [queue A] BLOCKED e3_calib_produce (dependency prompts__A)
+2026-11-22 12:46:36 [queue A] waiting for e3_calib_produce__B ...
+2026-11-22 12:47:36 [queue A] dependency e3_calib_produce__B reports blocked
+2026-11-22 12:47:36 [queue A] BLOCKED e3_calib_verify (dependency e3_calib_produce__B)
+2026-11-22 12:47:36 [queue A] dependency e3_calib_verify__A reports blocked
+2026-11-22 12:47:36 [queue A] BLOCKED e3_freeze (dependency e3_calib_verify__A)
+2026-11-22 12:47:36 [queue A] dependency e3_freeze__A reports blocked
+2026-11-22 12:47:36 [queue A] BLOCKED e3_test_produce (dependency e3_freeze__A)
+2026-11-22 12:47:36 [queue A] waiting for e3_test_produce__B ...
+2026-11-22 12:48:36 [queue A] dependency e3_test_produce__B reports blocked
+2026-11-22 12:48:36 [queue A] BLOCKED e3_test_verify (dependency e3_test_produce__B)
+2026-11-22 12:48:36 [queue A] dependency prompts__A reports blocked
+2026-11-22 12:48:36 [queue A] BLOCKED e2_produce (dependency prompts__A)
+2026-11-22 12:48:36 [queue A] dependency gate_sd15__A reports blocked
+2026-11-22 12:48:36 [queue A] BLOCKED e2b_regen (dependency gate_sd15__A)
+2026-11-22 12:48:36 [queue A] dependency e2_produce__A reports blocked
+2026-11-22 12:48:36 [queue A] BLOCKED e2_verify (dependency e2_produce__A)
+2026-11-22 12:48:36 [queue A] dependency e2b_regen__A reports blocked
+2026-11-22 12:48:36 [queue A] BLOCKED e2b_verify (dependency e2b_regen__A)
+2026-11-22 12:48:36 [queue A] dependency e3_freeze__A reports blocked
+2026-11-22 12:48:36 [queue A] BLOCKED e4_produce (dependency e3_freeze__A)
+2026-11-22 12:48:37 [queue A] dependency e4_produce__A reports blocked
+2026-11-22 12:48:37 [queue A] BLOCKED e4_score (dependency e4_produce__A)
+2026-11-22 12:48:37 [queue A] dependency gate_sd15__A reports blocked
+2026-11-22 12:48:37 [queue A] BLOCKED gate_analyze (dependency gate_sd15__A)
+2026-11-22 12:48:37 [queue A] dependency e3_test_verify__A reports blocked
+2026-11-22 12:48:37 [queue A] BLOCKED e3_report (dependency e3_test_verify__A)
+2026-11-22 12:48:37 [queue A] dependency e2_verify__A reports blocked
+2026-11-22 12:48:37 [queue A] BLOCKED e2_summary (dependency e2_verify__A)
+2026-11-22 12:48:37 [queue A] dependency e4_score__A reports blocked
+2026-11-22 12:48:37 [queue A] BLOCKED e4_summary (dependency e4_score__A)
+2026-11-22 12:48:37 [queue A] waiting for queue_end__B ...
+2026-11-22 12:49:37 [queue A] START package (attempt 1/2): q_package
+2026-11-22 12:49:37 52 files in the package (A: whole results tree)
+2026-11-22 12:49:37 light archive (everything except *.npy) ...
+2026-11-22 12:49:37 full archive (with trajectories) ...
+2026-11-22 12:49:37 manifest (hashed after the archives were written) ...
+2026-11-22 12:49:37 7d36e540bb251105a0f12394bc69586d8a749a370f5e9c848326b21a96d1390a  MANIFEST_A.sha256
+2026-11-22 12:49:37 3b7ba7644031e9d9fcfd04620569c28fa3d4a440f5014ff9dcfdb2284e3410e2  results_full_A.tar
+2026-11-22 12:49:37 19d0d00a1a04451ca2cdf4822ed9c916b1952bb7b5021d42dd76abec0bc3cf1f  results_light_A.tar.gz
+2026-11-22 12:49:37 512	/root/autodl-fs/vgen/packages/A/ARCHIVES_A.sha256
+2026-11-22 12:49:37 5.5K	/root/autodl-fs/vgen/packages/A/MANIFEST_A.sha256
+2026-11-22 12:49:37 170K	/root/autodl-fs/vgen/packages/A/results_full_A.tar
+2026-11-22 12:49:37 25K	/root/autodl-fs/vgen/packages/A/results_light_A.tar.gz
+2026-11-22 12:49:37 pull back (local Git Bash): scp -r <host>:/root/autodl-fs/vgen/packages ./results/cloud_packages
+2026-11-22 12:49:37 [queue A] DONE package in 0 s
+2026-11-22 12:49:37 [queue A] queue end: failed=[gate_prompts] blocked=[prompts gate_sd15 gate_sdxl e3_calib_produce e3_calib_verify e3_freeze e3_test_produce e3_test_verify e2_produce e2b_regen e2_verify e2b_verify e4_produce e4_score gate_analyze e3_report e2_summary e4_summary]
+[job queue] end=2026-11-22 12:49:37 +0800 exit=1

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:28+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 278,
+  "text": "A robot with a black visor and the number 42 on its chest. It stands proudly in front of an F1 race car. The sun is setting on a cityscape in the background. wide-angle view. comic book illustration."
+ },
+ "seed": 3875544110,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.859,
+  "decode_s": 0.062,
+  "s_per_step": 0.02863
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "1fbbf0f64d59fb08585739aa23ca2b3f71b0ed87d2cbe97d6dfcd17eca09d591",
+  "1f20c4304c540bea0be79b149acf48a59aaf29ba7e4fce5f7490a7afed3c9794",
+  "7b1c64aea10033d2ed4bfaed408ad9942611852bbb55bf6af436756942ab7cde",
+  "01a04c998ae761556c6e64aa929070e9046690682aaf772f53e997d07498a281",
+  "e3ca1323f933abfbcb6959398cff250b1034b56623ae9868ed5572c6b8f36c3b",
+  "443d9cdfad8083a5e41990c361e5d29e12963f3ecf232d3640a4948ff6375ba2",
+  "f05389d0952f236097c2edf5af5ff5fd272f462839518395c9ffafec11b30098",
+  "48cdb7936507b24d6c95b2580ce4b696e8db4b5cda30b302bc00e83be5e2f799",
+  "a04106d91a55b308f4025206de5176c9b1d3aeabe05e4ef942a72e8edf73f53c",
+  "62f3c24776f19d420ece80445618c5bae0bec38a5e6dee0fcbe86abdb176bb3b",
+  "a15bf65c42e7dc696ac051188eafcc29aeff986bba43d397fefa3f41359428c2",
+  "d99ea7285072aa87d3f1e446c4618deb81add91230adacccf50495f014c6e43b",
+  "9ff4d74892a3eae55993fe30f9293fcce69a6e9922f419a7e50b296a89cd1318",
+  "31cb029aac52717e103331154536726496245bc0c16935da780ece6187bceb12",
+  "e0d5bd6bf1848504900aef066c35083a272e36e2486ef2c74147d1741cf825f0",
+  "196e63e04104927139f41adc7d27b0102b8ca0f321182075371ae23787a03733",
+  "18f87e7166c7577f673b95efdb3bcf5b01f28bd36b97ae4cef21f5c061ee3266",
+  "2178f95bf4ec05b09700622465f6ddfa828a91ce2b40e830c006e722bfcc799a",
+  "9b910a92074e9c067ddb18db58b019384d31f31cae49b944ce7ca3cf0af25b10",
+  "f6079a5c06348324a3e1e10f72396df9b9228e8fd489468bd51989c94ef06e27",
+  "e77bfd6bd83d117a6a8cdc8060b4bca0b7a7f1b8f858ef781bdc32f540cd02ef",
+  "b03a8516bad91ef9a3679e7b350cbaea709ea2b79155f792aec820a96c43e49c",
+  "84bbb87fddd2bddd0097e2befa164268b52586d86fda0c7d4d08e84ff010d07a",
+  "b13206e608baad927fd32498becb9da17acd947d89beb4b7044544dc0b0ad729",
+  "a6e0119007b8a84bd99fe1adef363c518092605f8654d1ef3432c36d85051834",
+  "b4c75d84f42c76d18b01f0e79c4e0122922092bf251cef7bd81ae4e16e5e2330",
+  "e1137dec7f56e6e116a83a0abe8abab6db83c7330f65037eb0a19a9381531dfe",
+  "0c3ad63aa75a9246928448d57b383e30a5c12da3aa0345db12ae130b54623822",
+  "f50587b7c3a25bee8f8ee9fa19d155f17e56352420cfe19e4ea4ab93c1ab09b5",
+  "cdd93bd61897f67343c9d371ab9badf12cc18a42d70986d877c14eca60652a00",
+  "a1f4bf0a002c21a150722ef9429497b06edfee5ed5e0b0f8e9a38eaa3197950b"
+ ],
+ "image_digest": "53e91c3a93aa7269d9b35eb70f30b57e435a233955f25dc94b64cc54232a5959",
+ "files": {
+  "states.npy": {
+   "sha256": "5ad95c54c6340423adb339f54b989637a5e131128881c9d237a9e68ad5c76577",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "23820685b08478a1794a159f4d004d263a644d2da26df5ae0c9e7412103c6329",
+   "bytes": 327207
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A robot with a black visor and the number 42 on its chest. It stands proudly in front of an F1 race car. The sun is setting on a cityscape in the background. wide-angle view. comic book illustration.",
+  "negative": "",
+  "seed": 3875544110,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "6f8a0ca62860b0d846ae4f104f480f97d1463f1701b1d30a4b8657fc0679cf58"
+}

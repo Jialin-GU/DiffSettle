@@ -1,0 +1,173 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T13:18:16+0800",
+ "experiment": "e2",
+ "role": "honest",
+ "split": null,
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-bf16",
+  "settings": {
+   "dtype": "bfloat16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "bfloat16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 442,
+  "text": "a cat reading a comic book"
+ },
+ "seed": 2650114019,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "timing": {
+  "generate_s": 0.8917,
+  "decode_s": 0.1013,
+  "s_per_step": 0.02972
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "51b37b3c53293f258b6c8b7d1a5ab1147404fa3fe3823fce025ab6955fecee91",
+  "b90ff5df671f8f9d185bbc52de7e784c78d72a618087f6af78ecb4b8d2e9785c",
+  "3e8cf8d8578b988f7b3c895c2ce8af4182533c5437a0a2e074cd89e9b1a1d9e7",
+  "75d234c5d864e8255d3b33aa1e047810ff542152057c7ad57f9e35359561933e",
+  "c6f34e36d14202501fd2a5cdcc959da2fa3a78b56f267b7c3feb775a74338fe9",
+  "b7a61c7d0558c88c88bb4267c00fd25a1b5a56477f9ad4a54d12ebca63e8ba14",
+  "54044d004c20bae52401ad8690addf4d419778575b213e9b386e114287567735",
+  "bc86fbad475a2855e9b5b5d2eed33357099e84d9e11790b2d860b49fcaf966b6",
+  "6741fe7c01a07ea32716cdd417c2a1f43cb265426f5dcc35bf9006e2439322ee",
+  "ae58dda0f4d11fa8875d52a5c698ecefe94575c51edf64c37e74a18c044d8720",
+  "cc45efc82291c90c629b1a6bdd2eb13943bad2c361708a9c2084231a07974c14",
+  "b6d57d7091a0e8a9295a76596e60a69f0fc61894ed991c083341c4b9a2a75163",
+  "62d058df209dbbc8c67f0d3f3cfe5cef512a44f44f1450f5db2f26b70bbc050d",
+  "6ebe3c7f41f57b27cf1b4407389e2027352a4382fab3e6c8b986f88036049317",
+  "22a16907127468969ef9d666585a949f975313980eb73d9c29c553dc8ea8041f",
+  "d6628a38f533714ef476126874181100b62bd82557f078e34f2d6fcfa9b00177",
+  "42a41f73731ce4031316c91ec97575091c156759f2e70c19523f105002a30d46",
+  "cf97f26cee6f420452a62390622054ba2a2ffc8b61205decb5dea17820fd5a1b",
+  "29501bc527dd64ba6ff7f83b78cf891b9bbd083576490d2972fe046c72a9ae5c",
+  "cb296bd0d8ec68f80c67dc8d710e6f3c8df2b97af6254c3ecc6d0aac0e19300e",
+  "3a2274125e6908faa6d377e46f94ca341d38387e8e57528a01d478f6998a76a4",
+  "d988d2eee9e8620d0e70abfe98af04d392eb252d8a7cd452a1f1380ad889af22",
+  "7cd389ca9331e1b9baa34f53c8f51f87b9dfd427636bd4a2e25952bb9d5e1b19",
+  "62b4789e6673573131148971ef0bb64325c3f5df93bcb124c5cd6c7d220f9b34",
+  "f03a2ccbaba67acd01ab5e4346ca9aa8a04596105ba4d0a2ece6d8042b70481f",
+  "f6a7190d4f665e2c958aea05c7e12cdbcfaebdcf510eb8522707ded10e6ba6c1",
+  "49f53f896bb49ac5fc378c8a361ec7caaaf746469f4e4cd524d3645412f3e677",
+  "6609569e214f85b83afef6a5a1b91e8b70f4e55051f4a8464be74f18357072de",
+  "a78e85446b06fd0b0d849bf5dd89f4f099f0305e537f27a42cf109aad456e24e",
+  "2f9cd66c8d5cfcea29d8b98073956c22c8473b10e47fffb87a28ca2079dee92b",
+  "e72cd583d5233ea93b4a69ac8884e769dd7b65d7173ca87c94e37d7773034217"
+ ],
+ "image_digest": "812f7c64bd5f3f53e2a91391dd249f8e8d45aa0efb22c176871bdd8bda78dd5f",
+ "files": {
+  "states.npy": {
+   "sha256": "897f46fbc15f72bc06cf326ea84534a61ed2035d483b693b52376a9fa13bdd90",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "257779d5a0ab731fc6ee6a970889e4ab1b170b1341cdcad53bc08704016baffe",
+   "bytes": 399294
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a cat reading a comic book",
+  "negative": "",
+  "seed": 2650114019,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "f72279ae0b031a29a9ab2ee5738e489ee9bc088f567214a07dbe7a5d17d8caa9"
+}

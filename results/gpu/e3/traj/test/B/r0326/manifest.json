@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:51+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 326,
+  "text": "the grand canyon"
+ },
+ "seed": 2108836022,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8666,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02889
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "c2b872ccd7aab3086f78153027e93f41d130a9e0183e67c5eda1d04bf6fb73d4",
+  "2d8264293aec2a76868c13d102eafe850a5ec80cdaec0760b9583126da4ca52a",
+  "a39cf051022f1a038c7c0e7c6dcef19239206eaccdff7419735395a672190bd8",
+  "e5351ede4300b5053d117807b8c50a546dd90f81d038c7b31c1ccfac20b3cee2",
+  "813198e703aa2141a6d5d9fee2299e77e04c2cb8952355867e09ce144d8f70ba",
+  "e428c3e76012cbd1168c75aa543673d09bf08c1fa63bd4464c6aa4f9ad687fa2",
+  "6da6d5e4dc930ced36afb5d44abfd3a4ab8889dac8cc6cadd8fdd22a7a224755",
+  "f881e0a9acd5d63e23843e283c9665925db66cc717e76635f83633ae79d42752",
+  "6468d77aa424d2c8d81a441cc865dda156d07d965b00fa75b4161cd6804c6c9b",
+  "b937b0ed2d62a4d7422a23a07610052d46a31d8e0a160057c27098e01facd0f4",
+  "6d1c6fdeb9372ca0f3e3d5d60722b1b38a61876b32a5c16021bb5c0281cf73b7",
+  "7717a15b2973b1a2e15aa1eb80d28dc1d94aed996608d64242ec2b41c5fc3df0",
+  "811f3dbf234783753b2f6dc23fea141df7c929eb5bda6c49e0d1df000798a2f2",
+  "f523b0b39d830b0acb2ef495d3a3dcccafa0bc818d3368782ee3ab618b05995e",
+  "f531ac01e003fa9033ef58e06fa57c545ce7be1a4f65aafee614c3c6c09a6315",
+  "5be7cc303f5937cc4a1b9bf9573adb458ffb9001c106e614687123639d65feb3",
+  "8ae92255be8dbab932cc9a57a56eeeae18fce5b59b3b3422615c89cd52cfdf5c",
+  "22cec32ccef6f90fb539b48a725124401f325ded62c4c5cd41962888f2bb008d",
+  "e646acedff657757ee402bfc391ae48fe257324e8d721921adb761551a17d8d9",
+  "acc1b7b862ecc0842bca5046451a9958c6f1dde0970b5f6cb6efe424539ae84b",
+  "d762f85c102d54737598658bd6741529a2ca7ba66a1c564d1923c8ee6a42e365",
+  "0fa1d151c9dce3d6095ac866980a7f2713d4ec574faedaec5588b87807cbfa9b",
+  "cb99f9d112bbf9bcdb93a0421bf3a80c6fbf74a7f50b12e32c315e0de3c43d1b",
+  "e0b9c48dc6d73980d742ad19dc61476b89b85d754c31a81e6d196d6ee67453df",
+  "d15e5359fcb8985afc238697c7db90bf21e6bc1a09b841032270b7b536932afd",
+  "f4fa6ed79eafe05a78b3d6bd9c8ec82f2f86af4729f9d246f6c2c9d46e9028ca",
+  "8f4584cffffb2e827cee0ccd67bf8838f24b6bed32379c309942516a9ef74076",
+  "1bfce9c892403808c60345f7b941e46a7bc37d894805d1355f446b48829aabe0",
+  "b65ea9b7a267f980cb00494e92700a8161531d9962a0539a4f8d42069254e64c",
+  "b9e164c39175b4b0a509a31fa9e02c1c6f46e2198e74daf4845851515aaf64f9",
+  "1cd37492a199064be6544f156f3f1f63cf60968de9de64dd5c2d5bdce6d3781c"
+ ],
+ "image_digest": "8aa037eaf88ef0175fd246971a428da21f5677ab6a1f6c78ba639f0c29a9b481",
+ "files": {
+  "states.npy": {
+   "sha256": "db93efefd178d2a30dd66076db275be43e2ce63af3d94c1550d71e489c7fff60",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "a72a5693397308a0db5c2df39abae8e981aaf37e70fb69eecb0ad075cf0cfe5c",
+   "bytes": 569079
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "the grand canyon",
+  "negative": "",
+  "seed": 2108836022,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "1ebd4d08dabeb89117e60916e97ea29c1da24a42b7371ce8a49b9a368e41532d"
+}

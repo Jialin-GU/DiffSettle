@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:59+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 253,
+  "text": "a palm tree forest in front of the Kremlin"
+ },
+ "seed": 4055652643,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8774,
+  "decode_s": 0.063,
+  "s_per_step": 0.02925
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "5eb4c43c0d5fad6d931b6f1a29aebc9bd3cff19b66455526123e6bc2f00dbc77",
+  "6d5f0965caa96669f53ce21ec48a909f5ce2c0c4ce35cf4ecfb57b7da36a0f6d",
+  "89efd2957230488c4fa27c9a579fb9ee7a6406e8c51ae1d52cd4cece01886bc5",
+  "abd7db934b0969984157574225ae670601815b74fc986df4b6a7cc1c23d03300",
+  "0da356503b5ad21b852bdf0b9ead57d519f2d481c7c8e947c37fbaebc9be3552",
+  "9c22042efec584b0587b12585fe05897e255405fcb35ae07ee1e8ecb7278ee32",
+  "be3259aa7213a9bdffa5720fea91758098a87dabbc998e7dce647089f961576b",
+  "1a451df92d5d86fb419f37a87dc01dc680e3c1fb61cef91b260f3112574e5cf2",
+  "f62eab102199479408154b3fa35f3548deb1fb174f4ab0dd27d00b0956fb01f6",
+  "2731051a9d22f2ecb5a1d03214651dfa2c8a4efd9510ddecd22d773a7be11583",
+  "ef658c1e19e51fbe5cb1ee41d5b5143821906ff5a760772b32eb18f77fcfd115",
+  "5373ba00f419b90dbfc4ae34deb2b1fc13365ecbd3532e75ec662578d2a4cf09",
+  "ad047885c29931c448531c7019b11fdac5c7f6c31d6f8e30247f781289efec41",
+  "f6d96d280dfb97bcf92324c847bbc4726da1333f2cda7d35160ff2fccf3991d5",
+  "c5b0404b369a13cb939bc8ea9baa104737af6010218150cf9c2252b12d85656a",
+  "92df8b377fe9234646de526b6f1f22141a3fe1a53098335b4976ab6febe113ea",
+  "88d32733dd5343ab54747b1f5e47eedd85c6fd594eb8d23dee871c44e4593ac4",
+  "d57f93a1146a4d497fdd1c043cf8aa7357c18ad44493678f67852df8079cc072",
+  "93f4efc493e716ce2da894720cba1b5b009833ad7c8f9607709ec59cf603da0e",
+  "4144cdc722c85336c099d9f86954ccaa0e7dec3805c79b99e1e0065c780250a5",
+  "01f2d4efe71e5204eaa2c98ab51426a9fbdeaf2da0536901c54b71ae82073430",
+  "a22e8b465f6883b6f8808dc1e2b898590dfcad222f018f5833af5cf731f2dda4",
+  "5f167dae1c784a0d39d96210821a106db1ba433112ccd2ca6936e76160e71656",
+  "4e37f815accf040ea58a2f0fbdedc104a377e295073fffd92bbcd178b56f8e68",
+  "03a61e51896fa190bc6f32dbe26bc91250bc2e5c81f23ed7e982578205eec785",
+  "13a0d59f853669173149d9a3ab19839d522c07ab67d787a7d9120ac962066ce0",
+  "b8dbe622d3ea63ff13f45fe1b94b0e26162020c3f3f9e66d10d036509f8a2413",
+  "3e4d0a31a0f7268c393184ba77df7069f435e402bf0d0fd799adc634cb5be259",
+  "2f53f588a6724da1242addd315f2c443fcc72a31eecd7ee18f2570ed1456fa06",
+  "a4492d95b141e6d150f3c375fc242130e8543d111f0de059f8db871c96388c09",
+  "5ff1e5680a66f7c54c488f8f9d45a9f39c64d9b1c762bce24ebd223869a64995"
+ ],
+ "image_digest": "5c21f7fd9d52563991ab537b1cde21a28cf5eb6a6bc805d3669b98585e472241",
+ "files": {
+  "states.npy": {
+   "sha256": "3b125d765eef1ee8803ef1102d4b189650bf907c64144568da7187073f4d2d00",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "a0d81eb4c40486a005b39777f3e772b060d004979301e57de2444dd05ea7eaad",
+   "bytes": 483671
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a palm tree forest in front of the Kremlin",
+  "negative": "",
+  "seed": 4055652643,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "e3e9bf4dd1505e813f1a4e0106f2f01aca37c580cf228774c65313e9258d18a3"
+}

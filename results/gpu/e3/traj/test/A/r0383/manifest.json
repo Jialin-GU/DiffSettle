@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:29+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 383,
+  "text": "teacups surounding a kettle"
+ },
+ "seed": 3116827901,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8501,
+  "decode_s": 0.062,
+  "s_per_step": 0.02834
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "2b29c93ba017d319ee39c5a9f81c82ed3495e133c44670ffc888b93927c8a6b9",
+  "3bc62a597794f0b7adcd283a95420d37716462d7f063f8aba61b99a0b74020d2",
+  "e35e91d6e5fcac4165620e0de4fa517bd04b13844e20e78bb00be5cbe76a1cda",
+  "3d716998813d4dc326fcd11e28e411cdc438b9c30cee906836476ffca783989a",
+  "a158115514e7e46a7ca8bed9e22097eed6f0dde7fdc5d103569e910d52260460",
+  "6813e240dde2aa296ae5097e22f3c9e8f4fc5c16f33d0de0bdeea877566e16e2",
+  "de9eff9b898a71e2cf3bb8001f06a701f70e00809414e5799d19d08abc7206a6",
+  "27b120e5d3012534dbbf8a72618023a86e9aa7c1bf71b74f9c8d8f9c6b10c79b",
+  "df01b8c466077ff002e7f7f23af3ce20af885cc70b5b7e5c81ec6e72121fc19c",
+  "15f4f4ebac20c933d88f431d7908b17bbd315dbca50813a3cd67a172b2f2cb8e",
+  "aeca0f9648b6dfcca6ef732ef4a0bcf131c38d53578e1e1039d62bc470a118c6",
+  "85e86c9a5b5b4071fe193f82651135eb861e8000c83d26310b5a00c122ae2e68",
+  "d67d9615841d141c7c79367f2d899de887a02f8bdba210b05dffe0a5ed2299c1",
+  "d9d65aa5d4d9823463dad1041d51ca0af3c7c703681149ba92c3f2b8b550044e",
+  "1f527370e5c689752f1fae851b581db345402aebc76775d24ea1d141282e9bf5",
+  "5b9c0043ea4de05933947236947775b85a519282d630728f61ab63c80ef03e76",
+  "dadc698805ad0d36123e14a5d70b64875cf285c79233735f423b8b5e6bf30037",
+  "2485f7fb3a93dd247835e62e13c7986b54c766f4f0d1fd8cde6e866052ae36d7",
+  "f4ee170ff2e1d0ebed2ac86fbd1d58f35d196baed7670cdce8218f301701f36d",
+  "6a2a0110568b144907a88385338ee9620f40257ea9452bda9f563e032dda79b7",
+  "956baa8bad238fb8461735d5ea5785b858dae62088b712f9f29f6f1c616f884e",
+  "df309cbe912b56e85c7b327bd1960078dd03c17b9850690a9bd4e6e6d978585e",
+  "2538ce6a6a87e175131193c9419c4d64c103deeb459dabbb266b538e1bff4bf9",
+  "a6023756f0e425cbdfed90dfbf390b741e3640fa71513276e3765e877059eb2a",
+  "02f5cd5e5a939ded03ba0f9f16037455476590f34904109d9b1a2181570ee0f9",
+  "cf64993e556e25d5d0842240dcef1a1ae9e7a8a321fe71f6deb98a9ffcf63f47",
+  "31de23fe733b4e720fa54d819f6d1226644d1748fbdfc2488df1229e83001ba0",
+  "d6af7dcaa13197d84d21a660af36038085397ec04f29785a7781ae08b84898da",
+  "804bd997be613d4543f023786f8221726042689f6124921804af816c8b1dc3a8",
+  "d02067c4991bb50ef429a3d7320d80f6f82d9ae4e5346c8f7bd176be639ec72c",
+  "90de7da0728d9803118b699a3fe9a65eb9e934d66e2100124f31bf86fd97d4df"
+ ],
+ "image_digest": "1e5be437997bfd30508747430f741abdc9d334a7850ab628b0d2d1d2b70cc1be",
+ "files": {
+  "states.npy": {
+   "sha256": "ee356297b2dfb8a88f37cc4ea704b2bb0d99b8b523a1064337817545ccfad2ec",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "e769f14e52c807df43fa1cf666f379aa82c06210227ead3f52ebbd7f8f745f1b",
+   "bytes": 344026
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "teacups surounding a kettle",
+  "negative": "",
+  "seed": 3116827901,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "8a8451afc5f93b0c86bb3100890dee68c8e9741d1c9c21fa591d81d73c17380e"
+}

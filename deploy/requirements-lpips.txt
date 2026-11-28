@@ -1,0 +1,7 @@
+# Optional: LPIPS for E4 (PREREG_ADDENDUM section 3, "if available on the cloud").
+# Installed only with `deploy/setup_env.sh --with-lpips`. torchvision is pinned to the release that
+# matches torch 2.6.0, otherwise pip would pull a newer torchvision and replace torch.
+# The AlexNet backbone weights are fetched separately: deploy/download_models.sh --extras lpips
+torchvision==0.21.0
+lpips==0.1.4
+scipy==1.16.3

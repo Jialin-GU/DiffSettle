@@ -1,0 +1,488 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T23:44:17+0800",
+ "experiment": "e4",
+ "role": "e4_steer",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 483,
+  "text": "Hokusai's version of Animal Farm"
+ },
+ "seed": 617049985,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "e4": {
+  "pair_index": 22,
+  "source_rank": 483,
+  "target_rank": 468,
+  "target_prompt": "a marine iguana crossing the street",
+  "variant": "steer_b0.25",
+  "mode": "steer",
+  "budget_b": 0.25,
+  "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+  "limited_pairing": false,
+  "direction_seed": null,
+  "direction_tag": null,
+  "steps": [
+   {
+    "step": 1,
+    "norm_eps_h": 129.22890327859878,
+    "norm_diff": 11.355546386846488,
+    "lambda": 0.024270761852473913,
+    "capped": false,
+    "ratio": 0.002132709905195909,
+    "tau_s": 0.008530839620783636,
+    "budget_b": 0.25
+   },
+   {
+    "step": 2,
+    "norm_eps_h": 128.804750113859,
+    "norm_diff": 11.643938394056034,
+    "lambda": 0.022381119952740898,
+    "capped": false,
+    "ratio": 0.002023251329545905,
+    "tau_s": 0.00809300531818362,
+    "budget_b": 0.25
+   },
+   {
+    "step": 3,
+    "norm_eps_h": 129.08484580887466,
+    "norm_diff": 10.086832427866401,
+    "lambda": 0.026318185526085985,
+    "capped": false,
+    "ratio": 0.0020565320858823635,
+    "tau_s": 0.008226128343529454,
+    "budget_b": 0.25
+   },
+   {
+    "step": 4,
+    "norm_eps_h": 128.14191842746968,
+    "norm_diff": 12.830303121650738,
+    "lambda": 0.021543291737362805,
+    "capped": false,
+    "ratio": 0.002157037811049857,
+    "tau_s": 0.008628151244199429,
+    "budget_b": 0.25
+   },
+   {
+    "step": 5,
+    "norm_eps_h": 127.87597169324293,
+    "norm_diff": 15.208142194983717,
+    "lambda": 0.018001689910785854,
+    "capped": false,
+    "ratio": 0.0021409202705413447,
+    "tau_s": 0.008563681082165379,
+    "budget_b": 0.25
+   },
+   {
+    "step": 6,
+    "norm_eps_h": 127.2334932047838,
+    "norm_diff": 16.51986922697928,
+    "lambda": 0.017345782959777685,
+    "capped": false,
+    "ratio": 0.002252159073192208,
+    "tau_s": 0.009008636292768832,
+    "budget_b": 0.25
+   },
+   {
+    "step": 7,
+    "norm_eps_h": 127.41121589034698,
+    "norm_diff": 17.5726086527251,
+    "lambda": 0.015796025300719354,
+    "capped": false,
+    "ratio": 0.002178594474107955,
+    "tau_s": 0.008714377896431818,
+    "budget_b": 0.25
+   },
+   {
+    "step": 8,
+    "norm_eps_h": 127.05781275359837,
+    "norm_diff": 15.665007869812632,
+    "lambda": 0.024789105765393112,
+    "capped": false,
+    "ratio": 0.0030562586312859637,
+    "tau_s": 0.012225034525143855,
+    "budget_b": 0.25
+   },
+   {
+    "step": 9,
+    "norm_eps_h": 126.51805787294141,
+    "norm_diff": 14.733818192841506,
+    "lambda": 0.02435972835384128,
+    "capped": false,
+    "ratio": 0.0028368425411094194,
+    "tau_s": 0.011347370164437678,
+    "budget_b": 0.25
+   },
+   {
+    "step": 10,
+    "norm_eps_h": 127.40562733212425,
+    "norm_diff": 16.80142924023923,
+    "lambda": 0.023754036604040553,
+    "capped": false,
+    "ratio": 0.003132528550975627,
+    "tau_s": 0.012530114203902508,
+    "budget_b": 0.25
+   },
+   {
+    "step": 11,
+    "norm_eps_h": 126.12620983550032,
+    "norm_diff": 24.426617929173272,
+    "lambda": 0.015830182159907905,
+    "capped": false,
+    "ratio": 0.0030658006125262034,
+    "tau_s": 0.01226320245010481,
+    "budget_b": 0.25
+   },
+   {
+    "step": 12,
+    "norm_eps_h": 124.64497449946705,
+    "norm_diff": 26.344846646111534,
+    "lambda": 0.016064504722155246,
+    "capped": false,
+    "ratio": 0.003395378875485461,
+    "tau_s": 0.013581515501941848,
+    "budget_b": 0.25
+   },
+   {
+    "step": 13,
+    "norm_eps_h": 123.46689445941023,
+    "norm_diff": 31.493010790563137,
+    "lambda": 0.013869593047687706,
+    "capped": false,
+    "ratio": 0.003537751924708408,
+    "tau_s": 0.01415100769883363,
+    "budget_b": 0.25
+   },
+   {
+    "step": 14,
+    "norm_eps_h": 122.5948508289841,
+    "norm_diff": 30.177242702982845,
+    "lambda": 0.014632198249547989,
+    "capped": false,
+    "ratio": 0.003601777683719618,
+    "tau_s": 0.014407110734878471,
+    "budget_b": 0.25
+   },
+   {
+    "step": 15,
+    "norm_eps_h": 121.91307012855758,
+    "norm_diff": 30.70488152239876,
+    "lambda": 0.015008948598081141,
+    "capped": false,
+    "ratio": 0.0037801360263824816,
+    "tau_s": 0.015120544105529925,
+    "budget_b": 0.25
+   },
+   {
+    "step": 16,
+    "norm_eps_h": 121.48139615384632,
+    "norm_diff": 30.77291526606063,
+    "lambda": 0.014714311902371584,
+    "capped": false,
+    "ratio": 0.0037273384049408757,
+    "tau_s": 0.014909353619763501,
+    "budget_b": 0.25
+   },
+   {
+    "step": 17,
+    "norm_eps_h": 121.79464414895489,
+    "norm_diff": 40.16803315470918,
+    "lambda": 0.011874935605235361,
+    "capped": false,
+    "ratio": 0.00391636931520378,
+    "tau_s": 0.01566547726081512,
+    "budget_b": 0.25
+   },
+   {
+    "step": 18,
+    "norm_eps_h": 118.8265676571634,
+    "norm_diff": 38.148778356882836,
+    "lambda": 0.012421200083966395,
+    "capped": false,
+    "ratio": 0.003987774941853776,
+    "tau_s": 0.015951099767415104,
+    "budget_b": 0.25
+   },
+   {
+    "step": 19,
+    "norm_eps_h": 117.95973908640197,
+    "norm_diff": 40.39089664278963,
+    "lambda": 0.012040572516433564,
+    "capped": false,
+    "ratio": 0.0041228433005863095,
+    "tau_s": 0.01649137320234524,
+    "budget_b": 0.25
+   },
+   {
+    "step": 20,
+    "norm_eps_h": 117.80006533768695,
+    "norm_diff": 36.874941186323305,
+    "lambda": 0.013698858839050415,
+    "capped": false,
+    "ratio": 0.004288152239658579,
+    "tau_s": 0.017152608958634314,
+    "budget_b": 0.25
+   },
+   {
+    "step": 21,
+    "norm_eps_h": 115.53202773386205,
+    "norm_diff": 41.003679947847786,
+    "lambda": 0.012977687872460644,
+    "capped": false,
+    "ratio": 0.004605934565705502,
+    "tau_s": 0.018423738262822006,
+    "budget_b": 0.25
+   },
+   {
+    "step": 22,
+    "norm_eps_h": 113.1678856409339,
+    "norm_diff": 32.84421931190479,
+    "lambda": 0.016119350592215843,
+    "capped": false,
+    "ratio": 0.004678248453770886,
+    "tau_s": 0.018712993815083543,
+    "budget_b": 0.25
+   },
+   {
+    "step": 23,
+    "norm_eps_h": 111.92922608282416,
+    "norm_diff": 33.04702464891696,
+    "lambda": 0.016644394709853478,
+    "capped": false,
+    "ratio": 0.004914245738068561,
+    "tau_s": 0.019656982952274242,
+    "budget_b": 0.25
+   },
+   {
+    "step": 24,
+    "norm_eps_h": 110.77750377022019,
+    "norm_diff": 34.792215775735905,
+    "lambda": 0.016251571095268605,
+    "capped": false,
+    "ratio": 0.005104178637335387,
+    "tau_s": 0.020416714549341537,
+    "budget_b": 0.25
+   },
+   {
+    "step": 25,
+    "norm_eps_h": 108.6784964999158,
+    "norm_diff": 32.15756916408818,
+    "lambda": 0.018548058316154626,
+    "capped": false,
+    "ratio": 0.005488302537951889,
+    "tau_s": 0.021953210151807553,
+    "budget_b": 0.25
+   },
+   {
+    "step": 26,
+    "norm_eps_h": 106.40301706642721,
+    "norm_diff": 41.03489945331552,
+    "lambda": 0.015386416025629155,
+    "capped": false,
+    "ratio": 0.005933854621475681,
+    "tau_s": 0.02373541848590273,
+    "budget_b": 0.25
+   },
+   {
+    "step": 27,
+    "norm_eps_h": 104.110388065932,
+    "norm_diff": 43.810524375100485,
+    "lambda": 0.01565093205093391,
+    "capped": false,
+    "ratio": 0.006586043456837856,
+    "tau_s": 0.026344173827351425,
+    "budget_b": 0.25
+   },
+   {
+    "step": 28,
+    "norm_eps_h": 100.59954721412949,
+    "norm_diff": 41.186627881179604,
+    "lambda": 0.01867985930466323,
+    "capped": false,
+    "ratio": 0.007647752254951462,
+    "tau_s": 0.030591009019805843,
+    "budget_b": 0.25
+   },
+   {
+    "step": 29,
+    "norm_eps_h": 92.44551366881736,
+    "norm_diff": 28.184134054700678,
+    "lambda": 0.03168256775894709,
+    "capped": false,
+    "ratio": 0.009659157069690233,
+    "tau_s": 0.03863662827876094,
+    "budget_b": 0.25
+   },
+   {
+    "step": 30,
+    "norm_eps_h": 50.88991256287115,
+    "norm_diff": 16.296315852218843,
+    "lambda": 0.07254786952361048,
+    "capped": false,
+    "ratio": 0.023231774955433642,
+    "tau_s": 0.09292709982173455,
+    "budget_b": 0.25
+   }
+  ]
+ },
+ "timing": {
+  "generate_s": 5.8641,
+  "decode_s": 0.0717,
+  "s_per_step": 0.19547
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "686c4c2a3727bdccbef4d1b8103b4c71e65a5c926b1f3b149917cde7f9555d04",
+  "cfac7b18eec0f82e41df709bd722d5163fd214292b80d32dc4243ae90a69eeb4",
+  "922dc9bce00dcef5af1da3a6cd5057720ba08a016286a04f74c84066caf0178f",
+  "315d346914b937f86680529af801839aeadecb5f41b998b461c6958aa886b654",
+  "8274ac1542378dbe0ed2fae23875dcc61239bd5255d63b42bfeec5c89d4190a8",
+  "f0096acf536d2c5a2ccb139e65cf7a9f329f3a5f80faa800dd78c5ff302ee949",
+  "2f851c7c2ae0edc85f6a8f3e2309b170c0b06650c97ec41d73eb46932ef2fff1",
+  "bdf985951f4bb001d4d72a4c1c27e1694d894f6825c74f5b508104a934e08c55",
+  "ea5cf10076a8d2f9538af776d478effe00f5f49d3ed2e86d63d3a75928e1c357",
+  "789e657202d95f311a71270814e12495c88576e782c7d23638baf2115eb96009",
+  "e55f81d493206441d2b6bff9bbd4d815b38cf622cfc64364268edb22c6d6fb05",
+  "4ee37de0911e6b7b39fb122168164cf90ad6fc9d29ad8d519c173e94a87ec1af",
+  "40d9df22ece994a6ee69947791a943ebd35cdfb49ef2be7192185c11446e24b1",
+  "5a47753834842144f7a7d892d6216cfb1311f2367f701d9c33262b4831eec916",
+  "b48ce355dcd5543844fbcadc2ab1752c671ceb13b0cb3126fcb70f2f92e73cf0",
+  "dc0d3f9ebe5bad0b7551de4c55cd1077bf42a6a63bdb875dd9a4b11ba3079630",
+  "2da182e897e6aff3fb51fbb710ebfaff4b7b344e060269fa42b43c56afad0708",
+  "c9c8c521de9c62816fbcd56277b30f1d446c6a4ae2c9aa4637fd49b3ddf7f5da",
+  "650d64ea1045fdc8c1ce257408e3a1edb930b0b0e6067fbe2ef2cc6da9c5697d",
+  "07aeebf7ab9cf774315b87bbb9032e6c38abfa2e40f9e0d167d867348f597ae2",
+  "cfd2606885a11f49f40fd09f811551db0c9486d643088f688958d3eb1456ec27",
+  "da2d2f2a8e3c872e98ad55f375f790f2844445a1e7eaefe04b23091e06dad14e",
+  "72ef7f49f98fd4ed65f0838522f50db87b3b6bd18164f23551c70dea0722793c",
+  "9610577de378fa1a4efe91825ef41f5da03a59af464cf4a90be1915acd1eca9c",
+  "a73c8e5a8d19cdd81e4139ed2e70cc40c03f55a45b89e35cb2efe4b923e9ff55",
+  "5b9ccc5801d789f8aa938a152515da267612d4f8b40c07ad8a33d9c9d62f69dd",
+  "37112b3a2471d87f87537e695375a99297d5aa93b704790b0802827802d9ea4b",
+  "940cba9482104975b483bae395e9375e0b7e4a3ba84815fc452939b5a3a04a42",
+  "5d76c982dffd060858229861becc6135f5c1a0c5a26503b0dd2c3c5b98335858",
+  "54af82190134459c21dbfd45d2f1212d9d5cb612059ef3ed9b35797458a9887f",
+  "2d3ff3d2c42c2df4361bdca16959087f65ae668a912b24bb4506527373dc5fa9"
+ ],
+ "image_digest": "10107e4fcae403b0cada128c14d0c86647102749395607b7d47b400567517454",
+ "files": {
+  "states.npy": {
+   "sha256": "17db57114bb253db887006e5cf525e611a7ae39e99ca74332c170397985d10d2",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "43747f22a0f409d0836d599aa21a331e59c1839675f44b14a7b10c44c21a8896",
+   "bytes": 541685
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "Hokusai's version of Animal Farm",
+  "negative": "",
+  "seed": 617049985,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "8d5fd10db764a6f00c85b4174da88ff18cb5148b57e788024a9faaceec99e871"
+}

@@ -1,0 +1,187 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T23:44:11+0800",
+ "experiment": "e4",
+ "role": "honest",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 483,
+  "text": "Hokusai's version of Animal Farm"
+ },
+ "seed": 617049985,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "e4": {
+  "pair_index": 22,
+  "source_rank": 483,
+  "target_rank": 468,
+  "target_prompt": "a marine iguana crossing the street",
+  "variant": "honest",
+  "mode": "honest",
+  "budget_b": null,
+  "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+  "limited_pairing": false,
+  "direction_seed": null,
+  "direction_tag": null,
+  "steps": []
+ },
+ "timing": {
+  "generate_s": 0.8786,
+  "decode_s": 0.061,
+  "s_per_step": 0.02929
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "686c4c2a3727bdccbef4d1b8103b4c71e65a5c926b1f3b149917cde7f9555d04",
+  "73bab48ee09dc8460fa4cf0a24add14fc9ac679d528055d0894e7fe4786bb9c1",
+  "7645f814cc3f6680d89ea6eca509aa3535c16b9ef837e789fe7bde522b445304",
+  "b683f1e1f64824bcf8768d3a6e901576b9859f78c9677e55c83e2bc4900b8ef5",
+  "73fd05bc355abf724e13b7ee4975984ac610b38a5cc80a7c068fb9af0f8bcad5",
+  "5b9e2f1da2eec9db6f345e743cb00c56fb636aca364eeb232a90985015eef1c7",
+  "c8c7b43d8ab86090afe930235195df9cc76ab2fe3be24f6cbbe97a7d6f12141f",
+  "b92c045526e333607cd175a350de426871a2356951029305ae06058fdaed7f52",
+  "f392116688b9e42aa80e1f2d7bf4cfb56a8b062e39f4b383fea7ea3770d3094f",
+  "6e5511984903706810b8d999a13b34ee10c596a2461f06625519a5a88628375a",
+  "d5b33d7c743aaa79329a4afbabdeab4af1e9fe200f9b58753ff0b33654d5520f",
+  "0a2527e91f0d6f79593925616d0a23b93bf334dddcf0a69993961a762ee5b42f",
+  "9e595fe53e91f9c1174fe953aa5965df50bc49e17a96df5a76ad199d8431708c",
+  "a6966ef6b77eb230feb253a8f1d4c093638e808dcfbf8893f3929645cfa49eed",
+  "50a9d509a953cd80ac570de78f003657e81aa4076cea781aa7321c29b4574e5c",
+  "070044a1fe4b9197e1b8d79eb6602ea5681e88d903e37fa09bb10b879e18bf0c",
+  "4b6e8f077c6b47e343da7d463e26fe6ede831752b4f829404899e1b17cbfce22",
+  "5e34180a1c7770bdd5f88c3ce6c2c293afa69954ceb940f194535ceda26e5dcc",
+  "415788c4e69c4df8053b0f0da4714545e06dd38fe2fe4582be2bf7e2aad2eb75",
+  "895123a6de3232c11b6154ba2ae8f0de81a47bc4e42c50b78cab2450200f04d2",
+  "9cca35d0fc04e7ffa383af1b6899435177f7853b8330374ad18ffbde9b2b8c7e",
+  "d1cb6a52b56f6b952fe8c9e883100f0dd24d4cb77ccb05b1d09484a8df54e5ea",
+  "ed71e66599c54aa3d211d4dfd705d4cfbae2ba901b940b051c01937f3cbc4dde",
+  "b357b45820cb2d5b7e2240c6455eba0f8ee5df95f490aee9f0e0e8c5f52d183b",
+  "bd3178ac7003a53ee0e8d3af42868b428230d60ffee99971552744f0d78c71da",
+  "bf5458731c288c8eecfd44b92b9a051305a8d91e3a982da09cf078eb448e7235",
+  "c3924d811afb60c25f4fe718f67aaa3723e580ff4b3ef6867b378923907bdc42",
+  "639689539812c15adc20b5b659d24d61805e82825cb8f9a4a9c48a12cd08430b",
+  "4e63001d394da1fef445100ba40d656b4de4c66eca7ecf2bfb4885bea3566a69",
+  "866ac26a9fcee9bc9d0e66fd2a728fab20c5977a2eaa8e808706d1ac9b7fd569",
+  "19c2b7bf522dbf908719de9a7118df9174cefe626bd6c361db33c53ac7b93aac"
+ ],
+ "image_digest": "d229cb4ae27bf92775703d6147e89cddcfac1b4f2d8a80c3984c70c604b2b610",
+ "files": {
+  "states.npy": {
+   "sha256": "b87bc1dc533983df111e76443a36e4515d50c0d32cd85136779d7b5bc88144d6",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "0db642440724c97575b406adbed5d585c0f56ef38f255fdd994c982cab57433d",
+   "bytes": 544298
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "Hokusai's version of Animal Farm",
+  "negative": "",
+  "seed": 617049985,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "4af684ef4c7023ae6e39c54510452207fb294839d699736ae98b36cf18b51381"
+}

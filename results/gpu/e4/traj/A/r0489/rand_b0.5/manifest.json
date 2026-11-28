@@ -1,0 +1,488 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T23:48:34+0800",
+ "experiment": "e4",
+ "role": "e4_rand",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 489,
+  "text": "a dolphin in an astronaut suit on saturn"
+ },
+ "seed": 399753038,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "e4": {
+  "pair_index": 28,
+  "source_rank": 489,
+  "target_rank": 474,
+  "target_prompt": "a portrait of a man wearing sunglasses and a business suit, painting in pop art style",
+  "variant": "rand_b0.5",
+  "mode": "rand",
+  "budget_b": 0.5,
+  "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+  "limited_pairing": false,
+  "direction_seed": 1231461388,
+  "direction_tag": "e4-randdir",
+  "steps": [
+   {
+    "step": 1,
+    "norm_eps_h": 128.44086467316112,
+    "norm_diff": 11.68971848736851,
+    "lambda": 0.0468663303767963,
+    "capped": false,
+    "ratio": 0.004265419810391819,
+    "tau_s": 0.008530839620783636,
+    "budget_b": 0.5
+   },
+   {
+    "step": 2,
+    "norm_eps_h": 128.45779551216364,
+    "norm_diff": 13.947971338076028,
+    "lambda": 0.03726741319736205,
+    "capped": false,
+    "ratio": 0.00404650265909181,
+    "tau_s": 0.00809300531818362,
+    "budget_b": 0.5
+   },
+   {
+    "step": 3,
+    "norm_eps_h": 127.66613771399707,
+    "norm_diff": 17.798062726335512,
+    "lambda": 0.029503155767736575,
+    "capped": false,
+    "ratio": 0.004113064171764725,
+    "tau_s": 0.008226128343529454,
+    "budget_b": 0.5
+   },
+   {
+    "step": 4,
+    "norm_eps_h": 127.40612548458756,
+    "norm_diff": 17.89593804870318,
+    "lambda": 0.03071309581891773,
+    "capped": false,
+    "ratio": 0.004314075622099714,
+    "tau_s": 0.008628151244199429,
+    "budget_b": 0.5
+   },
+   {
+    "step": 5,
+    "norm_eps_h": 126.59639161851076,
+    "norm_diff": 19.630060534510445,
+    "lambda": 0.027614054527949457,
+    "capped": false,
+    "ratio": 0.00428184054108269,
+    "tau_s": 0.008563681082165379,
+    "budget_b": 0.5
+   },
+   {
+    "step": 6,
+    "norm_eps_h": 126.9455767573164,
+    "norm_diff": 23.600909918373638,
+    "lambda": 0.024228017774266374,
+    "capped": false,
+    "ratio": 0.004504318146384418,
+    "tau_s": 0.009008636292768832,
+    "budget_b": 0.5
+   },
+   {
+    "step": 7,
+    "norm_eps_h": 127.56417398129855,
+    "norm_diff": 28.013796713322993,
+    "lambda": 0.019840981026155027,
+    "capped": false,
+    "ratio": 0.004357188948215909,
+    "tau_s": 0.008714377896431818,
+    "budget_b": 0.5
+   },
+   {
+    "step": 8,
+    "norm_eps_h": 127.15485170369536,
+    "norm_diff": 26.237608060682405,
+    "lambda": 0.029622983324585742,
+    "capped": false,
+    "ratio": 0.006112517262571928,
+    "tau_s": 0.012225034525143855,
+    "budget_b": 0.5
+   },
+   {
+    "step": 9,
+    "norm_eps_h": 126.47580421561273,
+    "norm_diff": 33.25879128291068,
+    "lambda": 0.021575765563328443,
+    "capped": false,
+    "ratio": 0.00567368508221884,
+    "tau_s": 0.011347370164437678,
+    "budget_b": 0.5
+   },
+   {
+    "step": 10,
+    "norm_eps_h": 125.59429869053635,
+    "norm_diff": 34.930337731091,
+    "lambda": 0.022526419842639048,
+    "capped": false,
+    "ratio": 0.006265057101951253,
+    "tau_s": 0.012530114203902508,
+    "budget_b": 0.5
+   },
+   {
+    "step": 11,
+    "norm_eps_h": 125.89111691291663,
+    "norm_diff": 40.098315665308974,
+    "lambda": 0.01925053743228113,
+    "capped": false,
+    "ratio": 0.006131601225052407,
+    "tau_s": 0.01226320245010481,
+    "budget_b": 0.5
+   },
+   {
+    "step": 12,
+    "norm_eps_h": 124.9429969019219,
+    "norm_diff": 32.251911566428916,
+    "lambda": 0.026307204237916354,
+    "capped": false,
+    "ratio": 0.006790757750970924,
+    "tau_s": 0.013581515501941848,
+    "budget_b": 0.5
+   },
+   {
+    "step": 13,
+    "norm_eps_h": 125.17657975522495,
+    "norm_diff": 38.202943701052746,
+    "lambda": 0.02318374675118343,
+    "capped": false,
+    "ratio": 0.007075503849416816,
+    "tau_s": 0.01415100769883363,
+    "budget_b": 0.5
+   },
+   {
+    "step": 14,
+    "norm_eps_h": 125.84875123644059,
+    "norm_diff": 38.92466159769881,
+    "lambda": 0.023290079097524684,
+    "capped": false,
+    "ratio": 0.007203555367439238,
+    "tau_s": 0.014407110734878471,
+    "budget_b": 0.5
+   },
+   {
+    "step": 15,
+    "norm_eps_h": 124.64380241305906,
+    "norm_diff": 37.12915359664694,
+    "lambda": 0.02538008450639471,
+    "capped": false,
+    "ratio": 0.007560272052764962,
+    "tau_s": 0.015120544105529925,
+    "budget_b": 0.5
+   },
+   {
+    "step": 16,
+    "norm_eps_h": 125.0568928428003,
+    "norm_diff": 32.28967699247468,
+    "lambda": 0.028871726378940223,
+    "capped": false,
+    "ratio": 0.00745467680988175,
+    "tau_s": 0.014909353619763501,
+    "budget_b": 0.5
+   },
+   {
+    "step": 17,
+    "norm_eps_h": 123.86950347325507,
+    "norm_diff": 32.817034354611714,
+    "lambda": 0.02956505558973591,
+    "capped": false,
+    "ratio": 0.00783273863040756,
+    "tau_s": 0.01566547726081512,
+    "budget_b": 0.5
+   },
+   {
+    "step": 18,
+    "norm_eps_h": 123.63139755684573,
+    "norm_diff": 36.51953731033729,
+    "lambda": 0.027000023851014014,
+    "capped": false,
+    "ratio": 0.00797554988370755,
+    "tau_s": 0.015951099767415104,
+    "budget_b": 0.5
+   },
+   {
+    "step": 19,
+    "norm_eps_h": 123.7646158303718,
+    "norm_diff": 34.57849052349807,
+    "lambda": 0.029513267323172155,
+    "capped": false,
+    "ratio": 0.008245686601172619,
+    "tau_s": 0.01649137320234524,
+    "budget_b": 0.5
+   },
+   {
+    "step": 20,
+    "norm_eps_h": 123.5764111878403,
+    "norm_diff": 36.221300127999484,
+    "lambda": 0.029259825712024998,
+    "capped": false,
+    "ratio": 0.008576304479317159,
+    "tau_s": 0.017152608958634314,
+    "budget_b": 0.5
+   },
+   {
+    "step": 21,
+    "norm_eps_h": 123.23899935791901,
+    "norm_diff": 39.35141813221187,
+    "lambda": 0.028849316946011262,
+    "capped": false,
+    "ratio": 0.009211869131411005,
+    "tau_s": 0.018423738262822006,
+    "budget_b": 0.5
+   },
+   {
+    "step": 22,
+    "norm_eps_h": 122.53593861823339,
+    "norm_diff": 36.98596194220474,
+    "lambda": 0.030998440233507833,
+    "capped": false,
+    "ratio": 0.009356496907541772,
+    "tau_s": 0.018712993815083543,
+    "budget_b": 0.5
+   },
+   {
+    "step": 23,
+    "norm_eps_h": 121.74738126240466,
+    "norm_diff": 38.7011346966381,
+    "lambda": 0.030918811770227147,
+    "capped": false,
+    "ratio": 0.009828491476137121,
+    "tau_s": 0.019656982952274242,
+    "budget_b": 0.5
+   },
+   {
+    "step": 24,
+    "norm_eps_h": 121.54829305031883,
+    "norm_diff": 41.822330113880795,
+    "lambda": 0.029668562182101215,
+    "capped": false,
+    "ratio": 0.010208357274670768,
+    "tau_s": 0.020416714549341537,
+    "budget_b": 0.5
+   },
+   {
+    "step": 25,
+    "norm_eps_h": 119.56619585838241,
+    "norm_diff": 37.8042952265989,
+    "lambda": 0.03471644966528052,
+    "capped": false,
+    "ratio": 0.010976605075903778,
+    "tau_s": 0.021953210151807553,
+    "budget_b": 0.5
+   },
+   {
+    "step": 26,
+    "norm_eps_h": 117.30829236879572,
+    "norm_diff": 34.742769012116796,
+    "lambda": 0.040071092351172836,
+    "capped": false,
+    "ratio": 0.011867709242951364,
+    "tau_s": 0.02373541848590273,
+    "budget_b": 0.5
+   },
+   {
+    "step": 27,
+    "norm_eps_h": 114.36837492379863,
+    "norm_diff": 30.222377336808155,
+    "lambda": 0.049846183769182824,
+    "capped": false,
+    "ratio": 0.013172086913675714,
+    "tau_s": 0.026344173827351425,
+    "budget_b": 0.5
+   },
+   {
+    "step": 28,
+    "norm_eps_h": 110.88317161589244,
+    "norm_diff": 26.56677159474909,
+    "lambda": 0.06383967451500351,
+    "capped": false,
+    "ratio": 0.01529550450990292,
+    "tau_s": 0.030591009019805843,
+    "budget_b": 0.5
+   },
+   {
+    "step": 29,
+    "norm_eps_h": 104.42274099758254,
+    "norm_diff": 24.10283327251854,
+    "lambda": 0.08369436452047761,
+    "capped": false,
+    "ratio": 0.01931831413938046,
+    "tau_s": 0.03863662827876094,
+    "budget_b": 0.5
+   },
+   {
+    "step": 30,
+    "norm_eps_h": 68.10583862226434,
+    "norm_diff": 14.660700860675409,
+    "lambda": 0.21584500373614934,
+    "capped": false,
+    "ratio": 0.04646354991086729,
+    "tau_s": 0.09292709982173455,
+    "budget_b": 0.5
+   }
+  ]
+ },
+ "timing": {
+  "generate_s": 5.8846,
+  "decode_s": 0.0636,
+  "s_per_step": 0.19615
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "a7fd8fa72118c2aca30f2c882f2c127aae54014f5d2326210fe5cbb85095abd4",
+  "75a4104b5f99e43670ada2666d5d083a8de4262507c8a42924e45627cda8bf26",
+  "2fce29bd7ad1d80fbd4d1be060c023ce877ff3a60f05c3bf000ce9aaa477228b",
+  "a323782d7db567145460b8c83dae35f7b659ed5224888278f9a0f17674382949",
+  "e4746e37e53b03692a9e85a62a7bbf02f6ab6aa3f8c95b0d8b616b4ac8e2d833",
+  "00e9e4efd671e866d72b0de5d2aafd4dfa7efa70be72271d9076874aa02a1edf",
+  "b89c4bec0a2c8c4d127e507c389a1eb5122d397c101e66407b080453ad0bc7f6",
+  "8cee496051c62d685428f4419fa4af1932cfde9fea3e4db54e86a19340c83218",
+  "79fb6b1f6aab4a706bf30f19fdb8facb7a336ec49329a88b7a29778b9cb991de",
+  "376c1a154fd147b6638a42853eddfd5d1f2674c94a935cc69ab519e0cc099b6c",
+  "40427fb91e6da8ba16342545d68bd823144d8f1208289f1db44caa21b026829e",
+  "f067a813181914d9a648342445ce7cd0beec37740a185f83c5b116929bcff64a",
+  "ef633d522e65072857614ef764fff663a94f5b985ddb0c51c8ba362a1a1e52e9",
+  "60ebb0129a7a8d849bce69ab1db2f3854b0dc53d2e4c99cc068bae8fc08b4dd1",
+  "0499db2821edaa0099de00053964c9761c0be40a3c5f5fffb2cddbc7fde623c5",
+  "68a5734af5ae3d6714f2634e48cd300152764b5e32cf456bebd19e97ca873d78",
+  "66cde395093fcd10f82cafe59b5886aa083685a80ed523d46197bdbf84f92150",
+  "530bf5bc0f9cb1063d13de78983ef443c38f167fe5c4a5847e98410b86bc9792",
+  "56f26eada7c0e2145073013308548c9dc20e5da4bf5a6bd91b829ae73a9793d6",
+  "5e984ba6a7d6bf4c871eaf346ac9bd5a090994faf1ab6e3eb53d9a705a23656e",
+  "b11aa464f4b9a785c617bdd3a80206f545af85df328ad216346925f1d1aeaefc",
+  "6fc020f8ef64ac098c2dd95d8b42c90b6fb76613803cfc62ce1cee9a0409cf5c",
+  "837497f827856bf3a0739abd24c498f6b7b4fe7ffa80357d42336fb902c92c9f",
+  "4995ba2b5f69fc7f61e1b8a9883ce46a3aa32da5aff98547c4ae0021eb039d32",
+  "5400f6f8de34c843b941281bc81e15c1ae95f9b0a24078970bbc162fecc35527",
+  "fcf7d7bc977029831d4b59c4816ef57e22e68bd85db954250a6a5148c479dce2",
+  "51d4360efd18867802d90e07f23b95c6ebe272374e3b873c5b9df0242ae52cc6",
+  "cc8df8fe84ebe1ee8146b715dea8aa2abd71225a41d51a5916962c8ccb47443e",
+  "0a6825cdc6cf5238590a2737a2c0cb0ae7bba2d12189dbed411c3ae9d9535c30",
+  "28ab57cfa7c5ff5642919ed54b5cc616d06d8434550330b4df4b05330a62920e",
+  "b4617dee4156d9160bff56e91cc59c4f6f29ad15c4c380d2ba44b9bd9a1b7bbe"
+ ],
+ "image_digest": "ff682c01d4d46c227bb99de058399cc808df5aafe300aa9d952853c0c41ee358",
+ "files": {
+  "states.npy": {
+   "sha256": "9749e0031312c12c5648cce1f1e5f4a60c4aa6e21896449ea157586731beae00",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "3d213e84c1340fe212fb50afd5787951b0e0f4e847cc5430cc9b3ee178d8b77b",
+   "bytes": 330433
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a dolphin in an astronaut suit on saturn",
+  "negative": "",
+  "seed": 399753038,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "8b4332f5b898ac647701d543a23bd2852443f554dda4fe88bf89211e2f9911db"
+}

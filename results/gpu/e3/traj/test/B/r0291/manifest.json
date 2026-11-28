@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:10+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 291,
+  "text": "a horse chasing a cat"
+ },
+ "seed": 3733251059,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8815,
+  "decode_s": 0.1013,
+  "s_per_step": 0.02938
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "620512dfd3746fbff0ada6c944d4b308e2d3936a47f98089d38be81c96b2bbd3",
+  "a13226aa0ffc21dc902d4524c15ce54dac28ed651016211007760fc009f70c0c",
+  "977c891ab54bd2fb33c53d4fb62262580cb5250b27a778f547772964ff64805f",
+  "53c1ab7156c67c99ff23dca4a1dc5532f3528154713c3c43f93a7722d793b352",
+  "632e9447a52507d0a1c23e37738b9c7bcd4637f3e31dbca8aade117fecf90d2c",
+  "40fb993f5b4ab2b042f52c3d23069ab1594ec17e09de8a02c29b7788044eeb59",
+  "1d06796413bb98a651ed71820c6e45d905f67a7072c2cefde96d911bc5993b85",
+  "176d56e67d579ee7e9a4bea7596e4f7c265c2301e20862e8581307c76e6d454d",
+  "f449d6e9b64233c9e9f9cc3f609e638db8f4cc58390b08b5b07b14341f48584d",
+  "ee4c0d47e2212b87980cef64021723beeb1157681ef55001af011e41e41347ed",
+  "4a5819dda36e63e03b917c6991de6f0919bcaa0d3fffbd98f66c04faba4037f4",
+  "e6e8917ffdc6baa9ef22a003916b686d934ad33ca2113e94e8fa1be3d9f7abbf",
+  "7d45846530749776cba6e107aab58460145b6d7eb02f74dad5f5bc61798d0d10",
+  "5fbf6d22e6f47a9db1af7c9e9b36f142ade603a8434781fc6e14a19d4d83cefe",
+  "aacdf2a00961fb57f10f9d3ff430744f149f94b95291966bbcf203601da61c7c",
+  "517c5f789be510af595e5196075495e7ac04ac3871afe920969fa5f11da914da",
+  "ddc6c83a5d0c714e28861b9da866ebeaece24772444f52eff683451d713e3cdb",
+  "02bcb6c642c5c69de257c9faba87e82be05161f9b138c96bfd318963365e017d",
+  "e8feee8fa6eee2b7425127c9847d831273072269fb2725f428941ff4f0d5633e",
+  "d70bca29d403cba31ca793d4425ae665d9e361f709742a70a3dda5a5b0c96be6",
+  "88502e5f8052d548f9e86fea550d96f8e9cc25349b80c8e8ab9dab1a84dd53da",
+  "dbc4000c024c60540a2f99ffce5ec029094e21495778cdc8194f8af63b775b38",
+  "9d23f76e61699a80b1fbb51beee4237f414a8479202109a1303d78668b63769e",
+  "3c6a4749ac22a0a4aa299a604bc7afc53b8dcab0f95818a127b698f285fe1532",
+  "958754240e4a7e31cd22e242498568ba66f0e72772113db5a3510d86594aa6d2",
+  "0e25c72fa8a00d7b3660aad27ac85f2964981f2a23f9f732dc22221d4a3ba50d",
+  "2cba4248ec0fa5fe48a7f72a91a5cf159653f0e328c10caae34c3ec7d6a40987",
+  "d8ecfc0ca3f7ff64a43f42cd5ed2dcf1ba7318a2c4d1d9dde0a26243d8671454",
+  "7f5529e4b502099a5f2b4d59bb06b13ba9bf4f2f056834fc4ca2d9cf7316a943",
+  "82a90e6553460e7f71104cfde575c2cf8d93c22bdea55703f9952c6216700dab",
+  "273e353843ad4fb07d1083bbc4834c22e61e402dc9b4220e0ab2a1f4f351ae31"
+ ],
+ "image_digest": "e808583ae2ffb56aff86c5534834fa335755f80892ff588fc99609c812c3c41c",
+ "files": {
+  "states.npy": {
+   "sha256": "8c11e1d12cb441018100fc01870bcfbb6115baa09fee56c014caee7f04f7d8bd",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "e781e5be1a27062da98f77fe6a16fcfb43dc3c0e3348af94f147c1c5ba2339fc",
+   "bytes": 380664
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a horse chasing a cat",
+  "negative": "",
+  "seed": 3733251059,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "0683428eaedbff29ec8c8394dd1067d3200fb7d31a1176a6df20c3cb62660543"
+}

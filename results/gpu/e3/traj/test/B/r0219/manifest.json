@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:45+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 219,
+  "text": "A photo of a dragonfly made of water."
+ },
+ "seed": 963952574,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8536,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02845
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "1b798e1199ddd3cf16d7fbd9ccbd9461b5b2d436050376369c6d2df6142cdeb2",
+  "893a95fda60fab30c8d5adbf38995a288f99e841c26eb08b13404d79e14d2e63",
+  "360bc648d4626b1a89493b02468a6326c95926640dbe181bf39b40cec6f5c07f",
+  "148e5e098deff22099caef6e577ccdaa0463e470ff188cbf0cf72d01313ee29b",
+  "fcc6cd24f69c54cba76fd1395727f1c83585d9fb95bf2c18bcdea7727d5d1ac3",
+  "5787e861089fab82e5a7d1043f3500c9cb976e06703c33774125bea9c3a4df6e",
+  "e12ef83184f3cc556f674404ca4b81dc5d591ca1749d938d7922dc31c4dd0def",
+  "2ff60ddd249de5f81abd1c6b8e73928b64484e9c210350d0b4c028f2e3c2a54e",
+  "cb1f6a0d4f135cc1e8cac950aae5df8e9f5557dbfe7c8e134877d553d787c127",
+  "b000c1282af3b9d69d83d033e5e5cf4c90dd2c93736cc4b25076f7036d5b872a",
+  "57ca20530baa555942e8728fee045443574bffc183b9efcfb7d8ad89f0c95b85",
+  "fb6c75270bb954249c5cdc12ee7889e8d9a1d9a30c549956d5d729141aef3122",
+  "74a224ef0a4f78596c3548f6d4646a1d0039efd7a186fba17795c799fc790b90",
+  "fde358da377ae1ba567c242a67525255510409b26ce90c409ac3d8911f622a65",
+  "9381e12269f60177be2329c26f79e423e3af8ee57e663a177d96b8a35e15f65f",
+  "c83bb35e6af5139bf0971bc5a3de40422536c0563c175d8b93f71f6683266ca0",
+  "a6e844f1766f5426c7bbe4b6a6570759ef4d70d52655d3816fe82cbf5a8f8d51",
+  "4c98a4b580bf7b79fec198a0fb208f0fa1d8f30a74dd8ed4cbff87721eeb4b00",
+  "9966af71c25ff05df9ea9a1f6c4ead4061b1fac1260e48d4ae0ce4c29094a589",
+  "06a79113367adaaf7e334b8548e884ffdb54e943810c6a6cecc42691eca27a5d",
+  "aea15b821a13b2c27baebf6d76229c445a83c35aae3e89bce11bdb5ce8ab3938",
+  "e4512c644f261a4662bf72790c3e2bd91bc3f2175ff0e8f1395561db106340bb",
+  "fd67a18998235e8bf79a10b19872fcf97153b28e5452aa673fdb18214332470b",
+  "ebe88193f24b71bc789cc5da8e950eb1946bd7a855eae075e4192cdda6622e90",
+  "7e0fbc6345812adcccb8c3a74ca62663e375e4eddfaa46dfba3e14f80716d17a",
+  "571bd0c6b46d6a8d649c4c093e53939380d2823a7e89fadd56099eaa2a0eb78b",
+  "855e934c92404234abd6f7c8889d6a70289c64cc80aff275f2b4e78609880299",
+  "0560075e7ec1b19e052c61ab041be163d211b9cbfb6df3851a4f6fd950a19aa8",
+  "e611111ed70205e1bd61aa4ec134d35b001ba78d021c1a5faa2200b7323c9a32",
+  "27953e4326601fe47c8fac397f073a93058e43a397e9da6ce0ef43633933f72f",
+  "72e5acf31dc6af48c0bb37985b3b44f0fef94f570c9acb0b5e82299cb78b4274"
+ ],
+ "image_digest": "cdd61294a598c7476e4554704450eac365d98dc998add6f697b8790ad0f259ee",
+ "files": {
+  "states.npy": {
+   "sha256": "1cd86746e48a36d5f38302689d645c81f657b648a3692338b4eddc624ca5033f",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "74f576e9f8a92337fc2fc43797b7547a952cbe9d194d1f97d92be9d578079fec",
+   "bytes": 526179
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A photo of a dragonfly made of water.",
+  "negative": "",
+  "seed": 963952574,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "5dab474b7a2b9a580275e42710112990b7061ce2ed0002e4f468ea524143c468"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:59:03+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 413,
+  "text": "a piano with an open song book above the keys "
+ },
+ "seed": 3489341725,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.885,
+  "decode_s": 0.0619,
+  "s_per_step": 0.0295
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "1dbc14db466a853491910e424553a66d5c5c15cb4bd6e44408d8f882d6b3da5f",
+  "cf5ad2785b0df9b1f9561d3148bfc77bb24ba69def7535313f43b9272ea67011",
+  "4f7cbd7282d49185136301f3042c5d93272c0bcac9f1ffea23275d9550c6e816",
+  "4d1519cd1f07264c9ff404fd316904c2e26e2af980e0f1856989688901960d19",
+  "37ae72c8d5e4189eadc2bc9be639530f32527be7139506adca0a879fb07c5137",
+  "659a98fe28c62c72f64a7782cca28bf398dd8cee26140377d7d08cccacd61bbf",
+  "e04e4273c5e81e4d0cdaea57fe0892f2a8d1ea7022cbcc59f8107332c3ce4c6b",
+  "cba61d85802be84e7b0dde076947248afb7f1d753eed3547c498b213dc8d62bf",
+  "323331d3271b878523d18ea8a16ce98dc0ac3a540a8c307a7c749766814d6078",
+  "c0ef12056db715b479f8fb62288b8f31517ecaddcb3b25e8992ccf0d151ecf21",
+  "9ccf637158f8aef67fe3fd0783dc3ac3fcbf87594270c1b061a0a65b0771d732",
+  "9bc54af5a1ee922f9e60a6e0b03dba75df88c00ffc209b76edcba0cdb893745d",
+  "2ebd27d5d0e4f390d3123d7ef0f3cdf9b3ec17ea4b5a2fe1b72f22fe15ab33cc",
+  "49f74d85f5bd1ae819c775b654fb66f3432e0e38ac1b4ec44b900ed3ef48f338",
+  "952ea1f5468c2cb99d05dbb4dbc93599425c28acb1ad187f5beadbdb0090c2c7",
+  "f0c6867a6848d79972c8b5ffdc188ab07bc4fa6e509ba388bb741dcc097f5ab4",
+  "900a4b805a3625802d8945eef38cc255c3696e9620a3ec604a6fb36a26702b92",
+  "5443f89bbb8eb9da941867efa62c4ca76db0f59db283bd6f3f6f8dd59116d50f",
+  "8f01bafaa860ab5859ab90a8cd19541b67345cbb0d3a6e16a3a8b33505c2fd5e",
+  "31b5a35dc6622493ab57c5b75fc33c49c3fc500cccd239bd7f2e2b471ea19f7f",
+  "414473fac2f5e6d4551c15a73935d0bec19317b058de65891cd11469d0b0c2f5",
+  "f624afa1c0a8f2227fbed86ba02d01070af102c9a1b01db5d9102bb372fd10eb",
+  "36235dcea18ee6e48fe6f044e1220a573a452b134153c6a831820b9107cf32e3",
+  "1a6c4731a0748d8f6f252cfc45bf764f16e9c8dd0d056cb55e40e5d67d8f4aff",
+  "7e5f52dfc0cebefd9ac04c58ff84e0eeea6dfd4dd1ccdf1fe4fd9a2c338b0267",
+  "4053bdfbb13aa6a70e6573c11144712416dce9c6076b0138ab652b0c33feafd3",
+  "6b93eec534da73f5573d65c8138acb52720569acf74395db4abf2d454f662282",
+  "430af52f833395b4c335cce99aba78341683c5b84e719b4f4f84b191ec2e4706",
+  "7f7f9373eb4db199e322b70b0f5d89b7e9382e6e71a6e6f3e4d53b92158ff094",
+  "f7e90b82adf8631489af6ec9d7cf55c7ba7c94c13bac918017447c2ce237bf6a",
+  "248ab9455c20a41531be8127568ce362de9ee28dd631bae09f32f6712583ff12"
+ ],
+ "image_digest": "f1988b6402ffb30159aec523e2045088bbf8277867579b7c13edc3e4726e8a0e",
+ "files": {
+  "states.npy": {
+   "sha256": "06a95436c5ed595d5a212022bf0bca89f1408950b364aabed2ea55b15ec42765",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "0ce9bd3f22a12cb94f0bec668cfbb4faddee322e1e15d2525deb4434c0b7b18f",
+   "bytes": 358145
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a piano with an open song book above the keys ",
+  "negative": "",
+  "seed": 3489341725,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "ca8a4e10cc3e62796a7b56cf505c5cedea178f9c0e57b539191589d123c20548"
+}

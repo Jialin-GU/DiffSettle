@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:04+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 286,
+  "text": "a car's wheel crushing a pair of headphones"
+ },
+ "seed": 1351668838,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.875,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02917
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "98a784e53b64aeaa1c403c455042cc298c8a5c675a1cad6aa779307629dee213",
+  "0b5c1dfa97963e882e2688ba706320138bc2e7c51a3e1ecc3dbd4640b790840e",
+  "c539b24affb6a5345b2d36021ba53213393aa216e9d0defcfc51b0d2d0e49c85",
+  "0b469bb30867461fccfdfd4616ce36d204fccb0f0589fc9e3867caa1414dd157",
+  "3fd4563fbc7e9009020a2f5ca8b6ebd83d204f7190cf48a0994f52c1b514d5db",
+  "e88638896499715628ba614f14cda6dcfad7d57391fae723e30a873321cbffab",
+  "f5dcfde2318138dbb9b85c0a75a08279c36f2f3d08122474a82311cdd902badb",
+  "34a0cfad8345469c6eac34d49a852467b00f6aec8c65bfad13cb68a96ec5a0bd",
+  "98997c54cc121cc5b9f54e7bcceb73bd12a86d7f9338cfacfc2653d39cc9da0d",
+  "8fa0ce53a331b9a418e0d8583623427827280c2f59dba6d63425484511e8e607",
+  "bc43eb3fc72497333618b78af22497ca85c68526c65b76f9f8b4204107d419fc",
+  "cbc47579ca4d0f27bf3a22987b040d2b6ed436fce105baa5d259992e92857462",
+  "c1234d0c963af16f99e276389f0c5bf68ab1addeb0836c6a91ef2d4f364d517e",
+  "4cf1d0ecbf93a0dcf6441ee8c4d31e7be2559a186fe227a872f3f28208c33898",
+  "146ae7eaf3e8472cceaa350eea0581a790c431d7a60ef320b17041a480b8806b",
+  "fbd7a4ccd830830141f74aff81745d5560e185251de8ca1637db6fca6a4805be",
+  "22903eb4e43d10f01471beea83c1f82c3c9335c802f0a0562f54af21495f54f0",
+  "d072e0636d6ac66981cde61fdfd11d6f016519df22483d75f43bdf255a04d57c",
+  "398a9c78e2df54079bf03c1e4cb2c5be8ded745be2dacfda40f8878ec7cfa0a7",
+  "cf432654d7f13ff504b9d86714734dc74f22afc416c96f95a3b799e1affa7232",
+  "faf839720805deb8c2c5d3da3feffe93bbd58d86c82f32b01a1fc5d1feeb6852",
+  "0e64f6b25465567d454da3c5fbc6907ba5edc162a248d6e1698d4c2e5783dfdd",
+  "4c4ead5c8ab2093fae6abf6695b644a605445816efbb535cde0aa18a6db75ebe",
+  "350310443883e2d9e6585c89144d0f0407e03a298829dedaf4feff31d24f13c6",
+  "4ad6fe334c01b37a2090a7bea27770870d325254474d75068e6cccbb4d6783e0",
+  "13478da94adc81098c5ced7f08eaca56584e57c70e24a9e1870b3d3a2c75ac1c",
+  "6681296d01e227582bcd2a55128fe06a67312e35bfe22472bb137ec9a58c3b88",
+  "f4d32f6e795ab62b766c451ecb5a8edb39a82c1573579bb7f87e7d05a858d7fb",
+  "4928cb876d9f74a343161fd25d4363548353a779603a230a35875e6c6494978c",
+  "d55f22aa73173e62a95ab2a496eee9ecdc1e61522579d587ef98643150b67e93",
+  "41adfb3513ff63a07da708f0e55bbffc791117eb6d36f757f574ee79b3e4ac23"
+ ],
+ "image_digest": "5b5952a12f2c21f763f7bd35e63a23f577c4638359be8bdab3d2f0f0c6e93a2e",
+ "files": {
+  "states.npy": {
+   "sha256": "968a7ba0b8e4030e77719df785b7a863f2431cd611d2b7ab757072354fb7fc7f",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "ca0023202c64d8619752eb8269d5da483bb360c2d0a375eee206a318ca38a137",
+   "bytes": 451132
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a car's wheel crushing a pair of headphones",
+  "negative": "",
+  "seed": 1351668838,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "fe861f72e43c499c849d894ea83a81e7bfddde7e54faaca97110961b89ec38da"
+}

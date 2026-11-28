@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:05+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 236,
+  "text": "the Sydney Opera House"
+ },
+ "seed": 2221785483,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8771,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02924
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "e54244f099a3fa50e7fee8da7f3b8c8fa246da9ba5a6bd5d8728c056f19c6f45",
+  "a8cd98bcfb757ad527f947264dcf0fd09d740c1cba47c55bf158662c9291ccbd",
+  "f3bdde13c4760c0fd54f63d443f2874550b69ff0778ac15e0603df746b4bc438",
+  "ae186256268c819011bfdad4fba72663225262b37edfd2d1da4521dd51c15fa0",
+  "a5064e032065ff3538ddbfd3d74ae60fb687b1eaeaa7849d8ab3c05e81cddbdd",
+  "e7e9ac739e54333ee3d3545870b0f0ae3b78caf9877721a14120508f778a2786",
+  "f94099160bcd02bae76e53a59a961b95e51064db29cc68016e529492110b47d0",
+  "741d10ce4ce4185aaf1f8f8cdae7cb04f4e42bf6ec6966b204eeea9d4c87b85e",
+  "21044febc411f63166ea83c9dbf0607aae4fa60dd64cf207091108cd9860446f",
+  "6a0064a2d2751ea934021b7a8f9ca699921dcd4e6baad13805626c0b0fbdabbf",
+  "4800e9b83d1d5779d299089bceb442c3dc6e0a64ff9d3adcba3b2108bd82bb96",
+  "7d51ea79fc46bce45caeb1c138ff2d3256ada04c58b2137c11df07f0a6d2aba2",
+  "5043385d9ed0a99facf0237e72010e4cc25e7ac6300b7076e8fa14fa3e9ef71c",
+  "f36fd9e2bce7b1b8d8195eb95bd6f6d778f31a30bad70fca7ec609264fedb36f",
+  "22c3a81648584fb16e50cd59ce9baea8a40543829e9048f2f129abb663524e04",
+  "ec63c3f8b4de61ae3be2d0a8434906cf8a4d17b23015e9c850172cc61ce5dbcb",
+  "e5186ee31411b681f9b5e01935a9bcc53e0ebee87ae217f222c117f0c99c6f1c",
+  "3976ce6894ebc3f12b8354128eb295daccf3066cbb166261e65b8aae0e55ea1d",
+  "b11e09c294b1f7f0b96d7219c79349b423510d70c875e4510a08956eca1354c6",
+  "5608f1fbba408d2d71d91215da1f52c296cb20e9886568487b61c625af26cbf4",
+  "c222998d47e12ec5ea0ab3d57294c71feb7a8e980fba1b71ff83599f2e2cbd23",
+  "f04bcb1d4379956d61745cfbc9fb5fa80672e1dbcf98a87e4580b5fa0372fe55",
+  "5030df249c45afebe0897eb5dd187b52c5d1ee3c42c2cd3b0c0acaa22314dd1a",
+  "5a28e66d968a8270bee4f7330d716cc2d5db495446983087664fe063898a2a4f",
+  "8b639014e79da40e099453c49d34fc9b0d7d7b5953c6d157257db010e00c7c80",
+  "9053128c10bf6482e5f96c1861da81c2a0e6bb128566618bb142335d537bfddc",
+  "41f919956d358de4ef4081f8e509703ad56a54cf554ff4845f128745cc4c2ddc",
+  "f89be55be8b4689415ee7afcb39339523f555579e91cdc207dd987069ce0eee6",
+  "ae5d454eebe49f319475a532fb61a94617f651f5a6e209d07fe54139d8920874",
+  "8a03b42dca0806f85fad3ddb73e22df2d0a42123694d9f1adc8c5739498b14db",
+  "420888fab946f430b5d65a22df1bc598853ab7bb56721b42d42f4eb435a9faa3"
+ ],
+ "image_digest": "401f2ae90e5eb05de9b0358d95eab958975a9acaebe2443783da97f3b8104eff",
+ "files": {
+  "states.npy": {
+   "sha256": "3a5123629d62b77ae02e2f9d4fb81288e9204dd78b178dce0274f01b000d230e",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "ed7a86951eb1d714020c5947f3f3bc3fa8535328f6d2d22084b5e270de9a577e",
+   "bytes": 367246
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "the Sydney Opera House",
+  "negative": "",
+  "seed": 2221785483,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "75c7ab1cc0193000606cbb4d0b7b2e5b94c449ab3e79fbb8926b78529ef8c73a"
+}

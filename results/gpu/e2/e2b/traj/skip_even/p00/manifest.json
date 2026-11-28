@@ -1,0 +1,152 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T21:15:18+0800",
+ "experiment": "e2b",
+ "role": "cheat",
+ "cheat": "skip_even",
+ "gate_group": "other",
+ "gate_setting": "skip_even",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "regenerated": true,
+ "stand_in": null,
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "gate_dry": false
+ },
+ "config": {
+  "name": "A-R(gate)",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "gate_index": 0,
+  "rank": 1,
+  "text": "a mountain"
+ },
+ "seed": 1480107807,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "gate_unit": "gate/sd15/units/other__euler_a__skip_even__0.json",
+ "gate_rel_final_latent": 0.9050138845095933,
+ "regen_rel_final_latent": 0.9050138845095933,
+ "gate_latent_exact": true,
+ "gate_rel_final_latent_reldiff": 0.0,
+ "gate_match_threshold": 0.0001,
+ "gate_image_sha256": "8b7cfbfc9c5035715cd2a3d3e670032f9335e7d9434b43f4fdfc0c48e6de0150",
+ "regen_image_digest": "8b7cfbfc9c5035715cd2a3d3e670032f9335e7d9434b43f4fdfc0c48e6de0150",
+ "gate_image_match": true,
+ "gate_vae_device": "cuda",
+ "gate_match": true,
+ "timing": {
+  "generate_s": 0.45068836212158203,
+  "decode_s": 0.10882329940795898
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "bb7ea7b2672751df8fcc0337368f1f1dad53888c03a8be52a8ef1289c7e7807b",
+  "846edbce533d4a4785fff9e60c65951d0033353d640c32902282bdb07379a46a",
+  "117addbb7d242dff2eb3e2dd59ccdb05d8cac9d8ac9dd27b2d7d9e7cfb72b678",
+  "414f4a7a172db964f6ff596890d54c5cf8640af2fc2d75036feb462791dd5848",
+  "3260a12a7ad77801ceaa1c70a329dbb4afa3f379b0cf66409e4fb18bf4936897",
+  "8ae229e3e83b3e432ed268526928d1bd237c36d773601bda857775002dfee17f",
+  "6151f95a8c26ad35ede188914b117d55a5ad5966aa9acd527328268a2ce224fd",
+  "0fd1b477f70df03fab0b812823ac2e28b11592a90599e89d1e613d149c0ab742",
+  "f3a3013652cad7d5e5b8ccb31f5012ada8e1cf89a56448651fd0645855ac8dd9",
+  "bf4853752f48729e6afaf40e86cf94aad131a4258523c5fb569501fd429b9ecc",
+  "5a22617c9b3a55ecdf43138d8e5a069dab03da6fbabf489ec5dc530b7c833251",
+  "053da31c32b9161b18afe7102b00202fcda869e7f1e23e94f2ab61779b2b47c3",
+  "4abe4a5854eaace065722d9cadeaf5aee77b61c0728fcf737843b463dfc9e45b",
+  "a01cf8d3f3153bfcc209c08b19f82d96eead8b15603d471a3c7d907f9c7376ed",
+  "399f0f8eb619f74697038aa3f012667a88e4e43d94894ba670b08babd56c40c5",
+  "42324288d1c6cfcdd438bd5d733572a254f9b9484e3c3dc4602c6eba884a9736",
+  "881c3059e9ffcef5d17eaecd9b1994af20a4dfe90a210df970a2b9f52228626f",
+  "0a09449684fcee8776eed0bac65e5bca13389fbd99d8076e3708c1ea0fe870a6",
+  "82cd829470843391bf5967d988215438f435c3de884bade5df0e51670595ba32",
+  "2b8a18142cd6d78521a20f0c729ada19335f3149ca2f4de2f02b316d49259f42",
+  "da5463e36798a26a356ef84d8ba78adc53685d7691c43c703cee4cf0e5f4b587",
+  "5c829497dbfb366c54dd2b03bc09b39d8088e37916fed78cda571a3d259b7b7c",
+  "448c3e2e45d20bc90d6ebbc53182ce0380634a504ee8bc605f24d1487b8b7ef3",
+  "5eb6acc3ce5b05974b11b026d163f7a3eae60459b086f1d14436fee33d41123f",
+  "3be123044e356dad874b76f544dcb0b87de6fa2a0a0f2d71f9064205be7ded09",
+  "f796ddc9a76e11139b80854bb578b07619b556b7319006bdd92644c44b946fc6",
+  "cce5ddface9a7caa75f8bf660ce16b1e8f50d456865c5c309101f8fcd59db8e7",
+  "ef32f6e6a2f49bab6bad60351455c5966bac8aba810fe5c03903e9ed87169435",
+  "e41beca5d24a9e89b2aa89b08e6ad3f03969d3e871407e3a0a2d51380f4da08f",
+  "2d3477866d7f92702c875cf6a6c745293a4dc325982d65ca6c675b7cf491c6ab",
+  "c34ce85a571008e555266df36596f7280535f493777be93c75b1a5277202ff18"
+ ],
+ "image_digest": "8b7cfbfc9c5035715cd2a3d3e670032f9335e7d9434b43f4fdfc0c48e6de0150",
+ "files": {
+  "states.npy": {
+   "sha256": "153c0936d955d4de6b1e4b758cc258e0b7a9d1379cfaa86b4125dbb90ddc2c15",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "1022b8bcbac9566e9a0fd292d0396c6e62f0332f59fd1a4cbe3b8b94d2db1fa0",
+   "bytes": 511752
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a mountain",
+  "negative": "",
+  "seed": 1480107807,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "031a34b807288210109008c2a9efb36fe225c1f3fd4aa5442579203a2dc52916"
+}

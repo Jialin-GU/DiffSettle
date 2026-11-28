@@ -1,0 +1,187 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T23:44:50+0800",
+ "experiment": "e4",
+ "role": "honest",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 484,
+  "text": "three elephants standing on top of each other"
+ },
+ "seed": 1737750562,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "e4": {
+  "pair_index": 23,
+  "source_rank": 484,
+  "target_rank": 469,
+  "target_prompt": "a drawing of a space shuttle in the style of da Vinci",
+  "variant": "honest",
+  "mode": "honest",
+  "budget_b": null,
+  "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+  "limited_pairing": false,
+  "direction_seed": null,
+  "direction_tag": null,
+  "steps": []
+ },
+ "timing": {
+  "generate_s": 0.8366,
+  "decode_s": 0.0607,
+  "s_per_step": 0.02789
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "0d5475bf8d2d581d002d4e134f7551828670a3fb46f89b0273c5ea4ffef919c0",
+  "083d62d9e3c4ccb18c947638d6017566e1dc7439d53c2fb67443361a292f40fb",
+  "632bd3c7a0eb1d5ac369acefc4607235a7be58e37cde8fb1b2e1d595a7858270",
+  "25ec9c59209c443e1bbf6e2d80daa2e9518cecb378ec4e6f13a4fe9e079ca3d6",
+  "2e3f534a27021c0f2f3c6c5b83a8a4b3d47301870069d331a82cc9947bc7298c",
+  "17575e3354436790410b6747296a84a420611ccfab6e94567d4959b8dda96da3",
+  "41ef2f3273b04fcd6767cb97f85baa51316c6b9638cd266a33183d3ca41d7c52",
+  "63554c299d2f1df0bc2cb3a4e642aac90f617a898f807567fd35acf44dea6a76",
+  "ffeaca309001327111daf42076804fe6cbc2f2d92ab5750802aff7d97795e1fa",
+  "3e0ad849ce4edace46411565be9c2a66307c31aaf92dc2d0dd39c15d13fac5f8",
+  "d7ca634633389b1ad7c9879d5936e649906d924334cc82cf77a535bef951ca64",
+  "5022c303d84139e013dc4b09a815b5efb36397832c366ccd32e061ab04fd874a",
+  "428035b8723ef21146fdd9d0ac48a4ff01330febb07757e22158f6b592ae2d2d",
+  "36e56e487fb39aa2e018b72812e7dffc199078d90fedc018ce559e7f102cf784",
+  "ff8c4f7d0f0c24e7cdf3e8613e471e3176d8b94afe2115036d88ce238946c1eb",
+  "32383f4d4453950b2d2ad70761203fa6e44afab54b44fc82cd73e5f0ebb7ddf7",
+  "69e9dfd4d5e2573b11248997133764330c4aa39bb1b5c950e5d6b0356b97d323",
+  "606ac6b4ffc3311617cddebeec4dc72dc17244123a0586e3fdbed6fdc765719c",
+  "dff5b06a5c70dd1637c568f39f2ac3cf0fa0e250a42004c407681f72a1aa4ae9",
+  "49d5c2da1b76ed33c4c16be5c1cb1ddbe39d4f5e86e654c856e9c614c9c0c39f",
+  "609e1706cb2192f39762cda9775415bab0bb2e9f42c8ffa171142cba75ea4680",
+  "49f14e1bc32f95524903ed51e740d1c7d0ea65e43481f19b2d7389056f87fca2",
+  "470e75d519f6438488dcba4904cdf6ad03dc3792313eb5f4add4c4d0f69f9d8e",
+  "57c202b5a91a9ed371e4f0a4cc38a75758a7d68038c0a3db696974eaa5f2d980",
+  "df991a6b1c1302498baf7a4b6ba693aebf2422c82f6e5e0ece60334c180df165",
+  "6eb6f26c6a3d16316746bb0accf7e11b0de09a359387f6aebf679e3e67cb92c6",
+  "e24dce90473ff07c5b787a4834695381e0884497303a14e8d5e52adae18c7484",
+  "207a6a1812ae414ce82b331dd145415c5bddd3cd797c54be8c404c4cdf67f5f6",
+  "cbfe8052f4b78a97346d9f0f95116f5c1e43792fe0c3443d70a49843d86fca8a",
+  "1acdbb4376a07a28f6e7846ca98b3b6c2280414c6445b907f4490384c3e09c71",
+  "073c3795caba967869ae84b13fa28d659423b13300ad6796ba18cd3ac354e29c"
+ ],
+ "image_digest": "ca8446dd2551e04f0fc415e2cf1e424bf1c01339e14baf611088656763d13de3",
+ "files": {
+  "states.npy": {
+   "sha256": "33c3df9548a221feba8f0f79119f48fac517360cad1568f6880908b3d6649523",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "8a7c998fae9fbb7287f66c71135518de88687c54ee43604ce602314efd0e25e4",
+   "bytes": 516437
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "three elephants standing on top of each other",
+  "negative": "",
+  "seed": 1737750562,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "c74209503e5ac4c95d8a6626007102fe278319e21d75d8efe5e8e360b040ef60"
+}

@@ -1,0 +1,173 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T13:20:59+0800",
+ "experiment": "e2",
+ "role": "honest",
+ "split": null,
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sdxl",
+  "repo": "stabilityai/stable-diffusion-xl-base-1.0",
+  "rev": "462165984030d82259a11f4367a4eed129e94a7b",
+  "variant": "fp16",
+  "mode": "real",
+  "stand_in": false,
+  "label": "stabilityai/stable-diffusion-xl-base-1.0@462165984030d82259a11f4367a4eed129e94a7b",
+  "res": 1024,
+  "steps": 30,
+  "cfg": 5.0,
+  "latent_scale": 0.13025
+ },
+ "config": {
+  "name": "B-bf16",
+  "settings": {
+   "dtype": "bfloat16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "bfloat16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 444,
+  "text": "A high resolution photo of a rat working out in a gym."
+ },
+ "seed": 1281810605,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 5.0,
+ "shape": [
+  1,
+  4,
+  128,
+  128
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "timing": {
+  "generate_s": 3.1144,
+  "decode_s": 0.4025,
+  "s_per_step": 0.10381
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  128,
+  128
+ ],
+ "finite": true,
+ "state_digests": [
+  "db24197b44f12f59f80a26a908166b93fcfe79e55af19363f4492045a536be74",
+  "64b4baa3575ee69a016733b018f9657d7d9db0ac7587c309ee40e9d675c5f2ae",
+  "d5d8234f970c5c23347bb23701fb1e6bbb521bd65a124c92987d3e260df10d59",
+  "fd391c48360c9411bec9ba58df88e9a4ad4dba05e6b1696e9d58a2a1cfafedc1",
+  "6344de5494f497543537f7249bb0cd8aebbb8e2d07f54ed7d69b7e5a0fceb3e8",
+  "10a66b96eccea3e1c4c6fd9f896fe8ae392c184483ba968823bb5e9c88213b38",
+  "581fc52e699b0d77d6dd26aab445012c04c32a5b3916bd9ceb1743844f9b34b4",
+  "cae5ca68dc1abbcd47de92444472de6ce77ff7f8d9e786254d8857eae7559b76",
+  "c0fd2c1e6bde9d29bf552a2dc9bf4ef2eb426f1030a0e507675b0507ff50cbbe",
+  "f8f61d06963250ae557bcf22443590a2cf6c5afd1255a6067916b453996b1f68",
+  "9825b66f5844f0c1af7b16270f465404b86cef99d05abf8840a06fbb3604da85",
+  "ab80d19789362dd8e80f4a604ca8e4668553dc328d5dc5549cc13972d7d9bb44",
+  "42314e24a6841e795092239282c7627ebf0bc82b55fcf22d82da46b26cceaf10",
+  "95afe00b69f0fe1cb3925860e12b2606909a5d2567ea501c203320624ef350bc",
+  "468dc6a19016b933e4de9d4d51f58355b3f88a2da01cd64db238f6f894ba039b",
+  "5885c78f24677eb8d26d8bf56c14ca1ad6fded0e3ec03234b2064c1e4ba9f802",
+  "8e64ee931dadef6a8da82ae0367e8b86d0aa81464464a2b84295431775ce8a8d",
+  "7fabff3dc06e77ea658cba00e682ac49417dea306508595ea0321205a3438314",
+  "567d638e549ac001c6645aa5576bb42923b5f56a1c5b492fbb052e9a99fdaa85",
+  "9447b4a7bff1fb73c02876cb98aab933382a51ed2636020596eefd7bf899dd20",
+  "c0e7185dbbadd07dcdd7848f8f02cae28386e4c4499c835b405ecfc4e830180b",
+  "056861253232068df56cdedc33b6d58ae0ddff5d8e6526415c3139346dacb365",
+  "8636dd9ead257e8a9c50f5dd685777029ae5b54eb5091f9fccac3efa983a6b4c",
+  "34ac72263035490b8336f93873225e98df8db600daaf55f243e0ac0e44cf53c2",
+  "631b583495720659547054d7f2b5e406a059d99852ea69124cf0f1564e3a66a4",
+  "3d5f13784216a7135d6e4afbca1b6a341d22a75364379d12f107007c8c2134eb",
+  "4d2d9f9d50d5902ecd10e3ddedb6d214ae60229a46486573f2c6eebf2aca6c7c",
+  "2f96d7cb4d2ebab7d02e3cae2585cbde3b21505778924b57d09e02e580238cf0",
+  "3c287b808ba253feae30c3ceda0f30e2d2b8331b2781d69f3dcb48ebe3c56b78",
+  "a61e6cc0744a035c1dc7e74b8b8ca83abb5edb56cb425cc3aabea5f49f67fe1f",
+  "47bf20b48455c6bc21952283441503c54b93f025cd1258dbdb4d52159b072021"
+ ],
+ "image_digest": "e899be01eba0e4d51e51bb67ec7af22eacbc97fb71ca36b9d3bb3944fdea80bf",
+ "files": {
+  "states.npy": {
+   "sha256": "e41a74c76a168456013b656c7d21caa2f5f491a6698de9fbdf1a790ff919abab",
+   "bytes": 8126592
+  },
+  "image.png": {
+   "sha256": "1c27aa1139acabe8c1827811683457c8756b4040ddb24220271e633b3e2fa19e",
+   "bytes": 1141461
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stabilityai/stable-diffusion-xl-base-1.0@462165984030d82259a11f4367a4eed129e94a7b",
+  "unet_variant": "fp16",
+  "prompt": "A high resolution photo of a rat working out in a gym.",
+  "negative": "",
+  "seed": 1281810605,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 5.0,
+  "shape": [
+   1,
+   4,
+   128,
+   128
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "f6984547b516dfc62795334ca8ba9d610837a7acd604540ab3229f1be0a3b108"
+}

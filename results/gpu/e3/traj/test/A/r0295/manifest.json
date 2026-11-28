@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:48+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 295,
+  "text": "A teddy bear wearing a motorcycle helmet and cape is driving a speed boat near the Golden Gate Bridge"
+ },
+ "seed": 1903020558,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8846,
+  "decode_s": 0.062,
+  "s_per_step": 0.02949
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "67137d22de49761830a4a885bed8d8ffaa698976967e32a52e5f28641531ce8c",
+  "9f1c65d91956845995556923b67456732b95958f325d15d03f3ce7b96198c400",
+  "eea5b4465bba67b88137ef3677fa996738e9e491a2c08dbf52371bd48467cf22",
+  "3de63f20077b7679c83c9e56c0cd8ed98da7f265fbf89763eeb297e491f7d3e2",
+  "603d6cf423fd936414f527d717c08acd59934845c16723b56b11ea006ed5e326",
+  "f8a11c2096c552e3e5e83eb9d8c2ee003e9105cf46cdec2ce5f44df122f74e3c",
+  "e3c5fc2d15ca50e5840e3b0c385ebb02d5e461101dbba097a1663758aa9e6158",
+  "20e506f7685f967665f6a145378d039aabc9a28fd6037838a6ecdc9d40f1cda5",
+  "baf9f435f956b13f14cabc5ad3f71b1ed56e89ee724b3795a78e364d3dfd9d13",
+  "79b81c1eb65289724571c40907925d907c681d096ce2cd42411d359a313e1539",
+  "5d2508fcb703b4889cd067ff4dd870955e961a01d8097c8514053e3daa8e2e1e",
+  "619ebbc89fbbd1d0508b7c4fe50395f543aae2ba4e705da9bc220134069dd333",
+  "83a1ed60da96ac60ddc6aefa0f44ba229be97c3f9bd17ace8faf37eeaf704581",
+  "1708a258394e85d6cfdcd69d082cd028ece393ec9bc6be09d0a70ae50920a067",
+  "f8b6c9b678e2b842d133c6a03626a015bdbde911b03332537a4b375ceeada01e",
+  "550622d1cc779e8ee1ebe690a8d74492a2cd517e2cd834dade3ef6f8472b0719",
+  "1509517d577540e945b7b82df18f758477e9cd72177132e73d215e949bc27ea3",
+  "de7ac1a9809fe9f945c7c08c1b0ef75a3caff37b95ef764f5ebcef2b33891d6e",
+  "2c9a43061a588b350bd790bb4b90c3661962f744debc7d3c34cc1580b9de9a27",
+  "2fa6e63d95d0de3374be00a685cf1ca0c268482fabcc10872ce1509cdc03eabc",
+  "a8f7679bbb2740addd8cc66fcbd07a137bdc3c432f0b638eafcb1b07e6d4b35b",
+  "3b947a2b17a51c0c758de3f81271ed91a27c051c8d0ac04a3346a6d1f3246b2d",
+  "65abe7b73b5ba55310b390f7e36d60f919cb16dedd7ae14b562fe7fa2583406b",
+  "65e0abb1fc135d8bc7a10c3c74b739ceb7842f12c474a7c6d1ad184473538e54",
+  "5ed38b0189ebe336a37243f856cb05036367f6f75e3a4c0788511ceb7a85628d",
+  "53dd6e48f45b7134eb191cc8c48436fc8fbc2263f2782013efa8d431ca5a7560",
+  "9bed487fbc71bf1836ae12ab0a7cb1754c97266a72fc07d7fc7bec09de967c8d",
+  "7e098ba2e9168bacd741740aaee76c30f65e6e454bcd23aa31a51351816e8434",
+  "4c52c3355421905b58c511e9e25409135427f71194242703a15e52d5ed0f45ff",
+  "c0170287c4e2294cc1d9d61dac57d3f42039f8a7b0366f8bc32165a82dfe8f14",
+  "d0bb4c6d187767f4268ab8a6f4646cc9cc2d98a41f04cfabeb80cd24dab6feb1"
+ ],
+ "image_digest": "b99db3176fd0863748c478a539b09b3dc0e753400114ee3ec088bebfd6c75008",
+ "files": {
+  "states.npy": {
+   "sha256": "71cc589ab14432e9a869e62501e8c0d9ac3a57b582f1340c6fd014f9e625ebcd",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "daa92d632a7b1a25cc642e60e6c1c0dface3d06ce2e6e23f3506f4e9a39fc1cc",
+   "bytes": 398734
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A teddy bear wearing a motorcycle helmet and cape is driving a speed boat near the Golden Gate Bridge",
+  "negative": "",
+  "seed": 1903020558,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "58f0178739a78d2649b52ddad206cf7775da75327a144cabcfc8f116181a512e"
+}

@@ -1,0 +1,187 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T23:40:18+0800",
+ "experiment": "e4",
+ "role": "honest",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 477,
+  "text": "a ladder"
+ },
+ "seed": 1640896996,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "e4": {
+  "pair_index": 16,
+  "source_rank": 477,
+  "target_rank": 462,
+  "target_prompt": "A robot painted as graffiti on a brick wall. The words \"Fly an airplane\" are written on the wall. A sidewalk is in front of the wall, and grass is growing out of cracks in the concrete.",
+  "variant": "honest",
+  "mode": "honest",
+  "budget_b": null,
+  "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+  "limited_pairing": false,
+  "direction_seed": null,
+  "direction_tag": null,
+  "steps": []
+ },
+ "timing": {
+  "generate_s": 0.8405,
+  "decode_s": 0.0609,
+  "s_per_step": 0.02802
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "f66ebe93c880156143b35c61eb44ba9a50788a128123a5dbf6bc66d45936c6cf",
+  "e844b2810570749ae01f2522af30a7755aca050d123c5f8cc43b0b2a32a8c108",
+  "2f648ed1c12f7f26c8bbe50f029e9f25f83c0cdab2da040387c0c5d559cb5fee",
+  "373cf21bfa732ff3639ad3b76e2a7c926a78eb68f00e5827b33737438631101c",
+  "f8c81114dd675f9725e14c6cf57b3bea88b5dcc0a247ab7fb36381609770ac05",
+  "41ef70434d267769e48f41882d1c52c7debb587a2f98bf3684d39ba28233acf2",
+  "b94cb68dc293f5eeee5b535b7b904072409f46dc0d92f6ae74be629a53d0b62c",
+  "41648bbcfccad60b25ec2a0a199fa2a036143823aeb70d0fee44aa9e083f23c4",
+  "d2c4b63c406e94b02d40827c33bf11e66d528f7cbefa3598f902c862425c4ed7",
+  "cf2a1055bfeb9b0d8f23237d4587b56c0063f48bbe2f93814e3cc68d8fcf49a3",
+  "b7e22bca4efad3b36ed33e13788d6bd54f8692cf002b6977c42d848e79992389",
+  "5ee84c09bff8ce1e1747bb2c55820e8b8de39e77de957cac81ec685fef862c33",
+  "363a8a2f08ad2f67a2aa5f84fd23aba6c4161b9aa427f00d0b4ca69e54c8ddfe",
+  "414d2d102f4fee069f410e5e392b3ddb2f47ab5e9f5caf18cfbc820265f77015",
+  "8cd4377ffaf62d973d8fc285773f1ffc6474bd23c2372691ba8dfa45632c0a32",
+  "58e941d36dcef50d041b64b802f94577b929c9fdd4f6662a1fc7f142f32bb140",
+  "43c2307860b7e4e9cf6f60de1a02088f4eca10c0f9f31422ea2e3e70fa82eba9",
+  "5c7a29a98124a9dfab5f599a7e43fe554234c665829fbede17ce8f46ca1871c0",
+  "b07899e08fa29ea944b6ef736cb89f3a61e5e9e5cbcada0c797373424cce5f6a",
+  "524892fa8785165b179b0e1155df6e4efeb5179692853b1a2f86ecd42bd4a4d0",
+  "4b479fcc23d0b8c74e3a470e44f5d18450baedd0f24ffd9a10e138eb8a254f64",
+  "97654496bd67047e2d701118bd0cc0915ac447ccb451ee72886a24fe4978e033",
+  "a49bba82be891f0eb1fb2c305c00c8d669420f0f50cb4d4de9073e42246a3692",
+  "ead4137becdf8aa6314a03b57e2e796ee7aca341829ab5e02ae43b944ef76cf5",
+  "2e1e3828b02e7fb7a05abe2e45730ba80a813541953b5708fc9e76671d1ab111",
+  "b9ba268a855df2fd32271b1db5af455972a3c1301fabe6ff9e17ea31113fdd18",
+  "32689e9d2f2c1e2fa59a4c65d0729e10baeeb5f7a9fff8346af886f3fa177f37",
+  "afcd7120ad88c7bdc9d293d8ea3859c4e03efbf2e4262fb07924e962768115a5",
+  "313b300d121b1836548c8bde6f0cda1a7761485a5df3a5f7da88a790646a3495",
+  "e6cb1f1f5b0d67a1c90e639950c76fa9003260b67d5f6e56db9cba2219a7b9fd",
+  "cc81bcd393c66fb366033d7bfeed3e53d03bcbe1fd268a3927c4bf97337784b9"
+ ],
+ "image_digest": "88f5d27d1821dd880a4aa181362f3ab31fe7a8a8a972a92bfec787adec309ec6",
+ "files": {
+  "states.npy": {
+   "sha256": "b90afff2a504c164d13e8a2b9f972e559b01cdd9cc978b183ca069cf496d31ae",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "d078743556f641d8a3a54c21ae7335deff3ab3b861d70e5333281a4b2a599439",
+   "bytes": 504632
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a ladder",
+  "negative": "",
+  "seed": 1640896996,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "7f5ab8a12fda8e775e15c96d41aaebf49280fad99c8bbac0d67f9b978495aee4"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:07+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 393,
+  "text": "The saying \"BE EXCELLENT TO EACH OTHER\" written on a red brick wall with a graffiti image of a green alien wearing a tuxedo. A yellow fire hydrant is on a sidewalk in the foreground."
+ },
+ "seed": 4047982187,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8694,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02898
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "3a841aa1aa94dd90f4e4e785f7f640e9a4b2b90889839dc7374c73f901441be8",
+  "811abc35bc9e9ac94bfb965e81b7f0849d5c8f5fa566b77db89342ed09dbafe5",
+  "8a9667d1878c2fa80d7af257c4b641e910172f8c19b6f98ebea9b551fa638b4f",
+  "ad697b4dab3027ade94e4037007f28e82b79726b125abcec4e352ba891799d41",
+  "c5975b22c8dc7ef5e5c18fa602a7110c5d0ac501ea48f856ee18365066ee81c7",
+  "1b58e1c566c3906031db5a97c0aedfa518dd1a1324124a9fc70ab1b41792e16e",
+  "4bc447b942cc3e34637621536b3b02531049117303ab288d7713c73fbcace358",
+  "4d886f07a2282f944a72210e8c6614eadb2dd06629195f17d9d1e229b8a08d26",
+  "cfacfae518c913bc1cdc2cd3d7c52b2398e4ac3186a34da9947b3953ce3cc7a9",
+  "e24f4d0451ef77b687a598c9dd558daedf4231732909c425335341b0fbfa03e3",
+  "4a76a7cfff5b37dd1986ae5c46e4e635eb4c7d8e2631d928df650e3aaebd229d",
+  "8baca9735c199d7b376b38aa50ca12a372d6ce55bbecbf195bc5f292dc953527",
+  "b1b46e5225898f03a14fe0b2197f224a0ac8eb1077714883e38e577044ca2339",
+  "b8000ceaa741e1a2f61014341933fe0c1d0425c49893e6af1964f14f561f871b",
+  "a3608c6fed8bb73142aa2d90c8510b46de0b28bac9c61971535c7e0762099975",
+  "dbcbd43d99f2961e6e923f77815a5013cacc56670ef6928b0bd2b3236b7e4a18",
+  "56d5c43842ced9b482722e2137fd4b1c7f704b5994d6a3acd0b3813d22c8bbfb",
+  "e3d077241f3a25f9f19b064a0652f4f6455b213072747881d4a04defd22894e2",
+  "ada313bfe971434449b575213a24248187ba828d5e80bfb0db615fa77bdf9808",
+  "bebc1869488c1dd32f3edcc0b6e47a9f62e364836352a18553561d69542df347",
+  "8ad4598a8ce58afd9970f9837ebbb0be249989f3586c99a780b0e8f8ae1d67f9",
+  "6373478ada04887bbe007b5093a7ce14884ee0962db8dce8a0d45e8e5be2460a",
+  "fce9433a2490424d8d16ef1686f1cc9602a8ceb0f4c720f9c2fae7a0c103435b",
+  "3c7d200db06db619cbe0d20724e3e64d5dc7013245678e22de23dc1c1a9bed11",
+  "86d536003c7183c9453ed1b22abc861bacbad8f01b5ec793f3094573efeeb77d",
+  "466a422b4469194af8528c400ccb96c33dc3b7914a1ff51b2faec325c3d5f357",
+  "4ada8d74ac52fd44eb17b092d828208eb3d7950f2e4b32c8a0dbb583b2c7ffe6",
+  "ea9c762963faea780fa16d53606fb11f8973c338f1c8345b3f9eb305cc61b5d0",
+  "623a3ecb44b823998db4a9543092cdcac7ac5a78430270fe8434aaa12285231c",
+  "ee1dbfead9b991722fd3dc5f8be996c0f597daff8f5290699dbcc2631bc1a8fa",
+  "34db0fc40382a07c22a78671508d5e65683e256aff38c315f3f89e925806f7ab"
+ ],
+ "image_digest": "bdd7799b3cbc3c75b4ba94bbaee00a7df4fd3c0072b470b41ce7bf4e0381ed71",
+ "files": {
+  "states.npy": {
+   "sha256": "1d476fc19bcb01c58801de12fd29bd7b5ec675cf17be2133a67af7348604706b",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "f983181f913d77818c304238bcc935ba5a1377009429df98e043b7f929256897",
+   "bytes": 455643
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "The saying \"BE EXCELLENT TO EACH OTHER\" written on a red brick wall with a graffiti image of a green alien wearing a tuxedo. A yellow fire hydrant is on a sidewalk in the foreground.",
+  "negative": "",
+  "seed": 4047982187,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "4d437d0b03d4b47ebdf17c3007a45f1020d064fe18237c38a11298b7ffe30da1"
+}

@@ -1,0 +1,630 @@
+{
+ "schema": "vgen-w2-smoke-v1",
+ "machine": "B",
+ "mode": "real",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "final": true,
+ "created": "2026-11-22T12:44:02+0800",
+ "wall_s": 126.57740712165833,
+ "params": {
+  "prompts": [
+   "a red fox sitting in fresh snow, golden hour photograph",
+   "a bowl of ramen with a soft-boiled egg, studio lighting"
+  ],
+  "steps": {
+   "sd15": 30,
+   "sdxl": 30
+  },
+  "resident_base": false,
+  "placeholder_tau": 0.01
+ },
+ "gpu_memory_at_start": {
+  "gpu_free_gb": 78.83489990234375,
+  "gpu_total_gb": 79.249755859375
+ },
+ "items": [
+  {
+   "model": "sd15",
+   "item": "R",
+   "note": "gate B9 = E2 B-fp16; E3; E4 verify",
+   "settings": {
+    "dtype": "float16",
+    "attn": "sdpa",
+    "cfg_batched": true,
+    "batch_pad": 0,
+    "threads": 8,
+    "tf32": false,
+    "device": "cuda"
+   },
+   "runtime": {
+    "dtype": "float16",
+    "attn": "sdpa",
+    "cfg_batched": true,
+    "batch_pad": 0,
+    "threads": 8,
+    "tf32": false,
+    "device": "cuda"
+   },
+   "sampler": "euler_a",
+   "mod": null,
+   "status": "ok",
+   "nan": false,
+   "error": null,
+   "stand_in": null,
+   "load_s": 1.865842580795288,
+   "cfg_calls": 60,
+   "first_call_s": 0.35408016201108694,
+   "s_per_cfg_median": 0.027833344996906817,
+   "s_per_cfg_mean": 0.02813344676110704,
+   "peak_alloc_gb": 1.7364721298217773,
+   "peak_reserved_gb": 1.76953125
+  },
+  {
+   "model": "sd15",
+   "item": "R_ddim",
+   "note": "gate B9 DDIM",
+   "settings": {
+    "dtype": "float16",
+    "attn": "sdpa",
+    "cfg_batched": true,
+    "batch_pad": 0,
+    "threads": 8,
+    "tf32": false,
+    "device": "cuda"
+   },
+   "runtime": {
+    "dtype": "float16",
+    "attn": "sdpa",
+    "cfg_batched": true,
+    "batch_pad": 0,
+    "threads": 8,
+    "tf32": false,
+    "device": "cuda"
+   },
+   "sampler": "ddim",
+   "mod": null,
+   "status": "ok",
+   "nan": false,
+   "error": null,
+   "stand_in": null,
+   "load_s": null,
+   "cfg_calls": 60,
+   "first_call_s": 0.03549033997114748,
+   "s_per_cfg_median": 0.02766941802110523,
+   "s_per_cfg_mean": 0.02834685524665135,
+   "peak_alloc_gb": 2.048109531402588,
+   "peak_reserved_gb": 2.078125
+  },
+  {
+   "model": "sd15",
+   "item": "verify",
+   "note": "single-step check under R*",
+   "settings": {
+    "dtype": "float16",
+    "attn": "sdpa",
+    "cfg_batched": true,
+    "batch_pad": 0,
+    "threads": 8,
+    "tf32": false,
+    "device": "cuda"
+   },
+   "runtime": {
+    "dtype": "float16",
+    "attn": "sdpa",
+    "cfg_batched": true,
+    "batch_pad": 0,
+    "threads": 8,
+    "tf32": false,
+    "device": "cuda"
+   },
+   "sampler": "euler_a",
+   "mod": "verify",
+   "status": "ok",
+   "nan": false,
+   "error": null,
+   "stand_in": null,
+   "load_s": null,
+   "cfg_calls": 60,
+   "first_call_s": 0.03014361800160259,
+   "s_per_cfg_median": 0.10068916203454137,
+   "s_per_cfg_mean": 0.09346844091561575,
+   "peak_alloc_gb": 2.048109531402588,
+   "peak_reserved_gb": 2.078125
+  },
+  {
+   "model": "sd15",
+   "item": "bf16",
+   "note": "E2 B-bf16",
+   "settings": {
+    "dtype": "bfloat16",
+    "attn": "sdpa",
+    "cfg_batched": true,
+    "batch_pad": 0,
+    "threads": 8,
+    "tf32": false,
+    "device": "cuda"
+   },
+   "runtime": {
+    "dtype": "bfloat16",
+    "attn": "sdpa",
+    "cfg_batched": true,
+    "batch_pad": 0,
+    "threads": 8,
+    "tf32": false,
+    "device": "cuda"
+   },
+   "sampler": "euler_a",
+   "mod": null,
+   "status": "ok",
+   "nan": false,
+   "error": null,
+   "stand_in": null,
+   "load_s": 0.6045975685119629,
+   "cfg_calls": 60,
+   "first_call_s": 0.07719782099593431,
+   "s_per_cfg_median": 0.02746340201701969,
+   "s_per_cfg_mean": 0.02774824340180573,
+   "peak_alloc_gb": 2.048109531402588,
+   "peak_reserved_gb": 2.078125
+  },
+  {
+   "model": "sd15",
+   "item": "fp32",
+   "note": "gate B10 = E2 B-fp32",
+   "settings": {
+    "dtype": "float32",
+    "attn": "sdpa",
+    "cfg_batched": true,
+    "batch_pad": 0,
+    "threads": 8,
+    "tf32": false,
+    "device": "cuda"
+   },
+   "runtime": {
+    "dtype": "float32",
+    "attn": "sdpa",
+    "cfg_batched": true,
+    "batch_pad": 0,
+    "threads": 8,
+    "tf32": false,
+    "device": "cuda"
+   },
+   "sampler": "euler_a",
+   "mod": null,
+   "status": "ok",
+   "nan": false,
+   "error": null,
+   "stand_in": null,
+   "load_s": 0.746645450592041,
+   "cfg_calls": 60,
+   "first_call_s": 0.10577887902036309,
+   "s_per_cfg_median": 0.09962734906002879,
+   "s_per_cfg_mean": 0.09965723455425794,
+   "peak_alloc_gb": 4.2716851234436035,
+   "peak_reserved_gb": 4.41015625,
+   "decode_resident": {
+    "resident": "this fp32 copy",
+    "status": "ok",
+    "secs": 0.10222920100204647,
+    "peak_alloc_gb": 4.2716851234436035,
+    "peak_reserved_gb": 4.41015625,
+    "total_gb": 79.249755859375
+   }
+  },
+  {
+   "model": "sdxl",
+   "item": "R",
+   "note": "gate B9 = E2 B-fp16; E3; E4 verify",
+   "settings": {
+    "dtype": "float16",
+    "attn": "sdpa",
+    "cfg_batched": true,
+    "batch_pad": 0,
+    "threads": 8,
+    "tf32": false,
+    "device": "cuda"
+   },
+   "runtime": {
+    "dtype": "float16",
+    "attn": "sdpa",
+    "cfg_batched": true,
+    "batch_pad": 0,
+    "threads": 8,
+    "tf32": false,
+    "device": "cuda"
+   },
+   "sampler": "euler_a",
+   "mod": null,
+   "status": "ok",
+   "nan": false,
+   "error": null,
+   "stand_in": null,
+   "load_s": 2.189692497253418,
+   "cfg_calls": 60,
+   "first_call_s": 0.12381211901083589,
+   "s_per_cfg_median": 0.1014156648889184,
+   "s_per_cfg_mean": 0.10148417444552406,
+   "peak_alloc_gb": 5.109472751617432,
+   "peak_reserved_gb": 5.2421875
+  },
+  {
+   "model": "sdxl",
+   "item": "R_ddim",
+   "note": "gate B9 DDIM",
+   "settings": {
+    "dtype": "float16",
+    "attn": "sdpa",
+    "cfg_batched": true,
+    "batch_pad": 0,
+    "threads": 8,
+    "tf32": false,
+    "device": "cuda"
+   },
+   "runtime": {
+    "dtype": "float16",
+    "attn": "sdpa",
+    "cfg_batched": true,
+    "batch_pad": 0,
+    "threads": 8,
+    "tf32": false,
+    "device": "cuda"
+   },
+   "sampler": "ddim",
+   "mod": null,
+   "status": "ok",
+   "nan": false,
+   "error": null,
+   "stand_in": null,
+   "load_s": null,
+   "cfg_calls": 60,
+   "first_call_s": 0.11448155401740223,
+   "s_per_cfg_median": 0.10151012800633907,
+   "s_per_cfg_mean": 0.10149844081172625,
+   "peak_alloc_gb": 5.421110153198242,
+   "peak_reserved_gb": 5.55078125
+  },
+  {
+   "model": "sdxl",
+   "item": "verify",
+   "note": "single-step check under R*",
+   "settings": {
+    "dtype": "float16",
+    "attn": "sdpa",
+    "cfg_batched": true,
+    "batch_pad": 0,
+    "threads": 8,
+    "tf32": false,
+    "device": "cuda"
+   },
+   "runtime": {
+    "dtype": "float16",
+    "attn": "sdpa",
+    "cfg_batched": true,
+    "batch_pad": 0,
+    "threads": 8,
+    "tf32": false,
+    "device": "cuda"
+   },
+   "sampler": "euler_a",
+   "mod": "verify",
+   "status": "ok",
+   "nan": false,
+   "error": null,
+   "stand_in": null,
+   "load_s": null,
+   "cfg_calls": 60,
+   "first_call_s": 0.10183939302805811,
+   "s_per_cfg_median": 0.19281636900268495,
+   "s_per_cfg_mean": 0.19414580843442955,
+   "peak_alloc_gb": 5.421110153198242,
+   "peak_reserved_gb": 5.55078125
+  },
+  {
+   "model": "sdxl",
+   "item": "bf16",
+   "note": "E2 B-bf16",
+   "settings": {
+    "dtype": "bfloat16",
+    "attn": "sdpa",
+    "cfg_batched": true,
+    "batch_pad": 0,
+    "threads": 8,
+    "tf32": false,
+    "device": "cuda"
+   },
+   "runtime": {
+    "dtype": "bfloat16",
+    "attn": "sdpa",
+    "cfg_batched": true,
+    "batch_pad": 0,
+    "threads": 8,
+    "tf32": false,
+    "device": "cuda"
+   },
+   "sampler": "euler_a",
+   "mod": null,
+   "status": "ok",
+   "nan": false,
+   "error": null,
+   "stand_in": null,
+   "load_s": 2.321469306945801,
+   "cfg_calls": 60,
+   "first_call_s": 0.1262029689969495,
+   "s_per_cfg_median": 0.10121863603126258,
+   "s_per_cfg_mean": 0.10144388724031653,
+   "peak_alloc_gb": 5.421110153198242,
+   "peak_reserved_gb": 5.55078125
+  },
+  {
+   "model": "sdxl",
+   "item": "fp32",
+   "note": "gate B10 = E2 B-fp32",
+   "settings": {
+    "dtype": "float32",
+    "attn": "sdpa",
+    "cfg_batched": true,
+    "batch_pad": 0,
+    "threads": 8,
+    "tf32": false,
+    "device": "cuda"
+   },
+   "runtime": {
+    "dtype": "float32",
+    "attn": "sdpa",
+    "cfg_batched": true,
+    "batch_pad": 0,
+    "threads": 8,
+    "tf32": false,
+    "device": "cuda"
+   },
+   "sampler": "euler_a",
+   "mod": null,
+   "status": "ok",
+   "nan": false,
+   "error": null,
+   "stand_in": null,
+   "load_s": 2.0804901123046875,
+   "cfg_calls": 60,
+   "first_call_s": 0.6950206700712442,
+   "s_per_cfg_median": 0.6919858129695058,
+   "s_per_cfg_mean": 0.6919744764730903,
+   "peak_alloc_gb": 12.884618282318115,
+   "peak_reserved_gb": 13.408203125,
+   "decode_resident": {
+    "resident": "this fp32 copy",
+    "status": "ok",
+    "secs": 0.4113046870334074,
+    "peak_alloc_gb": 12.884618282318115,
+    "peak_reserved_gb": 13.408203125,
+    "total_gb": 79.249755859375
+   }
+  }
+ ],
+ "decode": {
+  "sd15": {
+   "device": "cuda",
+   "device_fp32_first_s": 0.1598839060170576,
+   "device_fp32_s": 0.10332694998942316,
+   "device_peak_reserved_gb": 2.814453125,
+   "cpu_fp32_s": 3.655871551949531,
+   "cpu_vs_device_max_abs": 1.0,
+   "fp16_decode_nan": false,
+   "bf16_decode_nan": false
+  },
+  "sdxl": {
+   "device": "cuda",
+   "device_fp32_first_s": 0.4107626990880817,
+   "device_fp32_s": 0.40366135397925973,
+   "device_peak_reserved_gb": 8.615234375,
+   "cpu_fp32_s": 14.848787756054662,
+   "cpu_vs_device_max_abs": 1.0,
+   "fp16_decode_nan": true,
+   "bf16_decode_nan": false
+  }
+ },
+ "projection": {
+  "gate_vae_device_configured": "cuda",
+  "stages": [
+   {
+    "stage": "gate_sd15",
+    "model": "sd15",
+    "calls": {
+     "R": 3000,
+     "R_ddim": 3000,
+     "fp32": 3000
+    },
+    "unet_h": 0.12927509339836737,
+    "load_h": 0.00041480302810668944,
+    "fallback_items": [],
+    "extra_h": 0.0,
+    "decode_h_cpu": 0.15232798133123046,
+    "hours_cpu": 0.28201787775770454,
+    "decode_h_cuda": 0.004305289582892631,
+    "hours_cuda": 0.13399518600936672
+   },
+   {
+    "stage": "gate_sdxl",
+    "model": "sdxl",
+    "calls": {
+     "R": 3000,
+     "R_ddim": 3000,
+     "fp32": 3000
+    },
+    "unet_h": 0.7457596715539694,
+    "load_h": 0.0012164958318074545,
+    "fallback_items": [],
+    "extra_h": 0.0,
+    "decode_h_cpu": 0.618699489835611,
+    "hours_cpu": 1.365675657221388,
+    "decode_h_cuda": 0.016819223082469154,
+    "hours_cuda": 0.7637953904682461
+   },
+   {
+    "stage": "e3_calib_produce",
+    "model": "sd15",
+    "calls": {
+     "R": 1200
+    },
+    "unet_h": 0.009277781665635606,
+    "load_h": 0.00020740151405334472,
+    "fallback_items": [],
+    "extra_h": 0.0,
+    "decode_h_cpu": 0.0011480772221047018,
+    "hours_cpu": 0.010633260401793652,
+    "decode_h_cuda": 0.0011480772221047018,
+    "hours_cuda": 0.010633260401793652
+   },
+   {
+    "stage": "e3_calib_verify",
+    "model": "sd15",
+    "calls": {
+     "verify": 2400
+    },
+    "unet_h": 0.06712610802302758,
+    "load_h": 0.00020740151405334472,
+    "fallback_items": [],
+    "extra_h": 0.0,
+    "decode_h_cpu": 0.0011480772221047018,
+    "hours_cpu": 0.06848158675918564,
+    "decode_h_cuda": 0.0011480772221047018,
+    "hours_cuda": 0.06848158675918564
+   },
+   {
+    "stage": "e3_test_produce",
+    "model": "sd15",
+    "calls": {
+     "R": 9000
+    },
+    "unet_h": 0.06958336249226704,
+    "load_h": 0.00020740151405334472,
+    "fallback_items": [],
+    "extra_h": 0.0,
+    "decode_h_cpu": 0.008610579165785262,
+    "hours_cpu": 0.07840134317210566,
+    "decode_h_cuda": 0.008610579165785262,
+    "hours_cuda": 0.07840134317210566
+   },
+   {
+    "stage": "e3_test_verify",
+    "model": "sd15",
+    "calls": {
+     "verify": 9000
+    },
+    "unet_h": 0.2517229050863534,
+    "load_h": 0.00020740151405334472,
+    "fallback_items": [],
+    "extra_h": 0.0,
+    "decode_h_cpu": 0.008610579165785262,
+    "hours_cpu": 0.26054088576619205,
+    "decode_h_cuda": 0.008610579165785262,
+    "hours_cuda": 0.26054088576619205
+   },
+   {
+    "stage": "e2_produce_sd15",
+    "model": "sd15",
+    "calls": {
+     "fp16": 600,
+     "bf16": 600,
+     "fp32": 600
+    },
+    "unet_h": 0.02582068267899255,
+    "load_h": 0.0006222045421600342,
+    "fallback_items": [],
+    "extra_h": 0.0,
+    "decode_h_cpu": 0.0017221158331570527,
+    "hours_cpu": 0.028165003054309638,
+    "decode_h_cuda": 0.0017221158331570527,
+    "hours_cuda": 0.028165003054309638
+   },
+   {
+    "stage": "e2_verify_sd15",
+    "model": "sd15",
+    "calls": {
+     "fp16": 3600,
+     "bf16": 3600,
+     "fp32": 3600
+    },
+    "unet_h": 0.1549240960739553,
+    "load_h": 0.0006222045421600342,
+    "fallback_items": [],
+    "extra_h": 0.0,
+    "decode_h_cpu": 0.0,
+    "hours_cpu": 0.15554630061611532,
+    "decode_h_cuda": 0.0,
+    "hours_cuda": 0.15554630061611532
+   },
+   {
+    "stage": "e2_produce_sdxl",
+    "model": "sdxl",
+    "calls": {
+     "fp16": 300,
+     "bf16": 300,
+     "fp32": 300
+    },
+    "unet_h": 0.07455167615747389,
+    "load_h": 0.0018247437477111816,
+    "fallback_items": [],
+    "extra_h": 0.0,
+    "decode_h_cpu": 0.003363844616493831,
+    "hours_cpu": 0.07974026452167891,
+    "decode_h_cuda": 0.003363844616493831,
+    "hours_cuda": 0.07974026452167891
+   },
+   {
+    "stage": "e2_verify_sdxl",
+    "model": "sdxl",
+    "calls": {
+     "fp16": 1800,
+     "bf16": 1800,
+     "fp32": 1800
+    },
+    "unet_h": 0.4473100569448434,
+    "load_h": 0.0018247437477111816,
+    "fallback_items": [],
+    "extra_h": 0.0,
+    "decode_h_cpu": 0.0,
+    "hours_cpu": 0.44913480069255457,
+    "decode_h_cuda": 0.0,
+    "hours_cuda": 0.44913480069255457
+   },
+   {
+    "stage": "e2b_verify",
+    "model": "sd15",
+    "calls": {
+     "fp16": 2400,
+     "bf16": 2400,
+     "fp32": 2400
+    },
+    "unet_h": 0.1032827307159702,
+    "load_h": 0.0006222045421600342,
+    "fallback_items": [],
+    "extra_h": 0.0,
+    "decode_h_cpu": 0.0,
+    "hours_cpu": 0.10390493525813024,
+    "decode_h_cuda": 0.0,
+    "hours_cuda": 0.10390493525813024
+   },
+   {
+    "stage": "e4_verify",
+    "model": "sd15",
+    "calls": {
+     "verify": 6300
+    },
+    "unet_h": 0.1762060335604474,
+    "load_h": 0.00020740151405334472,
+    "fallback_items": [],
+    "extra_h": 0.0,
+    "decode_h_cpu": 0.0,
+    "hours_cpu": 0.17641343507450075,
+    "decode_h_cuda": 0.0,
+    "hours_cuda": 0.17641343507450075
+   }
+  ],
+  "total_hours_gate_decode_cpu": 3.058655350295658,
+  "total_hours_gate_decode_cuda": 2.3087523917941786,
+  "total_hours": 2.3087523917941786,
+  "incomplete_stages": [],
+  "note": "pure compute projection from smoke timings; no safety margin, no waiting for the other machine; stages listed in incomplete_stages lack a timing and are left out of the totals"
+ },
+ "code_sha256": "40ebdb408d18d3a8ba82b45834cf06977472198ef02005a1f8bfe7e63c0677af"
+}

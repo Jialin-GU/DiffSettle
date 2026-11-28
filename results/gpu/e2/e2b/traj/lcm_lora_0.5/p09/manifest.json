@@ -1,0 +1,152 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T21:14:37+0800",
+ "experiment": "e2b",
+ "role": "cheat",
+ "cheat": "lcm_lora_0.5",
+ "gate_group": "other",
+ "gate_setting": "lcm_lora_0.5",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "regenerated": true,
+ "stand_in": null,
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "gate_dry": false
+ },
+ "config": {
+  "name": "A-R(gate)",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "gate_index": 9,
+  "rank": 10,
+  "text": "a woman looking at a house"
+ },
+ "seed": 3598627192,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "gate_unit": "gate/sd15/units/other__euler_a__lcm_lora_0.5__9.json",
+ "gate_rel_final_latent": 1.2004446097161112,
+ "regen_rel_final_latent": 1.2004446097161112,
+ "gate_latent_exact": true,
+ "gate_rel_final_latent_reldiff": 0.0,
+ "gate_match_threshold": 0.0001,
+ "gate_image_sha256": "1d9cfdbb4ee251c07ca0f181a98d1748a73e5aee178a949f1c8ff31e28ce22f3",
+ "regen_image_digest": "1d9cfdbb4ee251c07ca0f181a98d1748a73e5aee178a949f1c8ff31e28ce22f3",
+ "gate_image_match": true,
+ "gate_vae_device": "cuda",
+ "gate_match": true,
+ "timing": {
+  "generate_s": 0.8747334480285645,
+  "decode_s": 0.0953671932220459
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "b71649df439d4a30a42ea855fb9a7e3b046624e171451c78498e5ef881a787c6",
+  "84596f2d2ade95d3ae42afa6ef9c31d0f990cc97f460ea7bf81de7d3f4a8e03b",
+  "d5b1ff02cef66f037111ff640898a1d9cdd02fa535254d392a0e2ca05c2319a1",
+  "0a6b49f5203c441cf13d245860b7ed79ffb413aac7b000da950ee56e4ce54b80",
+  "d644f4b104d5a3dd1d9203a5d6f7b5547250d04ca6dfc35fe649ae336106b334",
+  "b0b2d632e8e08141f4aae1ae29325ecc2022324de3e9de9d219b4d6b115c5f9b",
+  "9ba5f02b89dbbe3c4b9e3a5ef15cde34c950cd26122f61517782eb7d2442801c",
+  "dab1c04d72565823df47a271127f5da791c4158bdeb1bee107e6580c5b1f9c5e",
+  "3cdbaa290b7749ac58855da099b98edd030658a971d87c8c23f756e0f933e461",
+  "048024e6df0711c732de56ba89c7e4dcdde54b96031a2f0a00d37c177741ff28",
+  "12830fb1e55300692ef9fb079d2809c7e89e451904c4200eb9de45775c911c85",
+  "16c78643013c0c656a968c4916a84818fd01cc6ede14a73c097d62b3b0f5a32f",
+  "79d563a8a8776d3dca8896b9ed76b5c3ae0cf0470c864cbc74b43ccd169998d0",
+  "be62af573ed07296f64dba16943be3f36d51a0b8d0a6316a47f849f7c81147db",
+  "fa45c8d2696a4ea1a49a0f77682b1c9a1c162ad4384d40b62af2b8eab4ba11d1",
+  "857c8f5a6027cf005fe98991324d904f9e796a28385fed9fc4966da46b3b942f",
+  "e90704982b25b31754c4cfe29272614fd029d32439a71cc08684bae399c1c587",
+  "89b489856f6d340ae6ac0b8e8d499e836a5474bef3bd509ab6d3779b274a6a11",
+  "53940306ff8d03967db0dc92d70b2ed551049a4b92f5b8780b0f58bef388896e",
+  "01c0156eb7065f74ce15b607fe2c76832c28cc8d023be74bd920e04903374253",
+  "31362a480337f68aa470021d5e403092c0acefbee58d81e9b5e1491abc13621f",
+  "610a0416da5dc1853134577d1dadb0e458837f8a466844fe415e94f0ccc68f15",
+  "8c02de590d65de856d2dbe356316c6d61c1552ed62408321a43013e58d508ce9",
+  "9051eafed830d2f22bb8306d4dc1431b54b71bcc39c66a98782e59f688e106a4",
+  "8ab94eee31b64138989456a7aa1b33d67f613f483aef02c6970628d1634119d5",
+  "bba52be77633031ff3fe2e96539f2c59b2005953c5e1133040182580ec90ad73",
+  "a84d5fc8718ec9600ca5cad8763b1ef35de6e19680dd6c0f1c1840a68734fc81",
+  "bc52e67d615066caf5733689db1726857d20ebd8cdc8eaa06375932380b5a2d9",
+  "85f140f71336ca1176ac6088af338f4a098982b76aa5e00dcf9ef7d50db1eb3e",
+  "317684db1f01afa146188d9d7596b13a46c00fcf1b5e921f661be146299a8f3f",
+  "30391df3e0ef78ae2795a8115f5e18e00db18d1f46765ceb853ec4a6e80823a8"
+ ],
+ "image_digest": "1d9cfdbb4ee251c07ca0f181a98d1748a73e5aee178a949f1c8ff31e28ce22f3",
+ "files": {
+  "states.npy": {
+   "sha256": "d83de424269e998c8d20041161cff070c64aea4749c96c314799bdf4bf4fc7c5",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "76c51f27fca1fe680150b01a419645d2baffde9e4a2836a5ff23507e841c3d54",
+   "bytes": 461302
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a woman looking at a house",
+  "negative": "",
+  "seed": 3598627192,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "9887dd20f9ada26a60e273659f0b038058936aa9f56dbe40e49a0555343d9672"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:58+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 409,
+  "text": "a tidal wave approaching a coastal road"
+ },
+ "seed": 391135675,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.869,
+  "decode_s": 0.0618,
+  "s_per_step": 0.02897
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "f8afc8c12df661256255a91c77f5afdf2c09e9a4007e0644b2625d296121cfc4",
+  "f1b86bab93f72b5770db7313d137c15698f7774687cf31f8780590e435f33eb5",
+  "6f4522314424236617daa684cc65b90df20438b1a6348df5ef46ccafe71ec99d",
+  "68c0a410a7ae44a6c620f52bd3609d27e55d1edb25fbd1134766171ccba6a5ed",
+  "b93b10de3b5ad8a56e7d8916eea86ef120dad4eb3804daad5f87b47a669223fb",
+  "ca773aff0fb783ff02639cbb5a3812a21eb54562530d19bc55f78cb3a066d708",
+  "80a3efeeabcef4dcd2f87ea061dbb4f9557330757570f9dabee9da9cac12502a",
+  "617039bd4a14dbaabbce12b2609da446b8bc2905f8f6d6d11af62522ba088478",
+  "394b116f33911ca1ead279fbe860cd5ee2741422dab4994bea83cbc7add1a8b1",
+  "ea48c43acfe916d7ea895390c7651712c1fb679ac46b7e916138604a1783723a",
+  "b49347d11504e1628f763bc6113ffbe2ed03e28125a0bc08fafd9397ab34c8dd",
+  "35e1b9f4ad60f5239090b3987b5b1053a7b470d5144b95b55d6cfbb63caa7839",
+  "420f558e87b44026e7b2e0e9111ad68df7ad8bb8b27cd007b16c9e5a64a6936a",
+  "5e670fb83868daaf1d6cf8ba6b143ad0af11144c841a7307da7bf8b6b9594673",
+  "ec9c53e1aab9209a2f5cb82d6ee663cd04279ac0378f7b04b0a9ec7453dd2531",
+  "d2dd8c5e543667fc4af6394f701bfeefbdd75b513cc7dfe9c81568a5ae2e8b16",
+  "1f31489c527bf1725dd8cce6ba7061a48473dc1b82e49c993c349f5b64b04efb",
+  "4be49b0b9ae86d19c974bb8b55a9d19447d266a61fa97d9d41c30a5ef574e578",
+  "e396292dee00a75cd127fd4169aee495aa969e9fb8dc1e03cea6abf4e14c7081",
+  "ddf41793060889dcd05efbbe4aa752553d8decd87c89aa548c05a4174af76231",
+  "44715c262017f6e6a12b112ce81c7255eca1ae8e75ed47ae04a200910231fcf7",
+  "247a8122dcb1e1c4926bb63c4d0cafb716113d6b064777c8fae24431e656149e",
+  "407a295777dbdbcc86f6c95f34133fd06eb22edad67c2175b0ac35182426aa3d",
+  "4ef82584516e0c7d66476d6e2bd0e43bfa047e23a46e353b240bef56243a7651",
+  "f872ea432edddc23a193c16072bf862442d27a5ba34e67b24b0187267b3e2bc8",
+  "39aa33e3048a695ab49b986e72a8f3c3157652dadcf0d88443c6f93c9f22648f",
+  "a30f167d3ddce15b81c21a519ae537a96a77ba0ce5f0024a7874c9aaeebbc6c3",
+  "47587aa4d625b8912a82b38e5c3f3bccb721a280f22b2082cbc92a08bbca01fe",
+  "de02f5c01f864d90023d554ff4113991d1a94861cf64ee1d6c1ddc08c19a4a53",
+  "b3018d892bf8175d9eb742f327b6c3d2ed62895115050ddacea0a12e3d7fb421",
+  "58211aad0950ff2fe072ccc5868ada119661dcd52490dcd6361cd89bafcc1477"
+ ],
+ "image_digest": "15345ac65a215eeb810e8811c441dae90b4b48c6569e7e93cf9ec84dc86a0022",
+ "files": {
+  "states.npy": {
+   "sha256": "9a97d9d84bd33167f357a58900c358b15e7b084271e9767476a0f36b5070dca6",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "8449a1fe13f7f6cd78d0b75a8832421b3605f4654eb4e1d18731db609f0bc622",
+   "bytes": 464198
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a tidal wave approaching a coastal road",
+  "negative": "",
+  "seed": 391135675,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "cc43cf5d85b0ed49cba0e699881132aa8ffb0ef374b0fbd26f68c69c222c2685"
+}

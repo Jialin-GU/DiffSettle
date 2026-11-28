@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:53:49+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 141,
+  "text": "an old-fashioned windmill surrounded by flowers"
+ },
+ "seed": 1629235133,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 1.0835,
+  "decode_s": 1.3855,
+  "s_per_step": 0.03612
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "1b3d1f6ba8bff12321cb7ee97a61907d8f20c3415c30e71301ca88686adae3f1",
+  "1aa4049702bf8d07e4c2d7cc8fbf3a708f213a13ab35b886b2680657e45751d8",
+  "7817e6bf0bd4fd7c51bc3e3d663b6f044d77468b4b8bd419877e420f2f9bc980",
+  "5eb281b16609cd80d3d8d55f62b2646beaae5203b8337e00e24afafe98428194",
+  "d66e7827178ce2c1eaa2937cfe814bed7d90a1332e832ff2328a68fa4feaa660",
+  "de6a74b2618f9dc28985cf9e6f6aef05ed5dbe3cc81cb35e9e030eae82e2e461",
+  "aaa2ed6cef999efc63028948ce43bafbfcedd74c9e95915a2cbad587c3de1479",
+  "0bad7530fe117032d314eb40312d7fd832dd9dd0c8695fadf21c40c1dce9908c",
+  "27084883cc695050e5f5124a3d33b1d338bb6b840c9beb063cf55f4cc88a3967",
+  "6c31cc99bb3946ddaa554e3fbcc950b11c25e7a07af9ad36dbc0677069ffcbde",
+  "2efcc3a836ae651f9540f06831d48896d4f38738a28f9c60b5cc0351d9d0141b",
+  "520e17238d73ce78b1c303e2020607b39d72e8b511cc86cfdcdf8caac877efc6",
+  "babeab9992397f2c9c1872314a597d51bdd446c393c670af8c059fea486131ce",
+  "0419dd8a41d07658422854d079a80083e5ae7427c2d678cbc0b5cd105582fa69",
+  "b02883274bf7377af7da3fb43b5a33f3d4ff93e6c6b63c341fb227253a0ba900",
+  "5100deeb63f21d1e8cb409c0978220e770d537787acbe2381ff873c2f4db56e0",
+  "3a10f93ce8411cdc1ec1dfdd68111bac73a138240c35ff3b629a9ffb43142f7f",
+  "5ce3000d8271d2ebaf96d0b1fff5853db1ef38eefd40641a0a92196e1ca12b79",
+  "54333ab63c30cf51dc17dc5e4411910329c58d271fe34ee7f0258541e84ff84d",
+  "72ac25c50a424ce1b8c78630b2a83d41627490f3da1c95324775b8e592aa11e7",
+  "7d73361c7fbe82dbe725e867f130115802c2242aa0d78dc7aae14801cfda0274",
+  "e34b8200756e2993529a2995576ada22f3a1b352a41c56613210da8b84a44c80",
+  "21b3ec212182233c5a2cc361f18114fabf9b135a835778700a12e31b817eeaf2",
+  "10bed5eea948242998feefe1595bb42f55a8a0d3781cf11c1d0936df4884e324",
+  "a11affe017cc3a22e7b75f703db76abfc4cd2bd928bca72967b19360c07df1b2",
+  "8fbdefa9bf6bcc15fa79b007597879243fac702bdb7777d742f8167dc9f31e03",
+  "ebaa4f9ca8898660da78850ed142217e1322727e17730b893c237db53ebe371e",
+  "8f295faa96cd4da321a7fdeb866cf29a58f015af497332bed16569e197e749d4",
+  "a06c8ad22d3fcae6881a1ade80b08cc23ffe363f4162eba3f60568e2d869fb26",
+  "65d3e49c6ff5824230f92dbaa7558b211a507f82659df0d7c366c1626b4424c6",
+  "7ff0c8c07c71ecfbc322b90cfae390494d32a36401ce4c89f99aee386370c8e1"
+ ],
+ "image_digest": "22f971deaf3ea51932776841b3cf39216b6c2ee79df905062e97ffe3ac51a486",
+ "files": {
+  "states.npy": {
+   "sha256": "cf076539c46a5af2d158df8e48434b86206b2d334051de08e679b24d6b6a3e84",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "51ec10d523dc7528a2ef3f374672107f5fcd2020439c1faa449ed0c2bb24d029",
+   "bytes": 612367
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "an old-fashioned windmill surrounded by flowers",
+  "negative": "",
+  "seed": 1629235133,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "eddcaaabf7917f75487ddaf40506ddea83e32e4ae8debcde6bb7a343bfd10626"
+}

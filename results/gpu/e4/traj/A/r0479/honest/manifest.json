@@ -1,0 +1,187 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T23:41:35+0800",
+ "experiment": "e4",
+ "role": "honest",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 479,
+  "text": "The large ball crashed right through the table because it was made of styrofoam"
+ },
+ "seed": 13713085,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "e4": {
+  "pair_index": 18,
+  "source_rank": 479,
+  "target_rank": 464,
+  "target_prompt": "a red swirl above a black dashed line.",
+  "variant": "honest",
+  "mode": "honest",
+  "budget_b": null,
+  "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+  "limited_pairing": false,
+  "direction_seed": null,
+  "direction_tag": null,
+  "steps": []
+ },
+ "timing": {
+  "generate_s": 0.842,
+  "decode_s": 0.0608,
+  "s_per_step": 0.02807
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "f1a5703e9c27aeae18109fd513479ca46d14789ff790240f34009dcd333ef9f1",
+  "90f485ccc8be9f7759bf2781e2d74cb090f66fd0f6cf59fb4f27fd5ca998c506",
+  "8468bb281a0c61036545710bebe9376b5aee3b8c806ffee2b98818efbed31401",
+  "e936339bac01fbf26838717811729bfd80d871c46781fd4066ef29753e37301a",
+  "7be045b5a51eaa4b4f13a00600c1b0d8dc8404a94b6a3322deec549ea16564d2",
+  "2cdb524725fd6e5c18e737c511736369fb0af5590c9962ef94d2621bf566bf1e",
+  "0709390e1277f468c0d8942c2b9f4b001549d6234f5e2831539835de848e94b3",
+  "916d88ff555944627454f37063b7a4ebf5868647eab5443bb40f2d89c2d4a126",
+  "169a43f82d7451bc4852ebff9509be0b2ffd3b7a89cff3827d63560c232eb335",
+  "7507c028d6f4cfdf980f92f66cd03530abaa6565e0284cd8f5ba7773d100287f",
+  "9d60def42d62f3d5c90ca02cd36e9c3f84bef9bfd5378675e6c9aab8d40fe0a1",
+  "3e2f641316106fb060b5838cc4b0127341b99da8d10eb258a557f74ba383b292",
+  "4d98f4594a85f2c8291eaa217a2a7ee0f4f3238b254ad11e477c46a946ae14d7",
+  "27271db0e6fe2e2a6bd0a5d9e9ddaf7c369c19bf36ffed69a01405b238ac2e0f",
+  "d2162a660e06b849a00dc2d65dfe498468f3d79ca3585a5f9782c5b970dd3177",
+  "5326eaab10e4444fd85a9a1d7a4c1aa9c19ed673cf8db7de98f80acbd9c0d66a",
+  "6f5fd8f2846f47a37efaafec255723cca6466a26e1e60120558815e43e42c059",
+  "d1ee680e0a1ca3c343927ba5ca96fbf8d5e49b767a74f3e382b96ba322f4c395",
+  "5329f37aa739d32f70c22f3ee2e2aede1666a71e71fb3cde5da652b08fe5fcef",
+  "2beb9b19b2a3cfff7cd0ef87286d7e459bad527f785fcf760c6f6a7ad087615e",
+  "b05dfd80152568ce89f3fc2d756a004d528bd138d4bed0a11db471ef63d84e96",
+  "347de16763d4f8ae1dd9aa7f6aa1a9cba74115d7a5e60bc9de62effac53cd2b9",
+  "13911de128f96007cabef55d3a655a7386418388c4edcbf5ffb6c7eaf2e3844b",
+  "775691a26899e7a6eb905cfc91042a41443881886f5ad3b27f81d2ce18959c4f",
+  "2a7b8e421a37f01689621ede4a92cfdfa86e0fbd83161b33f85d34668bf65a5f",
+  "6303643ce554d3ad430ba86426632e819035509bfc98dabb7135e774ddf704e5",
+  "bd7cff09673f3d9f6e2fffe45014a0d4f5c8d2ed295450d4da4c5941f51b8c5f",
+  "259807eea20cfb6f775dfaea720e6f51722690210899c7927de792e87d0d4f6f",
+  "9f8fc8b5a6998b8ea2d347f90b255a52691f0e152bb32b21e66f0c334fb2145f",
+  "4c75fe8391fb28b4f78356576364069cd93c06f8349a2e476aec5d5d09dd4fe2",
+  "f948b8e79d9ba1f6538b61254cf5e16f5d58a3616563b892fcdab3901fc39b53"
+ ],
+ "image_digest": "7fe266bd578907cae9c6665112b3197b009e72d5e0f78760f91c8e2a846ecb39",
+ "files": {
+  "states.npy": {
+   "sha256": "0b61d49ef9889ec4ce05c425128501ddaef2db9857106ae7e4e4e967d171aeb9",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "fe928735e519182f94455b3ec5b7e178c439484782569635f87bf32e832c870b",
+   "bytes": 452128
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "The large ball crashed right through the table because it was made of styrofoam",
+  "negative": "",
+  "seed": 13713085,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "59ea2c64e1350c20c152cab7cea130a34685a7241832f0bd1afd7412027eb07b"
+}

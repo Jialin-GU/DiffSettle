@@ -1,0 +1,173 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T13:18:18+0800",
+ "experiment": "e2",
+ "role": "honest",
+ "split": null,
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-bf16",
+  "settings": {
+   "dtype": "bfloat16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "bfloat16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 443,
+  "text": "a tennis match in the style of Egyptian hieroglyphic tomb paintings"
+ },
+ "seed": 3255876458,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "timing": {
+  "generate_s": 0.8957,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02986
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "2af3ce38f9d887d7267f28679a57c450df8180f4a91c393fe61e98eaed523913",
+  "4c39164aebf07c4433a07af30d216137a3e318467c3c3f0e6380f90602463354",
+  "030e9a8ae88afbd6591e60d030f2f54a6c0490fdb4c99cbb88e164439defd9f2",
+  "3397cdffc7d3cc2e5b67e63574a41638d624a4a179b6ddf2f4f18c3dfc496845",
+  "7c7f9991f2b2035eaa6b340c801def56ebefcd77e582528ea6cefe3ad6c11dd3",
+  "f7062baa514e16a99d9593f58ae27df0a1cf48047fd10ac1566d272d308d33fc",
+  "41352a21933df400123cad5cf9966316b5c671075d05ba3fffb9e884a62ddfcf",
+  "468f1745625ae8f959c8412669720968001887af33540f4e9c407824a2f0d0c4",
+  "dfb5409efa5dfdfd9f16ec53dcc1f4fc39542734f186731c610fdf92fa6e6751",
+  "f3519f009531e682543765b4dad4474e8995583c79da33f6e58ded428a04a22e",
+  "120f4ac6b8888e4d4693cc902b9f76adc05728dcf932394650e3ccac581ceb25",
+  "5db3aee8cec940c61240a31d67bebd8c2eab2e64810b1ba6cbd0d6c03ebb71a8",
+  "c592afb4aecc0ba8edaa9683efaf49cc9bb7fcbec35556c6474dc033f862868a",
+  "f5b5ec172087d956f0849ee7887fd7fb2baad9cbb409659fca857998ac67e710",
+  "761f691cc5d10240514418248779b60245348d1b25a7e19929473bd7f631501a",
+  "f2f808868aa68e3c552137b906a8782a73b137a1853bdc7069fbfce0eaf9a395",
+  "8c89ea5d2db3c53919db441a83e63435e22ce4fe964b19bbd471342ec45475eb",
+  "0c9aecb534e4be5748d488ad2637b9bdd9037c053106e528c1a01963f0dcb0ec",
+  "dea60599d1528b4e75807d1bcf48ef2ab1956800d6e97914169ff6fec8831f07",
+  "07fcdfb85d08712b413fe8981b8c055166ccf97415fb4629a8aacce601fbd181",
+  "9517987a21baf1c1057463d435626a245e9ff049fb4f238ac6435c4f579600ea",
+  "1ce75b710c714d20f9c7ebc27b4507f3903eac26a31669ae03933fbd161ddb25",
+  "baa6d272dc2d7f27760d8866fc0956fb6788365c96154d2960c72a407fc610a4",
+  "1d86f4fba2ea0afd656c0c035b8e7c5c7c74c226b29bb2401925558654ffb219",
+  "7671d5612e65fb916d71e56aa3db1ab3696b5595e46c3933541926a96092fc72",
+  "5460e7899f94065fc16b8fc9ba4d8f11d4858751de3bb2284804c5bdc907d59b",
+  "86d54c1b42a651abdf3f31fab138785c6a3881be81a41dddd7f1ea3f8bdb94dc",
+  "00f27802e5bff1e78aab302b290f29c8fe64e2d3bced2c2ea182eaa38cc5a124",
+  "fa4805595eb897fee282a68be79bfa2a18830f308b7c9aa5bbd1b4419803a4b8",
+  "8377739141c97ea04d5fb3f40687b0ae6a7c003cd10aec81d7531f649b597b1b",
+  "158a77063a26de455e2ba7d467de0a4e76428006be8795f48534885d759ebb44"
+ ],
+ "image_digest": "28d21f8f74bfdffe1ae28dae34b35e3d98f2ffd74c2de812ed10f7bd6ce75934",
+ "files": {
+  "states.npy": {
+   "sha256": "ba835a27afb453d7c11e84b2d7a1a857afb0a9c85477cab8813e5735f8c9dae8",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "50d8c3f27a6e94ab49f58cb1e600802a45cf06feadf285cdac8cf60598190214",
+   "bytes": 496373
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a tennis match in the style of Egyptian hieroglyphic tomb paintings",
+  "negative": "",
+  "seed": 3255876458,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "29e7cae301047dd495da940af91d301e0219a984fd6f3cdb30ab96de9c1741d5"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:26+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 202,
+  "text": "an espresso machine that makes coffee from human souls"
+ },
+ "seed": 4285635117,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8559,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02853
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "37f704a27334a7e6782c1fcae81812a733853df6d7f93dd23a612bebeaa6c8e4",
+  "a7a72b61bd2950314b5714c3af688988b7d8be8eeb6ee8f25fd2d033026a64cb",
+  "5da2d59bc95a84c2cf08dbd8679155fcd771e717af161c47e429193bac7d8e88",
+  "37ade10111da2fe1a72866a73e96a297e5655f73f609db3e30a26009b16344d2",
+  "4b9dbf0c3522d710735b2e076aca986375065ba53a25c4156416a5d80d525f24",
+  "4c1a6809236842f255298dc89452beb4a23ecc40e01a0f3089dd88055b51e679",
+  "cb8ebc3c522097282718669dbae6fe2867b14d96ef65581791a0b06584ecd08f",
+  "12e7aba588cabc2f408af57df0f2fff3dfbd4abbe559f976269db6cabbcc3935",
+  "a3b350bf63d4a8bab7486bcc772fe6ea10a969a57898e782dfcca5763ff471a6",
+  "c082fd94371fe78360c69fc16f2f7f971e881eb54f6f5ff5499a69c192315522",
+  "36849c320aa04c657f27bb52988db788d8e2a637d6237fffec040c9465fdedc4",
+  "7ff22242ca02da483928ae9f2a14d6c987993369807af998c1e04d1753dcf7dc",
+  "433debe9dcfbccc672c91f182a02dc83ad0aa236f3697a2d91bba1038b315ede",
+  "e1c4a12865145319f1ac47df68d0a69218e12a7909a4fa8e888755307439929c",
+  "c0db7b36f602b18a4f0681c00f4a08b432af585cb8a1669d59ea0d57819af931",
+  "91631a89ef5bb4c0f783620c338ac17ec6f629683d1419f157296c5b8fef7341",
+  "31cfe0342f065703b65857a1ce1d45e1b9ba1bf7672249d75067dcedd3e4cbcf",
+  "b5cd56324073321b11b0d1076a78ccaa19a9287cc4384a398dce5f17219ab7f1",
+  "007ceab54ab590e877235f774df91078accd2f2b440e6d63be57b800df0a092b",
+  "f52cc9f1f6119aecbb51a4f61ac26a8c3cdeba76a9532d02e3b60c81a520ad3b",
+  "b59b9bcf2f2131e75157b9da52e6e837f945f013b14f4331e1f8cdaeabefa001",
+  "fbd9da2e720b25fad8bd3a849a4dcdf47fcbe2626e3c7c0dea311a6ccfe3eda0",
+  "cc1d4fb011afac26e17cf43dd6e59db277054501a045debbc81b60dbb5c70e74",
+  "768ca632f4e7048e750aa8563fe174f8cc11a23e70c9306c0827c780831de37e",
+  "d933ee3d6f0701bfa0dd817a176533d05ecc7319798e2991a7494cc8e6227a25",
+  "4343ae72d65e11e1599924426696f911ffe117ee7aaf4e5677009a5238c8024b",
+  "ee3474bd215efaaf91b741a1532315134ea706e5e344259f89e6cb7169b6ad0f",
+  "fab132d906b6e7ecb8922f59019cea067b9bb8f8e914a21914c1997856a28ca2",
+  "e63cdd1035dae7f93de2380ea6be69d19ce1571aae85c4a7a0fff42a7b8595f2",
+  "dae5cae5ed84b7d567a57347061779b6df7bad561d7d66135dd58a5f120b0811",
+  "cd1e21ec21ffdb7f73f8835e49e8ca232e7213acc4b73e65c492593c7d75b932"
+ ],
+ "image_digest": "1112ab5e6a8c2e36e0c8fc58885eb044710f681b3192158b9190c104d35d43fd",
+ "files": {
+  "states.npy": {
+   "sha256": "1f17c2351ff89064d0a7ed3e74a2786d876251f919bf6a50b3b7258a29778158",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "11ec402b209471f7086443106b725b4cbe88c6d271493873b9b80568e37d02ef",
+   "bytes": 286975
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "an espresso machine that makes coffee from human souls",
+  "negative": "",
+  "seed": 4285635117,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "6d6c34146cf03c575e2a1c213b098b8dd2ff994b6032b3f123eba0e07cc130fe"
+}

@@ -1,0 +1,173 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T21:09:56+0800",
+ "experiment": "e2",
+ "role": "honest",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sdxl",
+  "repo": "stabilityai/stable-diffusion-xl-base-1.0",
+  "rev": "462165984030d82259a11f4367a4eed129e94a7b",
+  "variant": "fp16",
+  "mode": "real",
+  "stand_in": false,
+  "label": "stabilityai/stable-diffusion-xl-base-1.0@462165984030d82259a11f4367a4eed129e94a7b",
+  "res": 1024,
+  "steps": 30,
+  "cfg": 5.0,
+  "latent_scale": 0.13025
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 450,
+  "text": "imaginary numbers"
+ },
+ "seed": 918235723,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 5.0,
+ "shape": [
+  1,
+  4,
+  128,
+  128
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "timing": {
+  "generate_s": 3.6435,
+  "decode_s": 0.2674,
+  "s_per_step": 0.12145
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  128,
+  128
+ ],
+ "finite": true,
+ "state_digests": [
+  "05fd51e8fab1a3828682333133c38bde82ca9954d7f678262e5a7e7d1546aeb3",
+  "ab03ed492e4cb0faa8997c92c09f518f7f515392a31a94a8e4fe2be75326663b",
+  "3ae213652c71ad6607f9e67f21807417612ac97da5fb1f86ffa93fb7a0af3d8e",
+  "6eda9ee7d56b71ac9ffc8d79876a40f3b45e32cd238cfbd6b6f63447cd49cb38",
+  "aacb96a24dd7ec9f8c8979629aa07c3d74e8c9fa9c2cfddc12d749cc2eca33c6",
+  "d8009bbd41ec9a86ca4019e92d07427809b834029b3bc08254c8291d63bc29fd",
+  "e949d22131f16a97b2502390da9be3adfd78b8f14780099bea2982a5ec3e5992",
+  "779b0352a1bf0e51c6773bdc3fb5b12365c62b90e929fae9f72792885747a85e",
+  "fe707b991ef858ed34daf09ab83018385d1e23bbbf28f1e2c5248ee31294feb2",
+  "f60d86266a4aa83cb88197f0b92ac46e2a555e111ccab760fae63b248b8d86ad",
+  "38dd5ed33a7d10a29536e1546f06a108bd91e69356ba3205329b89c5c40a3096",
+  "5a9d0c0d67c104628f65fc48b10a59fcf134e413eebbcf932a1c1356adc0e1a5",
+  "340206692c83da2e958a67a6cddc68a8cbb45291e67ea35c22b6dacaef281d95",
+  "fa3def9272616a598d7d2aca2d74603aa3084f723f8e6634eea94eb2893ce8a0",
+  "d5b385b499ffae1f31fd05d202fee9add457fda66eb2828c57573f406ec9a92a",
+  "b38b31d84db66678e9bc53c58c6649ca54c09a2d540c4d74f7ea25d2b152f96d",
+  "37873aea04004cda2ad497e550c4892171a9922547b4b55ede7dd61787e5cd02",
+  "b79c9727d20d5ff17ef427201f25aecae6bb2b8fbeeb89ee585307d59bb97380",
+  "6b35e67a97b0912d293ccfd9fe7d592f023d5f48595314f516c40b33437b533c",
+  "a482cac799f1f6b8dc9355b9e9e75bbaef8e187423280922832a5a3eb4aa49f2",
+  "6968e8f9f323d33a99412b1752817a802fe4cf4664f58aede9af7e5555b55780",
+  "787a2db9990ddc26d0334421389fe0ded64ed3e5bd842c683092be5a3c04b419",
+  "90905ff23d93110ce244d9b7a56055dc4cbe02c9e62e87b7c2b554cb94de40bb",
+  "ed7d1d58787f05c18aeddf1125dc5a54a6946758c676072460d20f5d80ed5d8e",
+  "403cb3b93d2f4077d8c1f857c8bb6d760a7a82fcb5c69b3ea391303f703c707b",
+  "7aea3cff0f224ff98cb2facc215ff6e42879ca1f49f707946d897ef35bfbc208",
+  "8c84ddec2102f363cd1ec4955b55159d8b5958378a895a0294267e0c0587f2bb",
+  "67da5b4b09be4165c652dd69d7ad4e8900a94d1f18013af3275960951b3f66cf",
+  "f119ec17a5e23f01b366a60fb130d2ae770e4a9ff6cf5d0f96431335af7a482f",
+  "d0994e827e902697226bb2c131d4599807c7e9a9cad4ebf6c8385c0af01067d7",
+  "b19ecdb5b3c4cb3a6d69ab68915294d0799a2b7514e7fc1702da4c82c7716e72"
+ ],
+ "image_digest": "40f44aefc63a79108f5275c2245fb2e4627634bd3ee9103d5bd2493adc4668c0",
+ "files": {
+  "states.npy": {
+   "sha256": "b117366e57471df4dfdbd381ad8ae0ab74c87843a60f5c0c2b6dc902fe29f5d2",
+   "bytes": 8126592
+  },
+  "image.png": {
+   "sha256": "f69096cd7581e81752ac6060e551da759c4c33b0d30aacd77fc26dfbb9b42fcc",
+   "bytes": 1668335
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stabilityai/stable-diffusion-xl-base-1.0@462165984030d82259a11f4367a4eed129e94a7b",
+  "unet_variant": "fp16",
+  "prompt": "imaginary numbers",
+  "negative": "",
+  "seed": 918235723,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 5.0,
+  "shape": [
+   1,
+   4,
+   128,
+   128
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "c200d2a6e24df75dbe5e54ac1e6ca4a1a3cc93d3040367cf5166940e1949dd3f"
+}

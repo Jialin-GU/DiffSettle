@@ -1,0 +1,173 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T21:10:04+0800",
+ "experiment": "e2",
+ "role": "honest",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sdxl",
+  "repo": "stabilityai/stable-diffusion-xl-base-1.0",
+  "rev": "462165984030d82259a11f4367a4eed129e94a7b",
+  "variant": "fp16",
+  "mode": "real",
+  "stand_in": false,
+  "label": "stabilityai/stable-diffusion-xl-base-1.0@462165984030d82259a11f4367a4eed129e94a7b",
+  "res": 1024,
+  "steps": 30,
+  "cfg": 5.0,
+  "latent_scale": 0.13025
+ },
+ "config": {
+  "name": "A-bf16",
+  "settings": {
+   "dtype": "bfloat16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "bfloat16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 441,
+  "text": "a boy sitting on the shoulders of a woman who is wearing an elegant dress"
+ },
+ "seed": 2799397261,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 5.0,
+ "shape": [
+  1,
+  4,
+  128,
+  128
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "timing": {
+  "generate_s": 3.5626,
+  "decode_s": 0.2686,
+  "s_per_step": 0.11875
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  128,
+  128
+ ],
+ "finite": true,
+ "state_digests": [
+  "26175c557fda892010038ed39266230389805a27f86b61cc97559433cbff93a4",
+  "bd657db42f7a61f4b18235686938b6192b2f75b02fcd34586226781d7f4ea3f9",
+  "0e6396c5795762aaa66f14c74554ef1e48c42e99bd84836a5eb413455a3adb00",
+  "491dda10bac28fa0a6887a4743cfc51762c424d27bc011c28631e425238b8f59",
+  "ed2b74e141709b2fe2a0758f7c2baa70ac6ce4d6a3e24c256a08e0a6a7d51804",
+  "de711e1743c1262eb7d949d43781c7a883e9be050ed082f0bd1f8d8021e711ae",
+  "657048264888d9a61b879623ba567089df1dd8417548229b57f17880d4a275a2",
+  "ba2d9400c176f96028c3cbf2281bd58e6436012b5b9f0c8feeb7e67ba26b4732",
+  "db93652237c0d89dc82d18c38f3aeb3285dc03c9ed9edffbbfbf43895d16dfee",
+  "50373204410559c7cd6eb62c9a834fb29acfe17c0e59c4d9f80f4650dea490d3",
+  "dfd3ab29dacb37e2a6a3d80465998673f0ecbce7ab9c35aab0ed90fe5ccd80ad",
+  "7018c140552b43f326b046b2646b9a74b1a296f10bde66feee84217a36981761",
+  "f830849da97c17b595d084fa4e263bd7f178adf6d7af8e90aac29c4da0358073",
+  "0a848e43bc29cd0ce7d647c3d9858952d0ff82475eeb6479b20b570d8a3145f2",
+  "0f8d403275e3117d30f35de81f4144d6aba3ba48748e92ebbb4aa9eebc4b14f4",
+  "e26a628bd46fe22c4087a77c39f165f434b9fcab50265bacd191be84fad4d662",
+  "fb677ce437c70b128920e78b4d193e8a159d4003b312ccf26ef69e4616f94323",
+  "047b79c7ff2c39b35dc6b754ffaa4c5c47a9bf4becf82b9053c06f6bb4449883",
+  "5904a790d00d7e1571289b5c09b2f032591588fddd109aa60cdebaf5c87b4c9e",
+  "b66cdcf82ae0225355322a3f79eeba62394612b4d68179c51eca46f7903fc1d1",
+  "ed46b8702f7e1d4e4fc3a16689b95f7a64beea413920746dd810263d60bfa7b0",
+  "f3bc4aa8338186688fbc1d387fd699054c3394828ab89f0c933cfb9cbc9b9534",
+  "6d130d709f2a3faa7c99cd3cb91527b2169e41391e75844fa86d5a1f21b9e5bb",
+  "b50f104f27d7ac08915127f99be5762ac9115848c836c91d9156cf1da8f078cf",
+  "1375e88f1b1872af7e1b9177589bb006719f2812f51341a3b7f341a10fc4c356",
+  "7eea308684b59686e4722bb3107000d75a8e0e30020493480433e7003b8641b8",
+  "511be3e8a3b06ca9f17d79dc383e5da73889a8a412506c0da5eba36523478407",
+  "c0539e8f2d438c9fc02cbc0bf6d4a9b040cbc60e5232b49b5c9465bccae86086",
+  "0e58bdbd3f03fc40f243ce5b1ced466e75ad6f018ae58c6993e83d9a34718bde",
+  "0ac0360cb2de95629178786d26c85a37e00e50df73dfb2511cbf6635c534f81c",
+  "d7fab4657dd287a7a3f4c4533b192e1b8b746ec6d833dbd6b3f108fbe9bb191f"
+ ],
+ "image_digest": "f8886068e4e6d293c4a3ebf07ac2d77eaa16f6a24488c4bc9f91fd877880107b",
+ "files": {
+  "states.npy": {
+   "sha256": "e7db3afe84a2b02bdcad7d248a73aaa29c1836c2b0a3b45031bb0bc34b4bed9d",
+   "bytes": 8126592
+  },
+  "image.png": {
+   "sha256": "cbea9344ab2a01ca32ccf9f772421152f54ae8d2be4fc7f664fe29618720fd6e",
+   "bytes": 1318626
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stabilityai/stable-diffusion-xl-base-1.0@462165984030d82259a11f4367a4eed129e94a7b",
+  "unet_variant": "fp16",
+  "prompt": "a boy sitting on the shoulders of a woman who is wearing an elegant dress",
+  "negative": "",
+  "seed": 2799397261,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 5.0,
+  "shape": [
+   1,
+   4,
+   128,
+   128
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "0b8862fef129f646c9481f531ab9fc3afa8b627c4775f96223f208e629b406ad"
+}

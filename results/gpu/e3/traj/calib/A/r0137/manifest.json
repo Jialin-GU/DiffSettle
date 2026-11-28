@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T20:59:21+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "calib",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 137,
+  "text": "a woman with a dog puppet and a cat puppet"
+ },
+ "seed": 1115992066,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": null,
+ "timing": {
+  "generate_s": 0.9093,
+  "decode_s": 0.0612,
+  "s_per_step": 0.03031
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "9182e83d8569041636f4fdf8f70bff8d9b0138e3093344efd41c808b2d473488",
+  "c6a876b094c731445c304fe8b8418c73b88201bfc2a88d2aba641f1aef76d90b",
+  "6d8c0520226d911578773b4c8baf807f74ef54a32ff57f0bb3480163a0cd0674",
+  "e6ed71943b656ce7a03b57c0188416c198d5c492de85857e9d72197939211659",
+  "397ccad5cc341f77c16e63a56ff51c22e39d5ec780240b1e6ccc94a62087538a",
+  "9b935946170042bd82c4f40d3a37ddc49926c4f309ba63968a6f6c669d0a3fe0",
+  "4f44399d56654f0c3eab520f25dd5bb755ca5292c45828343c4518e59dc923a6",
+  "d517fda4705f9507ba4d099755a0c121ec1e9c4a5614427cdd0035e7aac1c9cc",
+  "e0b4eb74c707bc2ae32d8be98c809abef58e7261df2a8cda8b3a44daa3dcfc7e",
+  "6c9d8c9d57f4078cfb377a034e3e04e4fcf74b491a0549d2cfbe4baad05d7278",
+  "98ea4545f76d3132d7550a3afa65db31607cee2f3f5f68833905171280cca4bd",
+  "25bdb32ca431a9a64be2bd1dc3a70581968dea19e4f38769c6db32490d30d2c7",
+  "ee644597bd6d8615b15714a9d33e2c5fc13e0e731a4007071eaabb0391857365",
+  "ad69db5471ca57b3e9f8f16537b362f260848d1ea2bde851181ac1ef8bc64cf7",
+  "c35ea8d6e2c5b3820c9a82a6a5ca956e1903f1711bc0165d8805119e30f1c5da",
+  "74d9f7c03f972d548a2a9906576801258ae9a4ea256f69e9e5479759f346a5dc",
+  "d4b3c4413446013f6361e884461f13ba5d52b8f1a864b1a1861d213adfaf5a4c",
+  "d8af5ab730105880ca8d10e9d744c5e2707b4f0c7d84fe373bbd7798b21353d2",
+  "2762dcd801410d09a21764a9302cbe1317d63567296eff285b2941fdd897c67f",
+  "4853a3779e50e57b813abc4b44d74a533abf3f344b6232641a771eea4ecef445",
+  "2752dddd6f518215b8536bc79874f7da7e879f838b09833a5ef7e6b58a9cd991",
+  "1a023a3dc3004fee35b17ce26c78920b210f1eb2424e3d32e9d5edd8156a4ebd",
+  "24d706634ddc80aa796fbfc76624189121b4570559cddb0da84c464bd32b8dc8",
+  "92ef279d02be09ed0ca186f3fc698770d4ee114ef6c9404c7416fedae2753074",
+  "66a975c77cd6a1de7f9b16a9ee0d9fa77447c8a7c220ba852f9e2c899e1455ca",
+  "9cfb513296306182970a8852bb6ad426356e92bde1ef8a90a96826d93b357fab",
+  "865e9e8142f4b18ef996c70ffd9c781f5f0eabd5d1ab1d124286c073907f3752",
+  "c5143a0bcee663ed6e420824159a344966eeb3255a1e3a644b648d8936e058f6",
+  "82f8e21e18321f625fccb501821835425f05cf56103764ffe0d5c0fce1031db9",
+  "5bdeaf40920ef5959ad5fac891eb33a334398eafa76c2b919bde324accaf96ba",
+  "9bd91caec58086d7038b4b3ff2381b1c2b8bf0ab5ad74c121992edbc74a34197"
+ ],
+ "image_digest": "72da09dbc59dc8148cbbfa0c52d8514615c7de091f99bf34ba7d9fa90aa68839",
+ "files": {
+  "states.npy": {
+   "sha256": "cb6c2dbf7824ee0a42a0b4733e6b562c21d53c7dabc6a3965f7848eff4b3659c",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "5e78ae17612f33fcfa929a9e1b1fc3456694b4fc82347cadad0031cfa9fb34ce",
+   "bytes": 337595
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a woman with a dog puppet and a cat puppet",
+  "negative": "",
+  "seed": 1115992066,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "526d6c8919f76000c1dca4c36cc1a1a1091d3280ce927aa29ecac90753143e50"
+}

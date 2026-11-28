@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:40+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 421,
+  "text": "a dolphin in an astronaut suit on saturn, high-contrast painting"
+ },
+ "seed": 890182747,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8881,
+  "decode_s": 0.1012,
+  "s_per_step": 0.0296
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "414fc2c56cd6fbd6690d4a57f0990a87878eed12e540faaf50a6214d05f417ed",
+  "119cff0d5b57cdbec02fa70926967eade3d997eb092f182350f1c9910fe2aa30",
+  "08db0e789613e9a9cc9d309c793e63d470a37f426a79be0e80f7078fbcb9651e",
+  "739d4d5db7589970e54894aa74294512572a120882abae217d1b45b335443372",
+  "074355b0914c7b54f0fdb96c6d6b403c3c8d2ef5fed395b9e5ca5c7d88484525",
+  "d9365101fb03526b85ba50c9e12c4d9c2b1e724ebd6d2eb6b77029463ae17b1c",
+  "076c8fb0f78b43ba0d9cf17041e6e572a3ffdf51c5a4efe2479efc2510e18083",
+  "819bd1e1fd82a7a833b29631b7d80c6a64217cca187a47b04e26fcd3f926c249",
+  "abf49a21fa09ffacc6ce8919eed815e681490ad1a324055d6040d98c30aa982c",
+  "ae0406e34a5503273605638734c61ef90c1aa033964d49adcae08f31ef6c4c5b",
+  "7ef17931cd0bd96afca985d2d900a627145dac318f8d145d46acaffc0ab60aa3",
+  "e0e39c6044ca60aa148c2252b0743091d655882543fb222fd4a6784fe27c3459",
+  "8091476307820ae721eaaa95aadfd5db5c796e130a3d1862ef03991f698275d9",
+  "1138d518d6535e7507d6661fedb2b2ec58c677e41bfbdfe5faac679074e23184",
+  "42411b9bbed8af3071bb7a9f0885908073ac2ee6bf751845c0faeefb307922a8",
+  "61a1a7a19fab441ab7348926045f18189b40a417dfbd10b7ff991165dc522f9f",
+  "d6bbf05e52680039171be7d2e21e8d8d7cb99205010b45126bffe9342ea84d19",
+  "6563ce0e815720699897b806f05cc9c0d4f3f08e63be98acac57148c85eb2e9a",
+  "4f4015d76e78e385b70e510ff81f2bccc1831680aaf0cdb68a3b628c0b548b64",
+  "6b9ea625148a0ac8d6d2b5a41fc42879aa7a4878ab42fadb891ab5ef4ed46686",
+  "d4506c9fa58210364d68a24c99f2c920bbc0bde4ac2e9341666f899129a79bfd",
+  "ccf1a4ae794ad5d4fa05e6faba701398f347a8ade25544e2680009bc8ed9f7a3",
+  "4d8e03ea37341be198ba9df3c587952e9c163a0dedc114e77fea59086b65b13b",
+  "5fdce7b73a6a60300eba76e54bf9bdee225ff6e55b30b726f0f89bb229684da6",
+  "46723dcd50045d85171f5639333c0a8e40f39bae4ee2488c6b2b2df4ad7411f1",
+  "809b4319375b910d0ab81b4a4b49d2db5656642e694ca2e4ac23c2470d98badf",
+  "6990c0d625a4f1b2ccd65c3d10f890ca7dd3cd3f7ed29b92eda0f39454d6ce8b",
+  "9da55f620f3958faf6ff0d518f4ee454e60a19b422d2f116b7f200c2fc81cc40",
+  "7196c6b8e05f3dcdaf89d75afa5992f004df6cfc8708be841200fa846acb64b8",
+  "bf04b455e509676450e021f7c099a4d7b64b142623f42c2b4132473689232b6b",
+  "73400b30e94ee983e4af5041ac830b3e112fe83c80f473f001c2d6b50dc6e581"
+ ],
+ "image_digest": "d793d28630021349b86ea6b3992281de3fa51b26c8e5b443a5a6ceb169c352b1",
+ "files": {
+  "states.npy": {
+   "sha256": "f0f83eecaaa7259df37c4b2d0319f6370e4b523c4173082ef02746dbfab2a0c4",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "d4d492e059a5428f79cc1d302babfeddefcca5a6c5c9f3af4e3c2a655848196e",
+   "bytes": 409345
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a dolphin in an astronaut suit on saturn, high-contrast painting",
+  "negative": "",
+  "seed": 890182747,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "e30fc5c59a62b2270a457f7d2a83eb2ead40d9ce116511a8b14a5e909663d888"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:12+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 242,
+  "text": "a car with no windows"
+ },
+ "seed": 3120151333,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8859,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02953
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "fa91c9a6c4f8ed7156ae9b57d9fc2d3e3eb9b6e9d39f252a85ed20a6cc4b7a18",
+  "0968697893df8a4b5f263d90b5a56f4832b45dbe04c7b89a66afd1f834347509",
+  "24e89bef80bae729d94d10d27002c2fee0aef1064e2edd15cbdbc2f8c79fc984",
+  "d0697721f336c746bdc6901b839db946bebcee25ab690d8a78f4e2998b383774",
+  "ffc6d9ca641bc88143049b97c1051d924599286fdf5ac11d602cba0c27219b62",
+  "0781620d93ca64f66bb0ccb79c35e13bde1c270c0e96932e6293a8d84a5062d3",
+  "46f50a17ae0952df0ef0d504f8ef9384576bd075fa02bc9099660d871ba06762",
+  "95dd039406200761cd85d94cd66641453a16cc5888e91146d893fcdaee744664",
+  "197a24f2990323542ac6efa159568ec728c29e5fc3459dcb3dc3d9abdf86610f",
+  "eba4844010d817c6b0f8dc4766e6593e9c81154f7fa33bc692e0f2e2775e1500",
+  "5224a2984533c885fee1cf59a3d6930efee73dfd800cd053c7d26711c9084fac",
+  "bd025ce2cafe423d366fe981b29790ef4a9bae13134903586cce613c9b938ec8",
+  "dc37317952474590a41e26353d929f9250b167d062a3dde2559ac40a76b6f229",
+  "bfec94b0f71a09482c8765739760c1b78dfec0b3c0f4b8790e196ce9e6ca10f2",
+  "1d9cf6181d039980c52c75698fddc268d5a6a98efa14087a81168147d291226b",
+  "11732564ca228ae331ed8b8a5f972c23aa755b64e4637944083941833547fd4e",
+  "85c1fa13979553dd57667ed81a95289d379f76cf0b3367b8cb07b0b6c248ca40",
+  "fa159e45b32737bd880a2aaf1b7c3e3e1c371ef2c99eacefc5648107116a3cf0",
+  "61ac219849c9f6afbc17ebf730d01f07307e8a30e9d3f38a05165b55bba16469",
+  "a3c0f6d66476576f6244d137c5efb7502d71472b000270013c360c3d32462a9c",
+  "1698ecc8249393c9d61972928cd5fd550d2d65d47baa478381570398ace38c8a",
+  "a813213aae54f1955a911fb5b1f889b4023bb07e8bdbc263df0fc91177c2111e",
+  "57d6b6a8259a0bc0d0ed91c79611fc0cc39e500ee67d2cf6b2106f6f501fa66d",
+  "69ac38f7925c8237562a917dc0cd13388be0ad8f0a84a1d14b9cffc51cda34fd",
+  "7c92d8402a88c968db499d3f9be1307fb77310b923e22f29dc9a6436dca16146",
+  "3762fa2c5e1380f174e968e2ac597cf2a922db5c87aac263afc622e2e42c8298",
+  "25e70e327d6b8a94d81b896c1aa337dbd85a28f6a99587bbc0eff3b62bfc49d4",
+  "a8099790a7ce21265ac63be8ecc565fa7af84bed0aa401afdf8dedfa56971353",
+  "cf2dd284acffa1e15fc7cbfefc6b07a7861ded34509c8d945011284fe1033a8d",
+  "cb9514d3deddb8c03d427d12092c9ea53704123972d9b04e2d60ed3eceb8685f",
+  "e0f9e6eab631223b90cffbdbcfaff051de4f571fb1f8f1f4de74890ae166b7a3"
+ ],
+ "image_digest": "00ec5916f5d727fd5b0f31fac06681995a8ef2831c41bbeed044526d367a98f5",
+ "files": {
+  "states.npy": {
+   "sha256": "40ed88a28bcbb6c8716909f00f056e287c0415f77404d2a80fd1ca8a32a19e0e",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "677119cac6982fdc66fa7a3753264d7f60bd33cc782eab094b8e506dc530df47",
+   "bytes": 371237
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a car with no windows",
+  "negative": "",
+  "seed": 3120151333,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "2df0f84223505a5ecc36957da45efe76e587f45b484216fd3ffd7821b709becb"
+}

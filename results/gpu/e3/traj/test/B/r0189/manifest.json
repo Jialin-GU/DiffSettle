@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:11+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 189,
+  "text": "a cat's tail showing under a couch"
+ },
+ "seed": 950337524,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8532,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02844
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "bb86ea34358cf809466df8d508b59352e9b11fa25236ccda320373afa5c22a64",
+  "b2b3d4376ad0297469e42f0ecf6f5892cf391494da4ad5912e0b16f923959b1c",
+  "55399e378725cfe7b2cb8d7b96069477f7ab272d104993cb2a1743af102e0750",
+  "e97e2a931720fd2573047733816ee035b430c8c457f40cf36eb25594a1cdc055",
+  "133dff2182a035c062ebed4fdf64f28bc6890f5f14f85619b2645dc6b4634b26",
+  "98a14836cc2de86e7a8446ee71bfabd0ca308dbf365347c59e2a9936d579ffb3",
+  "650f077b4cc821b2aa5999382f28944aa758d17cda5104ee35666535f0c39f74",
+  "d0e3c7d3ee2a49800e29f9059cbe272eccfa37f81cc7254c0483ec2058e7902b",
+  "a67e035ea49e09f1534ae11ad55f0e7cd7c0018916002365a06e5ff5e936c438",
+  "047e785414b8c8c1cab94f15ecfc24289b2e26254741388f9f6ba02996f8a612",
+  "3042dafd080a7614636b3baf90e98b40e35de9b5736f35afbe497e3f92e72e24",
+  "5484ad4c6114d885a9ea06394b99a3cd945ffd678cd54988ebec746e62c1fd12",
+  "92deec41a255c1d6ea1a01eea1fee1596329feaa07430651729c8784355b9cbe",
+  "18c1b4c30605b1e20e149bed9657846263569928eb0bec1913e75593adcfa943",
+  "42c31a9025995c447ff56e38b133dc7b065e320059fa047bf1ed7d101cb3312a",
+  "4d45aa9087e9cf4b68af052526570b2e24679667953a217ca3b1255a270f4dc5",
+  "c98daf7af5ff38e315497896bdbec73516863a5cc826cf355f77f18aa547e3b1",
+  "de9909ed83eb3db1365c582497c7a6495d5dcb30da13461cb8db981dd3ab584d",
+  "33dde23f75383c419386c46220baf6ee76dec906011d247e719026bd668c66b8",
+  "914a4fde8f5979c8405f0689314cd3f3936edee4df77e0215114004b55b67954",
+  "f7f0a3565b5fd87248f42629096bf422f115bd57234aad9d6f482bbe82a0a212",
+  "55c518c96118f8d7d4b7767f566cededb829243c68efb9acc36744ee488eb487",
+  "8e5f53e0cab9743d1c1c419efba186fd7ceeb9eb5c52cb36f22c4cb009c3b856",
+  "1c4a9b3ccc1a9079f69255d3f3385d47140e81869cff582c9d08d0ac8dac3ec4",
+  "dc1a8c6be0694efd7266e448798f5ba415535ffe209b09a55abbb7351a5295df",
+  "ab8758af3e49c159fd2c03c1657e51efecbba161738d15092b2dfcd0d0d55775",
+  "c43322c55603289760542608d13dfe6dd92fce1cf6d3bef25ccfc0ed468da2e3",
+  "c1c2486821f74d87ba71467d0c29b57212b19013541e2d684fb3b501c675302e",
+  "25af42c121ce230cff5aa03ac89806b08ab157cb9a988096faac4316586b233b",
+  "0ade247f7dac31678dd72f0e39b756ffeb7f06b3fa27f3139bf419c290e93b88",
+  "243b0827a64e200ea5a0887c2c03afb7c76b4218cccb07dbe5b197528ec57bf4"
+ ],
+ "image_digest": "9477fddf309e08c6a8d4109828d9ee18210df1a620b678940d33d9c03377cf7d",
+ "files": {
+  "states.npy": {
+   "sha256": "74a23d7457843cbb3ea88b3406ae262374bbb3a0f8ce1da0d37afacb7667fea6",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "898277a8a4b33026617beb11ed899b2059c93539c24566742892d0a91e299de3",
+   "bytes": 362110
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a cat's tail showing under a couch",
+  "negative": "",
+  "seed": 950337524,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "9c5fec3e4f41a0cc98c7942a2f8fde77bc4cfd8f3cf56e8921f7dc1b0ef3a6e3"
+}

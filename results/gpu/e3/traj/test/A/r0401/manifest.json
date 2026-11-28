@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:49+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 401,
+  "text": "a black baseball hat"
+ },
+ "seed": 2066932047,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8372,
+  "decode_s": 0.0617,
+  "s_per_step": 0.02791
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "34e19e03c7587adafaaa0a46680087269adc44b7167058dd042e593f0c033ed7",
+  "88882d94829814560c3e77f892f2a46479ea43938e13a47a9d9d41d071612fd5",
+  "1170fbe4c0aaa553256d2b935fb7e59d5be07f817c1110774447a4f19856ff68",
+  "75fab2a086976c6d351b01de8a8ab32f54a4028c43b67c808e41056241438264",
+  "3b10f09f57c865172d78a023d52c4f2cb3e667e9529658c414d61636eda1af9b",
+  "3ca0c74a948a2cac205fe59723f74153d0b28ca804c3b0de185fa45410d0a033",
+  "b0d3b1fd8f6fe2b593409a87199833f1556dbd864fe667b431e81f4b68bb293b",
+  "64beb1557ebd7366821d7e54a8aa85838f020d9686a8d5a5962daa21ce6aa4cb",
+  "435f1241618b2cf82152698d34d00dd234ba4bbcb77b783e362be7d167bd712c",
+  "76768ae492b03ba8e2d41aad1e3a0409cef3e9fc212d2da56155e7481b33a9b3",
+  "fd572f6e4287f212fa33a9cc3309c9bc1364d3dc0c186f13eac996a39a6110a4",
+  "130d8facb43a771ffb8f3ef73f9d524818bf64022b22e9e5888993e0e14b245d",
+  "689941810282855e1f723de0b83d72750fb4deca346f4c4adb21e1a2afde2c72",
+  "1b98e4d8bd9213828d23308f371ba101692e97c0e5347fafdc8f602b7234a49a",
+  "6509921ee57d21e21d785d963f86ac265668b276a109f72add7fca321919d85b",
+  "c9d3f84a00bc6c0e80a4df69c7c08a1e4b25216d13225f83fe5b9a68343b573c",
+  "ecdcb3beafceb92cf4699a153bc1333e4a0c0ca19847923b43d44b61c8908046",
+  "b68f94f94c93b573ae93aa0584faa7dbbf239afa0547b47158dcd50f554e60b5",
+  "f32d071ab7407fa7c6fbf1e5bcffeac22732e41ee750e4d22e72034534b7d8f8",
+  "8d3db9788362587ed7f596bccbe14326b89860fa6bb61874c518fe86ea2be654",
+  "4188fb7935abfd47d2857e2fa204e48582501df101beca437b8dca64f6e76f75",
+  "06d4929ee08c4f71e5db90708003b18dd9dc5d70dfc6dadbe4dac5159f0335a3",
+  "9622b0d074c6e458f2b277adc0533005eb5625c392c9356d05f2d3c7c85919c9",
+  "752490cad324f9dfb0d12aaaa870974d8ed3a0ecd80622efd36306760460c1fc",
+  "7899dd434e46b2044e4077b9e5f25fd8ea183f205b936d5c5b65d39897b056f1",
+  "8bfccf452bf05e68bd6c182fa78931307bbd0531d11a793b601fb998d0e1e0d6",
+  "8016953489d2f593068d7a1dbb9964d318990b0c78947b90469d5269b121eab7",
+  "fbe1ae8f0d12030d0adc88d6e53f2d06ac8bd4492e4fa802222a152cccf11b38",
+  "129ac252399f47fe80efba68ff550c0c28f8fc126b0a171109c2a81ff5034066",
+  "2370fd279b34d929965bbbbf7767f8b6bc95cd15f2a9daa6feb57ec1c0065044",
+  "c23325dcc3589b71a8fb5d843f06d46aed1fc59b2c080d7228413fbb71eb2a2d"
+ ],
+ "image_digest": "1365d2e736436033954dd22f545781d85b1715dd8c21ef2cfc447c3a9b0f0197",
+ "files": {
+  "states.npy": {
+   "sha256": "b7405369b66ecae4eca02bbade10d85a2a56c9934b7e5dcb39d33bed99157249",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "7bee59303349bae3c061e39b0580caf77a1ee48155187e8c2de8c73c759ecb17",
+   "bytes": 463869
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a black baseball hat",
+  "negative": "",
+  "seed": 2066932047,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "8fbe3369b0a2412658d9af11ffd8589ea3166212ce6e474f63409bfa31cbdfe0"
+}

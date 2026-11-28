@@ -1,0 +1,27 @@
+[job queue] machine=A host=autodl-container-94c04983bb-7c772eab start=2026-11-23 00:02:01 +0800
+[job queue] cmd: bash exp/queue_A.sh --env deploy/queue_A.env
+2026-11-23 00:02:02 [queue A] queue start: env=deploy/queue_A.env results=/root/autodl-fs/vgen/results repo=/root/vgen python=python stub=0 code=2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97 gate_vae=cuda shutdown=0 only=<all> skip=<none> force=0
+2026-11-23 00:02:02 [queue A] skip gate_prompts (marker done)
+2026-11-23 00:02:03 [queue A] skip prompts (marker done)
+2026-11-23 00:02:03 [queue A] skip smoke (marker done)
+2026-11-23 00:02:03 [queue A] skip gate_sd15 (marker done)
+2026-11-23 00:02:03 [queue A] skip gate_sdxl (marker done)
+2026-11-23 00:02:03 [queue A] skip e3_calib_produce (marker done)
+2026-11-23 00:02:03 [queue A] skip e3_calib_verify (marker done)
+2026-11-23 00:02:03 [queue A] skip e3_freeze (marker done)
+2026-11-23 00:02:03 [queue A] skip e3_test_produce (marker done)
+2026-11-23 00:02:03 [queue A] skip e3_test_verify (marker done)
+2026-11-23 00:02:03 [queue A] skip e2_produce (marker done)
+2026-11-23 00:02:03 [queue A] skip e2b_regen (marker done)
+2026-11-23 00:02:03 [queue A] skip e2_verify (marker done)
+2026-11-23 00:02:03 [queue A] skip e2b_verify (marker done)
+2026-11-23 00:02:03 [queue A] skip e4_produce (marker done)
+2026-11-23 00:02:03 [queue A] skip e4_score (marker done)
+2026-11-23 00:02:03 [queue A] skip gate_analyze (marker done)
+2026-11-23 00:02:03 [queue A] skip e3_report (marker done)
+2026-11-23 00:02:03 [queue A] skip e2_summary (marker done)
+2026-11-23 00:02:03 [queue A] dependency e4_verify__B reports blocked
+2026-11-23 00:02:03 [queue A] BLOCKED e4_summary (dependency e4_verify__B)
+2026-11-23 00:02:03 [queue A] skip package (marker done)
+2026-11-23 00:02:03 [queue A] queue end: failed=[] blocked=[e4_summary]
+[job queue] end=2026-11-23 00:02:03 +0800 exit=1

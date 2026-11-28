@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:53:32+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 155,
+  "text": "a kachina doll with feathers on its head and wearing a white dress and brown boots."
+ },
+ "seed": 3007098877,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8549,
+  "decode_s": 0.1011,
+  "s_per_step": 0.0285
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "6a3874dae2ffcdac0abf69da4fe2ccc43956e89ce1ae5b6c663d886c2aa005a5",
+  "4babc8be59cdf62dc615c3a7712579ac107d7d320e88fa79a0129f8dea9981b5",
+  "34a374bab0d16b59445f794cd6651beeb66748b30b95f1f9c3a9088a12e7700f",
+  "75e144b21764164e32a0b7e10e9f9b3b6a1d6b9c666781e7438014e075cc4067",
+  "6e9adfd3e32b0fa4d8748c3542d7d81329f6b71da0682d1062d2a216bc280311",
+  "d3c22cce7aa6d664dd8bbb962f5c30eb509fa49aad1f389040ce1ff5e70f0fc0",
+  "3a47a82256992ed8e8c83506adaf8c20d640c674dad69144fa570d796cbe5db3",
+  "28e44a2726d616291504ac8a705d61dfadf2c23752e4f34cc3312e3e18912abe",
+  "5a2eecefd8935caecc69def0ba9d0fdfb9a7df0a46e4f9e6bcb783a1dbb8e881",
+  "fcf53e013c70be1f4f803b2d6f61df7b3b97918dc940fb13631e07365fb66f06",
+  "6fdc56dd77aa05a8b72590848c3990e42b0f9105386fa9212991c83c593ee1c4",
+  "2811904cf074e3695b653ede17174e5e2cc70a59d9c366b296d0c340b5cf1aa1",
+  "813968eafa76f2b53b382ea06fb1347b2f1dd34c4a6bdcd56f9dc59f5096476a",
+  "a4a6157839884987d42cea0bb8edf95a5b148613ab974f8024894704830a9884",
+  "006c8579513cb576a3e7ee942f0fd4322011de85fc7662a89e411cfc0544d0b2",
+  "d57e893bec5cebeb8f25ce349fb4dad4252ed6b1bc1f55e7005d641dae1d72f4",
+  "573f0b95c6346f5dd8e7e09bb5dd89d87c15b74a2b4a4cd6a74f24e842b40d3a",
+  "23976bbdeb5892f331005a3776faf1bb5c5fe6d7b9b9cd6b5f589681bdf6dbfb",
+  "9c11cc8ea59dae15ee29576f218c7a0c9617cd76bccbf950c51a663e9feda1e2",
+  "06757009720651746809156d32d502eb103543d27fa4c92a7d35802e6494dc87",
+  "2678d6e8611237eb1c3cd2420e8e11ca2bc7bab69f9d179fb8e2f2b11fab1a29",
+  "cab3d54bd6623c724be25ac1b9cace0f9c689b291a09539c891d71083a6cb462",
+  "c06d3f90b342f5b8db908a7bfd5d90dafca3b00f4946a9f9aaa5fc4c8bd62269",
+  "2dbe0f046ac768e0c77e01924f79a57cd82ae410c29f4c311b613fa618cdcbea",
+  "18b74f12913ce5ce61484f88da527ea3ffe3ad0f9bf1dc8a5eae47699a57d21b",
+  "ffb41808b682a969572b2294eb07cb67820267f2158e6a28ddaf9ce4612ed8bc",
+  "42ce4c20654a28e7851f6672f88d8b11140bfda4d14781e55ca9b3899ff91e76",
+  "f339b59706d9ca35268c98e346d91a5d0d65e519aa4a8d5e4a21f466bedf56c2",
+  "832f62eb8a0ee54663af1ce15f0f4c56c4bff87a08847ca8eddd99e8c7e1a05c",
+  "16ad6ee1bd70c3feaa84056630ff1b0d3a7d3a8eb8ec8cfb678b38cbeec67810",
+  "2a5148b068e2ab15782f8e6bfc965522b309822e1d885f958b860f3727b29120"
+ ],
+ "image_digest": "65add1771adcbcbaa3e28fba85bf9fb0d2adf8515de742fa3cfdd4745cebf409",
+ "files": {
+  "states.npy": {
+   "sha256": "166f5f257130ba2226ff711303f823cf3cf7a2305acddab21da4e32530bbec2c",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "879c1352b2f3b0d2d6f292311f2a019a3510f8acaef45f11ad9660e952d2ddce",
+   "bytes": 326397
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a kachina doll with feathers on its head and wearing a white dress and brown boots.",
+  "negative": "",
+  "seed": 3007098877,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "93a841651a7f87160db76b62f1485d1c1ce5960c3d04f8870f73a920c8acaa28"
+}

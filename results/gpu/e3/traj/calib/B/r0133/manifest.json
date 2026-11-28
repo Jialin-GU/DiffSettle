@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T13:17:11+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "calib",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 133,
+  "text": "a stained glass window of a panda eating bamboo"
+ },
+ "seed": 2719857931,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": null,
+ "timing": {
+  "generate_s": 0.8559,
+  "decode_s": 0.102,
+  "s_per_step": 0.02853
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "9b30f97e8701b149aa10e4e21c7a1fc262c6af93489499a293b1604910387be4",
+  "0e170cbc145dffd4c49033c3d20ab806946bf06bcf57738b7ca615d34e4e0a2d",
+  "59ef3130002d6acc670cc0e8f6e0177cfed153380ec04ef5cedc6095ae5fb5a1",
+  "dd673cb683ff923de7198816ae189dbcd66afd76e446593730d16c0c86c60fd7",
+  "b6f79afc590146237df0ea8ad34d986091a73960bdbc1a245dc904e14f83eb5a",
+  "3eb7582be4493a2f8576c97ce276de9b4ac3329a1f785b6312eab86be0d4562c",
+  "0a11635340059b6913808c205c57fe007ed1a3b28e9972ccf9ad6a960ecafcd6",
+  "e9c1d3d163a798d30628ccd20975ce224cdf33400d15b53142ba0e862c6c861e",
+  "9c01da6932d88fbce043a9439df9aa9fd3282750f452e4554e3964c6ff22f82d",
+  "6f5bbd4df46d685dc2bc99a071ca4499e7cbc4fa0bdb192d23c965b5b9629f30",
+  "a96f00020372ce8e59921686b53f5ad92c7077612ab693ba09386b8319a7e123",
+  "ee9eef58c55393853c472c45268bb4c299b590908348c492cc97fcc212f7b56c",
+  "a2ffbae54b28c428b8c53fb1fd4a7f4c1bd0592451b49fe43556ab60edce70ed",
+  "10435feeb269ebea94fc7d744c4c9e0fa4afb29c30177929209386dfe0f49895",
+  "91ec80fb142144188f16829f6f7efdf238967c7c4f2467c02f91de97e248c7da",
+  "768403ff3a4f89fcc1db24cd2501d18db93313c7cb0910eaee9783be98d9d183",
+  "d5b07db7c9256b2f8aba6ff18584daa97bba4d503f68582f84ae25e077e033ff",
+  "d220e7f6356b73d1a1f54d3c28aa64e178ec3e847487248dd714697e4174d7a7",
+  "1fdb19d1ab74a9e06e3088d9a5e6dbc0e88448addac0f9a2198f4154e1096932",
+  "3cb407c36f3ed72a3b4377d02bc02623e162727ce273abc6981ec3ce45bcec4a",
+  "9192cb259156f59adb303bd9cf21b64df294c316da7196944658bfa36ef49439",
+  "a1947d8931cadc52b470d4d0a162869fa977e76a3ec356f9f6c5d6e6a47233ef",
+  "f97e868cc86ec72196f688b41b44314325785e581ca4dce518557afc22d2caf2",
+  "b9b72104fb746158af24620fd8b1829c8a8cf2f6684eba060952baf990e5d332",
+  "b13b9799cc9599a2076c0bf48d230b88111781cfdfe0fc1ef9ccf085e9d87e3c",
+  "e25a5874dbce256075c1897f6685fbc085286a5b5d550b1d8f4087eef8c2c1cc",
+  "97653cbe3322b319ba35e39f138bab19dacc261e488da8d1290f1de9e6e0d6dc",
+  "d2a6358d6f6f72deaddc9ff1e610cd3bc9c3b97ba4f735208ae4f14d57973ea9",
+  "397a3bc13ed28d3ca1afe438d7d9d59e902d2a50b7b96516b4a7cb0598179eeb",
+  "52ef12c8a11b98f39170402344fbadd1af5817f9f1bb71370ed82322af3b5d1b",
+  "fe88a1bc83dfd1c1ca5117e1475ddbb056996fb343a0d97d66ad2a2953b4e1ef"
+ ],
+ "image_digest": "5e7442afaed49b0facc4b6e02ff396289d39f1929afa9def77cc51a3669a7c9c",
+ "files": {
+  "states.npy": {
+   "sha256": "ce4e9f9bdda0c5f00f17b6ec85b1457d86a49f7754a9f7c6e0d47211fe06e91d",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "7d6bf49177934c6989ff1ffef1314a88e4b6940815025a7c94ad9d969926daa5",
+   "bytes": 374967
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a stained glass window of a panda eating bamboo",
+  "negative": "",
+  "seed": 2719857931,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "c2aa1308191cbcedb45deb4f090073b3248c54a87e0f7ca18a0c9fc23171b5ac"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:58+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 281,
+  "text": "two small circles to the left of a red triangle that is on a green rectangle"
+ },
+ "seed": 395383119,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8863,
+  "decode_s": 0.1013,
+  "s_per_step": 0.02954
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "58d02fa17da1672989f043c82aac8b2d6448ae25e745703f2f45970718f48fbc",
+  "21e52e5f70da8fa8672c66946c98076e54f89e12b4175acb51d43c52c8fa5d1b",
+  "299c7b7916db09a9aede2779454cc0b511e7a05626042dbc2f9a4c9a5866be2f",
+  "4c2649dd1e05e67d98e4fd75bd40a5e0dc278ac0a4fcfb4c7afaf558ccd2b7ca",
+  "4ab040f9444e000376d86326751c08e171bda6d30738ef644ceecc8ddc1da9a0",
+  "f95c952965691b85438f5a5543896200926f7a60a9b5052d2ea4fdb9534b1826",
+  "22135e1ad16f13524333f441dcb92d39d5fc8d45ab6b6f1991c50a7c170cf346",
+  "81c631d55b8dc5d0c53ba0fd42ed42760c1f18e83182e57409a4559c2e09a80f",
+  "06ca460e696abff7c9dc6ff15a44473b1c04bc944af88c11971b32492232a930",
+  "d9d9b695b2dd117412684699dee2dda978ccbd7645c580ae7467e780db3b2446",
+  "b96d6e16de3e390b9dc53cf25eb1e96e53069ab2e3914a29d7c9880dbc55bf62",
+  "ca5050ea4780e73939ff31450613059c30b7503760660422bd9ed47462ae80d5",
+  "7f1da72f388da3e5b0a5d1bf94f265d57b93079761eb0db96714190e5f83ce28",
+  "6d4a7d1d8070cb26eda75aacf6904fb59f829509ce5e83fdc6753a4d6d4e7f38",
+  "6583df23ceb46fd5f5fec8ecf846c499b34946d49ddc1472c78263d72754de29",
+  "f99cc1d9c96cd10e21d9817a0b02c6439bd5d3b85b6456df76aa7a5f3b89048a",
+  "35fe79b569bd7383e577473a8ad287147e598581ef5d57041616c7f624af4b9f",
+  "f29020237e31c7e37d475bdee996ec1a1fe8bba6cc8ce8cb21ceba498d1c823c",
+  "6e6133b977c5ac0823cae7e94be8f3696dabea1ee0c8d95f4ecc0443c92fff8d",
+  "66fd6f85dceb21c53308bc9e83cc83573ca57523ed4e6508ec0cfaa98224f139",
+  "1ec5574387dd8ae918fff179ee092a74198d12a89a1f7862436bb7342551ad60",
+  "b60ffc29142b015dc07dee14605ea835f64fcc9760703f02096934be9df3ec8c",
+  "5b486e59c714586570d0bfadac99172db6a7a5e0fbe2b2015d1c2211bc10e017",
+  "ac1ce9ea74c9b9045ff83f6d6af9a5914ec72ed6212b18e49885712e5e117231",
+  "cdab50443b446e1b56896350652bf2c2502e31ad9140b94db2c0cc4c2502b342",
+  "3c64b5e875db5fec1748e2ef0bf353902f2346e587fa6fd3ca7a2aae7d8baeeb",
+  "be4bf645e509979cca8c6cd1bb718f3e66486d522f19aa7888f6ba9a746cae10",
+  "93ef9a245703048f38ff776abc89944c28e5eecfd1124c1ca97784186578451c",
+  "ff3ff0dcc09b7290151c81efaf771bf19cebf2d57a38080bc0ed15942abdc70f",
+  "d42336788a5e1efa429b89ae74e1eccb01a6bf0727435ce908c166c2d3f705ad",
+  "e1e747c36ea6cfdba7d3aed1922f8e28424a53bd1a0845bc64deb0ad301c27d9"
+ ],
+ "image_digest": "2b26a16ac70bdf0268ad46caca98461807c819654fd25f9c975523a5166c71e6",
+ "files": {
+  "states.npy": {
+   "sha256": "202c4cf04d1e3a46a2f9bfaf22e25edb69e71a4f2eae157ff869d2e938a966fa",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "0e0266fefea0fe14fe620310139e32769c69c32ffceb385a4ede0341fd36c4a6",
+   "bytes": 481556
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "two small circles to the left of a red triangle that is on a green rectangle",
+  "negative": "",
+  "seed": 395383119,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "6804f990d12a02a95765e1369f5743882732ce80433e4fc8c434c4225c4d4744"
+}

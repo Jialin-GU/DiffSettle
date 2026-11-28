@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:07+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 238,
+  "text": "A high resolution photo of a large bowl of ramen. There are several origami boats in the ramen of different colors."
+ },
+ "seed": 334979837,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.877,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02923
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "203c8640760120ae5cdbe7e4c244774df2482122de5eb9e1b2987ee8db4f291a",
+  "5090bfb37813bc8b7ba88c50b24f93e90f261bc37b6960d057f6ef0e06ed1c9d",
+  "f94aaa54693952bf11e3d2062326ad81c382d822d80649ebde7b5e8869646152",
+  "019101ac85688d709416c429134631ce63addcab3b7bad6faa0064ef9a542ecf",
+  "c55459db0a690345c4698dcd21f9600fc633f0ebc6a01e3e0fa7b7c5bc82f5f2",
+  "9170da6d9eeaf5486f3e4628ac61b32f17506fa5982ec05958733df03db507f9",
+  "46f876ef327bffec2cca57bfa7bf7a08ace41cdd57a6d4f9e60f2c040ecdd592",
+  "bc308f3b5ba1519d498af067e734f0cd7abe594927dfc2240f1c34c590fa8f5c",
+  "77a73f6c6c5a0b945df490867046dce5ff2cc5c8f6b5a48ab3448e93a680641f",
+  "7a701cecb007bc11ce78fc65a2e353254c1cada2727cef8566c9e2d93cbe4bf7",
+  "988e527dc2289ab4d06a6dc64e2aa4495963101503c78188668aef4011edcda9",
+  "98f7219fc0b168f1df4ddad7676ea65ebaac8335cd11b3f7bf85d7f75277466a",
+  "2fb00a210ce49e15822fa54637baee9bfe3c18331738436468c58ed634af6c6f",
+  "21157bb8b872e75bcc7a7a6a31a98f06a35ab937c144ebe404003b6c313ea801",
+  "6c07c0548c314331e25bd6a6c8ccd2fc5af48646db3cd7153db1fa4a97d9ea34",
+  "1e68ca9922efe756ebf8c11148d6a8af0458450c3fb0f173fbc55c2967e35519",
+  "24a0344542979fe28c243bfdecd8ccbab227f0597aff4fc69cde528895c08ad2",
+  "b954d9bc4e14cefa4bb40b244f4f3b439990a220e6122248f67f4d0dabd3ad0d",
+  "9a8a7b607367db3f9830512755c14a6edd69b1364be29affd4a7f3d1b59c5ff8",
+  "3302f68e0cf9516f2d1f7a62b0e42c563448d0dcbfac7c01d5b8af46b4fe95a1",
+  "f2698734f42713e81e49b6e28c2ce762209613f3605b1d623d025722d4ae5cd2",
+  "c0c51329113f2517aae0a9539689cc6d3933ee0fb96417d7a558960ff972af47",
+  "b349c4c6fa4a2a6c18bad2c4b138e902c4a4fba46df1f8279c186513179ca3a9",
+  "940499c631205af29e2e73e8c8e157a810d6c0454ca4984598b89e394f09e073",
+  "5cbdd745d93ba9c38141f63b78511478a3a507682d1daf4aa540a881ca3507b0",
+  "c44b69d43c0be783148e0a793260f30ea87dd13fb77ffd7014db677d083edec9",
+  "0990129dd36d0ddab6938c1dc22d9bfdc1b4d84494deea8f1cb3afbd3146c13c",
+  "6d23063f5c9d163663182a214a1ca09d2f907722362e27a61f45051b0097fd88",
+  "556e10300ef92896914e49dc72b061325c6ebbb803a13ea2987b9f2d6dd8b92d",
+  "20cc32795d5d768dc69d58e6d474d59f1d38e5bdb23c23f7635f12188063a499",
+  "81c276e40ca0304379712f1a7c8ff7d12914d0d0362a057c31c9e6a03d647f41"
+ ],
+ "image_digest": "9735235aefc91613730ecd7637b33dd3cae5cd277583a25b042b479670f2c820",
+ "files": {
+  "states.npy": {
+   "sha256": "26e9adc36a7a5293e7b1859e228aaaf7aaab7ffadf80082d8c3bffff8530485e",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "70e73d152e1bbfa04839656d3ef37890c33b63e8dc3231a478ce09cdcc227be9",
+   "bytes": 461470
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A high resolution photo of a large bowl of ramen. There are several origami boats in the ramen of different colors.",
+  "negative": "",
+  "seed": 334979837,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "b80fb8679016981b83d2d1171bd36ed58997f880dbcf067dcb50fdcd2948ff0a"
+}

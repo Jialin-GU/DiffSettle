@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:56+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 302,
+  "text": "a man chasing a cat"
+ },
+ "seed": 3531594222,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8871,
+  "decode_s": 0.062,
+  "s_per_step": 0.02957
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "a1fc40306d58802d5b4b0542e3b6df36ad7584c348a64570a5bb9ad3333154bd",
+  "bbe4835352a6a854bf23bfef385a9c9985988a1b4cf91c9b48fd25b93110842f",
+  "05de5ad5fac07d29d66e0bf23f1110c2d3247e63fe8225de91094c9a6a49f5d3",
+  "30de4d6c5f67a766346227bfe959f7c1e24666f55058c15aa32da554dbda46c8",
+  "10038a9824b066c41a390a03cdcf6191aae26ecdc8213fdc86a9217cbbb712ac",
+  "ccf68787fd2b0dcb6c2286b278a08f3609c1ce399baa8ca80df43fa60841693a",
+  "f864e605c28a1b597d676740fd5e6fc269b0b5d67ddc185f4873e221ca02c211",
+  "1ccf75c5b2eae3296b1f92b4cfc7c4a28b822f3894eba3d103ff618c6c6df9bf",
+  "0f37bb4d71dcde68e71cbebb094b51c45e8182f845e9aa0ba77b7bf94bea661d",
+  "52deed40de10d87fac1e446ebed9dc3b4c45ad14b9d5a83ac4d37a42e05201c9",
+  "e16c3ef93b322d9237d94a66319ff3f988d2bc0d829a3130f0c03d5bf29ba816",
+  "287c4eef076b9096bd189c5c7c3e0c34879a0a0de7b0ba14da06b861e4afabed",
+  "9b01ec01bd6164d23180ec40d3419c3f46193f8f8e8cccb1029b92de6582d49c",
+  "f74c54cd16059f807d227954811fe04d269aad6f90473164a88a451a6bda5d17",
+  "31e059c6c930d6d644b4154e976dd6fc2060be19458858e5fc24ce30e096c311",
+  "675215ece09cf7ae7902bf1f73cf7e4a1c65f45ad8e2ddd1b048af83be2bdbdb",
+  "20a81bbcf25646fd13a7b5f9f9ed6ec8c007dbecd660d22673e7535cd5beda66",
+  "41c319fac8a942db7a7128903c2ce1df1de9bad5bcf51dcc935629cf0de4090c",
+  "a182eadb206180c1e9fe84978d0e359417c818517486988d6258bd656dcbaeb7",
+  "f72bc90090b6e98573ccefd520add003946e3c841984ca987c4397968eb30cb4",
+  "da266c5cafbc44a886718f4e54e516aed04860abd5a6b17bfe08eef3ad01233a",
+  "2d823db9d53a68f3734d642ab391885fef1a1d966415c084e6f59ef56d567db8",
+  "38257891c23bc0f5a6707b268dc1b54b1c9976efaa9746a65598192574fdebd9",
+  "2db3a6f19264813d07bd0d8005c498bf40b2c6f7a0c16f5e077c506423299c26",
+  "6cbe07f4fee6007dd1521b155cd667585ade1cb7817aa0b899328a8367f6457d",
+  "b1ac3b98f9c21faac5b0f6d5111ae1ba28842cf61dda6c86704340f7418c3c21",
+  "d1e2b80ae8514b15f0774b3f234f1ce3f4f9b450ac0f71ed3ad0eddcdf7b3bad",
+  "0118ba0397c3f6eb9343c633c9b727fdbe42d1e37cc45778efb6af1a3dfacde3",
+  "8f7422d98337a2380e62830d63b93fe7a3871ca4817e91dcd421723fb35c10ec",
+  "94c8578577539a7e0ea9b1dca36e8a984b6bfcce758e19579d345b2528249126",
+  "e52cb24ede45a4b9b7acbcf51f5e4b76311fcbfa7b3a187b04c209efeab77531"
+ ],
+ "image_digest": "285f7a9c3d08773bdea017911ad2698e96959fc682937987b7a2d8ec722a3f17",
+ "files": {
+  "states.npy": {
+   "sha256": "91b745621cba0fe7ab170ca267dde61051beea80ae261de2e2b98a2bd59dccdb",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "8b1e9b0413c0367c068107d451384064f5f5ee474f178d58d7fc08953b26206b",
+   "bytes": 361440
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a man chasing a cat",
+  "negative": "",
+  "seed": 3531594222,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "efd8d95b9ba349a737958467e8d1742ce012ea3b1c3827cb980c1cae5c538c6b"
+}

@@ -1,0 +1,29 @@
+[job smoke] machine=B host=autodl-container-bp79n9ktxr-f2f7f16d start=2026-11-22 12:41:50 +0800
+[job smoke] cmd: bash exp/queue_B.sh --env deploy/queue_B.env --only smoke
+2026-11-22 12:41:52 [queue B] queue start: env=deploy/queue_B.env results=/root/autodl-fs/vgen/results repo=/root/vgen python=python stub=0 code=40ebdb408d18d3a8ba82b45834cf06977472198ef02005a1f8bfe7e63c0677af gate_vae=cuda shutdown=0 only=smoke skip=<none> force=0
+2026-11-22 12:41:52 [queue B] START smoke (attempt 1/2): python exp/smoke_run.py --machine B --root /root/autodl-fs/vgen/results
+2026-11-22 12:41:54 2026-11-22 12:41:54 [smoke/B/smoke] INFO start | mode=real gpu=NVIDIA A800-SXM4-80GB steps=None prompts=2
+2026-11-22 12:41:56 `torch_dtype` is deprecated! Use `dtype` instead!
+2026-11-22 12:41:57 2026-11-22 12:41:57 [smoke/B/smoke] INFO conditioning | key=sd15 n=4 secs=1.042
+2026-11-22 12:41:58 2026-11-22 12:41:58 [smoke/B/smoke] INFO unet_loaded | key=sd15 dtype=float16 secs=1.788
+2026-11-22 12:42:01 2026-11-22 12:42:01 [smoke/B/smoke] INFO item: sd15/R | status=ok s_per_cfg=0.02783 peak_gb=1.77 load_s=1.866 error=None
+2026-11-22 12:42:05 2026-11-22 12:42:05 [smoke/B/smoke] INFO decode: sd15 | device=cuda device_fp32_first_s=0.1599 device_fp32_s=0.1033 device_peak_reserved_gb=2.814 cpu_fp32_s=3.656 cpu_vs_device_max_abs=1 fp16_decode_nan=False bf16_decode_nan=False
+2026-11-22 12:42:07 2026-11-22 12:42:07 [smoke/B/smoke] INFO item: sd15/R_ddim | status=ok s_per_cfg=0.02767 peak_gb=2.078 load_s=None error=None
+2026-11-22 12:42:13 2026-11-22 12:42:13 [smoke/B/smoke] INFO item: sd15/verify | status=ok s_per_cfg=0.1007 peak_gb=2.078 load_s=None error=None
+2026-11-22 12:42:16 2026-11-22 12:42:16 [smoke/B/smoke] INFO item: sd15/bf16 | status=ok s_per_cfg=0.02746 peak_gb=2.078 load_s=0.6046 error=None
+2026-11-22 12:42:24 2026-11-22 12:42:24 [smoke/B/smoke] INFO decode_resident: sd15/fp32 | resident=this fp32 copy status=ok secs=0.1022 peak_alloc_gb=4.272 peak_reserved_gb=4.41 total_gb=79.25
+2026-11-22 12:42:24 2026-11-22 12:42:24 [smoke/B/smoke] INFO item: sd15/fp32 | status=ok s_per_cfg=0.09963 peak_gb=4.41 load_s=0.7466 error=None
+2026-11-22 12:42:25 2026-11-22 12:42:25 [smoke/B/smoke] INFO conditioning | key=sdxl n=4 secs=1.159
+2026-11-22 12:42:27 2026-11-22 12:42:27 [smoke/B/smoke] INFO unet_loaded | key=sdxl dtype=float16 secs=2.108
+2026-11-22 12:42:34 2026-11-22 12:42:34 [smoke/B/smoke] INFO item: sdxl/R | status=ok s_per_cfg=0.1014 peak_gb=5.242 load_s=2.19 error=None
+2026-11-22 12:42:50 2026-11-22 12:42:50 [smoke/B/smoke] INFO decode: sdxl | device=cuda device_fp32_first_s=0.4108 device_fp32_s=0.4037 device_peak_reserved_gb=8.615 cpu_fp32_s=14.85 cpu_vs_device_max_abs=1 fp16_decode_nan=True bf16_decode_nan=False
+2026-11-22 12:42:57 2026-11-22 12:42:57 [smoke/B/smoke] INFO item: sdxl/R_ddim | status=ok s_per_cfg=0.1015 peak_gb=5.551 load_s=None error=None
+2026-11-22 12:43:09 2026-11-22 12:43:09 [smoke/B/smoke] INFO item: sdxl/verify | status=ok s_per_cfg=0.1928 peak_gb=5.551 load_s=None error=None
+2026-11-22 12:43:18 2026-11-22 12:43:18 [smoke/B/smoke] INFO item: sdxl/bf16 | status=ok s_per_cfg=0.1012 peak_gb=5.551 load_s=2.321 error=None
+2026-11-22 12:44:02 2026-11-22 12:44:02 [smoke/B/smoke] INFO decode_resident: sdxl/fp32 | resident=this fp32 copy status=ok secs=0.4113 peak_alloc_gb=12.88 peak_reserved_gb=13.41 total_gb=79.25
+2026-11-22 12:44:02 2026-11-22 12:44:02 [smoke/B/smoke] INFO item: sdxl/fp32 | status=ok s_per_cfg=0.692 peak_gb=13.41 load_s=2.08 error=None
+2026-11-22 12:44:02 2026-11-22 12:44:02 [smoke/B/smoke] INFO done | wall_s=126.6 total_h=2.309
+2026-11-22 12:44:03 [queue B] DONE smoke in 131 s
+2026-11-22 12:44:03 [queue B] queue end: failed=[] blocked=[]
+2026-11-22 12:44:03 [queue B] partial run (--only smoke): queue_end__B not written
+[job smoke] end=2026-11-22 12:44:03 +0800 exit=0

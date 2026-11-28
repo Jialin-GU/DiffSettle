@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:43+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 424,
+  "text": "a painting of black and white with a red border"
+ },
+ "seed": 3122584522,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8763,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02921
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "03a814b774352b5c38ed8360e4e96443f4c0f4f08e6ed9052be51123c424f7d7",
+  "c44ab64809da9f8540ca6552b69ce76a1c95671fed2058d32465185ac5b68fe7",
+  "2c8a8b04ee44174dc090538f6fde90a757e885b128613bb499a498ff6a919f06",
+  "9256d8a527a6510226ccb4bc8fd0013759da82aa3b4e38b1d5ef3599e2759ea9",
+  "ad666188afd85620c2fde1963b33b09959aeac82a08b2f73ff08f70ab20c49af",
+  "85c979859b82b12d3cee951d279ca89dc49907d5208937e81678cd092efc5f0e",
+  "59033daf32354e0b85b7ca24cbcddbb74265223c7a1e7329665e728cedf1f2aa",
+  "d6d656424546bf1541f0dbc0403140b306864fa2a103ddc5d012de5e56281dc6",
+  "a3a383f8ff08606e2f43cb8b9d965b3d82d27d5210ed385ee501866b4b4415ac",
+  "5ed8fbd8813423b84d4faa8544791b970d7183e4dcfac49d4195c634905d4b17",
+  "6232166f9aa219b97cdc8d6668415c701b963e98a6ffc2ca9160f837ce5cb776",
+  "2f964428382521a25cabd273e4afabc0d7676bd0782f63e100ff761cf18e2f79",
+  "ce60b4dceece90e1da2300e57c2a04cb52d96bd79b5a47724834671fb5f3a032",
+  "0e59265653aa1bcc0ae0f5d7332a3088453e56ad7d83df87d87082119054cb16",
+  "62cff13b51e8322d1542f4f1f93bb7f08747e4da4b1bab8c96e79e0e65f1372b",
+  "6606c5fc047730c38faa0ac9b230680315395c894a409050b89046d7f4e02b3a",
+  "15eb24617602b7f32091144071de8a1bb84c44fd411f2c3cdf21cae4487772af",
+  "5bdb5f1972f56efc3e587895d4b36b8a550937c9ee9f3b5963075e566785cd37",
+  "ccb8cb0ebfbfce57a906f951d96b8f7b9f25f0f08b2f357e1894fa2d85cd4322",
+  "bbc18503925b8903fbd6a987ea178f50b70515b8bf4efd4f51c43987741bb759",
+  "8330c71f411b04960c19c60045bffe532a72a3062462419c79934a72c377762f",
+  "db93e60ebed2a61e564cfa267866eb81b4a058f7c05c92686e5dbc15ff70896d",
+  "28f649071a32b503669827d8f8951043e738bca221408918fae45b3788ef4c96",
+  "9a52cd5e0b48a8a49151d9725cd7564e409c0610b01f74c635cc1f61e7196c20",
+  "2875c180d2b4ecc789ce4d6c263fbf81990194790c067bd8f455cc6b1ddd5325",
+  "288ff755a383527879437a02e90aa69ccc3cff8d81a21bd0b387b4ca368c718d",
+  "7577da3d5eca7fea8c57bbb6375a8e2b4a1c1c2a59fb1e2416d7b42ce6f21fc1",
+  "a10091c2574700c596205da9c455c52be2ccd4e17d181fe751b851cfa37c0889",
+  "e43d818b19d1f76e4f438ca876b1a22b651d00e370a629febea558d50630521a",
+  "31447053359e5201da740fbeeb40dd345ed3f37a8e4bbeeb4ab55ba1cfef9401",
+  "8d075c4cad71eb71302bb6236c373fa03e1b9ed9ae7b4cd4a5625d162b1432a4"
+ ],
+ "image_digest": "63b85d86d439b7af929ffd1cceab0fbef8925779f460fe0f492c5fb4f6a9e5fd",
+ "files": {
+  "states.npy": {
+   "sha256": "fb31dc84a1836a0ff59ffd88d81c01d6b4bbf5f52a1d24390adeb5d8fd1c1517",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "8dd3f483fb630a894861357cd568615b87fe354a8a373de92c5881e40146fbbe",
+   "bytes": 376837
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a painting of black and white with a red border",
+  "negative": "",
+  "seed": 3122584522,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "1abe17d50c7dcfced794e8d81c5f690973c8a038d66b093419f62f29b47dac9b"
+}

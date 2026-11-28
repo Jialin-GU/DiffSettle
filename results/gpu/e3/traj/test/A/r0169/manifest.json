@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:21+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 169,
+  "text": "a pickup truck with a horse on its left and two dogs on its right"
+ },
+ "seed": 1775246298,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8639,
+  "decode_s": 0.061,
+  "s_per_step": 0.0288
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "423db7d03b28a30c7196519f38c3111f12b8f1112e2968a1a50fad61d214e9bf",
+  "86a28dd3c697caf535b4631abf6ac04ec9e53e73bc0c6cf5ffbff024d188f5d7",
+  "1a3e94382c53a073eff3af9d465e4ec2b9b598d5ed0a7d3ff8f27ec2ab25b34c",
+  "f856c5ba34aae410b9c53b36cc66d26c5a4869f5fc67efded873b18b2285156d",
+  "580cf53eb3ca252557b49225e63b6718546d21fecd6507114137ac66e1e96549",
+  "8be2a806953f1337de28ec39c0aa92f431159cbd2acd46854a1d2b81d9b9087f",
+  "eb76aa242ef9ba79d4a1b84249b351160703fe8b1b50596c14e4b2ae797120b1",
+  "0c76fdb6519e56285f34172374ccbdcca1416122892093b8fc2af1b90fc1b393",
+  "a4bedc280b707600e08a00eed063dd8a8420b9e3d55ab0bf178384e1a4a410b7",
+  "c63b541e275291d59e0f76ad3f068dca30fc4bd594fd0205be638800139836c7",
+  "cae91536badf35c2af9bf14eca83127de76f0a0afaeb5566b70c31cf079cf1e6",
+  "8e4b9d57d40446335d52855bdc35d2544f9734c1a2608b384053443d14c8d40c",
+  "4a14c7199aa402ceaa7b447662006bccf81f9df2f61c45c3091e5d4eb04ffa2b",
+  "c5f86ba679aa3b068775c6de43a49a951536b94a7a327d8dabe2a54a1a23b10f",
+  "ca562c313eeedee431a933e1ce734aa59d7bd750b03872499154dab9f2b2f7a6",
+  "6ffddae40ed9917e169ed9a0d64a31d2d814cfaf36f09af45b21ec5828cd40df",
+  "a24dcea25bd4eb5b26ed8b2208f6fbe4e06f773aac0c43a55b95fcc34f0baef1",
+  "5b3ae755e04f453a3074a06a66db2215b979374ca07251dbe7535d73414533bf",
+  "cc9a020deaa599feef5feda055c178e84c9db33af0b36bf9e4ae51a72e7f1305",
+  "2a334aa074951a0d1f3c61b11c7c6044179b980186e08f534f81988fe15c02b0",
+  "373590cb6ea497a566b9b895ce4acf5309a438785ed7620fcf26685c7593531e",
+  "cefac749c99ae0bd376286bba8aed7424f93015edfdadbad37847fbc0cc2db87",
+  "4bafccaf740075c475c02d1f962dd9eb8412988e3a565e1f08a2087606affc55",
+  "1051f7824d91e03f53a513347b18f6ad20b88a6407bbeb4f35832a0e05fa80ff",
+  "91fcfe9d612e1ba5c8aed595f7f9de75f24430b20724c218c4e08437621a1014",
+  "0655f93e5fb6e245eb6addcc0e38fe9e43ebb56a7cfe2ae98bd82eb18efbea02",
+  "087a2c3e5b6885d3671112aa30253367e471329df97da5e3389c57afb74bfbf4",
+  "7adc416c4cd6b60a7e3e55e71cc95ca1475463a51188f2024a8b7ffb8a33d53e",
+  "1610e63027139c3de2b44ad894ee6b76b1089c71a7a946ef1f0ac3e7eddef718",
+  "59d6f1b1dceadf4669ebed94ec6004d4aa9a51c273304b82609b3881fc6ec103",
+  "2f15bc7e851e902d6445b6f595527b4472849f462a85683758ffbe96d4b67bf7"
+ ],
+ "image_digest": "1bb47fea0c7e271240b94d586bab74102191097927c409b64b614e42eea05b3e",
+ "files": {
+  "states.npy": {
+   "sha256": "cd5293645c92e58ee98e925ad4a31a822ec0f20b50fc8c27bb3d9b7ae18d9be4",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "4f9f09b53b124ed84f56d48985ed66e605f672b664915285f8894f04a1465cb3",
+   "bytes": 399153
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a pickup truck with a horse on its left and two dogs on its right",
+  "negative": "",
+  "seed": 1775246298,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "9cad0f407bf38ac110145f3ad023422194f65902ad5024b1537a983edf44f962"
+}

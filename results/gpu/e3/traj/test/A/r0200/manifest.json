@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:57+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 200,
+  "text": "a team playing baseball at the beach"
+ },
+ "seed": 4102090817,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8879,
+  "decode_s": 0.0615,
+  "s_per_step": 0.0296
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "e41f3363c71cfa768efa384c6e0266a80925341c19ef78c2a8fb694ecb0f27b3",
+  "16bd84f11246b5bc4032e4eb0507a7eafd897e05369ad37a2a293e19838465f4",
+  "efa8b003c29b1723253c060c74072a484ad2ebb8e21216166e61969339b23cfd",
+  "96a31c0397130206a5c0f370033611ac3153b1607492ed83a50928c450224e2c",
+  "1bda22bd1c3e5e5efdcaa9b3dc803fa25ba014a87faa4861cebdc5e2f3b93474",
+  "40fc0caf5863342fbabe1fa265854639a571655ec041c93bb4430953aa3014a0",
+  "b1d8f946b012961cf06e730e9201fcd274b6ce4e8708568eea6b59edbcdd01da",
+  "95283eec56608711a4daf3041e6ccd9e4bdd396492608b804cde91bd1362b733",
+  "775999318c7841ba99bc776fb4a4a39de745bc7cf4e4ebcc63865bd71789cae0",
+  "3927728f21f8552d3da45cbf221e6c8a6ccf74133e19540c20201003c10f673b",
+  "45316304e3f905e6829f83d2d2df877bb1652dc3a54b9ec6543b3352172f3f78",
+  "dd5eb1f6d1f2ccae644f17eeb6c62c5e10dc164287d7bd7484397b231c2c1311",
+  "404a2ceea793e1d30b0e969128e6b92bb0321864a40c304c518b138c949a4b38",
+  "e79130f2944afa04cf95dd1728a33747d27c1a4661b462716f2ddb31a285ff3a",
+  "1efb69f5016042dabb4b73a23c8437ba9cc2ad0979907dc724123392441583cf",
+  "b6f110d6c9556ad681a9e648060edb4acea3f4c60c365813b923fca98f3634f2",
+  "29b65dce6a0ed9552d2d003a0f11af3ece28f1e8ebac6b22328450df9e3ccbd1",
+  "ce07aff5399022ee176b9e9fac56ef852d107da1306cab6ca55e56378e1764ea",
+  "ee65166898bac221c0f4cde36122ef26600c39a358f5619300994bf1f3ce51bb",
+  "50152d0a4128d1035221cd9cee317ad0d4769543305acd40db4595c0033877b9",
+  "2d04ac5870fb88a13d4da598cf11239ff5d2b03f8d022540be0abf9fbd099eec",
+  "f037b4ac87c9861e03b58085a4063b69c832878822c81685bb602fc3f530b4a2",
+  "1636e218d176e834504cb1891462124951ec87335e477191aba1892cbe17c106",
+  "0669c4fe0809b73f5da2043e499c460a7fe27dd466e87f1b33e88083d8276060",
+  "34af94a18d373dce2a51ada00328eb1b95fbb0273f2974692263a74117827dc8",
+  "7272850d32e6183ac5c9d8297c8731aa910e6e45d58130f630459b2f32654c2f",
+  "71c4468a708f3ff4d708ea110483671cdd665a3752cc98aee2d76f9ed850042c",
+  "350343f52da3a78558a0748571b629069978b8c74d771fd46b453930843395d0",
+  "951e630abbde08eff75caa6dd5724bd5bde1a9e169ed07c2228661fe5103bc85",
+  "d500cf9063566626320f74e65db29300f135c484a08f722a4e1db8eaee54f9d9",
+  "a38fde4692a6ab1ebcdc3adbe0c9de57171c629bc990c2c99bdcdae7b4c8e677"
+ ],
+ "image_digest": "854f0f235c61a897aa099cdff9892f5c94cfb2a494aee332ccd6edc67d94bf7f",
+ "files": {
+  "states.npy": {
+   "sha256": "ac14406be8b11fe5e0bd11d4858cf70e56426670d419645ff3eaa05f0d6c266f",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "824a4e16e6cd8d9f3541c29afd92a835b67ff5bc0b2cfcc54aaefd376038d3e0",
+   "bytes": 328861
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a team playing baseball at the beach",
+  "negative": "",
+  "seed": 4102090817,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "cdc88930bd86560ab5a1460996ba9128cdc7767cd2784d764afa32bc6db7eb25"
+}

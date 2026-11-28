@@ -1,0 +1,152 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T21:15:30+0800",
+ "experiment": "e2b",
+ "role": "cheat",
+ "cheat": "skip_even",
+ "gate_group": "other",
+ "gate_setting": "skip_even",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "regenerated": true,
+ "stand_in": null,
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "gate_dry": false
+ },
+ "config": {
+  "name": "A-R(gate)",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "gate_index": 12,
+  "rank": 13,
+  "text": "view of a giraffe and a zebra in the middle of a field"
+ },
+ "seed": 4003951097,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "gate_unit": "gate/sd15/units/other__euler_a__skip_even__12.json",
+ "gate_rel_final_latent": 0.8239131571461569,
+ "regen_rel_final_latent": 0.8239131571461569,
+ "gate_latent_exact": true,
+ "gate_rel_final_latent_reldiff": 0.0,
+ "gate_match_threshold": 0.0001,
+ "gate_image_sha256": "4cdffe1e44784f861113037fc9621ff08e4827b89dda496c28b328730aa56fea",
+ "regen_image_digest": "4cdffe1e44784f861113037fc9621ff08e4827b89dda496c28b328730aa56fea",
+ "gate_image_match": true,
+ "gate_vae_device": "cuda",
+ "gate_match": true,
+ "timing": {
+  "generate_s": 0.4585604667663574,
+  "decode_s": 0.09343433380126953
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "1d134c3af94eb4d9f42b39af07bc9644f9a98a02f74e5385374648046ef111f4",
+  "c015a7dbcdd710459b127e6991e1505b377f77eec3813ebb3dc36dae132da602",
+  "46915e44bcdfe7d40ecfef3dd20a6bda0c9102278be63c72ea572ec263616e76",
+  "485e42c4ab4e574366bf8cd6641a33249357fe4c420e2b98f2d7eb534d5c6753",
+  "76bda8e851accefd9073482c79b10c0fbb3ad615ab2fde46fc147fb198e7642d",
+  "29992de02a1dca6cfec836384b94b3fe7c04ecf3024c1fe649641bdf6c67860d",
+  "09b63b46cbcea21e297275c6f68723c5494696a4f01a903b60bbd4d2bcab5f3a",
+  "19c61b73aef160ecd0a953b3f4a5551e63f2cfb978f3b7433fc74d7d3533cf01",
+  "1bcc240da220009e864d38d9649b127604ff11ef509cd7acea8a7ef775475af7",
+  "f74726d8facee0afcd985942f5c8b73e5394dac177bc2643d8dbf50e5ef2c6e1",
+  "1fd4144dc7746622be2f381580eea152ea5b62652c0913072f7419d17137adbc",
+  "e371ebf582184f08b9bee648d06a09d19d175cde66291da95b42f8fb62e521e1",
+  "f49419670db7e1c4ce1b2dd6167a6bd4766a221ee8d833001a9edfe285473a32",
+  "9bcd4d5adb87c5d7a764b1a0713c9b4dfe7b95aa6e9f767abc78b2b1f8984c58",
+  "339b5f7ac729112a21bb3e610c309a5213589cc7a00023cfb55c258b3172702a",
+  "76716362e7f7757bdb34a83a63eaec8635f8e1e5f735d04668e8892312c8da5f",
+  "f5fb5c44bbd9ce6d1d1f528247abce07fddd106049a434e82648251fd9985805",
+  "96122ee79ea38d28b1bf07a7288d521a8b27f4b295bfc71c55048accfb63931c",
+  "4b0024961e42094d9bc78f7e78783642b8d899bad8a18d1b704c61b7af68a1b5",
+  "efa7e05343b856a773f9510992b1f5643399c1cd4f64c08b79e397c8b3607292",
+  "754a7e552f82104138fd81155643daa72b85805cf23c30cebbeded96b6d25186",
+  "c417e3447209a0d8a657002744521f2cfbd5c14e03e408d21d9ca9837fea3ab2",
+  "4688537eaf32b874f9ef2789406e3c502b98ffd58a4452a8662007043f66d02e",
+  "20a60f81a4444e54a9fc2afe1653e0c265335a7a721a4182209dd6b68c259a63",
+  "091aa1fdf55cc9ecb39d1b2e3c03d6c3227289ad6202b2462fa3e2311d0ee1ba",
+  "f2d8b3826a070c687d1fb0873a35153bbd0ea90e452e1ead2aa222edf5ba1709",
+  "95ec61232c6e2162ab8f1c784a8cc18e6f05d28cab194bf8fe0deb26958febdc",
+  "12f8c13ec1d1cee4adfcae1d3e53976e201cb09e27dc4b1bceff965746f850aa",
+  "e44f53fa21debfea37ca9cf85a16bf869b9ea99bd22acf89c2152c95b83aec6f",
+  "4a95fef46fbfd43326bda4bd1d38e4648a42bb17bd4b8fd80b110a0334ae5a4e",
+  "16ea95f638ed567ef96db221b6134deb61167acb28f6f9b8d79690c45567f3a9"
+ ],
+ "image_digest": "4cdffe1e44784f861113037fc9621ff08e4827b89dda496c28b328730aa56fea",
+ "files": {
+  "states.npy": {
+   "sha256": "e3ad11389dde22908ed2ac230c57092c1d24db28a181cc3cfded410e14442f17",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "95ac67150fe0ad7c92d4fc1f2d7371711c3b24280ea8a2ee6185aac8575230d6",
+   "bytes": 531328
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "view of a giraffe and a zebra in the middle of a field",
+  "negative": "",
+  "seed": 4003951097,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "c203575446c5d2ea24557d518afd34a6e9685774e7cac1ff8b384dac0e39c601"
+}

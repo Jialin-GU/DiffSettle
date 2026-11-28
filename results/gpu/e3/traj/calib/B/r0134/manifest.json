@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T13:17:14+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "calib",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 134,
+  "text": "the letters P A X forming a very simple outline of an elephant's shape.  the elephant is facing left. vector art, orange logo."
+ },
+ "seed": 3434109599,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": null,
+ "timing": {
+  "generate_s": 0.929,
+  "decode_s": 0.1012,
+  "s_per_step": 0.03097
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "1900a64575bcd5feeb7487f5994cc04ff9d144116eb5023fa1bde70146855ccc",
+  "347542b35a3fa66686f3b01471dd47b30d5b85a41a37b8c2688e927c731c3332",
+  "f3d01926bf4bbc9ef8c6e2c1fc61a111ef951f38e3c973ebc7cdc09dd8bbed76",
+  "1eb2d07e4bc2e983fac5a4878e167944900229be379abe92b53ed25b6de412ef",
+  "f0816cffb0104a2fa94c7a1618342f9e7fde814e84ef63d3db1f94824ab9e5fa",
+  "2084cfcc07d781eb26b1bf274f741f8322f7fd2ad658bde55bca0d4dc7739c02",
+  "c1b590970598a1a523fa947ff3065c7c8cd4d0c3ee1ad6de2e4f1d0f2f971b9d",
+  "b069d70fa00d73b386cfb72eeca88daca2581ebf8d84cb0d079953fe20e8ef1a",
+  "d99079cfec5d149745d39ae26bc940e038fc2920037ee05f6681682452854203",
+  "71c69c5d5fee5874ce26d8f0ff68ee6bff40b207d931223cf51145d4f60fd905",
+  "e9df3511c782bc4c2de4ecf082af2f842943a323bfb05161d351720f3e489ae6",
+  "6c8c190d511b89ea3b552c57502605829e193533faf7d1955cd891fdac9fee11",
+  "dab8e4320ee4aa22cdf4801fd4992d9fce4263cdf41ed429d0b02b61b8a96626",
+  "521aae49f2609f938f73a39780e020e1ea5f430a0766816ad87df8b1a07b2b8a",
+  "5a9747e1fa1417869a554d40b793d918ccb05952bd9884933cc436b19bf8be8c",
+  "0ff4f2cf7d41c92c99854df84c10bbfbb61ebbb4d3dd49f622cc7e50f777444e",
+  "abe435bcd5b23cfeba8171c72fe5ec1c2afb977f8dff75621b2dca7b02f12b95",
+  "1f177b5c01b01b7c61c8f7e559e3d1e25c4d1eb6d5eea234c720f47ea70808bb",
+  "768f7169066f760a609eb4fd1ff61ef462e5bd459579d82ecfb3134aaea85d87",
+  "f8d4098537d6506a2fc3dea5b5db3e6f2a3281fda1274b3bfa7f8baddd269b4e",
+  "eca7a383f844f95234e4ee61823e54e309bfd5d77bdc4cb891a45a3d918fca3e",
+  "e289d3a90b60fe8aced55b7964f4a66d9da70d6b6875f61ecf3aca48221429e4",
+  "1b23679ed5ad817f8857f8c56afaaecf6f84186bf5333f1d827d2d78f62ec65f",
+  "c604aff8a576cb668bdae3ba180e0f5b0dcf09b1f4dd097fb63c10fc9feb9f6f",
+  "a588cbeed8e618d7cb3fb667c9aae65da0ae2ff3675a02ac135521e18f4331d2",
+  "f478b6882900fa8e558840e25cded572c786ab4b03e3606cdf21af8a8b9580a8",
+  "f5fc8b0b79116d07a4356fbeaa97916938ad047291c5aa84953d8a17314afe1f",
+  "80537ef8056901aaedfb1ff12bb4bc7f45eab75fea6716c6f4c774c7961d7380",
+  "3e18281510c2093ca657c692557d6790f05a74f986ac2583dff1827eab2225bb",
+  "94f8625bf2d97dda2afe1ffcc47c9db85833d78505506fb4975ff9b1874b0715",
+  "f8e2ef287a884681e81432b1d264386f94224d3bc4c604ed2199d86bb8c0f6cd"
+ ],
+ "image_digest": "615a5fbfedcaa4bc1f8e4da4b33f6bf083fb8726ecb2d16d5139c7a5715a298e",
+ "files": {
+  "states.npy": {
+   "sha256": "6b223ddceca39c46901ee6d0093de126db8cc2071ac3c8c4e9bb3df6f766344f",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "e97c003dc347abca0f0ad6076e9ce26223315c0258b5e23f8ac96e4ee4bb2608",
+   "bytes": 485935
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "the letters P A X forming a very simple outline of an elephant's shape.  the elephant is facing left. vector art, orange logo.",
+  "negative": "",
+  "seed": 3434109599,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "81ab989b9a306c86118ac01de922420ace3efbbb29a677410c6933c43d4d3282"
+}

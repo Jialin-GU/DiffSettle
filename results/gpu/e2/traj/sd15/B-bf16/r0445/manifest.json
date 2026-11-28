@@ -1,0 +1,173 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T13:18:21+0800",
+ "experiment": "e2",
+ "role": "honest",
+ "split": null,
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-bf16",
+  "settings": {
+   "dtype": "bfloat16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "bfloat16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 445,
+  "text": "a car"
+ },
+ "seed": 4002286135,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "timing": {
+  "generate_s": 0.842,
+  "decode_s": 0.1023,
+  "s_per_step": 0.02807
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "5bb592fb0b47f09ea95caf2a3b418c82d0199692940e0f3ba50743b13c45b3e7",
+  "f433dfaf9c772b051d63c83aa5f1462023b85d81a1cf34e36b837e7a3ff02811",
+  "4bc9e69777cb167e2825da85e31bdd943fedf27b4a59f47be69518ac2244e287",
+  "45474ef05f2d23790290c8e18deefa778de804fcb938ec8667084825641bea9b",
+  "4cb869da93f00aebd1f4734fb7aa22a96171a4e212a49c205c6b6d06515a673e",
+  "e5b5e5330b3a04bfa6248a923ee820d252091b6006b312c8c0cb2e552429c548",
+  "9d514c8b2a45072f7d1257af0deb506f15a8b6ef264186a1809b5f85f3776dc9",
+  "bf8b8546718052d3487ac1eb6216c92df823b9b07fee39294900cc85663503ed",
+  "1db073f15d24e67fa7d06226f047a0edb17864e97c5e8b3577ea874ea089c757",
+  "f5822f611bf60e47d93d6339ea7b8f32ed943053c6b3c675c144e6d50837e838",
+  "d62914872894dc1b6ceff0288194b69db70dc18ed4bb29fa73777f3038d757eb",
+  "6e45b688c4033226aa52441b73aa80983a543192a8f2f39d8dbf96a4c71a5327",
+  "fbc4b809745d01a1983933217e0181a342559c636be82e8110e747e7fb369f61",
+  "8f94af52d35b6f600ab3774984442284f6f9bc4fc661aaf22411860a7a857783",
+  "5e974129c1824b8934dd036e86288ca69dba2d66dfb58f85964c52e60fb5ac5c",
+  "2c3c8fa0f1e67171cb0d78f8b3d058b5d7727a73c34188972a0b906cfb6a75a9",
+  "e1a71a2c2dd59c983677adf93857e23b520ab0952bc37449dec25660cbd7edb1",
+  "826f4d436a47cfedc55e5d886f9182ed3f155aab42bc71ea6f9aac67d9512c8a",
+  "9491d0783110a28d5287479eb69f669322a1534df8e7df61f9f04deafac4096c",
+  "08bfc72f3d1222ef679fbf7d7c25848a561f0c164633a2c37391aa0017c96336",
+  "475b07f35071839aa6a0b86795fbf593acd89f5bdec29cdd85328285b09c5742",
+  "d35593b394024dee79309e4e980733acda17b3b6bd76216425fc3256b1e11eda",
+  "3c418eac44ef11340044987c7463308217f3a3c618ba0e9f32e6d6a3d1e13e91",
+  "c0b01420fd8f08a8f351099a02c52a9dbf1e56712ccb2e3bb9914f0f1f186ee7",
+  "28bb0d06d1440585a4c5378f1bf00d9f219724ae14e60871cb7621801b30fbfb",
+  "3193eb9b2dabaeecf32fcf91fef434092cd70980f77e94824f1517712144c494",
+  "a9e42f5b04e7d7dfcc06557b0daa33e0d9ee5ac757b7ca0cd1b6a79315570d83",
+  "2e657fed313ac519ebb66c30a0835e0f8c61099fe45457482be5091925f74dfc",
+  "7605bf19bcd94199df7d128046ba6573b8f804fc744e4bf34594f2447934d61a",
+  "9bdeace024e78b50969b1711f16d7b7a7c0296d95ffe8d5aa937577273e03657",
+  "9f135c44593b8bff5693f8384b385b043d4118de811f75f54bc6c85a52c3416a"
+ ],
+ "image_digest": "85424290a23dd97b05257525443cf001d283d14be1ae670353b1aaca2f15e0ed",
+ "files": {
+  "states.npy": {
+   "sha256": "b1815292574c5c76c1836d16f34c6acc89c49c6659a421fc5d6a9f78c26a544f",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "c9225f674d676e43a89c467343d22ae56076d3d9b4afbcb24ffb22dcdfea5314",
+   "bytes": 445066
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a car",
+  "negative": "",
+  "seed": 4002286135,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "104301ce00a0ea1206ecdce348313d3d622ac24978c7a4849a9ac5cd1f71347a"
+}

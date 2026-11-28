@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:47+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 271,
+  "text": "The Statue of Liberty on a cloudy day"
+ },
+ "seed": 500875612,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8699,
+  "decode_s": 0.1012,
+  "s_per_step": 0.029
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "3f33730075662ccb46d89e76940fec3c925e8765f8121f9ca821069f5477cc6e",
+  "90ccbddc9a7b313ed33c3049c403b2c0fc695d75212efd2af03fb08694a77097",
+  "671512c5406e435773c980f9237430843b535a8bb43104f9145bae5db28039c8",
+  "db5687fa0a1ae7255b4532350422145611d4e4bf30ddb900010575d55d407c3f",
+  "1b6dd964b74b8811980b90f8e2172ad6d250064605ba998824d19d2069d4f7ef",
+  "a41686d70f93834959e6036aa2ee4dcac1f62803abe8835ca9ea1b5d8354d276",
+  "3192fdc2b996d7d2a841d05f5116cc9b1dc294f889ac6c759582a64303b7ac51",
+  "7add7999aa1dd3cf2cb1466c85f9977c3cf05e2e7a4739a88d6ec941dfe3f1c1",
+  "3a225069ce2e30b196bc9e0d68cd515beb9ca51deaa258d409d0295f996b381d",
+  "035277b0de2a76570acedb429e17df4ac6026f9c35824035394eace851fd8ca7",
+  "055cb44c96ca5fb152af292a41741f02dd973e7dfd7cbbbb46ea955e01d09b18",
+  "0460ef06c182858363a3be02a9f0c6a022fc43a899609e0074f33cb3a2a146c9",
+  "872e398d48907f2f55b87cf16957b3e00a930a1015b31ac2ff04c4948330e3a2",
+  "b8d286035720e183094c986830b39851375789d5f269c538522ac5050148a6db",
+  "6fc63ab308532559590d171008e0e511f7b0cf81f0ce64bda4dc948e09b2bf60",
+  "38e2eee1f0ec05881326ec816e35705093bab0ab5fd203e27422566e97c80015",
+  "f56c961ee1734983b3051f7883ae966f7bf6881cab4b0c14d8b4457bd4f8a330",
+  "0768a12f9324cd5b0cd21f875fe2626a7505033ac13794da1c2fe11aa2934eea",
+  "e8088e834a2f76111cd3c4fa5a75cd9ce09e35a3382f2d877e5e5a8af8546da5",
+  "27cbeca9d44c2502d0203f1f5684632fe152e21f6692dfb9b327d39d619c4ed6",
+  "293c393a372592c84e9fb59aa024793da4c8edc5a966cd28015aaa2321300ff1",
+  "7a6f8464ed54906b88c5b65607640dd4095b35cb479a8100bfd65d3b4f4b406c",
+  "d458de693ee0c268bcbf6f13d4673319e02e0b369f2d0daf2d9515f12497e70e",
+  "1864b4f7da95e71ac138f7471d4127fd6b61d85ddf52676070cd7146dde9655c",
+  "3633788340be5bf399b9a694532be16f82892a3a995e50f1713f3c67049ddc18",
+  "37ae639a19b4949efd7dc6f5106ed7d933bafec970c6d9197493dc105bb94c26",
+  "a837b80ebd97b8bf0561c538d027d95471b2648db95f655a1ca481135d3bd4a5",
+  "9982475074f5ae860f75c2cf12ba4e9e469e872240b5346507ec5cd17a49b542",
+  "524186976f40dab4c96f7c12ed3891ad3d94ca89f06df278cde7fcc62745b0ef",
+  "c29474fe4183eda06b6d95d2cc8242c91047fcb0dd086a51d715413e3cd2e190",
+  "3f636bdaeb6e35123a3d5d86ec7f8e0c09fd742a0ae59907f50e5c2aac268207"
+ ],
+ "image_digest": "5c87f8fc1b41eb3770562de2f3342171ac4230776ccdb426b52fd39bf60f8772",
+ "files": {
+  "states.npy": {
+   "sha256": "616da2b0a9d5b4cf3f8fc5c32a608ddb80d2ae1df9a1229b9e10f0d0d209e97d",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "f7895eac1056525cdbecbd2a3494f3727fe2dbae737c00e56f6b38181df43fb5",
+   "bytes": 390196
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "The Statue of Liberty on a cloudy day",
+  "negative": "",
+  "seed": 500875612,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "b173034ecffbc901770a21cb03b795ea48542b6fdc3bf955f68b237dd534a797"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:21+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 220,
+  "text": "a pickup truck kicking up dust on a back road"
+ },
+ "seed": 381089131,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.871,
+  "decode_s": 0.0617,
+  "s_per_step": 0.02903
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "93ddbfacccab1b525393ed1889ca54daaeb3b4cd403a54d27399dc87d25eae8b",
+  "df7915b7541c0371bbae5e5568c82c26b14c8c6d9a66c22282591a3b060756ec",
+  "8b3780a0d6d864dadacbc864f84c74d2ed85115c8c2707207a68abd4d721119f",
+  "a8f06be024ec154245c7a3ef2487c0ff31894a53415f5eca74f49f561a92195e",
+  "9b468ff612c3659fddc26bb7e1f98fddbfe4007e8f95fd3283a0968adf903b9d",
+  "f102a13790ff62524426cfee8f18aa81ba203db13ec78493a1b6a03b8fbac885",
+  "7c4de533a2db3c48b85fec6420e1496be0dd2fd957d831f187c5a7e258198574",
+  "e70e7acc7d7512a17828ecff4c3aac43be21cfcc298b061a050b6986960fc30a",
+  "4f2d1e41e21adb7a0698335bbda55be5a77c174a0d21bbac2c0aa15070764a48",
+  "b2db4243dea2c17f7e91ea42b03e2e7b24dd95855d5a983f386b641d7e42b9f3",
+  "e9121255d07ff9ced708891dec5082d0833438648ea670251ee8a2e08dc14f84",
+  "87bec33702d51ae9604dd72d544e9165cc7582ad2a3365e6248087bb2c1e5827",
+  "5c9dc39ebfcdea7e7eb4b1a51fcee989de69dff603881777a2f83ee7e6b97e25",
+  "9a186610fd0dfb81a975d8427b004005f683694263ad05b330b2daf63abf2650",
+  "0024076dbd496936b71c46d58cb8e2e4a0b44e3c0ac643d97cd56421dd8bab89",
+  "b9c4aabdba69b01dec9cc8d673b66774c70b3d7064a6bf1b869a692ddeea9a0a",
+  "64e64ab1272a9cd1035e7c21125516cee7c3f12adb5bd347f95448384d89a13f",
+  "5c995ec605b1ee649f120f90f9ea351b01376d0775d73c83095e37882a824902",
+  "241adb6d909ec3ef4a4d3c6b148499d12709e92440c91966da3f0be6bcf54093",
+  "1b6d0680a8aff2839d5f83d035101267b4350353c32c80f9ad4f7a6d58447b73",
+  "17bd58e64ce47a077fa38c28ed608dd10e449b0a9904fe8d183ead8d1ac2ef0e",
+  "6bc1244451481f55722832ad78162b11e99901376233d8a252f9da212b224a65",
+  "107351728c5f54d40c2532f33dd251a4cc15bdbbc1306709d5d5a7d3f42243e0",
+  "ba3e201fd52eedb0c1ed616c5994a5377750ee1414429ed4b07d6176aad27139",
+  "8afcf310215bbf25257bf4cb986cae3c9d7a80c636347d94fbdfb75c20b2f575",
+  "125ae20c2bb79f94e9ed18fa189fcc3a4f19bd243a723b8efac8536d4db3de32",
+  "c2ec53a2e434dfa36257251586deb346d455f1f86f74dcf227ae9ad00bfaa343",
+  "694fb7f9f5f099074e01d6664696ae80aab2aafc4bd5a2193714839bdee1131d",
+  "5cf11f0ffea7b31081acd50bd3d79d1ab42940b37f82aa8efc68aa1711f64246",
+  "4d76aced7d49a0fe9440071c9aadea88e835da102b86b4ad7c708adadd20660f",
+  "3e2f56a8e12bc4a9d03d936096dace5913a8b43773881f3f6f6270fa3e24b45a"
+ ],
+ "image_digest": "a70c68b4c18b15f092be94161be68d379211c0abcb122e37214985fe8d742e30",
+ "files": {
+  "states.npy": {
+   "sha256": "6ac9e3903a685b597d9cf8888fb25544c3822ca56a7678f7e15844ecc211c350",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "d841cfec2c87f7137f754e1a90c414a84f8878bfd1b37bef705a2e1836f5309e",
+   "bytes": 427947
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a pickup truck kicking up dust on a back road",
+  "negative": "",
+  "seed": 381089131,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "2d611764a1a9a62c4265d250ab0d2da0b25e68cf7e0176252583ffd5c5664ad9"
+}

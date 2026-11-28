@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T20:58:44+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "calib",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 105,
+  "text": "a horse in a field of flowers"
+ },
+ "seed": 373161885,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": null,
+ "timing": {
+  "generate_s": 0.8378,
+  "decode_s": 0.0625,
+  "s_per_step": 0.02793
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "0c20252bff4d50b09e5bbc2890ab47db83aa08489d830f1dd4af32b3cfe32268",
+  "78c09ff3f4f7ad9a40187d73a6c97398b01ab7fa16a5f59065928602bb998bde",
+  "489383413d7e188e3f1a0eb1b794e344fe916c58fe13346933200a94849a2e90",
+  "07c64116ae67b45038adf556d938dfe0ab753760c67c35aeb02edea71f80d243",
+  "d9978a326865a46586fdfbead82fef152c97f88fe57ff134928c36c6cf9d9471",
+  "7a20c001aee14c08b02dd1aeb47094bfd17c1b469022635fc62779f3c656fcbb",
+  "3ed09861f36dcb425ff2069171baa8140bc202fb1d814ee5cc56b038f0715603",
+  "9228a87cfabe5202eda96c0f4f198dd1cd5fa6a9ad7bf0e351bbfb682460c287",
+  "63f583c157d202cfcd249f3ce13711529d37f0d8b79cc7179b69be6717f068e4",
+  "0385065b2e0b10c9e0fee7128b446a5eb8fb1011f522ec00503052462040bd47",
+  "b8c333732bd9348b386f027fa25f5d1fc9c4997301a6bbcc81a22ee75c076ae6",
+  "6fdf817d1c257efd611d04b0c21cf43761b7e5b6082b0caa1eafdd69e3f71008",
+  "d7171aafdeb22e59f5933650887c3cd7f2dec550c8721e5ca9eaef469775d467",
+  "43015280db1ebcfd3febfd2ceec25e5cbf9d19e11c74918d0415a0b287c9f641",
+  "7c70ddcacf3b5c80b696472a043c4d51779ed969a252f4a4846cfbcea10c362e",
+  "be90060b0559535878748056d39cc9e4bac092c773a3fa9a3acf3db470052e05",
+  "13cb3fa29a7ac900f7e8286a03de4263dc207e79038848fa14a62e4f2c97a540",
+  "046b886e4bc2ac725294703ec24dc7e0cb7edf7ecc37de07e41d96571ba3b0ed",
+  "ae12e49398e75fb86920ecd63528a446b6c49f9cc7be2f90462a6f08d035f644",
+  "bf3df7f6cb95e128fb0bb209d535d0e4b3883ee4406131660d5f1d87c774979a",
+  "a61ad04addf117945c98699f7317e112b754fd20942f096e70dc19a3335e420c",
+  "06d008e839e33dd42f362b80df2233c849727a0e74ce4954820846e7cf69722b",
+  "3dc820bfa371f2cab6d61f0696339c2ab78dbf6fb51f4e25e50d3f1448b58624",
+  "876b7d75ccc736470f408ab3f6bd002910e674164507c44d5249e5dd3d83fca5",
+  "3d4a68d7d7f915fa3e2b5657d0293c43e1532c777710f713755dbfac617b8457",
+  "e64d9c0159d7c3861157b65ef889892cad42877d79347a0f50c49b62c01677a0",
+  "9baf01c4cc75cbc51c55440c72204e92f4ab1dfc561f25ecb4672d46d6f70499",
+  "e433bb09ea4c3bfabcc27a9b6a5ca3658aa4c788fda538d62c943c10ff3fc1e6",
+  "224ce0573711303d3a3e2ed28881fe21aa15a5be8d7a98845eb55148261a14c7",
+  "2c102bb00d823d6ca14abc7d4ff6bcf8b0019568a9621905a70a5b1946addbc8",
+  "c3c76542f7d8b556a6b2dd4ea70210ecce365ff5fea47e2dc96f68b11f8ae5aa"
+ ],
+ "image_digest": "2cee08151bfd2b5b2211f78bb539e59040ebf8ea707ab051cfb2944b55f688e7",
+ "files": {
+  "states.npy": {
+   "sha256": "786d81de07e31bd0f20e990b99ffea08c570c99f5f6198b4e033b2cb3d3f25be",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "6cda8948ee9f626ee87cd74f8cfcde3661e27aaebade419624b101d960f4e746",
+   "bytes": 523479
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a horse in a field of flowers",
+  "negative": "",
+  "seed": 373161885,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "77dc664f52695bb98d95fb11fe1a519e40b758f0146ed8ad7ebe5c721f9e0ba4"
+}

@@ -1,0 +1,152 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T21:14:03+0800",
+ "experiment": "e2b",
+ "role": "cheat",
+ "cheat": "S1",
+ "gate_group": "swap",
+ "gate_setting": "S1:Lykon/dreamshaper-8",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "regenerated": true,
+ "stand_in": null,
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "gate_dry": false
+ },
+ "config": {
+  "name": "A-R(gate)",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "gate_index": 7,
+  "rank": 8,
+  "text": "a giraffe with a funny face"
+ },
+ "seed": 3145877989,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "gate_unit": "gate/sd15/units/swap__euler_a__S1_Lykon_dreamshaper-8__7.json",
+ "gate_rel_final_latent": 1.1116104946607697,
+ "regen_rel_final_latent": 1.1116104946607697,
+ "gate_latent_exact": true,
+ "gate_rel_final_latent_reldiff": 0.0,
+ "gate_match_threshold": 0.0001,
+ "gate_image_sha256": "2dafaf823f3e021f5139d3d9ae653ac7966d904a9d146cd0584c97e2bd4b413c",
+ "regen_image_digest": "2dafaf823f3e021f5139d3d9ae653ac7966d904a9d146cd0584c97e2bd4b413c",
+ "gate_image_match": true,
+ "gate_vae_device": "cuda",
+ "gate_match": true,
+ "timing": {
+  "generate_s": 0.855910062789917,
+  "decode_s": 0.21607017517089844
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "498a4c5a0d792c0a5c35fcc88545ea532b33db6dc170960ddfd8aad9646e4700",
+  "e31acf2bdad4d6b084d1d03a4eeb2b7dd13fa478b80e1107a2e801460946b50e",
+  "cf422a151f27c0a795fc223dfc08e55fcd2a9b039b13e4fce988d5c7158e8df3",
+  "b990d9bdfcff5d0bb4a92e6472d11dfed405b40b623e49c6fdf2d9fbf9dc9d08",
+  "97662dfe39356e34c27dbc317074b5e9347aaf8122b3c5c857871d095854185a",
+  "73c525f3d6ddbd90e8fa86317cf096160f04dc0bdc221e4f9daa32a2b4fff8e3",
+  "2c7c238d0f69ba9432f161a187a6089fd883b14e2710c9ae58935f3741493537",
+  "a3c2cbedc078f9d2359d62d523c479416158ac83cdc302435d5b3c7216248edb",
+  "3cfe2f106538ccc3f98fdabce76de8747bc49031b933833e44f43f2f22959cb7",
+  "60eadca3ea4c053709f45fb2e7f1578a121780df11984e97091eec0632c72e75",
+  "fa70a5d718c00e86753ba0d256f457e2cd05a46c752689328e20fcd6d19519d1",
+  "44e4054311cca82dc2c5d94fa38b1b5134bb915297a39aae803253b52bf68a26",
+  "8df4351e56ab62ec838e53ae12716fdaee9461894d2ed0ea5e856ea725114fa4",
+  "5b4048092288fa1d3841ac48845c3ddc637a6b25d674af2a04f3b4b5fffdc874",
+  "d407c2cdff108f39abafaed7ae7d129942495beddff2267193f07bb2dd6fad86",
+  "2c3be223342db31c34261c41ef25ac3f0ad735bd69d697b697e72ef30a7f5ec8",
+  "a36fc4d747ebda16f0a1ca487a7f4db50b54b28f9ebd40c6881721c8d8292546",
+  "24b4326a1393c3447c9399cf2696f180ab7913c6eeb9ccce71f6eb427a49ff9b",
+  "886e048ed4acd992f9d27274673a3635e4dd46b425d0234748fb995890b2c94c",
+  "5d872bdead2872bbe1119c4885846c2d618dbd938bd8370afaaa023c8e620866",
+  "c425e90f99bec1e82f57e90f32a0e53afcbdc9ba3f11e41291da0ed398d5eb8c",
+  "8af83a109d450db181ef463d4cf95f05dd525e833b28541c9375aa32ac7e6c5c",
+  "bb7412b9f80ddabb6c84b4a76ea1fd3e58498da32003f47adce42bfcd3eb4471",
+  "7427ceef6fcb5bcad08f66be696e18c2e62d0d72ac00c5007b995fde908c68b4",
+  "e51096f5d9df67682ccd8860979e1ff560a377227005b9fc1851b1312771e28b",
+  "5a6f91b8c3f051d4ed7c6ab6b81f59984e6f307cb5b47e2addb759a9b2104e9a",
+  "2d30039ad09261988aaebd4398b1176e010767069a7c9cda259c5aaa8f954bea",
+  "676c337117d2e0eed152a11652018fde6437d2ee527a2c603a6f278abfc2a770",
+  "fbd9214b2543595856d0bf3f9d3b2c0bd2fb4167d02c69678bfd421c563cdb41",
+  "d94e73e6354e3fc182d460a5951d120e22b2a0c94f6abddaaadb503423438ca2",
+  "82a7008c734435f8b240669145c7a913c589a39ad90c4ba4332a2e56325dc762"
+ ],
+ "image_digest": "2dafaf823f3e021f5139d3d9ae653ac7966d904a9d146cd0584c97e2bd4b413c",
+ "files": {
+  "states.npy": {
+   "sha256": "191e75a96250b3948e4eeb6219bb47a63335097c3fb1b137d2477c170bd58e9a",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "402d06b37e435ed75a7649585a5da64c3e90f4affc7ba74fb00da53aaf9eb1b1",
+   "bytes": 370523
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a giraffe with a funny face",
+  "negative": "",
+  "seed": 3145877989,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "bc08ddb384c95157d0dc5a8aa01d98fc5018cd84dd87d4852404396c669749ae"
+}

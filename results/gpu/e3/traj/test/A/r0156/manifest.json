@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:06+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 156,
+  "text": "an overhead view of a pickup truck with boxes in its flatbed"
+ },
+ "seed": 2929811048,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8358,
+  "decode_s": 0.0608,
+  "s_per_step": 0.02786
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "b9031177c1f802572460171eeadcfbbf3f36a5261c0051e5fc11bfdec1f24607",
+  "55e569c774ac86253da977ee8c4b49c781b66d18b4ed6a37826a4ca2c9d012da",
+  "6f6d5183014823e4d91a17270c0968c758bf6a90d41820080113268d0da6a1e2",
+  "1ae661d97f553635f02f987f36413825a36a196aa0b1958f8d09885674b6fa11",
+  "2280c92420fd7e0be6c1880754b2c241b90356b71c5c55fc40903b091f85041c",
+  "601cff0d7f915138aa4f1f77fd361a6f4f49032ff354f68dd1a5b54274980058",
+  "86e5316d62c6abd39d789e7d4628b037fb4de4f7052e7bb824b59268ef87a998",
+  "29cfa4e368dbc0d58d435c1808515e2bcc5624090d059cb539235cdf9d020fe5",
+  "cc69afc9d23e4cb5001eb3a85854aaa4182e0aeaae7c8425b633a3a4ded7c694",
+  "a7c43415769ec44cbc80dbdfae4d96504f157019531fbf01f8a9a767affe8f82",
+  "a1f5403f581d5c03974350368585ed193269d4f9964f33d2eff82ed7ea3457f3",
+  "868af329ed79e78219ed4742593e71d4970678e4c97a6aee03901e08d12da210",
+  "47d5b8ba25e455ff6f53be55a550db20691a0544c48f534cd5a4231e8473b5ed",
+  "967ab28b6582e915af391cfdd4f1c1816ddc321938c8d8ac8d79405d871de0fc",
+  "49ebe7111b9b3c5cc87d58bcd79bf90ed85f715a2f226e1469ed3ea2a6c8933b",
+  "4ce170904706d297edc5dc1d399240da2dfdc905017874221f235ad030f07ac6",
+  "0f632f3fa93b7d7f21dd0f9d17965171f80779e82724c52b7929f6ce25679cb8",
+  "b3b63b8f59b76e9b0062476cfc14a3cba334c6e353a50eec157b7ee7ac4ca7b7",
+  "f7fa59dac4c1d5506b48ab8b13d135606e9b9e34968be95b8eb2379059a862f4",
+  "be1e8ab3e81fa03386a453e73411b31d1af6479541c35bdafb211a3570d74450",
+  "fefddeceb8ad8944b6806e790869432abab1c88b8a90809bf6854170206a290a",
+  "8dca2e4af2ff71de0cfa9398f20d3e0f7ae698ca6f8bec5689b4bd1390eee460",
+  "5171b80554acb825bb8be0189c8d27a25c9301a003aa34dfdde9972ddda6aad4",
+  "fb82543a7ed8e43c74ac4a26649b291bcdae97dd153eac477c89d04fd953e550",
+  "61c8266a2049048665b9d1686079fa2cdf2ce964ff17d14dffa7f519e4890285",
+  "42c6ab6d6152f76173ecceb1fd297d7cec05083db8412644c3ef13ba6b4b1fbc",
+  "b7aeb2b273bfc79755aedb5ab759dbe494499e152fe25bb93540079c17fe0723",
+  "7a3b88375c733322f500c4d3e2bccf0dbafd875b2c0d1a42ff6a7b306f510f4f",
+  "ef8567c7fef30e9048b0a15b4821fe24ad71180393230e70b523984b3242b9de",
+  "1f04b376c26e997829cb037ed596093dcf33e4675e9cbe18dbc56d4e70bbee33",
+  "58947449169f96fec21f3454f00af79311d54643a99a1407cf5cc95881cf9aa6"
+ ],
+ "image_digest": "a4e7d947e91b8215b860868c732c4234a99e0d4624093f5c0904c854c681e193",
+ "files": {
+  "states.npy": {
+   "sha256": "150568590cb49088a6fdd564b08bdc59211b86ea20c1f2e6a109b01bbb11e6c7",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "76528725e7bddf12ea101295b36683d48ad371d369836243beafc10c322bfc28",
+   "bytes": 374068
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "an overhead view of a pickup truck with boxes in its flatbed",
+  "negative": "",
+  "seed": 2929811048,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "9178d352e2e42d4008d20f1305b03cc47c59a25bd3f4f3312b610e8a0a2d83fe"
+}

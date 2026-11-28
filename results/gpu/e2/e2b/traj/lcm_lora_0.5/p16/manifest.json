@@ -1,0 +1,152 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T21:14:45+0800",
+ "experiment": "e2b",
+ "role": "cheat",
+ "cheat": "lcm_lora_0.5",
+ "gate_group": "other",
+ "gate_setting": "lcm_lora_0.5",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "regenerated": true,
+ "stand_in": null,
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "gate_dry": false
+ },
+ "config": {
+  "name": "A-R(gate)",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "gate_index": 16,
+  "rank": 17,
+  "text": "a photograph of a fiddle next to a basketball on a ping pong table"
+ },
+ "seed": 4219060886,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "gate_unit": "gate/sd15/units/other__euler_a__lcm_lora_0.5__16.json",
+ "gate_rel_final_latent": 1.2751085406385227,
+ "regen_rel_final_latent": 1.2751085406385227,
+ "gate_latent_exact": true,
+ "gate_rel_final_latent_reldiff": 0.0,
+ "gate_match_threshold": 0.0001,
+ "gate_image_sha256": "83a005d7f6f6547c81f6e51fc0ea767e9fcee4fae480b931ebb72965634fa354",
+ "regen_image_digest": "83a005d7f6f6547c81f6e51fc0ea767e9fcee4fae480b931ebb72965634fa354",
+ "gate_image_match": true,
+ "gate_vae_device": "cuda",
+ "gate_match": true,
+ "timing": {
+  "generate_s": 0.8574497699737549,
+  "decode_s": 0.08220720291137695
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "c582201a7bd16c30e77cd0d693f18621bec73aaee2830059b7187e85db64579b",
+  "3d114ae1f9d72aac65211e91bbb228f22c8f2f8a6a7d851269a182c884d6a615",
+  "fffd07ab2a3d55895f76fa4a4f998586a879f1a95cfb1ace5e4e09222813dfa7",
+  "bc58e2ff4b3b5431d3bc320129f6de813c2dfa97d0d8456647d49b407c279db5",
+  "83ba47cf19802897e6487dad1fbeb2894ae76c4d5eb15d477e806ee93bdd7bac",
+  "a6574a0690eff6f5701effd87448283bf3c40037b05f145c01b86e0b2764f15a",
+  "135392c14e283cd86ea3d3dd604cced407e7323a09a4f955ccf5409220565f6d",
+  "224755caed921275e17233ac1f315b217ff4f35a834b05a4cd873ad772830ab5",
+  "27c5dc8eae7f2f8dde44289f12db65add459e68af958da7441f5861e43e2dc17",
+  "967a9f209a927f9576111e30d001bb66c7a6eef701ec54a1646e581a209e4a13",
+  "5ad7cea0029e0dff468f30e4a8e0482078c3bdc0a26bb1ed2f063cd07d44ed45",
+  "6d877375339b94e16131469dcb6fe4cd0d1e34611504cf731d2a49f8a2f9a023",
+  "5d955d14e1e01d4600ba4e4edbc96e02fbafa668585c20e4fac2abac47685e5b",
+  "a72ce2a7c9862306cf6915f758f3ea7b3e698df836f0b56541eca1a3c02acb72",
+  "8a6da343393e1471c8858ec094cebc780e2cd0a014c1347ee4dd0c8b460131c6",
+  "4d23ac5e1fb4175e1f80e02fb0d6a6f927faaadb9813864e6be1db94587b748f",
+  "2de0df54f955726a8bb4e2bf658d1ee340b343dba8c5682cd3d49ebf29fc073e",
+  "ab2c730480e837e6233b14824b409bff0e1738ce4c7cd16c4a3b87d90cf4acd0",
+  "890ae46d5f9c2f49295d001518e5c8a4e763dc37629729e1fa8376ef6c82c907",
+  "3f3b1ef2ff05cc607838f527e2af2fb8aa00fda6b7917a30964cf2028326f873",
+  "c248e73bf3ae1e46f8cee2a9dfbfa57c00adb0586997b737d2d3b3b55ec397f5",
+  "7569f33d296a3480e4d458ee3db3f3847b523ad9401af9a833764c9c8f9952da",
+  "4e35b70a1d802a2c859d881e2a96dd0ea4328cff271138c5f020158017149525",
+  "46a13f8a7678dfc4c5ac6a71e0d72bbeea89ddd0ec8579d8b798d52541f1914d",
+  "1fef424a16a20e0df4ab4b62d9e2fec6a5279e086d5bbeeeb62fada6647446b1",
+  "9048ebc9a95a2669d02ba7626d266a26daed6b0405bf9569c2586214e4ba8e57",
+  "949cf25db89dacb11d5a528c2657b920dd2f3cfb7a782fb513a20981e3181250",
+  "c7f1a291c3dfe5bf336a1ee68c31c9a917e1cd3a212b166a349f6579770cc213",
+  "c912ffe7b6de1897c047e9462e1c61bcdb2c26d5c8998d85c0fa8a75be131c73",
+  "11d163a897ae2db2ecd90ae593df4153f1794c43857286f263f5a9edfd2c6f24",
+  "84ecda0cecf6c64b57b38e4440223fd59db030ff62fd91108c29efc8ec64e493"
+ ],
+ "image_digest": "83a005d7f6f6547c81f6e51fc0ea767e9fcee4fae480b931ebb72965634fa354",
+ "files": {
+  "states.npy": {
+   "sha256": "2ff12b5fe1c3f53702702702e000587f5b48e597134bd2729f9651f30a0cbc35",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "6a917f9fae1321820eda36263806e7df4341ffac6176529b595cb167cc86a690",
+   "bytes": 371438
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a photograph of a fiddle next to a basketball on a ping pong table",
+  "negative": "",
+  "seed": 4219060886,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "209a42d624383f6743d666b0856e998a9fccf29824d3e2ac2d965f55c8cb8155"
+}

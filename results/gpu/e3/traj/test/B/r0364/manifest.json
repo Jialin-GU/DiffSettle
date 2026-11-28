@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:57:34+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 364,
+  "text": "an F1 race car"
+ },
+ "seed": 219483362,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8555,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02852
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "4c4f724bfc5d47c1b25729d80a4ed9e87aa7806f434d527ba07bcbef6d255cc2",
+  "aec404fea873f569f50a14311485510eeea6fce3568ee4feb7ce8932a9c54842",
+  "a6a45555deb2f90cbb286011234a6cfdf0dc8f49e0ec3f4f5c8e5341212b14ac",
+  "8832eace0f5ad902f46bafa656a39b3db78d0a96b77ef6774234659cf0b87c8a",
+  "be693bcc61684176389dd7e5e84d834bf2502c76240ddc46093db58442d576c6",
+  "a69b4a42ae9722746e719389a906489d1f6d2d8be21463510d27752be42f9ff7",
+  "6964d37702a8a2aea56cd9eae4121c6e4e84717f489d5d92aafbd79d2683e727",
+  "a33d26cb636ceb5a7c70ad4a22659b3b9a7d6c0da16c22f99eb4b725349987f7",
+  "00ced043481f463ca913a3f6b7a69236cf2fed9b6845a9b9cfa72e7713a92622",
+  "9a9692414fd927f069e548a9163bf5117feab8db6c21e4b3e57af6e13398757a",
+  "cb5469496ea9088ef661b8ecd67bd6c21da444792b882ce02192df7101668409",
+  "b0b123082fca49fc3490bf818d7736cf81bcecf7095079e9d46014a5b9d33f64",
+  "869c746c541b3234d712d1c69c29298f423d5e967ee42cb77b5c0d5ea38e429b",
+  "70a4269c24203696095f66e2b19a1fddb53b4676324b5baf442a5ae9062697b4",
+  "7d9b2e218e3accd5ec81411f1ef5db8590f2f8b96d6c41c2e1a93e6874e10779",
+  "694d84ec5906249758207faee5315c54d9e7048dd7e9095c27a63be773806da0",
+  "612329e968cc59bf14fc33a6f6b985caf3cb15b695a5c6d36a1420af958036af",
+  "33b15465bc1fa96b06576c5be315a9d9c2507aebcd645026857c2799b49e1bf6",
+  "52c521b0e54e082820559f4095c4d5ee7f939adef48335340194247c1e347dfe",
+  "2db6db3d7545165d372c91c68c6674523d8d6eb72231ae81f150a46483bf0e40",
+  "a7a07ade49634c0715b96e17ff0c9d80b7227c2dc0650ad1dab88d7f56f4e2ee",
+  "bd92f34b081be45c8187093800bd5d9ba9733c69ed2c82155e291ab8ace52676",
+  "a411e290152ec3fb8779263be8353330d6f61997e4b182d1c4625bbe8cc5f2ad",
+  "51c8d5ba0d7b949a2609a2c6e724367f44ee25e65a5366578715547f7253a9e6",
+  "239f353ef5f4d763dd9355e3d9c2c1cf1050fe12f5344de1c62aa5a394813478",
+  "912fd6ce078d6a3936900fdf40c93d8d23311d690f77ed1f1f628a9c4cfaffbe",
+  "e8b8c05d6de7e95febab18b3fc2229aafed673ade6a3e1c10a6842f9d347b8a1",
+  "09fb8274d8a44fb35a383be01c960b88ea737a6612f145d38bf7272a17bd7079",
+  "4c8d9b2a0fe9c8ff4c5c50860f084d2dfa9f0b455e28cb5efc9907143e20ee9a",
+  "fdfb3d2cef9661e3e17f732bb2d33e9a46224ceb538d48d7c55ae8ff7d194c38",
+  "cfa848aefa448a52d26dfc675adb7cc524b4627cd014ff625041a9ea5db150d0"
+ ],
+ "image_digest": "16b6dc288c347e74f9170a9f45ee258dc87116caeca3db778019cfbc31e2ff3f",
+ "files": {
+  "states.npy": {
+   "sha256": "0835694887397541232f97454744102123c80fecedd209bc56a69ba0d9eda828",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "7629f679296f9b4d8df483b8c56d7608e0669141b49c8301e154ff50ffd71c03",
+   "bytes": 363168
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "an F1 race car",
+  "negative": "",
+  "seed": 219483362,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "1a0e5a55f6b4b7d6cc7dc8e7f3a6c852a188fa4852be8d832061c9203936ab8a"
+}

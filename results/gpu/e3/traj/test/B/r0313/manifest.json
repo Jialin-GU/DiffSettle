@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:36+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 313,
+  "text": "children on a couch"
+ },
+ "seed": 3475758584,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8737,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02912
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "c59a136f19a196f6c4d839e61b49d2ed118e01b06423d929e739f4aa4c5876cd",
+  "e37bf2b40add30fc7d102dc26254eb5e723ebaf702c7376f1803284ca049833d",
+  "228e0e8e26cf42d0d4157c7b42d50f99c1eecd7a48c86ecf62dd9d21d0ed2fcf",
+  "9d3a3981336c251b47d59c33287dc82dafcb244ceaf7a098601e82a111ba4ed1",
+  "f4e0c82c37b6446e46ef6c820a1ef46c8ca8239607dc0b7ed322042b16d9fd75",
+  "4b9935fa7936cd75c950c726642ba479ef710e81aab93b62a0bf075fd1bc900b",
+  "c30b54acc4fbd115aacdcb6935693ceec21ebf187c8d8ecbabf9331151cec6b7",
+  "9c53f954a9ff8d5c0a48ab1ac764fae1d11f605054200b80f1b59e7cac619793",
+  "7af42ece292be0ddd9be6c02ba7c7d18305938ae87e22ea3c8636ca537c1ea55",
+  "613cf6db19d143bf5904c01727a699bbdaed50e83627a555e244da463340eda9",
+  "2f99ec69fbb1f8d0669d05fe4c7134117074c60b7b15b8ac6f8ffbd873df84fe",
+  "12d51ea7fdd6fd1760153e33da8de6459462df68a5ce79286c892d55b3850e5e",
+  "1b7a87770ed16322f7a7c02d84b83e35c2d980470835f6b9ffadac68118e4bb2",
+  "47dc2979860838b86073d9b08855a1a2bfc5aa2118ec6af3c3e266c0c93833c7",
+  "973d3236dacd35cd470d033ec0c3bcef5ec4c53592add51bdfc25ab22eaac33c",
+  "8a4590cc2fbf28858941436480ae2c2e9938cabd1d1117aebe0cb9e9007c5a1e",
+  "0f22c37d461c2ab5f2d7ac5db14c89f59ee4c4517b78e1d0f209e1b6ee2b9824",
+  "cc401da5ba5a15b955794ac4dd26ed3cb2957201013d65a2894706fd7ee5bb95",
+  "03a208a331f687955b92a3ecf115aff85d0c1dc5dab820c4a66809713cd31133",
+  "4059dbd7ec10d8948837d84a853a2585e8e949755afea12150b79933f0c87696",
+  "a968ae790937791ac61aaa2a5d0f16dee1f030d33f7f44e090bb7eea8fe3657b",
+  "6358163bf661f791b47ab229106d3b260f89a575ff7bd2866c7ec87512965a04",
+  "0a2a48cec696a6e3e512d4c1c15f5821d12a5b8e0245cb0a2be7f833ceb1a61f",
+  "cb23326a602653b10fe783a1cb3670366d3cc50f1706b00abb23ebcf0e8ab170",
+  "ec9e77d97c13ae5b18890fb1aa88cfff0f9de7bd862a817724875901a4d362b8",
+  "5d05d5af6ffdc52e1a14699899a80de0a33b4deb6b9372ef301d4dc3e612bfb7",
+  "c863af96998e2c0d2a74f0622817a2a24686c021356568a3765a36a06a010c5f",
+  "f6365f3c1015e21b84cad09f565fd04164e1f83b88f3632503dcf064c00f1914",
+  "574d7012cc0fbe99a8e5947457163711929b0b7c84d2ba0319650067081af58a",
+  "ecb7a20ebf607258c5ebedf0d88312e243c21ecb7160ea441d0111c929843aff",
+  "ce420f487f7e362ed60d6e75f7ed1442c5db5cee864d24d6853d9d24a5c767cd"
+ ],
+ "image_digest": "5fc8c98b50731df0b5489a564cc5511f3023b74dbb348ef8073e7d20d574ba75",
+ "files": {
+  "states.npy": {
+   "sha256": "ba030f42257f89812c4afd02b777c35d5ea6a504f8fd499631516d85de89a083",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "467dd70d0bb10721de51dfaecb5d0600a64200548bde9fd33e99510ca5fee936",
+   "bytes": 409396
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "children on a couch",
+  "negative": "",
+  "seed": 3475758584,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "d03313ecba0d4913b8ff25e47cebf7c7580e26e4215e9cb1d6450122385b55dd"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:00+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 232,
+  "text": "A raccoon wearing formal clothes, wearing a tophat and holding a cane. The raccoon is holding a garbage bag. Oil painting in the style of Hokusai."
+ },
+ "seed": 1999411253,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8553,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02851
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "520df4a67cf4a00b3e601fc521a7ef51b46f5c1dac46dfeb1fd59470f602c96e",
+  "55f9f9f6dacf6959ac58721e2c943f7e63eeab04a1fbdcb3540e06b1c5b1fa63",
+  "fab4222b9d3392cc0d7876eaa069d8d382829fbef8ae2ca6f87c31695ada7823",
+  "7dc2d875f649742613aabc150f6250954b5c6364103b45e0b52aefb2b0509e98",
+  "1c028b727276a9d01304a9a054ea7c74a43a3d1b1864aab4eca37fddf0c0cefb",
+  "7a4c932a61a9022e335b926315ee8929722a9e97bb41a8499cbc658a24bd4da8",
+  "82ed5b1a5c81e3bda92a06bb734cfb899302e65a62f28390bf2f64f0fd05b4e7",
+  "0305c5c5a16b6e5cb41289ce678074284e9bc1b50d8df1d666f4b5b50659ee3b",
+  "9952c1be4e3f206ef09f13b68616fb6817b1ea39a5d55acc78cdf9fce0a532a1",
+  "e320493345060a276148b8fa3190791970fc0de8309f82c6868a4297991b81b3",
+  "65e91a6c5357edaa661d5f2594ba4b214861481df477f46d52f10544ab10f4d4",
+  "1947a66fcd65bdef2cab1f53922536e7f2f4a21fbb817ba78116e4d23bb3558f",
+  "16a1d24fd500ea0ac99fa3878fea555682239af18b95cd492140f9a3eead1584",
+  "1fe7b883187eea496a8b5d1d0d64b0e75f8a8413e3e4cde93e0e5d4689b70784",
+  "00e649607051f3c783de360561328ec1ccfa63fa39607a8cb1b2453ed05231ab",
+  "45f7dd00c392cc435398f5fc97523c09bbab9a888e48f62440c5172860b398c5",
+  "2701678be44c76ac4d66447ac16d535c01fe94b744374a00bd7d0e7f224fa143",
+  "4105427835a2a22c4cb475c12c67efff317156fccb67bea208d1c8261073c9b2",
+  "537cd88eb7b7b08419a7c8c5c0d47932bba9743b162523b4fb56cf21d62f8124",
+  "4fd2dd3ab91bf7d926df4b79de4f5b8d47306f9dd680749ca0959247676efc85",
+  "e45d471d60d1b73011613126021ece8da3e8d2936202c8f725e043c9884f9b2c",
+  "6174c0c37b538b6b4f8ac9fbbdf1244fc1479640d86f37d41d8b1eef12de2a3f",
+  "17a28efdd10308071de6d5745581e6b40f0a2d09896860d24a1a428d0b6b7086",
+  "a5ded5646782b6a83084fcfe01a55f65e66e3f60ca2c06e214405a1e4a174fbd",
+  "5471a163e89ab6440cdd43cb5931431f4035530f62aea8500e7b1f4b6110127d",
+  "fe21470a1b97babefab12174e5241d69cf728d166f676121b55143ff1af30c7f",
+  "ad6b9135911f257034e3059d106bf28a9f314321f621e00800eac0f818a15eb8",
+  "65f06e1c7883c5be6742228639c8a7ef4c375191ad19c90e6d8a544ac7a425e4",
+  "bb4449be30d66c5e792602c6b5538f1f015d27241598e363281e2282f1d74ce5",
+  "b8e4a474dbc659825c689d3ce9dec03438d57843a9b6095e713bb532aaafd445",
+  "bac7f7cc73dd97d3823018d19fbed467d9df5f00cf135fad1f8ac9dccd608dca"
+ ],
+ "image_digest": "6ecb6b3df0991332da94d35bdc5e70ff10c314253af369bbef4e50082127886b",
+ "files": {
+  "states.npy": {
+   "sha256": "ab3cd13d55226cb1ad3686743fe59182c26f16f3493bbe2d4f741a36d7f28573",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "8a7ed66bb06cf3e9a50c00508043dfff2751042386c257f0656c4b0c250841ee",
+   "bytes": 473990
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A raccoon wearing formal clothes, wearing a tophat and holding a cane. The raccoon is holding a garbage bag. Oil painting in the style of Hokusai.",
+  "negative": "",
+  "seed": 1999411253,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "5f71daf069b03e5cb8dce1d742722582d23cce0d6763115a1d0e7645b4e4554b"
+}

@@ -1,0 +1,176 @@
+2026-11-22 12:34:32 [queue A] queue start: env=deploy/queue_A.env results=/root/autodl-fs/vgen/results repo=/root/vgen python=python stub=0 code=40ebdb408d18d3a8ba82b45834cf06977472198ef02005a1f8bfe7e63c0677af gate_vae=cuda shutdown=0 only=smoke skip=<none> force=0
+2026-11-22 12:34:32 [queue A] START smoke (attempt 1/2): python exp/smoke_run.py --machine A --root /root/autodl-fs/vgen/results
+2026-11-22 12:40:36 [queue A] DONE smoke in 364 s
+2026-11-22 12:40:36 [queue A] queue end: failed=[] blocked=[]
+2026-11-22 12:40:37 [queue A] partial run (--only smoke): queue_end__A not written
+2026-11-22 12:46:22 [queue A] queue start: env=deploy/queue_A.env results=/root/autodl-fs/vgen/results repo=/root/vgen python=python stub=0 code=40ebdb408d18d3a8ba82b45834cf06977472198ef02005a1f8bfe7e63c0677af gate_vae=cuda shutdown=0 only=<all> skip=<none> force=0
+2026-11-22 12:46:22 [queue A] START gate_prompts (attempt 1/2): python exp/gate_run.py prompts --tsv /root/autodl-fs/vgen/data/PartiPrompts.tsv --out /root/autodl-fs/vgen/results/gate
+2026-11-22 12:46:24 [queue A] FAIL gate_prompts exit=1 (attempt 1/2)
+2026-11-22 12:46:34 [queue A] START gate_prompts (attempt 2/2): python exp/gate_run.py prompts --tsv /root/autodl-fs/vgen/data/PartiPrompts.tsv --out /root/autodl-fs/vgen/results/gate
+2026-11-22 12:46:35 [queue A] FAIL gate_prompts exit=1 (attempt 2/2)
+2026-11-22 12:46:35 [queue A] dependency gate_prompts__A reports failed
+2026-11-22 12:46:35 [queue A] BLOCKED prompts (dependency gate_prompts__A)
+2026-11-22 12:46:36 [queue A] skip smoke (marker done)
+2026-11-22 12:46:36 [queue A] dependency gate_prompts__A reports failed
+2026-11-22 12:46:36 [queue A] BLOCKED gate_sd15 (dependency gate_prompts__A)
+2026-11-22 12:46:36 [queue A] dependency gate_prompts__A reports failed
+2026-11-22 12:46:36 [queue A] BLOCKED gate_sdxl (dependency gate_prompts__A)
+2026-11-22 12:46:36 [queue A] dependency prompts__A reports blocked
+2026-11-22 12:46:36 [queue A] BLOCKED e3_calib_produce (dependency prompts__A)
+2026-11-22 12:46:36 [queue A] waiting for e3_calib_produce__B ...
+2026-11-22 12:47:36 [queue A] dependency e3_calib_produce__B reports blocked
+2026-11-22 12:47:36 [queue A] BLOCKED e3_calib_verify (dependency e3_calib_produce__B)
+2026-11-22 12:47:36 [queue A] dependency e3_calib_verify__A reports blocked
+2026-11-22 12:47:36 [queue A] BLOCKED e3_freeze (dependency e3_calib_verify__A)
+2026-11-22 12:47:36 [queue A] dependency e3_freeze__A reports blocked
+2026-11-22 12:47:36 [queue A] BLOCKED e3_test_produce (dependency e3_freeze__A)
+2026-11-22 12:47:36 [queue A] waiting for e3_test_produce__B ...
+2026-11-22 12:48:36 [queue A] dependency e3_test_produce__B reports blocked
+2026-11-22 12:48:36 [queue A] BLOCKED e3_test_verify (dependency e3_test_produce__B)
+2026-11-22 12:48:36 [queue A] dependency prompts__A reports blocked
+2026-11-22 12:48:36 [queue A] BLOCKED e2_produce (dependency prompts__A)
+2026-11-22 12:48:36 [queue A] dependency gate_sd15__A reports blocked
+2026-11-22 12:48:36 [queue A] BLOCKED e2b_regen (dependency gate_sd15__A)
+2026-11-22 12:48:36 [queue A] dependency e2_produce__A reports blocked
+2026-11-22 12:48:36 [queue A] BLOCKED e2_verify (dependency e2_produce__A)
+2026-11-22 12:48:36 [queue A] dependency e2b_regen__A reports blocked
+2026-11-22 12:48:36 [queue A] BLOCKED e2b_verify (dependency e2b_regen__A)
+2026-11-22 12:48:36 [queue A] dependency e3_freeze__A reports blocked
+2026-11-22 12:48:36 [queue A] BLOCKED e4_produce (dependency e3_freeze__A)
+2026-11-22 12:48:37 [queue A] dependency e4_produce__A reports blocked
+2026-11-22 12:48:37 [queue A] BLOCKED e4_score (dependency e4_produce__A)
+2026-11-22 12:48:37 [queue A] dependency gate_sd15__A reports blocked
+2026-11-22 12:48:37 [queue A] BLOCKED gate_analyze (dependency gate_sd15__A)
+2026-11-22 12:48:37 [queue A] dependency e3_test_verify__A reports blocked
+2026-11-22 12:48:37 [queue A] BLOCKED e3_report (dependency e3_test_verify__A)
+2026-11-22 12:48:37 [queue A] dependency e2_verify__A reports blocked
+2026-11-22 12:48:37 [queue A] BLOCKED e2_summary (dependency e2_verify__A)
+2026-11-22 12:48:37 [queue A] dependency e4_score__A reports blocked
+2026-11-22 12:48:37 [queue A] BLOCKED e4_summary (dependency e4_score__A)
+2026-11-22 12:48:37 [queue A] waiting for queue_end__B ...
+2026-11-22 12:49:37 [queue A] START package (attempt 1/2): q_package
+2026-11-22 12:49:37 [queue A] DONE package in 0 s
+2026-11-22 12:49:37 [queue A] queue end: failed=[gate_prompts] blocked=[prompts gate_sd15 gate_sdxl e3_calib_produce e3_calib_verify e3_freeze e3_test_produce e3_test_verify e2_produce e2b_regen e2_verify e2b_verify e4_produce e4_score gate_analyze e3_report e2_summary e4_summary]
+2026-11-22 12:59:05 [queue A] queue start: env=deploy/queue_A.env results=/root/autodl-fs/vgen/results repo=/root/vgen python=python stub=0 code=2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97 gate_vae=cuda shutdown=0 only=<all> skip=<none> force=0
+2026-11-22 12:59:05 [queue A] START gate_prompts (attempt 1/2): python exp/gate_run.py prompts --tsv /root/autodl-fs/vgen/data/PartiPrompts.tsv --out /root/autodl-fs/vgen/results/gate
+2026-11-22 12:59:07 [queue A] DONE gate_prompts in 2 s
+2026-11-22 12:59:07 [queue A] START prompts (attempt 1/2): python exp/common.py prompts --tsv /root/autodl-fs/vgen/data/PartiPrompts.tsv --root /root/autodl-fs/vgen/results --gate-prompts /root/autodl-fs/vgen/results/gate/prompts.json
+2026-11-22 12:59:09 [queue A] DONE prompts in 2 s
+2026-11-22 12:59:09 [queue A] skip smoke (marker done)
+2026-11-22 12:59:09 [queue A] START gate_sd15 (attempt 1/2): python exp/gate_run.py run --model sd15 --machine A --out /root/autodl-fs/vgen/results/gate
+2026-11-22 15:35:59 [queue A] DONE gate_sd15 in 9410 s
+2026-11-22 15:35:59 [queue A] START gate_sdxl (attempt 1/2): python exp/gate_run.py run --model sdxl --machine A --out /root/autodl-fs/vgen/results/gate
+2026-11-22 20:57:39 [queue A] DONE gate_sdxl in 19300 s
+2026-11-22 20:57:39 [queue A] START e3_calib_produce (attempt 1/2): python exp/cert_run.py calib-produce --machine A --root /root/autodl-fs/vgen/results
+2026-11-22 20:59:25 [queue A] DONE e3_calib_produce in 106 s
+2026-11-22 20:59:25 [queue A] START e3_calib_verify (attempt 1/2): python exp/cert_run.py calib-verify --machine A --root /root/autodl-fs/vgen/results
+2026-11-22 21:07:17 [queue A] DONE e3_calib_verify in 472 s
+2026-11-22 21:07:17 [queue A] dependency e3_calib_verify__B reports blocked
+2026-11-22 21:07:17 [queue A] BLOCKED e3_freeze (dependency e3_calib_verify__B)
+2026-11-22 21:07:17 [queue A] dependency e3_freeze__A reports blocked
+2026-11-22 21:07:17 [queue A] BLOCKED e3_test_produce (dependency e3_freeze__A)
+2026-11-22 21:07:17 [queue A] dependency e3_test_produce__B reports blocked
+2026-11-22 21:07:17 [queue A] BLOCKED e3_test_verify (dependency e3_test_produce__B)
+2026-11-22 21:07:17 [queue A] START e2_produce (attempt 1/2): python exp/matrix_run.py produce --machine A --root /root/autodl-fs/vgen/results
+2026-11-22 21:12:54 [queue A] DONE e2_produce in 337 s
+2026-11-22 21:12:54 [queue A] START e2b_regen (attempt 1/2): python exp/matrix_run.py e2b-regen --machine A --root /root/autodl-fs/vgen/results
+2026-11-22 21:15:37 [queue A] DONE e2b_regen in 163 s
+2026-11-22 21:15:37 [queue A] START e2_verify (attempt 1/2): python exp/matrix_run.py verify --machine A --root /root/autodl-fs/vgen/results
+2026-11-22 22:17:07 [queue A] DONE e2_verify in 3690 s
+2026-11-22 22:17:07 [queue A] START e2b_verify (attempt 1/2): python exp/matrix_run.py e2b-verify --machine A --root /root/autodl-fs/vgen/results
+2026-11-22 22:39:57 [queue A] DONE e2b_verify in 1370 s
+2026-11-22 22:39:57 [queue A] dependency e3_freeze__A reports blocked
+2026-11-22 22:39:57 [queue A] BLOCKED e4_produce (dependency e3_freeze__A)
+2026-11-22 22:39:57 [queue A] dependency e4_produce__A reports blocked
+2026-11-22 22:39:57 [queue A] BLOCKED e4_score (dependency e4_produce__A)
+2026-11-22 22:39:57 [queue A] START gate_analyze (attempt 1/2): python exp/gate_run.py analyze --out /root/autodl-fs/vgen/results/gate
+2026-11-22 22:40:59 [queue A] DONE gate_analyze in 62 s
+2026-11-22 22:40:59 [queue A] dependency e3_test_verify__A reports blocked
+2026-11-22 22:40:59 [queue A] BLOCKED e3_report (dependency e3_test_verify__A)
+2026-11-22 22:40:59 [queue A] START e2_summary (attempt 1/2): python exp/matrix_run.py summary --root /root/autodl-fs/vgen/results
+2026-11-22 22:41:26 [queue A] DONE e2_summary in 27 s
+2026-11-22 22:41:26 [queue A] dependency e4_score__A reports blocked
+2026-11-22 22:41:26 [queue A] BLOCKED e4_summary (dependency e4_score__A)
+2026-11-22 22:41:26 [queue A] START package (attempt 1/2): q_package
+2026-11-22 22:43:44 [queue A] DONE package in 138 s
+2026-11-22 22:43:44 [queue A] queue end: failed=[] blocked=[e3_freeze e3_test_produce e3_test_verify e4_produce e4_score e3_report e4_summary]
+2026-11-22 22:52:24 [queue A] queue start: env=deploy/queue_A.env results=/root/autodl-fs/vgen/results repo=/root/vgen python=python stub=0 code=2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97 gate_vae=cuda shutdown=0 only=<all> skip=<none> force=0
+2026-11-22 22:52:24 [queue A] skip gate_prompts (marker done)
+2026-11-22 22:52:24 [queue A] skip prompts (marker done)
+2026-11-22 22:52:24 [queue A] skip smoke (marker done)
+2026-11-22 22:52:24 [queue A] skip gate_sd15 (marker done)
+2026-11-22 22:52:24 [queue A] skip gate_sdxl (marker done)
+2026-11-22 22:52:24 [queue A] skip e3_calib_produce (marker done)
+2026-11-22 22:52:24 [queue A] skip e3_calib_verify (marker done)
+2026-11-22 22:52:24 [queue A] START e3_freeze (attempt 1/2): python exp/cert_run.py freeze-tau --machine A --root /root/autodl-fs/vgen/results
+2026-11-22 22:52:26 [queue A] DONE e3_freeze in 2 s
+2026-11-22 22:52:26 [queue A] START e3_test_produce (attempt 1/2): python exp/cert_run.py test-produce --machine A --root /root/autodl-fs/vgen/results
+2026-11-22 22:59:36 [queue A] DONE e3_test_produce in 430 s
+2026-11-22 22:59:36 [queue A] START e3_test_verify (attempt 1/2): python exp/cert_run.py test-verify --machine A --root /root/autodl-fs/vgen/results
+2026-11-22 23:29:31 [queue A] DONE e3_test_verify in 1795 s
+2026-11-22 23:29:31 [queue A] skip e2_produce (marker done)
+2026-11-22 23:29:31 [queue A] skip e2b_regen (marker done)
+2026-11-22 23:29:31 [queue A] skip e2_verify (marker done)
+2026-11-22 23:29:31 [queue A] skip e2b_verify (marker done)
+2026-11-22 23:29:31 [queue A] START e4_produce (attempt 1/2): python exp/steer_run.py produce --machine A --root /root/autodl-fs/vgen/results
+2026-11-22 23:50:37 [queue A] DONE e4_produce in 1266 s
+2026-11-22 23:50:37 [queue A] START e4_score (attempt 1/2): python exp/steer_run.py score --machine A --root /root/autodl-fs/vgen/results --clip-path /root/autodl-fs/vgen/models/clip-vit-large-patch14
+2026-11-22 23:51:09 [queue A] DONE e4_score in 32 s
+2026-11-22 23:51:09 [queue A] skip gate_analyze (marker done)
+2026-11-22 23:51:09 [queue A] START e3_report (attempt 1/2): python exp/cert_run.py report --root /root/autodl-fs/vgen/results
+2026-11-22 23:51:19 [queue A] DONE e3_report in 10 s
+2026-11-22 23:51:19 [queue A] skip e2_summary (marker done)
+2026-11-22 23:51:19 [queue A] dependency e4_verify__B reports blocked
+2026-11-22 23:51:19 [queue A] BLOCKED e4_summary (dependency e4_verify__B)
+2026-11-22 23:51:20 [queue A] START package (attempt 1/2): q_package
+2026-11-22 23:56:09 [queue A] DONE package in 290 s
+2026-11-22 23:56:09 [queue A] queue end: failed=[] blocked=[e4_summary]
+2026-11-23 00:02:02 [queue A] queue start: env=deploy/queue_A.env results=/root/autodl-fs/vgen/results repo=/root/vgen python=python stub=0 code=2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97 gate_vae=cuda shutdown=0 only=<all> skip=<none> force=0
+2026-11-23 00:02:02 [queue A] skip gate_prompts (marker done)
+2026-11-23 00:02:03 [queue A] skip prompts (marker done)
+2026-11-23 00:02:03 [queue A] skip smoke (marker done)
+2026-11-23 00:02:03 [queue A] skip gate_sd15 (marker done)
+2026-11-23 00:02:03 [queue A] skip gate_sdxl (marker done)
+2026-11-23 00:02:03 [queue A] skip e3_calib_produce (marker done)
+2026-11-23 00:02:03 [queue A] skip e3_calib_verify (marker done)
+2026-11-23 00:02:03 [queue A] skip e3_freeze (marker done)
+2026-11-23 00:02:03 [queue A] skip e3_test_produce (marker done)
+2026-11-23 00:02:03 [queue A] skip e3_test_verify (marker done)
+2026-11-23 00:02:03 [queue A] skip e2_produce (marker done)
+2026-11-23 00:02:03 [queue A] skip e2b_regen (marker done)
+2026-11-23 00:02:03 [queue A] skip e2_verify (marker done)
+2026-11-23 00:02:03 [queue A] skip e2b_verify (marker done)
+2026-11-23 00:02:03 [queue A] skip e4_produce (marker done)
+2026-11-23 00:02:03 [queue A] skip e4_score (marker done)
+2026-11-23 00:02:03 [queue A] skip gate_analyze (marker done)
+2026-11-23 00:02:03 [queue A] skip e3_report (marker done)
+2026-11-23 00:02:03 [queue A] skip e2_summary (marker done)
+2026-11-23 00:02:03 [queue A] dependency e4_verify__B reports blocked
+2026-11-23 00:02:03 [queue A] BLOCKED e4_summary (dependency e4_verify__B)
+2026-11-23 00:02:03 [queue A] skip package (marker done)
+2026-11-23 00:02:03 [queue A] queue end: failed=[] blocked=[e4_summary]
+2026-11-23 00:22:34 [queue A] queue start: env=deploy/queue_A.env results=/root/autodl-fs/vgen/results repo=/root/vgen python=python stub=0 code=2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97 gate_vae=cuda shutdown=0 only=<all> skip=<none> force=0
+2026-11-23 00:22:34 [queue A] skip gate_prompts (marker done)
+2026-11-23 00:22:34 [queue A] skip prompts (marker done)
+2026-11-23 00:22:34 [queue A] skip smoke (marker done)
+2026-11-23 00:22:34 [queue A] skip gate_sd15 (marker done)
+2026-11-23 00:22:34 [queue A] skip gate_sdxl (marker done)
+2026-11-23 00:22:34 [queue A] skip e3_calib_produce (marker done)
+2026-11-23 00:22:34 [queue A] skip e3_calib_verify (marker done)
+2026-11-23 00:22:34 [queue A] skip e3_freeze (marker done)
+2026-11-23 00:22:34 [queue A] skip e3_test_produce (marker done)
+2026-11-23 00:22:34 [queue A] skip e3_test_verify (marker done)
+2026-11-23 00:22:34 [queue A] skip e2_produce (marker done)
+2026-11-23 00:22:34 [queue A] skip e2b_regen (marker done)
+2026-11-23 00:22:34 [queue A] skip e2_verify (marker done)
+2026-11-23 00:22:34 [queue A] skip e2b_verify (marker done)
+2026-11-23 00:22:34 [queue A] skip e4_produce (marker done)
+2026-11-23 00:22:34 [queue A] skip e4_score (marker done)
+2026-11-23 00:22:34 [queue A] skip gate_analyze (marker done)
+2026-11-23 00:22:34 [queue A] skip e3_report (marker done)
+2026-11-23 00:22:34 [queue A] skip e2_summary (marker done)
+2026-11-23 00:22:35 [queue A] START e4_summary (attempt 1/2): python exp/steer_run.py summary --root /root/autodl-fs/vgen/results
+2026-11-23 00:22:38 [queue A] DONE e4_summary in 3 s
+2026-11-23 00:22:38 [queue A] START package (attempt 1/2): q_package
+2026-11-23 00:24:50 [queue A] DONE package in 132 s
+2026-11-23 00:24:50 [queue A] queue end: failed=[] blocked=[]

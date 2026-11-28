@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:01+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 358,
+  "text": "a boat in the canals of venice"
+ },
+ "seed": 2694789073,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8763,
+  "decode_s": 0.0619,
+  "s_per_step": 0.02921
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "98a8275d35573feefd56f1c9ddc9ded2d3f95d3b4479d54b6972cc114045c305",
+  "d93e2ae3e4a03e4f82c06d6ef5cf2a2baff4e77112020853c119e27001933f10",
+  "74cf0c74aa069549ae497e0d47e6ae5d9318e226fb994f95c8540ad084289e85",
+  "b7c6a7486c4f02b24d9b4ffd4c8e2465a1ccd5b544e01e5625f49d8ddff30873",
+  "cb6271fd2204deb5f3d7610c054ddafd4a643799d42df49400675468729e9587",
+  "27e648a9a908950cbd5ceb0dc1c3f9477a9d63b65950c08e334961f79200be1e",
+  "d08247862332aef738774ffb60f51f1d53e21a361b55382d3883c5174ff10827",
+  "6c2942337ad0d596e69f3f39b1a3596782e221d2a88f7328278812401d742cd5",
+  "fa65f1fce2c030459e109f17648395eec409e2b63cfb64b1df3ea11710970c8c",
+  "4e5597443dc6aa3c9f385c86090e9551be2aac854516638a2d4092f4de821489",
+  "9c4efc79f63ba01661d35aa5281969d11bc4a3dad6c1266160655b75f5e0b9f3",
+  "7e5073e0821d2ef8137e0a4067145af666de9d93bdf1ff026b1ede69e07d0750",
+  "6fa03edad1cf4eaf5ffda326953b393d450ecb10a55d572a2c7d602c463b1cc9",
+  "9aec64de4cc979119eb8c511470ac37e468308daf82fe3cfd293fd283b9d3547",
+  "280d0e6a2daa3a58acef117e7c297a1b385653779af86746f72eec95e4861afc",
+  "7e1ec1c4921435f4cbcbdd582957cfa702a4a657b1d1d1443bf6ba514b2a7bd7",
+  "9bf08e62efcd4618ede1e9a0d4336ab654250502c53f50672b7f67661bb04830",
+  "6b2e35a07ea30552b6ab20929762f5dfdb492b370306929cf700e836f6633315",
+  "d694b1b5f4db953e347e89db8ddc0c147ec1b6e4aa01e8bbc408f749ccda8661",
+  "f6fbea20b359cef31a1fb9c62a70f0433394693cc269b679b43ec659bcf20699",
+  "c927b92950f31029fe7fedfe7e074d592794359c617205ca3e9effbd7a07c99e",
+  "68564da68d50ac1df6f4ec52d78ea6ccbce5ad32dbbfb2e440b84c01a4829abc",
+  "090754d15963ef3c62438b6a5bcc8960df6f60dd37d885e23c57b2a56f4c7c5f",
+  "68658c68532b1b4c7410511d1af4155992d30aaea1a88482253471fb2c50cbf0",
+  "7e08889af0e554602b508302cfcc03ef6c5ef345e7640856e2ff9498cee3de2a",
+  "a19e68fff7b089c17b23f03ef911c3dc128870e2cebd629478a401eab7b0f405",
+  "c577d1b18b3f0fac4b279e11f3527c5cf348f116d71f16080f45220ac75e223a",
+  "437ee9846d5305135518eba64e90d6c212d3942a2566166ac28ffcfaf9c3a050",
+  "b13b0821aeb13e9f6fbaf3b9dc4a922307ba6022ebbe386423c972d98bb1dcde",
+  "469f9c8b25c23388023ec60bea519313c2ba0bd8760225fb00147bdde86ab393",
+  "97a15cb175ac7db0934a2fbb5a5ea07bec769bbb1c1592080d0cb35a48f20e54"
+ ],
+ "image_digest": "046a9793ed43a9aafcfb2974aaf28c2f33da9dc236d2c3df857b20bbd99d1b74",
+ "files": {
+  "states.npy": {
+   "sha256": "6971572fbb00174e89a94bc9f5c0f5c9597819b8ceb5bc1eec5a9b978ec8a709",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "ee7c2f35e4f550924738dd42e0929a504f0b1e9925b1046cb6254337f37b30d9",
+   "bytes": 483394
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a boat in the canals of venice",
+  "negative": "",
+  "seed": 2694789073,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "e4c953b1f23c93e1ab55512d999504858bd4c1f9871286da53da5e5b4bfb071d"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:47+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 294,
+  "text": "a bird landing on a bat"
+ },
+ "seed": 2627885829,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8897,
+  "decode_s": 0.062,
+  "s_per_step": 0.02966
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "b51dc591d85fa5e1c9c27e8ff090bc87ee1ee2f1752905006a1ad00af5444300",
+  "04d27ed6ee82c54eb0cd741b2a55aec10997943180f102f3cfadd0eb19c174aa",
+  "48212edb9a6e3fb4dc4b59c6b49db61284edd30e4cd668084beeab312349e9ac",
+  "42255c612a5ba0edcbf1e6ac7cd921149eebb47fdc0867418b8c8b88c97676fe",
+  "da00b6e9a00cd7ec0ccf5bafba058cef1b586f90424ce278d5283a6166b771ba",
+  "c91aa08240fe62cb733b3ace3a4b9d3a9de13a3f14cf6e4257fe08bfebe82704",
+  "473b2cc420a942877127182dcd90f106dad482df7fbc0dfa8787e6b2fefc8281",
+  "c8b623019ca920dca5d2c4b29fec67730add024f527a6d5e3d504bb63674721f",
+  "7b56c33679cda38b4b4e60c3adbd1b79b5ccfad3fdf98df8f7c3901d133e449e",
+  "dbcb23a255441b43551aa0c1c74aff2ad7570708078364ebe1503ea3d76778f5",
+  "f2f61752d898524f2add1483dbcc48ede168b63e7d3b004e40d99393ff26290f",
+  "f39e931501f44435311243313a2b6fb77f3e92b1987e41825dbc91cdd6e53bb8",
+  "86977996d6e3282e8ba3f2e9185834bb6e5212d05b47e9ff314f3fee213e7612",
+  "f0a1aaff0c3730c06c0162f8d02e2271858aede596711210fbf10e317bffce53",
+  "3c910ce8e200814624c9fd672681ce91290038d9ab489775130c341928c5a873",
+  "fa87fe2030d60bf9d86cb586c29165a263a6defde489157db4da6d09b25399b5",
+  "1e4a739bc233e2319e4e5af09ba056bc3c744e42222a107c3ff058e6fedbd6f7",
+  "647e2a25404ba50f4651502e7295187db4853c899e8799d8955a91cba68c01dd",
+  "5dcc5f2b05e2689af3697966e6de0aa7ff865716f6434c81c21d47a816d69feb",
+  "60f426a70d2a42665029330609738c52c60a8118d1a209e38cde3391f46ed06a",
+  "b428318a6ad16a0ba79685d172b15080d880b33b5d3a19a3fdecdbc0dfcf8613",
+  "d567828e32fe40432afc2ca80918edf3d5b36e864cbfa5a562de9d24e0bbb14f",
+  "70d678650f81df8c8ed87e6acdc8009d880e09e68cad131231b1b7db598c5710",
+  "c61cc09c8668eca2d1ad34167a58786d3d1b71686917e0dfeba2376721819847",
+  "b6427e4f8cc261aeebd7c1ada774da27dd4af530f087816aa49210fb6f5a6a53",
+  "d223d7dd3e582338aa72aff2d513720d8ee7b398176d06a8a577eed866d83522",
+  "d67f5cdf1ed55d8fd184932feda5ac398c75deba8c377aaf89db5783f07a2c74",
+  "41c088831dd2d24b940d31035eaefa3800002d1e9c9bb3513c206d3c0bd701d4",
+  "c2ff5716149bbfb9319300af432ff5d477127f9e2aef208f34261b6a82913d21",
+  "8e344dd1a18e6aa40f6a0707c09d65f545c91a05ff0df48bc8690f1c5c180d31",
+  "75927ceb55f532f66775bbe483d8ce21b9d793f2abda7f07310b5278c561dde4"
+ ],
+ "image_digest": "05623b5697ba43693fb42926669c0a1b705bbac0146b47319c77ff337fd87e8f",
+ "files": {
+  "states.npy": {
+   "sha256": "14703a6339e4a55ae64a43e6007db8255ea280872cdb32e5e6204a7804f6ef44",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "30bb69a1c282ffcc3a67e6b55b349564926284ffd1841d04a8d164f18e2ebfc9",
+   "bytes": 293537
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a bird landing on a bat",
+  "negative": "",
+  "seed": 2627885829,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "6d4ad9f995069082d73dc6f741785a8d932778a4c932ed1ef0f815800e9ef4d7"
+}

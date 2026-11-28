@@ -1,0 +1,173 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T13:18:42+0800",
+ "experiment": "e2",
+ "role": "honest",
+ "split": null,
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-bf16",
+  "settings": {
+   "dtype": "bfloat16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "bfloat16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 459,
+  "text": "an owl standing on a telephone wire"
+ },
+ "seed": 867136753,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "timing": {
+  "generate_s": 0.8979,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02993
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "f8fb1fc4b753bd6dbca70cae383c5df8da04d18f7c810200b0fd765be5a19cab",
+  "4e4d82eebc7d7e870413f55e407767b3a49dc03a7b6d1e196d20160bfb01778a",
+  "8609482f1f0d218bea40a670e6d74ac7fb28f9bd0374d23572c35d43dab0d204",
+  "799a4a78bcc0ea9ecb54821ce8eeb3971ee0e28dff3984b39cb82b9c0cb6f8c0",
+  "b7db6dccd342b61d55b7abb691f278599e819e24587ab0a24b23de6690eb61f0",
+  "e66f635f0214a46b4a9821ca81cb3fae3361272a4095fe3d282b7dafad3d0c46",
+  "5e21226c562d195354ef64efe0880e15e74be9c0ce2427f6d3174d7cbce013b4",
+  "4e5848e818dcab0194bfed2bcd54fb85aca231480e9891000b3274bfbaf000d6",
+  "9594079223d9212d27473d068c3b3af6dcc4567861a3c6e05f4257111ec17eef",
+  "474b0fada579ae2181b6f5d518210709ea72d934d687def784351763bccd5cf4",
+  "65f29ca13004af81151abfeb216052124f44d83121b95406392ee76396eba3a1",
+  "2aa507d95993a64f6929f612cee2e3a8d316731cb46cbd8a151ef2cfa2a9ed16",
+  "bd619925cd2e4079783d0c4577934f6c2a12d31151509695ff6acc0ae36ea56e",
+  "9da550932dc8023de67363f70398372b82a96cf371a8cceb522aec5919fde0aa",
+  "420bdd9b99e80315c5ece0d97f0e06fb05b1b251ae15a80be69e408edcfda702",
+  "8c06affd5fdb00e332d13defe239a8a190da3dd83fae081a3fb2feedd5c61620",
+  "84ac530707f0f536ad3340fdc9560ee5db223d4dafd6860d7d2595c0efbe89ae",
+  "2071c83b742e5267dae20bbc7c240de41e8252a20cfc47efbe794d87180a8788",
+  "80e9fdc4e6cab8bb152733c704c9247d9d1c3814d07dda0d2834387af5077fc6",
+  "2cdd149279c864b68000b8d3431f6b553e9bf1e51ee909eb172c930035c104e2",
+  "800036779ebf3993f33fbfc778c2c1d81aed19045967a34085572b77ae750ba6",
+  "e14e7775e4b594b5748ba2470e8939a7c1b8103e157d4900f1a64375901138e8",
+  "97f313bba874ed178776d871c56147f8edc096f16336dc79b081eaf3af32037e",
+  "8246af62cd0decbd4dd982cf364d42503edf933ff069534437de6cb38a23cea1",
+  "eb88ef9755596c14cf1be8cbac6128361e6bcad7b4c3b2ed2bba4783627f964f",
+  "2fe06fb529027cc1c1081bb00e45ef1f64eb6f1f64b769e0073dd81ac4734305",
+  "f67548c76e000ea063ebe3ed9d75203d60e8c4c5cf9b3023c4711d84f0104c62",
+  "ac865da6fb286e781915c8046e3e005a72dcebc884aa1d3049d7e2a11a3672b1",
+  "50c3c02bcb1666f7f161e975c915e14f5e8d5b672f9a5eabc79108829fbf5552",
+  "51f6e2fc46150e3cf59b824534b48fbcc2514d1071cdb7dbd322a117d8a1c7f9",
+  "64578f83a3daad90362e94f4faa95ce774c50eebf76ffaa32e47865c09ea15b7"
+ ],
+ "image_digest": "37ed0db400a1ca933ec20e03fba52d188c3f26b2c89424885c4cfa0b0a3a725e",
+ "files": {
+  "states.npy": {
+   "sha256": "0ace3d21a3f6bee3da0117bc73b3543fc6e36dcc5e2c1b1f65cd19332ce8d039",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "106655212dae523815942574675ecab6b63f3592419995eca1c873f0382590fd",
+   "bytes": 393641
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "an owl standing on a telephone wire",
+  "negative": "",
+  "seed": 867136753,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "c4a89c881978c3e35f936f99432db93f25c16f25ece079c066ac5c1b302ed316"
+}

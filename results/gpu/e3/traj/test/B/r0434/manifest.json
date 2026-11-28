@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:55+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 434,
+  "text": "a teddy bear on a skateboard"
+ },
+ "seed": 2809201147,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8755,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02918
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "b0693b9fdae41f35e90e6eded57327eb5902652221963c76dda585111752ec45",
+  "dcf8279b8016789d383c744e0dc06fcf17c71af461401b9d8624573309112fd7",
+  "36298d37167d819ee6e2383b2bf0225a01baf31622e4724dfc749f2ac36f392c",
+  "eee6e86ad232e282f9d8d411ecf299093895526aadd7be6233f7ee3104eb938b",
+  "282a95d6ae6e419f8d645c45dd2da418aa5b9a130496009000d11e0317b13021",
+  "303d34546d1f0db661847cacf433862dad7164ff27b2514cdda438cfdb5ea59d",
+  "4b30f233d45bb23c34c3fbd246344f9e13775eebfd467755c9425156ca87cf10",
+  "c32d908bb07b12b1fbbe4d383c23981303c7056a192eb10bb0778ad841d98758",
+  "73021a7a17d52eebb81c8d5541872bda6a1ec0fda958f395889d5b920a1a9a21",
+  "e520a678e278caf8dec8f941ddd3afe9c6f20e0e769ebd764a6578772dc2e803",
+  "54858aa5bf94cac4643081e28b12e50b8b547cfc4a78349b58b17c34aff769a6",
+  "7a98c371af75b72292042e58c7f2193fe44a71f1fe4e7bb6b9c426081e8ece56",
+  "fc85ca71221c4e800bb33f5f63ce9bb0324526a1245d67d4120859d9e80accb8",
+  "242eadbda2f80e9f6101b3d5f32ade3474b623757927780be51b35fb795d485c",
+  "88923ca6087fecca6bbbd93df244c7085f3392df99b35b36f0363355680150e4",
+  "a0a958ad1bc079701df65977d4f4df5ef7fc555e6610dc8cadea80e2f619791d",
+  "a4a88971f0d7efb0cca295bda595e82a0e686f3dfd23c43092be2194198dfccb",
+  "a8f4394f5baea135ef3ef9eb5d404a841442daaf9181bf164f57bb46a41bd8cd",
+  "b549404a63774d4b53c73880a35a7bf5b41f12345aba699d3aaabda65d130f15",
+  "923c78e26bf04b4a0da8f0dd10fb78e690e31ce8691571da4893ceaef4173155",
+  "ba209c4f548d465a00f57ab9a502c8899adfd6e0680b9f5c112553f9b10b579b",
+  "74409aeb35607acd14c86f3675fa793786d42641805153748025e2f40ae24884",
+  "456e995fb0393e9dee6c0ef9ba4460f6d2ec09d339e1dd7cbe988016d21f4f34",
+  "0fb8a5efc5dc304243a0dac75294b817c11d9d1885e5ecf805be6c063cc88723",
+  "25dd4d0a28f89d8c7e3722895533b75725882a89ce0176e951422e01864fced7",
+  "c5ecf4495ca63380f7757329a57a79da731986e9ac1745a4690ab8ecbd710240",
+  "5ff6bad99dae34636fa9c3aa5848a2530085c5bad0054567c3a62552ad7edf53",
+  "eb3cabf53a7ad7e9a12c72e5e79a6a8025903579029180f94543069d1eda55c4",
+  "a42f32f41619eb3d6b95ca0e3b753e914b22cea9f3b5fb3cf4783783d4b3a3da",
+  "7b0cff7d0b6dff68cf4ea09364da6642c44450bc435c07dfcfa531eba81c8778",
+  "88431612d571a1a169b0e538520a0f4116613ac478ba28bec71155f0cc4c8130"
+ ],
+ "image_digest": "912fb6ffbf305ed1544958097a819326be72c94897aa77a201ab3d85924681f7",
+ "files": {
+  "states.npy": {
+   "sha256": "ed528792642cc41d0ce2ad350a31f23b7b4a580520c40e13d977b9e205fb96a5",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "3a726faeaf5294dda0c9bf3db2d320b10c167f3d8654300e117168efa27795a3",
+   "bytes": 440288
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a teddy bear on a skateboard",
+  "negative": "",
+  "seed": 2809201147,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "31115d4b46a49a99a648c927a49db1342582e883038c53ff9ee9cba77b9d2395"
+}

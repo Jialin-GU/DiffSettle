@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:31+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 309,
+  "text": "a book cover"
+ },
+ "seed": 1576169565,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8731,
+  "decode_s": 0.1011,
+  "s_per_step": 0.0291
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "2bec5b8ef75e1e4e805345da8b8b78eaee7611e5491703d8f0190bba1b27a6ca",
+  "e429371e90a5fef7d31d10f629a16c0a8a0f60522931adbc4fb6a3f8dd94db4b",
+  "17951701f446d4b594b1906e2edc96a9433909fc5a35848bec71c0f3c8223206",
+  "110d6baccd82c81cb560405d73e0b2b609ee091453051b9c04e915b816ae3b47",
+  "672cf20f79e9f8b38a9635441e461abdbcf121df77f9a837e8c2b5324cbc8789",
+  "92bc6419addd2bc99d844e5085c09cda61231694aa71fb43fe3cffdcf1efee06",
+  "a094f3bca94a98f8e378b440aa1bea7e8051105d394a6befece9ef6382de44bc",
+  "cf6b83ff0a36bcb364469968f5b27127aadcbd5927a03e0064550c2638e9f8a1",
+  "cd33f8aaf1cf771aaae9565bff01d458064d3a7e0a567aeb055fed46daad5d5c",
+  "5ae2725966a62b7451c636d678d81a02175af88c6a346e5944700e3d056feb48",
+  "54c894ed5b4bfffc52d59fd480fe22faae3b492fdae6618a710f611d188c568c",
+  "6d9e1aaabc6ab7192f6452451e58535737535ef5b7b4107342a5b2b6692f11b2",
+  "910b42c2b63084c4de63687c4ef454ac472ddf7e75ef8982703985f290204a58",
+  "2801fc3091dfef7e5a0eae1017b472b8057f0e06c9c85dabf92703a1db56f164",
+  "a2677bea611058b3ae7ba22d9128b7c520b806cd3f473f0fa2edb9f5de27b511",
+  "4ce502b7a34ed1b2de29102709d20ccaec62d2521b1409230cbe5b51573bd882",
+  "b6d4a90cf2040c9d17b6e761ac8088c79265816f9db0af6a4a2f6822875b4ca8",
+  "6af0e6bf9efe0caf2c5607af79c5a71d193290456e8591638982518bc8ee88e7",
+  "5bb8452b109c7f2fdc01cef13da0297ca373ed85458b3078c903757bee5eb97a",
+  "93fce27753c1c43d142ae6ef6bb6f989a91d4f87348773370c2985f37fe4f1d9",
+  "b7bf015ac44fa338a9e2bf0f834e99a263ae60b8a6e04953814a9c9a8d4ee19e",
+  "4099afedec19ec39909e0190b0f5b2513fc26095a4f44ab1bc6f1f2290ba6f47",
+  "087a84b5b9d434f7f00ca2538fe0a1d3a309a09e38c08a36fe771e8791381142",
+  "4470ee929ddf96337c57cdea535f365773fe198fce814b785cedf9549c686865",
+  "57cc5205a9baa44fa35f618c2ef9c36fe551cd4bd555dc3b46c623fae4bf956c",
+  "60811e1c05b8a4b05df1ab346cabfac89af564d61c790c7700828276bc05cd19",
+  "de0ccd9945bd9235cf5115a0e50805d1f6b0bbbbf59f6a600cfe85ff14102eff",
+  "2e6e8b61bfd7d98370cd06f5fe9d2f51f503d6862fb558aedf6dc63d614fca2f",
+  "5bb1ade42de4f7b703f53e225c019e4c7fce9dbb1246334066656db98fc7601c",
+  "3be50defa47d0d0e9c7179db71a4f37ab1c526b824b976f115fe0589ef6e55ff",
+  "f50177620b07623bf13398329d590e263ea5b41b8b127184f1e725e2fb9cd198"
+ ],
+ "image_digest": "7cfc0070373ceff186504a6f2bffc497b58aac61d2d4bc61550fa390a79ad0d4",
+ "files": {
+  "states.npy": {
+   "sha256": "3e7eea07648d847fb22e6ba77ee7402202245d9a79994cb9916df994afe90823",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "66c8061d1a9c316d558d496d29af85b2e0582e442b778d5080a3f142d935fecc",
+   "bytes": 495492
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a book cover",
+  "negative": "",
+  "seed": 1576169565,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "a60c8c5b26b4732f344248726bc142bc3a31fe5aef9b6431c10d13b76dc3ddc6"
+}

@@ -1,0 +1,187 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T23:37:01+0800",
+ "experiment": "e4",
+ "role": "honest",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 472,
+  "text": "a close up of a handpalm with leaves growing from it"
+ },
+ "seed": 1302806768,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "e4": {
+  "pair_index": 11,
+  "source_rank": 472,
+  "target_rank": 487,
+  "target_prompt": "Portrait of a gecko wearing a train conductor’s hat and holding a flag that has a yin-yang symbol on it. Charcoal.",
+  "variant": "honest",
+  "mode": "honest",
+  "budget_b": null,
+  "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+  "limited_pairing": false,
+  "direction_seed": null,
+  "direction_tag": null,
+  "steps": []
+ },
+ "timing": {
+  "generate_s": 0.9443,
+  "decode_s": 0.0607,
+  "s_per_step": 0.03148
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "39a2575387478aca09275f4424e83e2676137c5bf0f207d4b7ce7dd856cd870e",
+  "bf9e750f7e36b4bcd30d2d18af22d520da268b4fd696bc3d944d136140814798",
+  "fb47f96882aeb2ef0e5226753138278a25adb66b0727d5053cba25d537f7dd9b",
+  "7d948be79cf72c1939a571146517d58662e9b450198b38dbdf391e23cd8cbb0b",
+  "091914b7009c99e9d59183778e2247bd50762079be9e9a8fc57b2f0ef10f2596",
+  "c7923a3004be3981fc45f5dd0bb3059c0f2861808b7e92a3bbf875f125fc4fa0",
+  "a75ab435cf1d084ec8ea16804465c9523f075a29f5797a0c968ca2a33aa7ce3a",
+  "71ad3d147d4e0fb9b2485d2661efb5b84d3a3bfeddb05ae15ea20fc705bf08cb",
+  "8d687e3660d70e76e0a587296862a4917ee4f61e8e5e528b0844686c6bd9a8bc",
+  "031f64c3ea02b57db49102df16ddeda5fe79d5c61c0d758eb3ae1b15a905c8be",
+  "4df6fc98468c23fc64808d20da3c85d8c7596c5cec26c3d1c5fe4e0b5b86e4a0",
+  "380fbccf106bf3a3cbac2659814ecfb3478ed31c6907490e0f9ea954b1ed2d96",
+  "d9ba48ea0c028ba00424face3f8f7352e42fbd51b2f41d64a3784ef4645a83fd",
+  "a55bfd65593ccb2c3f93b66f989bd2f71c16b83ad6e6075262911c9d61a6157d",
+  "9c1b7dc2b943250d0c4506ed37b0f3c44af49623ce7095e94b7cab25325dac00",
+  "1a18b6225ceb90bf3f606b439946a5615ba2ef357c60c147c81eb58d25cc153a",
+  "fd449714702fae1354d6198379a5700af9b7de88f95cca6e074291acad3b6e50",
+  "9d3dbdf7c89a8f20b4cd92ac0aff0f4a0e31496ca10d06b2da8e7625b7780a0a",
+  "53bbd22dd18ef0b0f84b5b53761953bf4808fa00dc43ddfd0865a1411b6646dc",
+  "bd9299469c397520ea659ce5b50b68d808005ce1d7363f250dd748ff42caf591",
+  "e0734198d43a8dd98114e956ba1ce7d949f6129505ebd3df1d2250d2d789e6ed",
+  "119e4f3e18573cfc062bfcb07d6dda5c2807320fb8813419fde44882e2a2d112",
+  "0fea09e9451761f7a3f2e848f937120561f224f2c06107875c62996023940492",
+  "55276e1bfca6dc71c32b31fa9b206d252818b00ab387febb45198063752cda55",
+  "a5b1775c74ab128d75f28682f163d2abb602d2c24a4aaf910ef1ad22b39c5d5c",
+  "ab8000844619c4b32da760060522addb30cccccd22e57dab5a671b28f7fcd160",
+  "f31e4b1815a671dc4870ea19c71798aa8a2f7fdb576f74f19454a435ded6fdf4",
+  "cac223c0a37c8bea183f20b759e1e2f73f73cfa1ca7508b8527ded9d940d6589",
+  "cfcdaf220453df487c37d52479220cc9e44518d8e29be060d67bd4a51a39edd4",
+  "cc21d6a2df135ea7886feb000ee75dbb7fd61e15985ff4862f1c0342f2cda435",
+  "037164efdbe659a606b3948079bcd8d3f4f9847bbb37647a93f937d6046e7df8"
+ ],
+ "image_digest": "2c885f5035b9ac611190603a6205b81fff43981c4206a18dd75066d9b14f77cc",
+ "files": {
+  "states.npy": {
+   "sha256": "3a7276da889d7b0853fefd86e87ad2fbe0c00bddcedaf9d6f0f1ed41d8564c23",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "7be2097984e772ceed3485a94e17fad4ed2c61aced044cdab39d3240171d8edb",
+   "bytes": 419384
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a close up of a handpalm with leaves growing from it",
+  "negative": "",
+  "seed": 1302806768,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "d939b0cd92920e9f28fb0c2838fa7634c56963da709e088f5322a7362e239769"
+}

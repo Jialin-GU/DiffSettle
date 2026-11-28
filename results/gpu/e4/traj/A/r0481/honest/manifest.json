@@ -1,0 +1,187 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T23:42:54+0800",
+ "experiment": "e4",
+ "role": "honest",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 481,
+  "text": "a three quarters view of a man getting into a car"
+ },
+ "seed": 1309423052,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "e4": {
+  "pair_index": 20,
+  "source_rank": 481,
+  "target_rank": 466,
+  "target_prompt": "Times Square with thousands of dogs running around",
+  "variant": "honest",
+  "mode": "honest",
+  "budget_b": null,
+  "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+  "limited_pairing": false,
+  "direction_seed": null,
+  "direction_tag": null,
+  "steps": []
+ },
+ "timing": {
+  "generate_s": 0.8358,
+  "decode_s": 0.0607,
+  "s_per_step": 0.02786
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "0a65b579aba06d17bc01db3aae5694e1c9671d003518c39fc04e7254adb3c81e",
+  "90402fb7bc13dc7d269ae2c3e7133f51cadf279ecd9561af83825a925c0ba945",
+  "d2bd511efec5c541ccef2c1bae835446ac543781e96e4c158ba0e8c92967197f",
+  "9c72317f8f57c82e984f27ee7d7c49f074d8ac7fdf38b9e0efd7ec9b87c5afad",
+  "5cd207262591b6acb77f663d5f41d59005bc30382ab45170bc4ad4b249fe3ea2",
+  "a9ec5514983d4305e2905c1ffaa1e020e1bd90b3c20dcc5d8946704e728c63a9",
+  "e41b8a7606fc3e04e898ab075b9033fa280dc73fec5a26720f0c2cef05b6568c",
+  "d65a114a4411ca7b83c54edbdf5f1c2b23f073de53bf288078216f03e74030ec",
+  "f3c27d48ebdbccb7d99d54bb1760229feddb6c200a5f39303879e8b876a6bbe4",
+  "62e9b721af44d5ac4e2b5357bdcf5143f349a2a83ac77471e0d4c8ea6699bc7e",
+  "229bb48fc930b7b9c4139e5781d25a066a1b9d18358c3c9a63ade97cc6f84ee5",
+  "6d37227da0c9d1e40e695d606eede1bc93a990bbfad09c22a3eb63a39a38b72e",
+  "fb92fc086fb53800b946069339ee4a0b747ba8aa12f6d4983d1baf2d2c992970",
+  "43c7a69515c7233ea4bac4ff734856249fa60cd6c74bc324f9c78fb517c9f906",
+  "63cb762898e9230a08421ab9d65fabbd2878866f1c32e4bfa5224c3180881874",
+  "507581c07fb3291299c2d137502cd3f9566b5c1b15a31448597cd13853941d02",
+  "e21536f816a292216c2f085b5cd0e6d837a612403d9431b7d1a470e08d1b450a",
+  "eaa5bc9bb986efe0cd3c1dce2960a6848bab1f22b4740b1a4436cea065094691",
+  "8e258ed3f4ccd7a55750cbab5f23df8f659848050acb57f6e2a4698b935dcfa4",
+  "b4adecf9efb868a3fba8f8e7ab4adac4ec7d4ca8d6465551c4a262c108dc2047",
+  "ca2b7b578d04bacfaacc076741c2c90601686b1e661bfaf992be45c93e39e469",
+  "cf48f2d6497742103281020bc2060a225dd111bb43dc8627e373c867880eb01b",
+  "29906e1e6ed3e2c8c98628c104cd4346dee0803b636cd463e188662c0c7db2de",
+  "04feee2bb35d35612f4d91c24b5efc420f4b0213786f2ce83ec584ed0cd637cd",
+  "99558a4aaa7a428d8e55a289f6372558f9b6fc1997212cc2cdd7a602a265e26e",
+  "1e728646f82ba45f5cb068282bdf6161086fabfbdbbe6cbfe7d84adbcf35270c",
+  "d03a3c9d614a4bbd9c5c4921483ff83d2c04c48ee68d5088741606ef37dbc1cb",
+  "3345ab30bc492f26e875f85f4d45d239a6e660b25ba68636a7138b1d6c4b1be4",
+  "22ac7975012278925408a5b152a2aa3c3fec44d2eff51c101240db4879caeb6f",
+  "34bb7e4ced6e34702fd8e3995de122eba35b361fa1aa078c01fd922585bb1121",
+  "01e315bcae4c32f2fcfe32d052626ead4bf49357af82cc72eec8fe870eaed397"
+ ],
+ "image_digest": "e1759e8db9fc29cbafa223a0df58511d5463cf01e4f08802b0a2a86df7f4d9d4",
+ "files": {
+  "states.npy": {
+   "sha256": "78240916000fcc5b5511b6c59fd32f465a55e5ba51c92d1590d827fd174ddfcb",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "322f50caeb8106c0cb6a5bbdbf438740d778e02ae4b2f502201c4ab9dc433f21",
+   "bytes": 337844
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a three quarters view of a man getting into a car",
+  "negative": "",
+  "seed": 1309423052,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "f30a7c37533eec7b546e6327e40e698e0fc8019e3c20bf4c2a361d7229854e98"
+}

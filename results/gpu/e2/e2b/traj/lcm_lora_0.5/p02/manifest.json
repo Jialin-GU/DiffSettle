@@ -1,0 +1,152 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T21:14:28+0800",
+ "experiment": "e2b",
+ "role": "cheat",
+ "cheat": "lcm_lora_0.5",
+ "gate_group": "other",
+ "gate_setting": "lcm_lora_0.5",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "regenerated": true,
+ "stand_in": null,
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "gate_dry": false
+ },
+ "config": {
+  "name": "A-R(gate)",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "gate_index": 2,
+  "rank": 3,
+  "text": "a photo of san francisco's golden gate bridge"
+ },
+ "seed": 2614454930,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "gate_unit": "gate/sd15/units/other__euler_a__lcm_lora_0.5__2.json",
+ "gate_rel_final_latent": 1.224919447103998,
+ "regen_rel_final_latent": 1.224919447103998,
+ "gate_latent_exact": true,
+ "gate_rel_final_latent_reldiff": 0.0,
+ "gate_match_threshold": 0.0001,
+ "gate_image_sha256": "c638d2b320f02abb3e19485f9fc9bce341149ed14ddd9da447babec48c806474",
+ "regen_image_digest": "c638d2b320f02abb3e19485f9fc9bce341149ed14ddd9da447babec48c806474",
+ "gate_image_match": true,
+ "gate_vae_device": "cuda",
+ "gate_match": true,
+ "timing": {
+  "generate_s": 0.8586025238037109,
+  "decode_s": 0.0782632827758789
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "7e3d51bc1f40e210b7d321454aab66b6781ac17e532101efffd0ccf50c9c83e6",
+  "4d6a587a0fae6d01afba606f18e73dbad6ac2abf3ebf66364aa0c53c1501b5b2",
+  "d9a4c5cfa60c5f03630bae82455408c7b03bffc5eab84a54bd71f66cf1bed4de",
+  "8e20f9e936bcafdeea8947d208e413aaef99cd1cf6ea4d33df69cf92f451f19b",
+  "f0a99a1b8b45357442135587088140fdfa097a6b0b2cc85a42f076c146b1e59f",
+  "7dcd22c9a41a31823abf832d3e4e13486d4754c22d61e6fe6c4f07f172465782",
+  "35b699a5b50ccd415ffe6c0afd463cf1b8f3722544bbca84a3c0ba436f4807fd",
+  "c0d457aa4814dbab47c0683989f1f464027fa1586b2784a526d3a3d68c496132",
+  "6b25347dd39d98652fa8bf0756788d398d570bc8f8909fe55411439c45d8331a",
+  "ae46cc8f364b09d16f603ebdf2675d0e69128febc15ed06fa83f5058b4448ec2",
+  "b719f94448f667cc6cd472226fd8ebe4deccfa7d6029fcc410fc94f757ce3521",
+  "e0d6064b08678735e0a07dc7c25bd2b22c169dc9e599c46aa1888ab74a79db14",
+  "c4c48554fe2f4efc9751b48d07721b0696944ad4f2237512e7bf68bddc1cf29b",
+  "ce5040816b1a45f5613c6f92660a93a680961a224293c51c42a47a4de2b1730a",
+  "76bbe1d310dadaf764e19c6f033e911c3686b081c8b67822794d74002894c302",
+  "be88797a76d6c11dda5318505d61d89889606364202c9f321fcb7422b8d1bc70",
+  "975ef994369e423b88dfca8c5b4c18beb1e66d1fb178309dab2a5b65b9de62f8",
+  "f445c6cb8adc34aaf70618f4f34f01c5d937c6c094e2bc291a5fc702328e0250",
+  "c752ee777d62d141a2a817a0e12a96b047b8c768d201170c174358f90d398c61",
+  "07239b123e0fe13334612701ef9cbac7ad602152872762c6eb4dc1d21e52b5c5",
+  "85e497bbd61353bf1d31321b1d76a65d89234484648a143d4e6ece0cb8c5a73c",
+  "c73c4dda36fabd1f94eda33c7199b43fb9ba8d8ab0ee40d0e4d73f2ff68b6a05",
+  "6f79230981eec1c7d582df77e46840df4ae6dafbb8ddd146a3cbf8ce0a253334",
+  "87bfb32a11551deff1a7ebbb2c8f1f66aa52988c05c5d718b95e3cfa1102b3e8",
+  "fbfeb22dfa6a1b4db09fa32d9ed7625fcd2df11c68a6d2d9c4edd22efe51be81",
+  "67f6fc7bff6e74507fc4240bf4980a635c4e9ae07c846f81ba9c1778f42ead1e",
+  "69b5a610b93147dee2b15e8b96e1bbc8b84e35f22727ae00da645f14646eb26d",
+  "8ba3d9c97a24f5da35983294d04e38f179e0e6cb5dbf7befc1e12c6601449797",
+  "5ba027012d09de95b3073118111ae0ef29654785915564a6bdd95885b8c4af26",
+  "56fcc5e5a0b2e54012d28ea990c10e5b4713752804c36257ad1143a9385abf64",
+  "245de557bfaf378ff8b0d245854cf7d1feb494c9abc8d88e3ac9207bbab7a9df"
+ ],
+ "image_digest": "c638d2b320f02abb3e19485f9fc9bce341149ed14ddd9da447babec48c806474",
+ "files": {
+  "states.npy": {
+   "sha256": "57e211628676c5d7e9ef457acb0acde4c016ebd51f707fd235a89e86ebd0eff8",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "435b0153f0a56fa2375918ea8646dfae2e7ef17583123f3150ec9e1b4b734467",
+   "bytes": 410121
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a photo of san francisco's golden gate bridge",
+  "negative": "",
+  "seed": 2614454930,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "fa315d08c63025dc7e36882803a612fc740808655e0f05fcd3eab4f36356e613"
+}

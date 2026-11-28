@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:50+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 297,
+  "text": "a drawing of the skyline of New York City"
+ },
+ "seed": 2752255341,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8962,
+  "decode_s": 0.0617,
+  "s_per_step": 0.02987
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "d079ca4b027ffd4fd3ae405f065942094113e4f2df301d0f284b137526d50157",
+  "c1a5c6a0e7dd018057ed68e3f7419ae06496ef02716aa47f66abd019f8cdce8a",
+  "f6b06595dc5bade032f14530da7f31d54f1de9f3a46bf71a4785b29d93902624",
+  "aa021091d224650480d4fdcfb02716cffc020e623da1034fec411b1f01eaeae4",
+  "f64f1c652f8d676b76ee7f78ead1e6994a62d7ea1b2fdbc215a9ba1f8fe06a4f",
+  "74afa9e5e11a183d8cd736ca092de4f7887d1175656f0a388aa8fbf063d86e9e",
+  "20e9f1a934977ccf29d863e3eab55d66fe397cd66f1bdb3f9f1802158517be8e",
+  "2bf8f9970161a02cdb5a827a88c5087e7ec01eff117b5c85e7ca9131616a784f",
+  "b6e9ad1c335e4b3d22c9fad7f004bb3111ddf047f57d05cb3cfb8cfda74979fc",
+  "a8cd070a0417d2e5655f3e64f352e0627ec7ff5d4d2635cfac595abb0a827dc1",
+  "262e8dcaa0527604a44ecb0d187a4def9ba73c9be196da0687fff9ad8fb80c44",
+  "dc71d20a5b1e89e31f9211910832f5f22278d66e2f48ab3b7d4da0010980fe50",
+  "545a7a9c1c9745c6b88adc055008d2b574224b104fc8e5f6c153055a1475f9eb",
+  "bee15c788917e7f6f48f8c8de56a50ca1548eb088c5229055d65ef35d9810926",
+  "6e21d8061c021b647d75fc2f8024a3e1702d87957e1ff677b4c10d9da4d2e475",
+  "8f2a73be2e6bf3f35a7535e941cfcd1b30d0de77565bdfbd04f5190d33891c4b",
+  "9597c40b123b68ced4e85cc4ec597a2852807639a52ccfd16cc1ebf4d0638827",
+  "fb459a62374fdef7914b3e6843dbaa491aae56bb332603c481e44e969424f221",
+  "c51eb0fbb5892c09533d117a0b2fb510faf9226ce019ac82d5bb580a347249ce",
+  "5994836c654ed8b1963f74b73dc767bbe604ad2b958fd510c713af71da88aef5",
+  "55c2bca90c957cd378e77de2f30f3b720e74fd0183a68e28c3a10bc719b10e21",
+  "a434f76fbe87295ad1313f1ef037524db77b0b4e7c31576d2f85e001d73b899f",
+  "dbf499275be26c3f5c70f33834cd2929b5bafb2f9c082232057060e2b724fe81",
+  "99283cda52fc961352c72000ffddaff42752f16661783d6fc548b8e7905df24e",
+  "6670f3665a86502ce4b409ab1f835ef546328de14f19d294fceb42efbc0a7b87",
+  "6102f2a1ba0b8c1a4462ea8de9088307f6016cbab61d3e3bacf017c54813237c",
+  "81a997b4e379834a74f9f28282066c055245805de43943f9ed913033d071651b",
+  "8ac963e51824d64d38093955d5cd3e27dcaf781a36109703874f474c44d3ce60",
+  "df3f5ca8a80c6934787a1a0151515d4031afaac91538c30de9b41b128863fd3e",
+  "d23ff70653995240bfa683545ef11d4e83780b9750bbd46db550c60a231de8bd",
+  "629f006bf78a1a612c4a54081ddba1450a38c4a8a8ab1ef8a1115b75bdcef1ff"
+ ],
+ "image_digest": "6b54ecc1997fd141ef5cf41d94bd3efc4ca33a2fcd61115a9ffbafed6e61a886",
+ "files": {
+  "states.npy": {
+   "sha256": "506e42780bdd8661b806530c512426f92339e95a042f4caeee8c29203c294c47",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "6f2a53e50cd18b0615cd37f4c1c3d95c7af2d8b06f9b0bf83fc3fd9a120fee19",
+   "bytes": 370155
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a drawing of the skyline of New York City",
+  "negative": "",
+  "seed": 2752255341,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "b9a97008ca7aa3568b2aaeb74b3d2b2f704ff5eacf52e3bd6c6008fda65d42df"
+}

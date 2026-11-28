@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:08+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 365,
+  "text": "a laughing woman"
+ },
+ "seed": 4147038158,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8425,
+  "decode_s": 0.0621,
+  "s_per_step": 0.02808
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "e98ae2d19059d12ba45bf6ef9b3496d74b7e3896603de980472dd2702a17bbd5",
+  "4b223d692876deaaf4d05c5ae566d3c3a5df2935aeee60a2b99117a01fa7b55d",
+  "076d0a4982c71027493c0947a9ed9e5c8b4b05f866e0186e506b33855bb1b054",
+  "3cfe941e1456701bfef6d83d6b17534e4054493670ed3a2b8aeebbf4ac6a787f",
+  "eb85bc96d9bee872d60eadcee7175fc2ce0c7316a4d65e47ab12252ee8947629",
+  "edf710ee7258883bcb2a622037ea90243602f88e3481395b3c4ad749cd697b34",
+  "e3925734080d618b9eede45edf7820d3e42f32e533a231d4e4ba3934355a86aa",
+  "485cd2912077f3a7cb136bd099518655b4c2f66668c7add9232260cf3054ae26",
+  "639c2903597149589b56e710dc40fb0413d9d661316bbe82319370bab7b10ad0",
+  "b2144323c034fc22c66f8074659e7dd34d7e754563f540606d3528880fe27814",
+  "9ff92cc9436cbe9a9b8fc162226e181143b8f696175dbe6379cba948a5bea9df",
+  "b8151b21586fa3c86444bc960f35f66d897a01901fea81e2d6bb623f3698bfac",
+  "01599a5e17429e53e397ac5ab8f93dd61f4e9c22e20862441d4fb6fe70278b05",
+  "c740c97a70b1cd8ed4c66949e49e92e378fa945f9f888393ac2d332a70d3e1ef",
+  "3bbbb8297dd47669abe552ad0db0ad02702a9ed670f49ef295af901dfe1401c1",
+  "7288db9b28795298a9790d5c8499f9d10d1cdfc9bfbc4301ddc9dc16a8e443d3",
+  "07f50113b0273a7be4a6f248a0dca6eaa32386c071996865548bf00800531532",
+  "42f92e7db1b81e9138daef8c4e0b4f8d06ae6e7b55cdebc0fa853f27def790c0",
+  "53505903f09923ac5cc937b655330c22e75e658403dd2750c4624cab820d7695",
+  "2131e9f405126711de78614460ba887f475d3b7576d2d010dc08f198ef98235b",
+  "92535e23910f9fb73c7403a96193fbc6edcfe2e8e5fc6eb8191e910b6e7f4802",
+  "0df67d588d894eb30bd3e46635179bcf0471a01072d4814d3823c75287991942",
+  "cbbf25e37f72bbf72e7cccf5f353a66efafb4558d0ed873ed50ad2928d5bb7af",
+  "ba4471cab7dfffd6f09176602a7501a7ea3ad12605b7b39d17c13b8ec4842a93",
+  "8a52fce31a55018433be59287fd9425eda8e98be402e6dca1b286fc58970554a",
+  "f4294af879500d9597056404c82de3646ff7679d7bd6b97c77315c8c667e3b02",
+  "9102f5edc45c77690f0e02c1c79932aea4b434d278de413f2bdf15e5df243a47",
+  "be105f1aec8146eee120854d1e2bb5c0e65619498b71a2f123012d29d50db2f1",
+  "21f8b90ba72510f05f884ad29d2b8932d22f7d133880c037017c9b95fa708c6d",
+  "3dce737321c00099d26fd827e67cbb530794fd12ee788d35839f5f5f39094715",
+  "a4475220674e16453f8eb5101525076324f604c94a8265d8c8f69b562c0f9c46"
+ ],
+ "image_digest": "3979d5e6b4f5cb20437e7df743beb30ebf288b355a9543b0375a4a4b2393e91f",
+ "files": {
+  "states.npy": {
+   "sha256": "d0364b7b2d8dde6840901f093f7b0f061e152a393631fe0ae42063806b8774d8",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "db7f5eedaac5ed22e616df9d13aa99b51a45eba25893f0f7a83e8c1b2712255b",
+   "bytes": 390434
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a laughing woman",
+  "negative": "",
+  "seed": 4147038158,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "e684b102af5f80bb71feffa5c7d2e92428af9b128f68f6742b45f48bd3ab4ccb"
+}

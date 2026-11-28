@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:52+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 431,
+  "text": "a violin"
+ },
+ "seed": 891108627,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8798,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02933
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "f2a91ae1ea703959648f5eae1fbdefefcb423f777069ffe1bfd4266ad11db23d",
+  "4787a144b3f7a52f920b199771756707ece2f265636c653dd350b795f93e23d5",
+  "fb5276b516daf73a7d4bce7fe3bfbef9a767474d299650219d152e4610694126",
+  "eb1b8eef7c7d530ff0e0054f004256e9b1c020a44d8a8d400b522658ef38fb70",
+  "7602e368362b2136e97db9f58d90c6f11550c05fdbbe201b8f4b7897bb3b34d6",
+  "ff8297df689c176412392250037a90825b5e65940ed15278e160e174afc8328e",
+  "522f0c555bb25c9fd6c25ddffe02fdd7547a21986da51d5cf7567baded2f38e3",
+  "42600f44098857aefe679403c0b8aa1b56da1c1f5a1d323f2285d838928bfa19",
+  "f78601a876d2049b2fdcc3c2c220659ec8439edb3298f7ed2dd5669363fab9b7",
+  "0978ff6a726dd96611d749b2457e22d9821ee7a039e1a4cd6315802c73b67493",
+  "228799b1ea086d0d6008adb148a7e4aba65e3f66b89f2bb66174670a47411cab",
+  "7b8f2a176e0ca90431e07d44d452f227cc2c8ae5b55219718e6cb32750ec4ae0",
+  "bc75a57fffec987b09f6ed9f9d9e822fd377e1fcafe067392a88afa068933ab4",
+  "aa6e847b4e1fc457b33d12c83b32d6f51949f240a3c5307f0ab8fe250d551864",
+  "7c113a1761c1a6c2bf105c91854b69cacf369c1be8c0ef0861a35fb11e83ce4e",
+  "c48fab28a79d117a1052836874bcce19e117f26a2324a2da8124533d9e8e0090",
+  "a44c44f35a3fe4db1775fd4cc25f4b8a9f08ef669ef36180a4fea8e37e1e27de",
+  "8bd848c231d6627cf0e567fd1dea36d8c2053b02cf05b538b5a08e85729acf8c",
+  "7f6809575f4d3b76200a999faf8df79ac6e4430ac5be98a8a6ae59c21e89b686",
+  "de9c6d793b813ac66b08bf4910ec29a06bcbb4c699e17998b21f2c427acd44af",
+  "a3f24640d17a4ffe78b5df7b14d424aebee05c65d38d6eb0a4b136239a9e2f97",
+  "e1176ad8c5c99e935bb64331643cbd57c89dfc0ae912428ca8d6f1f36d4b7627",
+  "b8e2df0594cbfa0e3a6702ade1f12652709417419c03345a9180cbb670d4e546",
+  "a8c49489ae2805391c81cc08fe65a66548f61396c9acd0fa2dcdf3a4a9ec5059",
+  "ed2d50c4a8aa684d3cbe2c6457f925b1daf5058fc79b236d27077d9aa228e745",
+  "aedfcff79dd8c8bda45a8b8521c6eaae095f19bb8fa74b9d98071d8d0b8cd29a",
+  "b5b30a9a7c4d6081807eda958332e5561d3f79d80ae175902b70e550c04656bb",
+  "a0c13f1bc3d43387f30bfd7db195d325e77b9a2a270e990411b0ab4a8f7a2dec",
+  "c1cd0ba4d6e8f6ec32062a17ff6008e31a38cd5f56e72554dec33177fb046ce8",
+  "2939327c7d38edcb673e089beddadc800a02c13350d1071c9d91ffe3cd8efd44",
+  "a6ce5ba7bdb4bde72bcfaa9d3d6ee0a318478aea88a131e23690e850e74e5f6e"
+ ],
+ "image_digest": "b9ffcbd5c98e7769e40ac6e04eb879194cbe48972e539c416569beccc2eba93f",
+ "files": {
+  "states.npy": {
+   "sha256": "89354bd163448245d0cfd2f88011fb30be3daa086e0c6525c82388d2182c462f",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "fa42353dbd4cbbf58cdff5f0d32443fca15e11e7518a38a160c54c90163c708c",
+   "bytes": 398160
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a violin",
+  "negative": "",
+  "seed": 891108627,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "cf27434e4c0b78a8b7054ad724386d826a894d77180300ff6afcbdc131a7b754"
+}

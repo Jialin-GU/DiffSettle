@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:57:42+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 371,
+  "text": "a coloring book page of a horse next to a stream"
+ },
+ "seed": 839103903,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8564,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02855
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "d10002916c620ac0a7c9b9e38b1b6c7bc585d4b51fa50cedda865d64bbffcb4c",
+  "dca70c14b4ae16cb9affdda65f7f8edf90c65a589351daa95d91b59b855ff66d",
+  "87a1f9490f2ffc6355139d9cd4d7b641e1893146c98a4a03772b5b4ae339aea9",
+  "c043da82ccd7fd7d073269020d93664071ab968d67afd2526612e4a977bd8b45",
+  "0a5b554494c9f93bf12bb5d4fc285911591629f8ec3b59048c1258710f56e28e",
+  "a0c7878d84a1745702be78152db9522b2426bc893edb1b52090854b008c71176",
+  "a3812d385f51384e7f7fbdb772bebdbfefc32185f68baed45a5dc2eb36f5e253",
+  "309c5888563cdc93d54f60ddc495c4de5ee52badcf2e52d92d5edf98f5c8f4f4",
+  "10b15ece920c97d7a0b07e62a2e293c8b0efe647deab55ddc537eaef4257140c",
+  "3bd7884fb94083979b65dacdcbdd56385ef3ae4e5b51a4b65c2827b9782c524d",
+  "edfc673a825a4a3e163325cebd7f44edb74dc4c6431faf5448b1a0b475f3b822",
+  "314ebfafc396b6abc71c80931085cfc85496cff146c1170a053fb8d5048e6726",
+  "bafd624411945d1cc8ce3cf3884787ec18b21984b8e7fb0f36dcdd53c14655f0",
+  "9a9592ba20b43494e416b8954a4e987a9eb40bd4e593a17b3c181afd76330eb3",
+  "d5165500ee059f9db84af4a0a29d7a17fedbd5ca0c0c052e36f66abe183c08e8",
+  "376fa2430f4c7fe9a81814959b071765753f691e659527959f187e4bdc5074e0",
+  "93697e9da4d60f00856594f0b3fe6d47d9199a3bec9c30a3e22511aafded2d04",
+  "48c2b1e76977765f2fb0614a91a10e129ab8354e6bf1879737c9d60244120420",
+  "ac4064538a8e483e5f7b8da93ab7071a6ebfda7b845b0f6fc0cb0d1b6aae8ae7",
+  "cf6e20df83125e95dbcdeca9e6a0fa56679632e2669bbf66b8687c9457058e86",
+  "1506d27094c71e33f88efb19ef9c0a7808716025c054b8680be1b4821c3e7fd2",
+  "33efe21090ee09d5e2e3a81246f8ea2a7376bbfece0a0016659a6e1228d7db8f",
+  "d5cf1f7189e72f71e36b17f23d51c77f27a115991d0149ed78a64f012316ee58",
+  "7663cc50c3a614911410f4886f73b25dcfa5561aad2bf2ccbc5237e85e3bf656",
+  "dace841aa41fa477960359fa6e6002c4c8ac29e5f2d8114a0de77f06be694c81",
+  "043e87969fc1e3983c7c3627dbc7b4112d93a812fcee1270fe2d62711f31167b",
+  "be672e0bf8730200adc7754079ca71dd73d6cd16f17a79b025d4c4b88002eb67",
+  "f35b80582f16c37d26938d97b8e47eee6d129d30718d8f6ec20c00eff9568303",
+  "074301a9aa2013c7287e8c8e3c4b5285415a7991d52366f2c0e7db73ccc44bf2",
+  "845d2c1b6deec8f796dc6e746e221bf94640ae98ed102b752b18a69831565973",
+  "153cc11a2465adf1071358b7d038ddf39c72e398a1dfa8a2ff9ee4bff5b1838e"
+ ],
+ "image_digest": "529a60b0174f15b4116f08636208863eb97e5adc519df9709710603cdb6da6f1",
+ "files": {
+  "states.npy": {
+   "sha256": "13e56d5070e499088a632cfc9445b9320f8dfc1a08e5143f07eeae345186db47",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "efcaf8ab6423772b78b63f754853260c28aa69b8af585165dc6e7b3dba642231",
+   "bytes": 454356
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a coloring book page of a horse next to a stream",
+  "negative": "",
+  "seed": 839103903,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "a688e85ae3f51b191def11883f16c8027671f984ac45f65886ecfe643841f7d0"
+}

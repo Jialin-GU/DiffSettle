@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:27+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 381,
+  "text": "a chimpanzee"
+ },
+ "seed": 1153020849,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8487,
+  "decode_s": 0.0633,
+  "s_per_step": 0.02829
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "0b741a208ee46746bfcc1b420b2d49795e4483025b8f8c8d879a6f126a956ce2",
+  "e622b43ab2451a39e4ddf3dca516a23d5e36bcd180e9a20b6c78a5552f1e8afd",
+  "6d0c52caf05a86edc0047203277ecf064cf647733e7d849684afb8ac21bf24af",
+  "d9324303fc0b8e27ce959878646cc34e46cb55312212e07a2348ff37010d89e8",
+  "edf0f045d9db0a4768aef02f40d3df866b98e6784d15d69f1222d7b0652187d5",
+  "3399338c77b0b9e3b09c184bc4e0e0d9a3230683e4a7c56c13caf954e3895597",
+  "19a5e8f0267aa74d3d23b17abc3df6adc25a75fe005f9678ec41f9e6643a1bb7",
+  "07ab2c509f2e250ef955cfbfac54d481ae291508bdcc2364142e4ad41d25da66",
+  "3d019112948091b30a60e3cb600eea459582e9b4203e21f33a128b86d947b8f3",
+  "5d55fdd2f5e058e54b66175bed39c915abc35f89ae24f7ec9ac5f71c15dc5da2",
+  "3acae52d190c02769e6b7a92e7e14491aef9a664eb509224646457ce390f68cd",
+  "4d57f6bca75bd049bdfbd20ecbcfd9b7b5df1e17d883dae784042dc378039cd9",
+  "0ba85b0585c336cd6416048389411e8dfc72f3263ab31405ea9946e9c102f289",
+  "076349b936e20f148f16be7e44ab8c887437a963c899cf97119fd8c72550bff4",
+  "a8088beb5b24a7f5fd0455d1c6157ac681e5b530f60efb4aaa46fe172d833be3",
+  "bdcc644ba3a2f072ff5eee0ffe86a8cb8969f2b6adf02547eb6a131526fad69f",
+  "3c171192cc3a60351a12ea040b790675a8e92ed7c8da08dbcf3f067c66f45053",
+  "5c080e0a6d63ffbdd4a761e617d9d4a3eead7f5cfbc2313d88f23b551fa2afbe",
+  "bd22975d7ab76fd223ee789a73a8a192a340c414963b53785285fdeaf3da0878",
+  "6dfeeb4a641858a90355eced49053b41f61c0c4baccd12a78019a2954324fb29",
+  "5e09d31368284ef4eedaa45602896ae91880e805e6929c627172b98dee229e71",
+  "5d46dd53c0bdf999934a7f49dde76782a4d8e3b09bdf9989659102999c577842",
+  "239c6d1c5b7ef693aaed7995f87eab07e9edae12cef6675b7bf5e8fcd0080327",
+  "fa5c258fc709561438d4b28dd3690bb5cef6cc78d21d00faae43bb5e876052a2",
+  "b0325d1a78fc36432cf6c3a9ea2544dd1356e5e293c4562639e5b5408cb6bab6",
+  "c0d917cc5a093e3497ba0ea56d443c5c463599b416f259cd35093394f3cf827e",
+  "12a4f62d16e43e0e610507c1e297ece8b204e51b77d46190ef064e1ba80f303f",
+  "4342ca418169a4601215c1e13d8819ae1b36388b41829e8bf2f8a6645f4ab372",
+  "e16693fedb8f80396906816d0f473b7990620e6e7ce8c57d9bb7fc964544f36f",
+  "0cf9478e9a8e2bdb62bf4fd439344ab7214917cdba1f52dbd4ee0cc373427e2e",
+  "88d87ede08fe79da9b4a34272c5e548231171f36db17f27b4704845a83a463c9"
+ ],
+ "image_digest": "5487a66a31eb425cf4698ff4fca3ec015afede199763150afb5d9001283dbc21",
+ "files": {
+  "states.npy": {
+   "sha256": "8876a87bc36151539ad3b6b5f607c38f156d71a196dbe1502aaa048ae6f2abab",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "f642bbe3af729a79e3a9ad9e6dce98fe41febeacc9a636b6a5220bedbcb197b8",
+   "bytes": 450959
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a chimpanzee",
+  "negative": "",
+  "seed": 1153020849,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "744212a3e12849031d5142033c24b388186d1d450fb1c83fe3de3d1880716268"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:41+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 215,
+  "text": "four green glass bottles"
+ },
+ "seed": 1061302924,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.853,
+  "decode_s": 0.101,
+  "s_per_step": 0.02843
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "cc3eb558bfc7cd763a88a870d156fd70850dea0acddb303c62326df55ce3c96a",
+  "05ed09e8d39673990356e39a5178c43d2b08be8fb278529d761a3b2e4894500a",
+  "749125d746b98ac8b54a85e8b91e7e7a06fc9f36f7380cf946e115c6445dbabc",
+  "3e10ec9a8fe3a2ce03665418e0d18f21d843764f65d0ca03f009127f2157d073",
+  "2ca1b9359987dda335326604b72d044b8d9ca23d2b283ef9de4e1b5beb4646b1",
+  "bf6d0a48e5696c559039d44a3624407b0ca3ec3feaf1d3129159fe05d1ab2ae1",
+  "966589934abf57fe94d9b5c68bae86e9bebe4f9071ff9feeebe9fa599829ebfa",
+  "833fd2824d7a5522d367e0bf5223bfa47f5c52cc4dcdf29421aaad60d16762b6",
+  "62988822865b1eb5edc5c09d052ad59cd59da1126a3a5cb0a6b891fc55b907eb",
+  "f0c5e30ae8d5a30be0565bfb209246a4e4e2366c85c8d162bfc03a460226061f",
+  "4223b85f386a0107a35310dc24dbe1e7f0685214d0cad83fdd809b54c4b0c17c",
+  "f36c9b80650467c1a868644356b45f2f57203145f60e05a4fda997008e53c29d",
+  "a3f1398e32116ac1554bc2b33fc702bc14f1163ad36387db4877dfd35aa139ad",
+  "e3ae0f7ca9214d16dac366d5fd8b35cbcef24011318096375d596c16311fa8e5",
+  "379bc30d528b7e60854bebd56263d435aeebf01170120a03baa293d0ac348f29",
+  "efc86ab5e76d0215ab17e8801d9bfa486053331b8058e0891f478cd24581f8ab",
+  "2ba7df116eae9187f0c599d1f9f1bcae8093fa840803be308662fea231abd257",
+  "cb6c8f748885b1bb41ffbca1026dda234a7043e0f13931df37436ea4820e0b81",
+  "68f7d7d4761d661584128ebfaef467a4c23086e1203312ebaad79336e5be5398",
+  "8059f753faf816b89a49995c49aee9e0d59b444492996e7794a5ab601b790cba",
+  "9ec23d4f6793140ac5575dd8b0c29c1f41967ca00c4dc9a1b04e86be73b35a5f",
+  "3962ab7a0925019486076a1f8840c7de16d469abe14df1c20c2693c2b21433e7",
+  "6a367d7b36329dab72bf31337a0a13cbf3ade2a44bb5cf327758fdaddc48e67e",
+  "3171d88358e667380cf1b98b3e9dde4eca02a1ebbe27f0c7250ea7a7bdc465eb",
+  "603a31e810021fa195e8fb3c8ed1c4f6d2d9b851e3a643eb2a4f72136b089c19",
+  "a3b6ec9a8d2770d093f04e94540c1a2e3c07928a779105e5a09b5c6d9480da78",
+  "c07d22016c1cb0a81fcefd8c4626597c2000ba8c2a7de477d20689c878756acc",
+  "663f084adbeeab11e102f205cad580af6a5b02a488aef3319167fca22f4ae8c4",
+  "d57713044e28dd8053af52fac7d9da49a5202e25474d6d8dc53c80796f51e583",
+  "451cd6b876b94e135aaa79944207c9f905766781b75669051bc9cd179f065d2d",
+  "945adccc88eca33bcb15ba0032e29188f404e704b6621e9a572483540d1cc4e5"
+ ],
+ "image_digest": "b5734f57abdec133b818b19a81de1abde991acaef5ddf1370c59b6f715890d15",
+ "files": {
+  "states.npy": {
+   "sha256": "f098ddd0ab3cd6314e385fa7d10178ec291ad5e4613eec9710161cbdbaad9b13",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "5cf0bbc3d994a4e532fe2f5f2e7d375e7c9f108ee18813c8ed82bb5d25a806af",
+   "bytes": 316321
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "four green glass bottles",
+  "negative": "",
+  "seed": 1061302924,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "41a3bfcb29b39c23f66731bf7d83298d427952e593cea4220a5b29037d793b5a"
+}

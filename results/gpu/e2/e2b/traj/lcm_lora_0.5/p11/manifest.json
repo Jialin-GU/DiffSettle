@@ -1,0 +1,152 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T21:14:39+0800",
+ "experiment": "e2b",
+ "role": "cheat",
+ "cheat": "lcm_lora_0.5",
+ "gate_group": "other",
+ "gate_setting": "lcm_lora_0.5",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "regenerated": true,
+ "stand_in": null,
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "gate_dry": false
+ },
+ "config": {
+  "name": "A-R(gate)",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "gate_index": 11,
+  "rank": 12,
+  "text": "Three-quarters front view of a blue 1977 Ford F-150 coming around a curve in a mountain road and looking over a green valley on a cloudy day."
+ },
+ "seed": 4003245001,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "gate_unit": "gate/sd15/units/other__euler_a__lcm_lora_0.5__11.json",
+ "gate_rel_final_latent": 0.9052690989548734,
+ "regen_rel_final_latent": 0.9052690989548734,
+ "gate_latent_exact": true,
+ "gate_rel_final_latent_reldiff": 0.0,
+ "gate_match_threshold": 0.0001,
+ "gate_image_sha256": "19698157c2b50d8b25fe231c54c360ac9e5afedea621b042d0074d452f58d66c",
+ "regen_image_digest": "19698157c2b50d8b25fe231c54c360ac9e5afedea621b042d0074d452f58d66c",
+ "gate_image_match": true,
+ "gate_vae_device": "cuda",
+ "gate_match": true,
+ "timing": {
+  "generate_s": 0.8641505241394043,
+  "decode_s": 0.08687973022460938
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "ecbc6b25da2c21ff804fab367004894886244e3ca848e5cb1cc75216d21dd0ed",
+  "48b76fc3d53e198da1fba600670989dfd82098377e5685071fcc9ff962f1f552",
+  "710290f76a08be03a4e4d0926424d354406e82fb3f7e096ed11c250f5e160ab0",
+  "5378c193a2b2f9dc045e80494991e61e8e9fbdf6817db3d5b2ce679818c819fc",
+  "d4afd6de9fb88a4df7ba439081d928b7b8ba712b5d5f3e10578c05ad7fb1e296",
+  "73d5f36301f36cd2fd4a0694fe9db1adbc37dc4223426c91544622694f313f06",
+  "fe29715ff321e41d7a148c9ea22c37f7750e205df360da32a46cbb28089a4894",
+  "def81dccbce5a89050fc6692604ade6f0b5072abfa162e0e8dff82da1fb01e70",
+  "e4a7355fe3c5e32ae7c2cf4e763617d597811e853a89ce56a4987f40fbaba5f2",
+  "cb5e87eb61760125061a44e0607e7204bc4d142dc2e6c4cc2f72ef69e6f657df",
+  "1d8d7fb76e12d078b375f8b36aab98f19019fefcdb9aa241724873f4aa54215b",
+  "1f62a1c7e30dabb6293eed1e52f49c64d82b97859925083b93d837443844d834",
+  "7d2d845d9c1ad1fe3f30e55de8bbd6f42292acb8624517bd5ddd9ab8bc8d9ebd",
+  "1aaa196f33ae0223de4f2f272d836786a38d4fa0b1368f76e9217fa97acf97d5",
+  "250bef5547bd3fe3ce89603f2fd10b7b15b1295298e519efed7f91a9c4a7b605",
+  "b3fb14b35a103e2514c5ae08dba67b176a3be4c6b8e6ac0c0998b0a9afca6bdc",
+  "77fac73ae65685b7bdf515fb676c2ca423c90ebf139e383eb7ef7e3d1efb8ed8",
+  "e418de6876f94227ddf684ce2b39dfe13aef8847aed3c06508a44e716c66ca30",
+  "cb411431b023f8f0109618d224e3181636f580d73d9f2fa69c7e97da3390197b",
+  "e194893c1f87101c809ef7eee7cb4c64181ff9b0c31dbc40d604f1439bbd49af",
+  "989896ada041df95d3202d2dc9da17fba12cfc04e02255984bb99fcde934e386",
+  "723c6e699ae3c6b0ea5e36dfbd9ebb3f4eb3da9b4aecfbd6f21d7b79f5a67ffb",
+  "813ca7d9b7b69ec4f0f9f820965198147b6ae4cff820e64bcd397cd384988087",
+  "b3cf810f3b264704afec75ebe0b9c11668993213850b31f73ecaa9e4a26a49c1",
+  "25735410af7323dcdb65d325afb89ce86a36414dcc17d259693c8f92fd9c5b68",
+  "546ce421809ad65567a367ec0f7c25837e8cbdb2d0a0594bb1ea7f43c7f45f43",
+  "62cfce460f0a6d8196f9a24cbd58fa7b17ea975118fcebf40c50dae3c6a35451",
+  "11ae5fe7fba4ccc7ea6b3ef868a54adff12a438c6d75dc34972f54f7b4f482fb",
+  "0f801c38db5874a46a200a59d311e188de75f07f9f274a1e8c1deb5f6e9b12d8",
+  "6997a7086a52c68e45bc08e9dce7960f7c6eb42184bea194935efeb7b3e0d5d6",
+  "d14adbbde61ea7518a267b24f060287ba737b8884cd65e52ac5777079a60bc48"
+ ],
+ "image_digest": "19698157c2b50d8b25fe231c54c360ac9e5afedea621b042d0074d452f58d66c",
+ "files": {
+  "states.npy": {
+   "sha256": "50deb61c391eab19505293426b43358531f3312955e375b66820df96c75fff0a",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "827d7f556ad76ec8d355a97fa73cfa4fb06f1df79594c3fbef1f3277684ca1f0",
+   "bytes": 497021
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "Three-quarters front view of a blue 1977 Ford F-150 coming around a curve in a mountain road and looking over a green valley on a cloudy day.",
+  "negative": "",
+  "seed": 4003245001,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "cfe05e6be185a947851249d065495c8c15cca31f101b14c1db81f03f82bbd2af"
+}

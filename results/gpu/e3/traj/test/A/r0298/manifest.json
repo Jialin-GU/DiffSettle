@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:51+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 298,
+  "text": "The mouse the cat watches is jumping in the air."
+ },
+ "seed": 433635898,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8901,
+  "decode_s": 0.062,
+  "s_per_step": 0.02967
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "755450500cdda4593e436c9726fcc2873b270adb491e4ef1cfa0bd679724c14e",
+  "5a377feebb9384ebbfcfd17d8b93484ee0c5a3c9030541564599ab2054f195ff",
+  "714ce452e4d7854d6ee6a5a79e0c000e94810ea8835e466adda27df158c29e30",
+  "8c5a2ea968fe86eba19a4527a3ebbc7d0c885e389a54325c81e5e5739454406a",
+  "3149eb9a12730e709e1b06f00fefe4ea7f959e492d1b3bd2cce25baa642ac7d2",
+  "863659e8b6db3f50f7a2180b9604ac2700f2d986bff4710d1c23245781cfa15c",
+  "19afc7d0a1a48e42c2b89d4fc08158b8ebbba242a483743707aff6aa5d3164a6",
+  "7e9b2dfeef843cd989aa69231a14d4e824c10d5b1cb879de2320977de761c83b",
+  "2e9c2ec272aa6b811a3dbdcce8d9ae10bbd70542e4ffa293299005c087c2f3e6",
+  "9bca0d7bf3ae6b8f1fec0450d801e0bc12b67b4e25caf3ec2897d669403be8e8",
+  "d6d913aac79712c0db830860279a81598bb04a893d1231bd75ee004ef2d928e1",
+  "31b497c961689d3587ccac291257443a515eb7c506a4bbea0130464f7e009392",
+  "e336991f212d26943116cf6a230de2ddbde0541e7663a28dce9fbc55290dddec",
+  "121247c2dd01c03b161385280184034a0178ec43de57ffdd1e486805f1259c51",
+  "a8a70ac27851625c3ef717ce38173cd482f9eb536deb36604766ca9a56a2c05b",
+  "777a7fbef781ab8fff2c1cc177fa416b51152247faa564e2e4012cfa61a4d633",
+  "9caa050b35de359aaadfc6d1637ad897b10e8e076e8e6b1c146c77a0e3b936b9",
+  "c47777d288cda74258c6f258fe34f82f9f78c293cd02e93defd7db362742c776",
+  "47dab3756158d885c6c976f0a1cce9f2eda716f23e834521aa52863a3a14576e",
+  "03639336b581b1c7a06d119246f527d2e112d81da8aa842d2f654a1bfd34427a",
+  "675d0c46f1e7e451cc549134184507f654198f0e972d0fb4f3c06be7b77ab00d",
+  "153d74d1b1eb26cd046209081618ed3a357aeb309e3e0156cea4e30152cb6ce5",
+  "05f82f70236f4bd609f6146f4f6c260417abc6a820c463c6d821b45b2be973ab",
+  "aa95e971c9a6970f1094b14cbcfcb74decaa335192d01803aad9a87b2ff9d3e5",
+  "c7f8e3eef23d4e3d4b4e3aefaff41b72bdfb5b11010d7c611305495e6a46fb76",
+  "6f5e4eff60ffe4fa613cd9a1a4628cfd61d34384988da967158f33549e9275a7",
+  "2ac309ba04767289ae315f0ad4b4ed5becb01eb8400b7db44be914e00bf6d8c2",
+  "73d2a2cfc74daaafcb7913ce4ac7c91d78cbfcc9500254c292a7ac8591409309",
+  "83982ce4167154cd700919dacdfd1a0c046060d41879c46c19f615d4e2910911",
+  "20ac299bd4e9d8538dab25c30c346d51f1838981a7a36738dd18dda9406e57b3",
+  "0ccd10fc407f050961cefc330d7f0af2f35f376db4472ce422b596d273920f58"
+ ],
+ "image_digest": "0426ae1882ccfa67677ba219c04a8281780a912db3682c9a8a65c0d2bd21e701",
+ "files": {
+  "states.npy": {
+   "sha256": "2bc0d821657187b0ed12335b9d87891d32a61a6bfb5bf14dae94115232236e20",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "c4e2c38c4908b06bd81fdbad47efbde05c378904cd4d8f1fd7fdc7fe43e62107",
+   "bytes": 386791
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "The mouse the cat watches is jumping in the air.",
+  "negative": "",
+  "seed": 433635898,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "c0a2a171aa968cd0718cc942c30eeda074b6632cf1de7840e773b1c46c3cb896"
+}

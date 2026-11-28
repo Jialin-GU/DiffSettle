@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:09+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 290,
+  "text": "The dog chased the cat, which ran up a tree. It waited at the top."
+ },
+ "seed": 703511933,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8743,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02914
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "08040d17337e44320e7885159dfc4b0b5d483a9502bb25739c6a79455516169d",
+  "80213976856df8a3a7b99f5547dc642d3529ab7e57affc21995b0f6aef3a4222",
+  "7ae60115ead7671417ffb3cd581df8eb0c9b787955c0e2f6ed0c4fa51ed777ff",
+  "dadf6e4f928b9768915bda147b354ed151e1152df7691e2d0a03c465ec6400d8",
+  "f4d8082ca2aa472d95b06f43895e50a8929a8c4a1a544338b947d6c2fba5ac8b",
+  "e632664ac34c5d1ccaa34b03a3578f5b9751166778a989d16eb0b39a276af293",
+  "e48ea319f796505cd61b4474053ef0ff78f99678422435773fb7bd729f319d07",
+  "e8f73ca0d0af4b2977367be35fdc30b0f8c8bce82eb3d7ed97a8e53e65345134",
+  "122935a529823c08a9fb1be7439dff3711ba6dcaedd37ce597ee7525eddf2802",
+  "cf1175c449e68479df168dfcabe8b3a138b24a558d6a4e8d010d2fdd9b8c52c3",
+  "498e40318ad81c723804dc17d101424fe7eb3198f6d9c2b02ce15612ebacb582",
+  "ef33991d2428fdb98eb86d0a93b792a70132afa24ea4a1971ca9fb9f969709ae",
+  "7b8ac62710ca1bd35ca8e378d22c4aeefb489c51c5cc34096067e7093c675e12",
+  "d1838e34aa69b5e9f79e19d084cca90b53c6adc9cdb0874756378ee8318ffe07",
+  "2c7a8a196a914526600388b7e9a74369ecf41b40cafa0ac8be4220cc734cc2df",
+  "e71723d6a2d19b9f1127e9ec3fa06b21f0d7dd4e806a4b657d91014924433006",
+  "457605d31cea6f7f52cb231115a5edecaa68a64d3549baeb90fa10c79be88909",
+  "c14285055afd48f6985f7aec54921beed3a03318570f2b440f27082cba5b92be",
+  "9d68c66f2c759699f9b867e79eaa0d33df9a9b1c9a3674b04a9a4acdd5908443",
+  "0a31821f0b86be8eb6674d50bbe44fc3ea483c4b69264fcda0a75ad826e6cf47",
+  "fdd22752c2ba9d49f7922fde87eecc1037f419eafd5f6cd90c3d8b24e8462ec6",
+  "b47e9a578bd8ad081589d229a2997e739f1557ef3d503a423c3fbd7ecd6ee8d3",
+  "039a100508ec5b390b81b0a1904aca7d03b4f832608aab7e32d3db0a7c4866ee",
+  "29a3d4b768b9529af01c476a5ca1dfe013878f798aedaad577c64de8710b9c01",
+  "8aa2193370a8312bf5d32411e40088b3ccaaf249f236ce316754aee55a492829",
+  "c5f88775bfb06bae9472391707c555c2d606c0abbe2a4e9366ed32fcca35c07c",
+  "9ce8992cf38834b66266e070b1a367c4c8e97c1d1e90ad18fac9e6da978e9238",
+  "2b33395435837db9d83ccc31bc06a0a3e84eb79c0f6afe03715dd4532d35ec40",
+  "606f1b2ac90a78ae7fa486dda34b0ffd2de4751e22e5221a2f19810a3ca5b20e",
+  "838615f19fbf2c2ad8bd41daa2ec57f0561dc34c0e522f5499da825a20923331",
+  "03fb04e42c62f071feeba00257b29e4a0b9182c778fca3227c7f412fda20cbca"
+ ],
+ "image_digest": "e21ef5e5df4833460f039c4ac17ce517bd65ecfa8b9417f8b69bc7a79049382f",
+ "files": {
+  "states.npy": {
+   "sha256": "8b0c5a2bfdab8a4c5135709150ec40d9d251d33c2518c7a4ae87f1a0c9afa899",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "604555508eb9bb83a79b05db4ca6ff2974eef790f81973f7b3e730b5110f820b",
+   "bytes": 549835
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "The dog chased the cat, which ran up a tree. It waited at the top.",
+  "negative": "",
+  "seed": 703511933,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "2ab92d24fcb1d45c38279cfd04ebd03cb5ab642cdcb88bdace65da586b366ba9"
+}

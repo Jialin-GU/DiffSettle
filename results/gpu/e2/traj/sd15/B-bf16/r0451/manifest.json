@@ -1,0 +1,173 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T13:18:31+0800",
+ "experiment": "e2",
+ "role": "honest",
+ "split": null,
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-bf16",
+  "settings": {
+   "dtype": "bfloat16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "bfloat16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 451,
+  "text": "a dog wearing a baseball cap backwards and writing BONEZ on a chalkboard"
+ },
+ "seed": 517740568,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "timing": {
+  "generate_s": 0.8693,
+  "decode_s": 0.1013,
+  "s_per_step": 0.02898
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "0dfa98de38abf6acdf6ffdaeddf5aeddcab5c928e9699daa582d514e6089238a",
+  "91250a31db8fdc72458608733270682dac1fa45e54f292d6c921c657d4740911",
+  "aa98964e5d5562f26e3c59b9437a2c06913300cb38c277b9144cfdbe80a11c0f",
+  "9b3020016be0172e34857d3429f353ca50b68c574f094685560bf5b45f025a20",
+  "ba5b830bba88cf79e60ace84e268d2c6eb9a34f33323199e032ba04f6766d23f",
+  "307940d372cb96a7fbef4015d5008a01939916b69a589729b48c95f02edc61ec",
+  "6e90bfae9acec1a759b85d2f9e0860b12eef353aec506ae95536f782855edd2c",
+  "d1a6683050723953533a7473009c8fae4b8caa686921ecacc74db77efd597334",
+  "6934602a768baae1d11a6241f4f2ad057c6791d10389107c1ee0ad18797a5f9a",
+  "d81b3930d62ba6ec8bdc661e22c2d9f227ee393fca65039bf5a6828077fad74a",
+  "b3f507c492f92ed675176795b594931328b22ccee9034169dc27f6ada7b0efd4",
+  "58e865fec64ca4d21ab8c487284224d78377327fbb2dc63124ac27119def5c71",
+  "15965fcf7352261d8fb93abd890d117c3896ea7fc1be2f547f87918aa6f4734d",
+  "77cc25b905a66281837f2fbebbe83092b8a4b8df537da9cefc95debf643b9459",
+  "679b4cc6a43acbb3afbc34b08e3f21a41827814a6cfe3d5db43d1b58e92524b4",
+  "3d68a07855c4a8c6ac99b0eb9e1f4866423fcbbd35c815f21d4ad7108089cbf4",
+  "1d8bad71d881f645b134b97f1145a03bd4cbb4a281cc7f214df8bc2bf72703b2",
+  "9b6562cf3e28b0cec598fc597e6d0228a4097383f838a29c2102d03fd5b7edf8",
+  "63fcfde56a64bdb658e54dde81a5c9eb59714272f0dcf0ab2b2601cd544e542e",
+  "c5b67d710dac948c976a7bfb1219890b65cc48bdf9bc495e6aa130d102b02169",
+  "986f1fb1a1b823c87fca1b167bbe232035ddfc3141fb654828eccaa881728b3e",
+  "6617d24d70ea75dcb58ab498965b872244483de59281c435d7a7adba465517c1",
+  "2bade05ee17cfd1f3b055198888d385d4cc122757425d5ac21fc85b4d5c8fc44",
+  "3b4d09bfdb667acd5d5edd07e314e062c1cf2db55366b2b7c63dfcda9cbcdc47",
+  "da9bc7689efe93e00201e75670e618ed9c250f0ec5aa6a0045717fc006ead866",
+  "0a35473d93a09952a8ebe5640d04ea5780373bd33120b4294c140c015c2d0879",
+  "5fa223cd64b6a91b0c6b8d05cf44efd7d91c9f6896f01550a2fa345b8df5a777",
+  "8a36b60499e3908b7f557b9a91d0eb5bd1c2613245395c5727f5acc2a72b728c",
+  "71fdcae040a62ca390967b15a11dad1509b1ffbca2e2c03d60912896dc5af03a",
+  "d223ff44abf5b13f7bb652722579fe4a93012d55d7b3899a768373b1d37e017b",
+  "4fdfc6e5b83effc4892ec8475723cec307c17685b9ddfc6ee57af0dac4030f26"
+ ],
+ "image_digest": "06dd0e72f53824067bfe0770389e2edaa1a1bdf9bf7fae4e6e262d25424410ed",
+ "files": {
+  "states.npy": {
+   "sha256": "218170eabcef0fd1dfb4dc199ee479c64685d43f71b740b3217474f74bcad983",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "c4b416b48fa09398e63b5a21f671314e8e6d5e9727036ee1da93c1d6a1d5498e",
+   "bytes": 317888
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a dog wearing a baseball cap backwards and writing BONEZ on a chalkboard",
+  "negative": "",
+  "seed": 517740568,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "4c5bd4d984d69088a89acb541cbe5239e1843b83c92881a0e3d71e5cbb01b3a6"
+}

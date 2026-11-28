@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:28+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 226,
+  "text": "A close-up of two mantis wearing karate uniforms and fighting, jumping over a waterfall."
+ },
+ "seed": 3572692237,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8617,
+  "decode_s": 0.0614,
+  "s_per_step": 0.02872
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "d8710c688a706cf018dfcce1e69525c2df03134e47ee02f9e9065194f62794b9",
+  "281be14f7a093b31c0f6dfbbda6ee56d6b4c058dcf2376469f1c43821501e48d",
+  "50fc7650f5a9e3df6ffa02f6370d13d603df9db8ba800ab5c543ee2616b6f549",
+  "dce9d062d356f5adc504e57a3b51e46dfd72dd216ed8958bcccf7e774d71e261",
+  "eac62d9ed28167e1009a803331e91a1485a72da17725c92afbe374cc815d88cc",
+  "c5d5418574adc806a74a378a279546301bc631c5d858936193e83ab3fd5bb9c6",
+  "f47148df754231fae452c94f154f1e513f36af2d7ba39fff92b02e4c346c3193",
+  "189ebe8bc4e92f139c1255a75e7b8071b3d55dc16fe156e5d5ef20084ac8876f",
+  "063eb4798df4276cd910512036034d7928d00e0304af720fe8f115e452732b97",
+  "e064f1fcecc0c071098a0570ad0a6936b85c99b08c11d10932beab24ab1738bb",
+  "a2afebe9d145b2c99cd2f1d12e8f8a7f2501fc404d0089d3a9c5bfda27b03ac7",
+  "fcf520dcd7704036a5ce4680d607a846b86022d7c261438f46400d5444fb86f3",
+  "81890bd01b10d278df386620878ab7dcb7f17a38e50ecabc168368ddcacbfce7",
+  "2c091dcdf4610e5bde80a2b269713d736bf6b1ed7022b7b29bb2e6d58e3b731a",
+  "177d7b94f63e89c443f802f12af2c167e3372d4222a078c6a09e3b847aac0cf3",
+  "84bbd69d26327592baa2a36bd4898ded691df88f5c6331051ccca6482c855f6f",
+  "cc91d205a849ec45fa4de1bf33057c14694b1128e73dfc5d321ac27112412512",
+  "0102c086ae22e2c735f16c8ff54ac10f9c6200b2e0ab0b8ec3758cc15ba8b8ff",
+  "622c3dd9a90f00d70bd7b6b15c6a0c90ffe36d1b6bfee579c12bc8061f6cc1b2",
+  "2fb4c4b0e52221d43f5813eaf142f83f6fb90a4f32c21962a71ebd65f45a80df",
+  "1c696408b9f8432e18280cacbb5d7ea167411597f74399209b37778a2c0e832e",
+  "d616cb11e0b155f68a851037a9b6886c1eeea5fbb46c895fdbff9b967f4ee5f6",
+  "405c5acb6f65e8ca469111371970e75c4ae71edc59ebb01557248230b75deb1c",
+  "bfb1da93e180396dbbb6a85a44975bce59e48dfc5dcce7e6ff98599af5840470",
+  "bc65d0646731f099e8ea02f4d8b4fdd20b66ae589279d696043195b0b567c5eb",
+  "428dd683c18b336d73158392ecd359d3b4b3faa0d11bc505058fcf27e930bd1d",
+  "5d6869181078e71d4700bf3a88408d53d0256f26f83484c141ad219a535c837c",
+  "f9e5be85830d3211f113aefbce6b759e66345a05005105e6be56c7ba0f160ac6",
+  "7846adb383245d8f6e65569a4f92a13d8295ff14409e1f176617cf39ee0f4d57",
+  "a8593284d400ea3badab498b9a114c1a2ed10ecff7a6c326d7ccba72581d5468",
+  "d38a60258a34e0fa64b8aaa792d55c0afcc8d64c4adccca1d95dca7d2c95de61"
+ ],
+ "image_digest": "f86ebef3498bbb6302b6d18412b956c44f99b38b84b8fe99d805c03515408e7f",
+ "files": {
+  "states.npy": {
+   "sha256": "394500886213098396adcfb449912e4190db9418b0755c2adc3797166fc8f726",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "6aaf66f05f4da8d9be7fa7f95b474717f699a18426dfc9ec836ac58d3ca93fdb",
+   "bytes": 546390
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A close-up of two mantis wearing karate uniforms and fighting, jumping over a waterfall.",
+  "negative": "",
+  "seed": 3572692237,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "7626090271d7c527c631a3dbc5cf3f1fdfd04d0d1186710ce969f63b55aca338"
+}

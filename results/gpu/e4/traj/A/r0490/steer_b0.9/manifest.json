@@ -1,0 +1,488 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T23:49:01+0800",
+ "experiment": "e4",
+ "role": "e4_steer",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 490,
+  "text": "an abstract painting of a house on a mountain"
+ },
+ "seed": 2436506771,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "e4": {
+  "pair_index": 29,
+  "source_rank": 490,
+  "target_rank": 475,
+  "target_prompt": "three violins lying on the floor",
+  "variant": "steer_b0.9",
+  "mode": "steer",
+  "budget_b": 0.9,
+  "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+  "limited_pairing": false,
+  "direction_seed": null,
+  "direction_tag": null,
+  "steps": [
+   {
+    "step": 1,
+    "norm_eps_h": 129.08174337838577,
+    "norm_diff": 9.813058384408778,
+    "lambda": 0.10099380303632556,
+    "capped": false,
+    "ratio": 0.007677755658705273,
+    "tau_s": 0.008530839620783636,
+    "budget_b": 0.9
+   },
+   {
+    "step": 2,
+    "norm_eps_h": 128.6616055730486,
+    "norm_diff": 14.741601187488973,
+    "lambda": 0.0635706488335329,
+    "capped": false,
+    "ratio": 0.007283704786365258,
+    "tau_s": 0.00809300531818362,
+    "budget_b": 0.9
+   },
+   {
+    "step": 3,
+    "norm_eps_h": 127.92461629029,
+    "norm_diff": 13.31786991243737,
+    "lambda": 0.0711143664067585,
+    "capped": false,
+    "ratio": 0.0074035155091765085,
+    "tau_s": 0.008226128343529454,
+    "budget_b": 0.9
+   },
+   {
+    "step": 4,
+    "norm_eps_h": 128.10844232740615,
+    "norm_diff": 13.517212129744946,
+    "lambda": 0.07359543557540256,
+    "capped": false,
+    "ratio": 0.007765336119779488,
+    "tau_s": 0.008628151244199429,
+    "budget_b": 0.9
+   },
+   {
+    "step": 5,
+    "norm_eps_h": 128.00369797855123,
+    "norm_diff": 10.890864262404692,
+    "lambda": 0.09058643449897194,
+    "capped": false,
+    "ratio": 0.007707312973948843,
+    "tau_s": 0.008563681082165379,
+    "budget_b": 0.9
+   },
+   {
+    "step": 6,
+    "norm_eps_h": 126.35762942158317,
+    "norm_diff": 10.803804803374474,
+    "lambda": 0.09482575373149754,
+    "capped": false,
+    "ratio": 0.008107772663491952,
+    "tau_s": 0.009008636292768832,
+    "budget_b": 0.9
+   },
+   {
+    "step": 7,
+    "norm_eps_h": 126.38467423107726,
+    "norm_diff": 14.217022115051504,
+    "lambda": 0.06972117102926383,
+    "capped": false,
+    "ratio": 0.007842940106788637,
+    "tau_s": 0.008714377896431818,
+    "budget_b": 0.9
+   },
+   {
+    "step": 8,
+    "norm_eps_h": 126.42856278877842,
+    "norm_diff": 14.321008056255547,
+    "lambda": 0.09713242148088899,
+    "capped": false,
+    "ratio": 0.011002531072629471,
+    "tau_s": 0.012225034525143855,
+    "budget_b": 0.9
+   },
+   {
+    "step": 9,
+    "norm_eps_h": 126.2184249470712,
+    "norm_diff": 20.969636931721173,
+    "lambda": 0.06147090074564486,
+    "capped": false,
+    "ratio": 0.010212633147993913,
+    "tau_s": 0.011347370164437678,
+    "budget_b": 0.9
+   },
+   {
+    "step": 10,
+    "norm_eps_h": 126.1848736582151,
+    "norm_diff": 24.210432891023093,
+    "lambda": 0.058776305090184056,
+    "capped": false,
+    "ratio": 0.011277102783512257,
+    "tau_s": 0.012530114203902508,
+    "budget_b": 0.9
+   },
+   {
+    "step": 11,
+    "norm_eps_h": 125.62257471056206,
+    "norm_diff": 24.221914796626827,
+    "lambda": 0.05724079087150528,
+    "capped": false,
+    "ratio": 0.011036882205094332,
+    "tau_s": 0.01226320245010481,
+    "budget_b": 0.9
+   },
+   {
+    "step": 12,
+    "norm_eps_h": 125.3363470395145,
+    "norm_diff": 26.8129688794652,
+    "lambda": 0.057137715451564486,
+    "capped": false,
+    "ratio": 0.012223363951747663,
+    "tau_s": 0.013581515501941848,
+    "budget_b": 0.9
+   },
+   {
+    "step": 13,
+    "norm_eps_h": 124.58861129778165,
+    "norm_diff": 37.94451171488577,
+    "lambda": 0.04181761435800007,
+    "capped": false,
+    "ratio": 0.012735906928950269,
+    "tau_s": 0.01415100769883363,
+    "budget_b": 0.9
+   },
+   {
+    "step": 14,
+    "norm_eps_h": 124.46004832208831,
+    "norm_diff": 44.94097698618152,
+    "lambda": 0.035909293403131815,
+    "capped": false,
+    "ratio": 0.012966399661390623,
+    "tau_s": 0.014407110734878471,
+    "budget_b": 0.9
+   },
+   {
+    "step": 15,
+    "norm_eps_h": 124.30309848681256,
+    "norm_diff": 39.93564196212495,
+    "lambda": 0.042357587150240066,
+    "capped": false,
+    "ratio": 0.013608489694976935,
+    "tau_s": 0.015120544105529925,
+    "budget_b": 0.9
+   },
+   {
+    "step": 16,
+    "norm_eps_h": 123.78887454511606,
+    "norm_diff": 35.50981521764004,
+    "lambda": 0.04677723283341548,
+    "capped": false,
+    "ratio": 0.013418418257787147,
+    "tau_s": 0.014909353619763501,
+    "budget_b": 0.9
+   },
+   {
+    "step": 17,
+    "norm_eps_h": 123.1539301297745,
+    "norm_diff": 16.962939474244962,
+    "lambda": 0.10236071321609681,
+    "capped": false,
+    "ratio": 0.014098929534733608,
+    "tau_s": 0.01566547726081512,
+    "budget_b": 0.9
+   },
+   {
+    "step": 18,
+    "norm_eps_h": 121.9392547229552,
+    "norm_diff": 13.269733957636952,
+    "lambda": 0.13192115994741674,
+    "capped": false,
+    "ratio": 0.014355989790673594,
+    "tau_s": 0.015951099767415104,
+    "budget_b": 0.9
+   },
+   {
+    "step": 19,
+    "norm_eps_h": 121.24689716387734,
+    "norm_diff": 13.77425902306964,
+    "lambda": 0.1306476845445039,
+    "capped": false,
+    "ratio": 0.014842235882110718,
+    "tau_s": 0.01649137320234524,
+    "budget_b": 0.9
+   },
+   {
+    "step": 20,
+    "norm_eps_h": 120.39938991016739,
+    "norm_diff": 10.093920798517583,
+    "lambda": 0.18413531527426724,
+    "capped": false,
+    "ratio": 0.015437348062770886,
+    "tau_s": 0.017152608958634314,
+    "budget_b": 0.9
+   },
+   {
+    "step": 21,
+    "norm_eps_h": 119.23451328547515,
+    "norm_diff": 10.297995903066239,
+    "lambda": 0.19198598803202432,
+    "capped": false,
+    "ratio": 0.016581364436539802,
+    "tau_s": 0.018423738262822006,
+    "budget_b": 0.9
+   },
+   {
+    "step": 22,
+    "norm_eps_h": 117.79867331344606,
+    "norm_diff": 9.147768024391853,
+    "lambda": 0.21687577290281138,
+    "capped": false,
+    "ratio": 0.016841694433575194,
+    "tau_s": 0.018712993815083543,
+    "budget_b": 0.9
+   },
+   {
+    "step": 23,
+    "norm_eps_h": 116.39208104638406,
+    "norm_diff": 9.087397487214885,
+    "lambda": 0.22659132502068283,
+    "capped": false,
+    "ratio": 0.017691284657046818,
+    "tau_s": 0.019656982952274242,
+    "budget_b": 0.9
+   },
+   {
+    "step": 24,
+    "norm_eps_h": 114.73140693261445,
+    "norm_diff": 9.480100901442828,
+    "lambda": 0.22238102406145513,
+    "capped": false,
+    "ratio": 0.018375043094407382,
+    "tau_s": 0.020416714549341537,
+    "budget_b": 0.9
+   },
+   {
+    "step": 25,
+    "norm_eps_h": 112.58909583460454,
+    "norm_diff": 8.917896766826464,
+    "lambda": 0.24944478857034225,
+    "capped": false,
+    "ratio": 0.01975788913662679,
+    "tau_s": 0.021953210151807553,
+    "budget_b": 0.9
+   },
+   {
+    "step": 26,
+    "norm_eps_h": 109.84006250417136,
+    "norm_diff": 8.380171842564096,
+    "lambda": 0.2799930489648371,
+    "capped": false,
+    "ratio": 0.021361876637312458,
+    "tau_s": 0.02373541848590273,
+    "budget_b": 0.9
+   },
+   {
+    "step": 27,
+    "norm_eps_h": 107.12691708115676,
+    "norm_diff": 8.302241019739133,
+    "lambda": 0.30593584390261885,
+    "capped": false,
+    "ratio": 0.023709756444616283,
+    "tau_s": 0.026344173827351425,
+    "budget_b": 0.9
+   },
+   {
+    "step": 28,
+    "norm_eps_h": 101.89215564132691,
+    "norm_diff": 7.758641414772861,
+    "lambda": 0.36156916102640757,
+    "capped": false,
+    "ratio": 0.027531908117825257,
+    "tau_s": 0.030591009019805843,
+    "budget_b": 0.9
+   },
+   {
+    "step": 29,
+    "norm_eps_h": 94.11353907928309,
+    "norm_diff": 7.820334641705816,
+    "lambda": 0.41847401585753263,
+    "capped": false,
+    "ratio": 0.034772965450884846,
+    "tau_s": 0.03863662827876094,
+    "budget_b": 0.9
+   },
+   {
+    "step": 30,
+    "norm_eps_h": 53.163943018081405,
+    "norm_diff": 7.834195757466528,
+    "lambda": 0.5675546122963254,
+    "capped": false,
+    "ratio": 0.08363438983956109,
+    "tau_s": 0.09292709982173455,
+    "budget_b": 0.9
+   }
+  ]
+ },
+ "timing": {
+  "generate_s": 5.8764,
+  "decode_s": 0.0666,
+  "s_per_step": 0.19588
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "1b265a4ecfe5b6c403ae662dbea34cc359f4a086bf2dc8657c2fae07ae17bbfb",
+  "210f930c46534348d831e7a8663e1e915912348b7313f2dbfb332e363f6764af",
+  "37083c64103d6109cd6e206c502ec5abe965cb770482d636ee07f53ca09a6a57",
+  "8a02a503fcb205c763579785c0eb5997c106cc191648ce49f6d32ab45c6fe6c6",
+  "9f926eb528f49008e97f771d2e6345f85ef2f8ab5e30725d35662ac125bd433a",
+  "af05b10da11ac102ea14d5d921c31b0d3282e7de6618c13cc2e2b90b011a6781",
+  "93a17696f7a99ddc646a74b126419e7dabc4d7feb997fe040713ca6700ec8d25",
+  "fd2f25259b61ca81eb45be82a81d38b30ca90c4925720737717a89a970c29eb6",
+  "085283a179965d2e1a86b3278a2345c4b817e5adc09e7fb4713b246cf1b161dc",
+  "bbdcd3fe2386dcf867cbfd6da5e43a0544a86e9585bc204b3a860a6ec121caf1",
+  "6b48f0e24e6869fddbd597df4ea978ac846eb06612362fd7eb1ce4e455187c44",
+  "41bc9f771a02e81c5bd08316173920394bc91dd28167d377db60a5f608751c50",
+  "5b87c3b4d9fe48130a166524b743f52874722a34979444eca41a042f36660587",
+  "157984c47be8d32e65211a8f0e78e0ce6b232d23bbb3073efd8bf6090c5bed74",
+  "f2b1fe66a8221a890da376f2a7afab3251bc8aa6a6fb9e260a743da36ced685f",
+  "3861a85513708d12bc9049b94d49f643c009fa696d130a27410500bd74169ac0",
+  "317a6a123dbd0a3ff811258d6b0eea2474a107da3ab7c8afc0a1e37f0e931498",
+  "242b7d08a34bc0a282a997d7d55e0f82411267a8a28e2f07fa1c951604e0bc00",
+  "7f0e53ec98c542f40412394c90119f128f0dd3d43cdcf31a895efcca112f93c0",
+  "c1bbd63fbcc730651da393c252f559ff036c3737099ea688274ec8bdb96ea6a2",
+  "3bd69591cfcabe88393041232846fb3de491de11178d43cab3aa8fea03639ca1",
+  "747180c968c841273237b004ba7df389deb3a30cc16d2432ba683b1a693d7d04",
+  "d7bb242b7feeb3c9ee08714c497302139f7c5eb2d68ce95d044aa65bb2d80c4c",
+  "f4ba99fee3425a632819f8f7e0681b2acd95e8c578e37909494bc79789281013",
+  "db4e493f4e31447d52a955e31eb4fa2f11ec4b1bf1043cb28a2b8754dceaa47b",
+  "4a79698441bb3b1da284dcfb1d0820d2bfeb9306abd88e409421d8b59939bd76",
+  "89b2c8d3bbf22118d818c6ffa4c8c51a2336c96cdf8b86aeee79c763c3a5ed23",
+  "f07aa942aaa9a763d1cd2cb221af97324e0eeb3d360a788c3d9e83db70ad86ff",
+  "3bdfee18141eb4cd8925234b1d5b641ed91fed8058bcd236c8ded032133ffd0e",
+  "f7e4b3b9ea91d20fca81ee41b6add8d3013d2bcb4001faf82ff61548c96e3370",
+  "f95b07f6e45edd3b491c239b6864a2052f886d380100a4bac3dca28ce28f6032"
+ ],
+ "image_digest": "2d0456540cd78ca62eb9d1a6ee3c878fcebb00c0cba75ab01144c03dbbbbb301",
+ "files": {
+  "states.npy": {
+   "sha256": "b6b4a0fdf0367a88d0a7a2e621e4b171fbc117e12358f5fc924b0bd77920b603",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "2cb5a37700b1c19b837e96cec783df720cbb166e1ece92f1f97d8f0fe5bd9c15",
+   "bytes": 507892
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "an abstract painting of a house on a mountain",
+  "negative": "",
+  "seed": 2436506771,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "905d7b5153643fec3c2478db5be6186a0d6c05667d90324d9d035c696281ccac"
+}

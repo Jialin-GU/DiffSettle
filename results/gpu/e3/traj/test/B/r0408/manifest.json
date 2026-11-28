@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:25+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 408,
+  "text": "a diagram of the solar system"
+ },
+ "seed": 3829892816,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8772,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02924
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "09399a0daf34c78848717589d2f9e44c65b09be4f8603ad279e981d3b27b673d",
+  "b323f0fece725d014ca17fe6c291b7f74d8fe6b11a2232ec23dfd51d57c7dea8",
+  "4c7fca717745dc02307138f48de936eb144ae76957258c307809a7909a5d54e2",
+  "c663c3cc96e9a275bd6ec3c20cc20d70c3925632ad916ab6bf83315e405dc5a7",
+  "af014e596e33c80ea062c639e717369f08adafd2c02941261a4a425cd396a4b7",
+  "248bb4fc5255315dc6ced53b3bb6b65ed5c24b5daa3af429cea1be8ee86df957",
+  "b31b417c8e41b6da569364aecaa5724cff7dc32c73a7f1e3ededdde2ecabfa89",
+  "d168dd33d323f0e62ef99687b004b8bbb421fe077f7c4a4475fd2dabff870607",
+  "cbc5ae231076e32a61da3467c6ee6a251f624a5869de5d2a29c72b051c980717",
+  "515fefdec9af77b311288515adfe777cd649142ca8b76b8170827ca14dacadac",
+  "dfd0143310a49adfa86724cd504ce0569d3cb36f5f2080f6ca9efed3bec7df3a",
+  "1c8dcaece0afde94a007eb9cdbaa4bdd9c721dcfe385ac03dadf651728c743ce",
+  "cc891cba1e917349c52479ebe37c5f2b0eb43d806bdb41418b8f64ecdfb7b657",
+  "cf7f4e1f327511b047510b4192635ea6b60a4103ebccede0cd7e9d0dba77d292",
+  "07160fb0567111b2d23c1726e559a6e14fb906cbc2b48380df663ecd01c21ce1",
+  "ee441fcb4a3ad0bd25b44f17ce492c1f23444bf0617396938620fc1e2e6c1541",
+  "ef9592573e5def2119538bb604019c691d077823fd2f3ab86a6e5f3e9b38f8c6",
+  "73360631636c9ba13470beebcb7f4d511b4440007adc6cba0a4a70e7862e4331",
+  "256fcc22b5fb14ad735b17d5666862df4b038e46326af67cd00696b37199c48a",
+  "cd84e4695a74054d6bd0d0e50d5c4e27aa786da7a6d3e8ca21dfe57d7220e6a0",
+  "9c7f4fe61b04b7e14bbf5754441d070ac107e3b4bfa378324ef2a0ed0e870192",
+  "1b6eef906780a5cae96530792c543ba697864cc27a11778426ef7289d2c38c9d",
+  "9165276d4dcaefe35dc995bd95e959d9cac17d012f5ee9ee4116bbe3d8732fbf",
+  "2aa6d738f3c6d49d4611d1ad0e605dfd96db35b0956bfc3b4f09328792aae3e3",
+  "53bf9f4a7b0f6ce84af09faf4cc9649f7e02634973b911933491039a7a40a49b",
+  "96ba8219e63ccaeee72d61dabd52e7e2d1775f8e87310d5c91677c41b7e7ecec",
+  "0c30ea9fb4269dcb98bab97558555c39c0e8d6778856d024549de2baf8009351",
+  "24b8993f7c61e670c3cd10d83928262c0fa11b8064b1374a4709ab10831e0a8d",
+  "27ad3a217556b874c750552f7cfacce33d7c4ff6e91ba1186a3aedf3e63c3a97",
+  "5e1d03df45c320780ceb36502aba190a893cc5f175fac807aaa1909e5f555b4f",
+  "b4f91f1ac80312ce79fec81027ae7d145434e54e9c5fbd34c4efdf68c23f6579"
+ ],
+ "image_digest": "a9b6421c204af90d15f2c7ea53b0061083f3ebf0b435087c6ff285975035f775",
+ "files": {
+  "states.npy": {
+   "sha256": "503501ac5b8c76ba178380efba35c8f62dc0c54a4369461dfdd9ea8955246a93",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "85948ba7e9d23fcd8989664bbf28ad94b0db3e6266875ff21d4dc79139f57c8c",
+   "bytes": 384942
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a diagram of the solar system",
+  "negative": "",
+  "seed": 3829892816,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "9855347cf912326e9ddef962d5e3009af90a862ce2ad3e28867e22ed82147c39"
+}

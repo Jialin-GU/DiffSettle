@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T13:17:07+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "calib",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 130,
+  "text": "the Sydney Opera House with the Eiffel tower sitting on the right, and Mount Everest rising above"
+ },
+ "seed": 2755009494,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": null,
+ "timing": {
+  "generate_s": 0.8535,
+  "decode_s": 0.101,
+  "s_per_step": 0.02845
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "c87e2cb67d150541786760797e9ef46aaf9e6896abaddfcba1ba6f9c2419b63f",
+  "b4ca72d14d3d15904b748cf161585f3e3d11cd13527a58b22e60bd3b1fe0a43f",
+  "48d316dbb5a29b2f2f318e23e967d965fd4d544fa20af52f43264387c846ee52",
+  "04e2babcfbe4cf8513e90b1077a687eaa6dd48906e9f0ea90beef64f2a78a120",
+  "e11355ac7b05433987dd6096e8bcc5e4f88816d5274ec14549158444b1142d25",
+  "7434b34fab0d3c2b3cbddac754d0d3e30fcd0b212254f02029f081a925ac10f9",
+  "e9dc728acc4021b0bc3121cb5f9031134690e2a3d62a743c952e352d6052aff8",
+  "d78bd3a715ad8a0c7ecb80a923622c3244392ec1f0ca6e946520a507ea05ee8a",
+  "b173cd2b08edbf5d70b23cfc871eefaf2b818a2a7c4aa45c259205c75ec0384f",
+  "ca2dfd4d6463c15752727e6a84038183e9ee6df274cefaedc2da4ec93b99f7c6",
+  "58e2c2eba5cb1f8b23772c6daf10d47158693adb331a6c0dbf9dab9ae8a4a92e",
+  "24ab4573244de8d50375908b43b478e34e0f39597b689627f6679d0dfcbb8c8a",
+  "ab9e2ee06a365b371fdc9820877f135fbd6a27a5be96fe1a4e541925ca0feaa3",
+  "29baf0e13afd4a891cc4bcbabce15ac0cc4a5982a32fd85e55bc4382e1716706",
+  "a0c1194379bdb7d54c26a1fb473ef50ba5cd12b054d861586e1da2d0dd1fda8b",
+  "b973ada9ccf26a634660ea00f0ba1f0ad669d4e679279b0a567aa7be95008b46",
+  "4e1b6963bb6d738c8f8c8a4c104191749e35f1d6d5fa112aea283360fa44ea9d",
+  "dd967042194bea5570b688386d500d5cf81d613e26dc816967ccd55fa9d86b61",
+  "68707963e37a36806b9686912af7af67446dd15026ec2f1a4516f29f7948d215",
+  "8d8e8c4a39ee6b0bfda8e941385b49901b90066e4e288d3b39a97cef21856006",
+  "e0f18161374d36c4645cf04405d2eb3721fa1a60c4c7a614709ca915144764dc",
+  "071b4bcc2546585d507d0deb5d89f71da1cf960fd6edaf9079c8671493ed1ecd",
+  "c8f157309ca5e13110af839e3ae1f1f72d333dd7871373b04be1d19d8adc9c2c",
+  "d0d6a04899d78ea00e57c6b7fec654e495ce28adaf8b7d83a7324aadef8c36bd",
+  "de3e814c63d514a85212d9806c6f042a9027508c9955ba0677181e994feadc39",
+  "08300a611a86237c3aed77950c8cec29cbfe90089db846b9f837ffde75033a2a",
+  "0fed0bacd52498f54e0a0a24709583c9defce9ef8700d8beab00b3094a91f63f",
+  "ecf9fa03f72b8b751689b5ca0a2668534cbc156b928aa1330031ba87118a62f7",
+  "35939abf9f728b3cca00654e87a0829564d409c2aa7242dd72466525bd1cc2b1",
+  "58a7a894595fa81deb5d0dfd7f2b752d54919b094a8b0a6a8e7c27d7db8cd9cc",
+  "15e321961f8b64ddff27143944e9787b4a3e2d22a4dc1f1979cb43a2d8aec39f"
+ ],
+ "image_digest": "b65598f33212b7ab97ba47aa9c2f41a68d8e44f4c763a064f46efdc4c4243927",
+ "files": {
+  "states.npy": {
+   "sha256": "9b66df3bf1b0601eeae835c720bb3dd560417a8f7100c05c10fca5f67c1051e2",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "0d5a086c174c0499a36d02d60484cf8ffb9c8e4348e9f5fbae781f4a52d7a370",
+   "bytes": 419168
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "the Sydney Opera House with the Eiffel tower sitting on the right, and Mount Everest rising above",
+  "negative": "",
+  "seed": 2755009494,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "6081474117a4b2269783742e34179da3e29cb2bea38940c9d40875aae0327195"
+}

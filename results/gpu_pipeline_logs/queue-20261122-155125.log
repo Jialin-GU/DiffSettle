@@ -1,0 +1,32 @@
+[job queue] machine=B host=autodl-container-bp79n9ktxr-f2f7f16d start=2026-11-22 15:51:25 +0800
+[job queue] cmd: bash exp/queue_B.sh --env deploy/queue_B.env
+2026-11-22 15:51:27 [queue B] queue start: env=deploy/queue_B.env results=/root/autodl-fs/vgen/results repo=/root/vgen python=python stub=0 code=2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97 gate_vae=cuda shutdown=0 only=<all> skip=<none> force=0
+2026-11-22 15:51:27 [queue B] skip smoke (marker done)
+2026-11-22 15:51:27 [queue B] skip prompts (marker done)
+2026-11-22 15:51:27 [queue B] skip gate_sd15 (marker done)
+2026-11-22 15:52:35 100 reference trajectories complete and verified
+2026-11-22 15:52:36 [queue B] START gate_sdxl (attempt 1/2): python exp/gate_run.py run --model sdxl --machine B --out /root/autodl-fs/vgen/results/gate
+2026-11-22 15:52:39 2026-11-22 15:52:39 [sdxl/B] start machine B: {'torch': '2.6.0+cu124', 'diffusers': '0.36.0', 'transformers': '4.57.1', 'python': '3.12.3', 'host': 'autodl-container-bp79n9ktxr-f2f7f16d', 'device': 'cuda', 'gpu': 'NVIDIA A800-SXM4-80GB', 'cuda': '12.4', 'cudnn': 90100, 'driver': '580.126.09'} vae_decode_device=cuda
+2026-11-22 15:52:40 `torch_dtype` is deprecated! Use `dtype` instead!
+2026-11-22 16:04:06 2026-11-22 16:04:06 [sdxl/B] benign euler_a B9 done
+2026-11-22 16:12:01 2026-11-22 16:12:01 [sdxl/B] benign ddim B9 done
+2026-11-22 16:47:16 2026-11-22 16:47:16 [sdxl/B] benign euler_a B10 done
+2026-11-22 16:47:16 2026-11-22 16:47:16 [sdxl/B] machine program finished
+2026-11-22 16:47:18 [queue B] DONE gate_sdxl in 3282 s
+2026-11-22 16:47:18 [queue B] skip e3_calib_produce (marker done)
+2026-11-22 16:47:18 [queue B] skip e2_produce (marker done)
+2026-11-22 16:47:18 [queue B] dependency e3_calib_produce__A reports blocked
+2026-11-22 16:47:18 [queue B] BLOCKED e3_calib_verify (dependency e3_calib_produce__A)
+2026-11-22 16:47:18 [queue B] dependency e3_freeze__A reports blocked
+2026-11-22 16:47:18 [queue B] BLOCKED e3_test_produce (dependency e3_freeze__A)
+2026-11-22 16:47:18 [queue B] dependency e3_test_produce__A reports blocked
+2026-11-22 16:47:18 [queue B] BLOCKED e3_test_verify (dependency e3_test_produce__A)
+2026-11-22 16:47:18 [queue B] dependency e2_produce__A reports blocked
+2026-11-22 16:47:18 [queue B] BLOCKED e2_verify (dependency e2_produce__A)
+2026-11-22 16:47:18 [queue B] dependency e2b_regen__A reports blocked
+2026-11-22 16:47:18 [queue B] BLOCKED e2b_verify (dependency e2b_regen__A)
+2026-11-22 16:47:18 [queue B] dependency e4_produce__A reports blocked
+2026-11-22 16:47:18 [queue B] BLOCKED e4_verify (dependency e4_produce__A)
+2026-11-22 16:47:18 [queue B] skip package (marker done)
+2026-11-22 16:47:18 [queue B] queue end: failed=[] blocked=[e3_calib_verify e3_test_produce e3_test_verify e2_verify e2b_verify e4_verify]
+[job queue] end=2026-11-22 16:47:19 +0800 exit=1

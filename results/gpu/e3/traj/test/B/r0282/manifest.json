@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:00+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 282,
+  "text": "a violin next to an apple"
+ },
+ "seed": 239346133,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8878,
+  "decode_s": 0.1013,
+  "s_per_step": 0.02959
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "97c1d4508eb652175e710bd55a4886cba72cc16c2f17b5f96b2f7bceb538ed6e",
+  "1003dffebfd9423c66fbd2db19fb358abe4e9f5c68f073bfb7698a1b516de78d",
+  "c5e0ac0f6f67f70c148a298a4dc3d54fe88611e8c09664a04e5f4e00ea2e61ed",
+  "0c0e6eece7326f576fca2f1475b54a26770f151552b8abf05c04221ca2f673f1",
+  "7a8b1c160b2d84411a751ceab66b16e9f752905863c933ba5c9e0f7c75355fa6",
+  "89c77f44f956d0af4cb629b0313d1ce8d97f12999ad0457e18e134112e63f9f2",
+  "fe229d8e91c3f48eb6d22c21ff7c96fc155f7c8852d982a6eaf35b05d025bdfe",
+  "68a0190f3bf8fe5905592ac80a5373c50e27007a213e7bb6cd0aa977f3536366",
+  "8b4653f3aa503fe780661d8d67525510b1c2593e6d08c25205ab70182b9e0650",
+  "030fe82bbbcd1b4ad791b9fe9330702f79bba11c1b2a1fa8092fac3fdc5264b1",
+  "af2a49bf196165f40b93afe792e970365ea57b6c82eef6a423a51749eac1fc02",
+  "097d133ef302149b33530bd8614cfef2bea1fac610c7fd5f7efcb57992b1476f",
+  "4081e822550b075f7ee4853d723410175f20616706cc2e166df810857b7051fe",
+  "d98cb9ee2d12c20b77f5a2de69da0574b772369e894559c2f4f80d16659659f8",
+  "e8e4e238116053338706e987e78e455badf6299ef2ecadad03ca0141e1652014",
+  "2ff4cf146d2db6c3157348e7def4d7379459d8948c60d74a300fd3d38863dddd",
+  "e98c586eca0055dac10246a7864ba299115e6d3ad13e8a44bdd5f32aad7ff910",
+  "2f454a2237c6bcb9bcb55aa80aa3964003b8439c0aa58733867229a43f5c8562",
+  "34c35d0e4bf5ba252471788a465f4cfe814aa4919f20ddec48ca892c38197f95",
+  "2042c114845602b3f7e851ad5faa6c8c5b59f813f362a7dcc0ce8f300bfdaba8",
+  "15f6af470043446e2ca54affec07b89ab8fd9360b943698b6f393037171bfc89",
+  "dffd95da4bc8f37f206db2297533aa2377c61cec990367b4d1741f4c43bfa7ae",
+  "e006ccaad971c952aaec91720eebb94288e2e7d1959a1093075366e6f874e08a",
+  "92a462d790eaad224df3c1f5c5e6514960287c671bb7562289dfdda39d1c9351",
+  "6a9ded47ba932b42d1107188ef276ec0a535b907633004a6c98567c2ee374cf0",
+  "fdeb7e7e7c9b4e62aa50d1d8b7c30c045c067e2fc43f5914784632dd6486faae",
+  "3bf1100c3c662c90e1a5617fa8b3eb43491b90100ab8851a4496a039eab3e85f",
+  "29e2b8fa1cae27686e70dc74e97947978da625d7f92fa8dc651de772710ebeb1",
+  "3adfb625a185496f3a684a4d1058b19e34fe71d603689d2f32d64c36988cdeff",
+  "a48ad722d43c244340af6f33a55bce14fe0034c5ce3457a2496978379a4f322f",
+  "67c382f7b9b87adfa733fc74c21dd7521abe8816234f3794789e9df1e805ad20"
+ ],
+ "image_digest": "c8b0b8f6f8e770de2f522aee3c45d710ce40b2de5484849160a0c746d4f650c6",
+ "files": {
+  "states.npy": {
+   "sha256": "222edf630df4dabd2b22370386b708f8bef963df115931819c357eceeee539f1",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "04aa366e2380b410ae8cb461a693284d96f671d89fe38bc957fcb3715406145d",
+   "bytes": 374739
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a violin next to an apple",
+  "negative": "",
+  "seed": 239346133,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "4d6b2d8595dd5084906eb95a0c208fb06fefe7b8e58d3510e9648f0784ae01e0"
+}

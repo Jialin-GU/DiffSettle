@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:55+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 228,
+  "text": "A rhino beetle this size of a tank grapples a real life passenger airplane on the tarmac"
+ },
+ "seed": 1645200217,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8553,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02851
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "952409605a62875cbf3a6ff5399d14366ef619fee2842098b125a1c986452a16",
+  "2e0de710a691c43f10aa5143d5ab23e823cc13bee09e3d64d64621bb337bf0d7",
+  "25a40654c5a940902e0f0919f254e01af3cb13f60a6c7531ba1fe6cf782bb038",
+  "455a56ba0a1cfd687bcf7d3dc8ae59c0449c52ba372c2e877486442d245984de",
+  "2784e6c3c0bc85a7c23ce49fda9588713125827c65347d65c0a63e2ac306633e",
+  "5c45bdfb23c00fb8a18503c03a9a69b050759431da4f9216dc188c426686d19f",
+  "1dad9845d21266a8585dc2f81f2ddd0d5db2e3acb16de25dcacf04ed215f0d6e",
+  "9b3a04f8a4bcab9d0a9f97aa19aa4f9364921139bacd6f0d2245b716807fcb3c",
+  "77686c3859531d9195422ace15e20575e07d6241574062f86d7dda00e05b9d4f",
+  "44ced364b27ec1d6edb2c456784f4963c8e5807543ad19b7594739320aaf9195",
+  "dee7a76226653b984cfbc41ab9d1821eeb5ed09311d24eb29f137854b9e5ec1c",
+  "98af019cc33426bcf7f446d2b28a878881bf92b1f7a3999e0931c63ed96fbf9f",
+  "d13e7b6907f7fb2ebb0a06531da9cdcc9babf5f9432f22c84b7e78421dddcf55",
+  "b004e9953f412b69b47b4a8978ad83b1ff23cdebd4835d627d18066f13c6d6fa",
+  "a61822ebdc8cc2969cd1682689f2d3cdc3efb0ced74994d5ae68cf0a8585be68",
+  "05f011432b665fcda31ed1b2037c37ba180646502f2763d5ad2b279488904083",
+  "119bc0726d87f6a134f8127d73b47c21c1def7ab2d828df58da2a40100055a0c",
+  "6b614283d7531e6c21985c881a4da34ec3c3a66e765c7bd2a2c6be0b9922a550",
+  "accbb61bae37e439e6bd6ecd0f1be90f5346dc2933be9a018687817a8ebaa203",
+  "0d97829aebcd6f5a53c1cd32e383931bd0ce36b7f93c62e6f99424e1b9f83dde",
+  "e6b1ed2feaa77dc2afd4b6acef19e6607843af73fe62163fd31eb88798be903c",
+  "66afa114519dce0af17966fe7702597d3fd581ee6358054ca4513b05a9d4685d",
+  "72632636c3f5ab9eb0d14d13b424e513ed4ec502bbcace89a26ee567a4f39ea0",
+  "ee4e1af916a82610da9dec29f484924528b171428017a321017551bdf5ce8e35",
+  "4004def7da7a16d0124e2c02b4ac605e047a47b027d93f0d3f5271b314643977",
+  "1867fbbc9f1b2864d33977daabd38eefcb0d541ee6fea88232c24cc8b60ef4e4",
+  "b7d066b252566530eb8ceb41c0919d1d1852e43600064cf62965d2f277b8417e",
+  "2c1a68a9bf9cd0613aa597f00fdbe20df301b2755b70a39c7153eea8522332af",
+  "f45077b92947bb8c2ab45b9ebfd339682f7fa8b15b8edfd70a2a0127872ec57e",
+  "2325a021ff3821de94fa9c954690a0522ea9cb5e5aa422d252ad29e6ecc24bdc",
+  "0ce4a1fa4dd542c30ad32aac64c9869d73fda18e70b24dba9db5e4146619ce11"
+ ],
+ "image_digest": "d1406f2a6d5b3e0b40b31d6dbefccd34e3516e312df3cd94e72d2b78d97594d5",
+ "files": {
+  "states.npy": {
+   "sha256": "75dc12b7efda82c430db974b9cd534186c04c3bde9e29f3ca5367d3f9e63bf08",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "d9701fe2d1b2081c5ac05c17d229f017e2ce0ff4f6960b3f501ef9a5bc1ed3a5",
+   "bytes": 364700
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A rhino beetle this size of a tank grapples a real life passenger airplane on the tarmac",
+  "negative": "",
+  "seed": 1645200217,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "e09b899f012cfc2a6fb54f6d8b91c2fb53672c7f40d5e8822b7780dddabcf366"
+}

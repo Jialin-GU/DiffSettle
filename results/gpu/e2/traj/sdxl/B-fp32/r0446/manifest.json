@@ -1,0 +1,173 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T13:23:38+0800",
+ "experiment": "e2",
+ "role": "honest",
+ "split": null,
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sdxl",
+  "repo": "stabilityai/stable-diffusion-xl-base-1.0",
+  "rev": "462165984030d82259a11f4367a4eed129e94a7b",
+  "variant": "fp16",
+  "mode": "real",
+  "stand_in": false,
+  "label": "stabilityai/stable-diffusion-xl-base-1.0@462165984030d82259a11f4367a4eed129e94a7b",
+  "res": 1024,
+  "steps": 30,
+  "cfg": 5.0,
+  "latent_scale": 0.13025
+ },
+ "config": {
+  "name": "B-fp32",
+  "settings": {
+   "dtype": "float32",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float32",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 446,
+  "text": "world's best brother t-shirt"
+ },
+ "seed": 2800410524,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 5.0,
+ "shape": [
+  1,
+  4,
+  128,
+  128
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "timing": {
+  "generate_s": 20.822,
+  "decode_s": 0.4057,
+  "s_per_step": 0.69407
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  128,
+  128
+ ],
+ "finite": true,
+ "state_digests": [
+  "04acd247f8a66ae3b22272631f1ad224d7832249801228e571ae9b25e27cab96",
+  "6c95175e101d129c3e2e5e05520ea311e4cb0490fef9aa1c9699766c1b026d8a",
+  "9fff181fc3aaa9f5fb4b3f3b04f5c04b02725f8bc57d9664c4802a712369a480",
+  "dfd9a9ac300844d6d75a91c825581715eb0bd08611e464b1efcd9fec09db89ce",
+  "18d7b354ade06a4619596514e26fdf840182e89c7cd38ab7b8def4030dabd054",
+  "108a41b1d40f7620e4bc29d2792ea4edaa3a73db1bb2bdc771103274b262ab62",
+  "99c185b3b79e8fe02792fe71a70af8811c9827a483f47f50631992a29421e24f",
+  "51a2b2c361cbdafd4de2a2474121b9ac64097086f129914a2ca6ae362da16379",
+  "aa1c2643e4c9c8f9ccb4e8c7e90795f31b13a0d87bbda4b40935c0dc6082a2d7",
+  "b8e5c21bbe26d7ed33a8cea959f4e0e4fd95042994223c8ffc84b5ae0f3caf56",
+  "de69e6c03998f5a4cf55967cd689e68927d378ad03bee1057b2fa2761bab0e4f",
+  "1a9a8017614cedbc8ad1bb166ac7e7d8f2b4849d85ff65752e9c16f20d2e6faf",
+  "a575f6c458fa0c7361cf212034e7ad7c8c22617a5d960002c6acba2924feac7a",
+  "750b20029f3801bc5268c676f3cec4a1b3fd86e9e04c18bdbdd2d4101ee141c5",
+  "77dd9dc8bcef17f1e40ef7211bb3c5749f211155f3df7806efd92aae18eae345",
+  "f443b8d36dce13d4b082e713f814526b5889313b0115595ea2e8217a1ba74b95",
+  "618de1312b313930c5f891feb053efb6fa7544b27e8edaef0d70440ad92b2acf",
+  "49929779b07a2872c60d22f6d67d408027049800f6ec06653a1fb6938a2fb35a",
+  "9d115dfd591d6cba5f107dff707affbbf21b9d011f51869326e039084f8a9fa5",
+  "fd1dc9833f3e558da83077c7b9cab3566111e4a6ccd80e5ab94d32c6bc51a140",
+  "a2b54ea14e984938e979432555576ba7f4a0076df2ceeb891597d85a73203a81",
+  "5d8b2f60c6f556bae6ea7e3ff0451576bc78577cd84d3755279e7f557b10eeab",
+  "ddae87618aca70e62c30b5a7de38b67d5e657075a970cfd52f6aab5bc269e044",
+  "5449cddcb2bab8680ef9d0aa6481533642ccf1069a6e78830374b45ba623e590",
+  "6fe519d8007777f7ad0fc45e510a7003fcf316cda5db86dbb3016a0bdfda8641",
+  "f56f717e56f80e6fb8fc08a3683ba7f810f9f55059da2e50e4927c0c829d5906",
+  "d981187b3c6915c4e147e444242f0f326b66d053a4a7c2cadae7f0986072a566",
+  "0a82795a9ae9483138bd7198a025820b26bf35f4c3ff0b3b891529a6558a01f0",
+  "099a885973d69991235c80fb225dbeae525c33d56cff78d62f357741c26ef24f",
+  "724c0a01de705e42013755f51c3a2a3d715fc3638fe5126e25c99718ec051dcf",
+  "58a6ad7170598a0c606bc29fe6dc0600f47e1d6ddd93478335e7285eb4d4caee"
+ ],
+ "image_digest": "49eeaed9abf0bcec32ad9547338e108dc2172c6cd07181417d10693aad2dd69b",
+ "files": {
+  "states.npy": {
+   "sha256": "8f8cad2aa8df76e9d5657d330f15229a5a0336704bd9b79ec72e6afbad18fa43",
+   "bytes": 8126592
+  },
+  "image.png": {
+   "sha256": "ac4003c56d4e8d3b665d7f5187644eafa8d9b80d5c9a3b30ee3a144c57ed6e4a",
+   "bytes": 1314388
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stabilityai/stable-diffusion-xl-base-1.0@462165984030d82259a11f4367a4eed129e94a7b",
+  "unet_variant": "fp16",
+  "prompt": "world's best brother t-shirt",
+  "negative": "",
+  "seed": 2800410524,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 5.0,
+  "shape": [
+   1,
+   4,
+   128,
+   128
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "290b6c5f38245b4b5a36c3edeea22530b88231772adefc618ad99b678fada1b7"
+}

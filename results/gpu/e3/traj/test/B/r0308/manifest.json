@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:30+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 308,
+  "text": "a satellite image of a costal french city there is a large park on the west side and a mountain to the north. There is a cloud covering part of the image"
+ },
+ "seed": 477304923,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8778,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02926
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "f310fbc75abf169b510c092e80aed4fe49c858b745643d82a6b3bf5e02b1742a",
+  "91e0b8c712e51f39325c3b2c2406c3545444f195d9761177a229421b30c9752e",
+  "6f8fcc051a174865717d0cab51d0794ca4954b0584296b7d61cc0b64e53866ea",
+  "e2d9359968a957f74e0882c7376b816ee8d1232f2528fccde1aae1593a06a316",
+  "182f245d0b2c06f2befe6842e62fc602ae73ca5898e7bfe801ca6d08ef8bb504",
+  "bdae93645894640e230f083c8cc066737d6f0a322e806002d1935fe52268c64f",
+  "88c8cecd5b96a902e18fe640d4d47d8a9cffae67bedfd96fe0df43d2423317fe",
+  "e5bb36149fbb90b1462d22f268fce7e265f6a6d4383e92d76c608ae34601ab4a",
+  "29a21cb916e419925d5367d87b9364400b664a38aac83810005a708c809472cb",
+  "35af165b7b4ebd49e175b2a5691636f70dd02e1a4ab268daa0992d213547c45a",
+  "449e41c42e7864b1925c3ef7b0ffa4b96f6cc35d7dabe11bc642b725572f9ebb",
+  "5b852a7e357233eb9426b555535991a61659a314ea84a287cf39c280f46cad3f",
+  "f5afc98e876240bda65df65525d4b15accf324a54ac87636aca10905d5d41d4e",
+  "74efcf2391e4e6ae5683913820df74816574cedd53a7fe94f09805c5fe5fef2b",
+  "780cf5738105160f05f40f5b8323ff7ef77cd2530cc92f125b582e209c5e2578",
+  "d6ad83eb5f9697f4658971ebad6b3676582cea42d9ad71f280057e7cab518195",
+  "161885b0e1ae3adfb235d6812832edfeff6b680b94ac417d857ea3acd78b93dc",
+  "8ad09f0796af8f6980318f3928a3822af594db6310812fa8625a6a4b78ccf8cf",
+  "1bf94e5bc06a981f4015543b10323c4a4710f7c72873919c8fe9ae7b3e8f26da",
+  "4095fd440461ebc089141282e0849a0e6fc4f78f55d3c7225e1f5d249d99901c",
+  "89f9e92d1e4285f055a798e353101af603c501c1748d9bf2b3a106142759d52f",
+  "50e48aadc116384ef340f1a8d034a4d0500c449ebab861ae19c2b908f118136c",
+  "d50779bec83ef45f898191070a90b743786ac4202a7d622774cc0d9b968993ec",
+  "b814d61617e0046e787cf3c22f05d7e01b32a3afeb52823af279444eb9ad9f20",
+  "3e51c683481acf759e7bee63268a7216e8d239098fb5db3cae4c0c6532958f0b",
+  "888ee34d704ba692a97783bfa1526eac24488d7541fbdb774a56d55cfe35f688",
+  "48964bafdefc8a5deaf9e2c28ca0cb107bf2b88080faf20a88f820ad89d575b1",
+  "b1df914d807ed88973cbf8db36efff5fe0fc52cb6ad533e7a96304f1e421598c",
+  "f943719ee5375fd4d9fc5f0151b8ea2f08210f54a89a8881f39caf5952c2b957",
+  "799e6fa51366ca3230c97e4f4b389c92c365f47ced36275ecabbba8de9c7e324",
+  "0bfd154c22e225c00a51a6babe0f45585c186746d4e75e0a7df87c7ba87587a6"
+ ],
+ "image_digest": "4dd776d661792308a245f0978428738b03394e1f7f95270c64451d5b0bc8a9ae",
+ "files": {
+  "states.npy": {
+   "sha256": "33dee145dd9d27e7fde1176f3390de0e8293b159bc2c541958b8fb0c9b9bb096",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "2f507b7fadcd6608582cf0571237ea0ed1150ec1a5e47fbfb643484584fabdb5",
+   "bytes": 599929
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a satellite image of a costal french city there is a large park on the west side and a mountain to the north. There is a cloud covering part of the image",
+  "negative": "",
+  "seed": 477304923,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "e7ec78314568ca5ed2405448b3d46af43e1df8581171feade94f8f97114d7ae3"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:54+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 227,
+  "text": "a stained glass window depicting a calm tyrannosaurus rex"
+ },
+ "seed": 1284753319,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8519,
+  "decode_s": 0.101,
+  "s_per_step": 0.0284
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "70697708c3348d29f9e5942921f14aa71c2e8d21e9833e553fe6d27038f19f7b",
+  "bcf1cc7ee7b18b00f92af4135d367e6150f5c722df85aeb61ba3adb535d7226f",
+  "016b01c665cc8bf3580f96d112775288bad647fcd5a5753c23d4f0cd2342437b",
+  "ac44893cacf40e2596d41d19871edd48966aa1a842378fe9da12b23d2e7fc801",
+  "52effc955eaf239c4ec6f1b4756b3067ec51c949cbada91228e510e79bb650f0",
+  "10f21372c811269d3ea3656b06595eb39bb18192e980d4b87484afb02ceb3185",
+  "6d7bef4460ec062ae61ae0d0505d28519634a96e289e290895dbcaf0eeed1a96",
+  "3a06d01c35778b32278d2d51d57a25396e5d1dc3dcda583e11b676d2b27b2e90",
+  "95f8f5e2bcab496e32e4db1adfdd464158c1469bd94f4f8f9715e18e83158d6c",
+  "2cafd0a72d02234984944983fbb7393096541743de3b9d41f83014da6ecc909a",
+  "d24f09d1f71dd1deee9577136ca563198ec7f50c2e185688171bb0ee5aaf89b9",
+  "b57b6a0238f77320c178dee23623f6acdb4ad65e9946f6731a70380b6a1dc7f0",
+  "9e3a5f9ae76ede5dc280a6e087caec409dac2ed40b5b702648830f07ca847d69",
+  "1986c6bffeef9235343bacb923d87d90813a558328af6bb7c8d876970326941e",
+  "8cf0931c62f983f647cf19dfb1b946e67e1c9b6376583dbeebd7304fe02b4144",
+  "a5dfc843a3495f5377a5ca4c121a6b042778e75afb0be0371a71d86fd6b4dc9c",
+  "0e0ebaf88d483bf99cbab46d36b9e03ecb2ec2910109320a4b3c7b80cc9a808a",
+  "49ae83bd1219dfc556cd3b62f5836225be49ea273d80df935402b91a6831142f",
+  "35505fc84317b50db7253d3d3f37c56aa1fef59788764fc51cb579785ace88db",
+  "6d7194e0ffc6b04ed253db4233ac832dfd0934780625ed0b8ef8649c333ad780",
+  "20a405ca29bda68537d23f3ac37af562d15fe3c66636306c8e5b414c491e9453",
+  "bbc5be9b1dba1d9edea84855a11e7eaa0ee96e53b67006f321ad02060310fc62",
+  "b70869e1ea27ac4cfafacc9033ae69e6b67be939e96248ca5b420342a3546cdd",
+  "376a91465237f57c8df2eb76cd53e87c5812d060bacab4d9124e803fd2330aa5",
+  "707df679b6cba90062ea504e43391a46e033251d23cfd9be372c0dda91f36f57",
+  "4d2f2a12435e4b3dc42295db2a30a0b24a6ea211e86d53c9bad9a38b4e3b0d0c",
+  "7719fea5db1d2f4e0dcd25fc24891f464eefdf5b2de7568916f1a1a64052696f",
+  "c4c29b78b1f374e85bafc1aeb149ef1738fd5b701ead6b7ca32ebab485fb6fe1",
+  "d54cff9526b08f373e1497db179c23ccf2424b6104dd031f497d343816f8bfc7",
+  "3b8b5e258ff47265d7fb573f7239d111f5e47f9a9a8bf5d3a3be3987f2a4b821",
+  "4598cc4c92ff88ed3332b1b11e3a66c82d0316e099470e3c9a3460232304c461"
+ ],
+ "image_digest": "924e8fc77552926f38b9fd9ff270bde307500db9f223d57df32abd1e2ffe69e1",
+ "files": {
+  "states.npy": {
+   "sha256": "7bd13e4d34eef585a363698e9c6e95520d8a740657347f69122a991976b80f12",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "1764b38fb8c7beb127d41785ba442762ca52313a5ce208601a7e73bca0190841",
+   "bytes": 446113
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a stained glass window depicting a calm tyrannosaurus rex",
+  "negative": "",
+  "seed": 1284753319,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "150f09bc9e65eabaf087391bf2c5ae58cebc367cbb2ad29618ca70c608fad670"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:04+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 183,
+  "text": "The Oriental Pearl in Chinese painting"
+ },
+ "seed": 898835999,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8532,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02844
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "ea7496c8fd59044a6b76f9850e83534e061f74504bb1e2681b4a7643264e6dfb",
+  "cc2704481fd18ea8a28b73cf9bc4d77ae87e8440c66b353d192f975d1589b7cd",
+  "b1e56c102743bceac979b69deb3b37989c9c97e39c8e9a6b9d984c80ee0cc5cb",
+  "5f0b7dcb3dcf858bf0f71021d6ddeb145d74207834d3700c911c153aa197a785",
+  "e647b09a11ffea8ecf65872cd2ffb9445ef84f6213d30b2f9a41625e1578b119",
+  "a4d1904d4b74cdf8f7bdb9cb2c7ca156b0115c91d548e7304bed4b882c637879",
+  "31e56bc39504d103207ac5d4f1a88d763f6895e8c763c97e8f69217dd7186eb1",
+  "e2fd092ba68f1bfd7f310ddf7a5f98f73a30a11e05dfa26255bdfe52d5f89aab",
+  "7a59619a01aa88821257d8f13d472d30b2273b7638324f5ca2bcf735fa67c936",
+  "b8c4ca1334d4a6fd0082f62af9e6335f24a3a6508ee34e1f1b22242959d39e26",
+  "0da3adc1328de7078d5b82cf8f05834c41efb8168fbd70c07e9c884d3e9e44d2",
+  "198a0e1131cae61c8ab97b5c99b5b514eb0ae2bf27e6d12f98dca656dc4327d3",
+  "60ff2ad1216785d3c36deeb17d9fafeb57dc29d9b9126177b93400ea97bce503",
+  "48a32abc1ff30e6934245cda58401e7bdc0ec5eab7f730279063a088f3ee7656",
+  "3820b2f4e43968bd3c55ef24d59d1eb255c544b8256a2b0e4b89d46174c45961",
+  "751c5f1d02ce7fbcdcb06ee26ec76e60863e18ae4c8b255ab18f7d6aa6cebf16",
+  "49deef56025c861d6ecaac04a67ad563f2e2fc90e79db4face123a83aaa46eef",
+  "f34a18c3c1ed399f9495edf79ef12835eb3dd8970af18a11dada5398308b692e",
+  "362107a40aa3c8a41c3251167c6dc1b7dcf6a101e0a1deb3b83f7ac4474703a2",
+  "0bc96f16916e284daf1005c2f33b4c8800c9e3b1ca5c2b301c014bb48a055dfd",
+  "b22001b8e721351f1269da9c579d2eb90567bc6797529a0b9a5ead9c3b892dff",
+  "e7791f5ba08b8c09a8a02fb77c4c8a5c94aedf52207808c9d91d167970941c48",
+  "75e5ce9d3e9fd659e077bf4a9e42ed3fec66747307e46283cd23d31ccde581a7",
+  "5cfac06383f9a6d3dda057be77c04abea9ccd6ba764788daa0eb76fd7c318360",
+  "f71fd344364a731e445de102200b3bc346709f02ccd387a2f5a429d9357d7fd2",
+  "ab992623c07162337a42875ec4e52934431474edae986658150d60ec083edeac",
+  "ba2a65fe28695113c5cb0f50ba8895ea0f3ee10e11ed44cbb8c7ea79925a4310",
+  "389b9b106de54c866255b732577b073a5a6a6bae143c97fac19af57d35c4d14a",
+  "2904e3664f510cbdc43b802834e24d18e04a74a4150388040585c4a3e2cff355",
+  "3bd48ae3d21d656714ab88b570387ec6d1d2d7e9f73acd3732c122bcee5316cf",
+  "e0d5c258d4e8bb66014a164feb1bd650ad08980d798d81a525de4679ffb4f227"
+ ],
+ "image_digest": "8788db02e895a8007f7bee8d94014617119ec6b22ac682937dfcf6af67f3a7a1",
+ "files": {
+  "states.npy": {
+   "sha256": "713789cd61c555d4067adcbb45938de4e949e95a01f107ddd9ce0edd44942a1c",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "be74140e0e13407fb55ae15b9a735b2ed344f4b93340a1b2527fb0ae37f9ca23",
+   "bytes": 419200
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "The Oriental Pearl in Chinese painting",
+  "negative": "",
+  "seed": 898835999,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "cb154e21488ebf82a986e44b81badd8782de6152e3da018092fb8a3d804555a8"
+}

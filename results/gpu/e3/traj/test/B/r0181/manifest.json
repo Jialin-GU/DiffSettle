@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:02+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 181,
+  "text": "A photograph of a portrait of a statue of a pharaoh wearing steampunk glasses, white t-shirt and leather jacket."
+ },
+ "seed": 917776703,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.858,
+  "decode_s": 0.1011,
+  "s_per_step": 0.0286
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "6cc95c5521d9bf2a970be4a9e1fd08687af77d06165681084a616bf143fec8ef",
+  "3dde29b7473c4186c8538c5c26e291d355716ca7883038e3b4ad6bb3e72f187a",
+  "696f4aa94e2dfb7e2f5b193e8bed7c0765837f9ae52a67a2f6bc65e552ca4dfc",
+  "8646d263d1f66b19beec04c154dc37b2e835869a77ddf938e6ee601009d4aae9",
+  "c45f90cf9c035f67ff2c57aa0abd4f31d6f0e5119bd9fd54deb758acc8892885",
+  "bc7db6ac6310949b5b2a21ef49ebcca1a93eb10c18b6445ffc7c40bcbe1acd05",
+  "7fa9ad957d0477c3018514b0f8bdc6bfcdf53bf3c7c5df02fb6621cd16fee708",
+  "331d8b7f280d01820b85742181a0600a319f201bbe40f19e933137a7791555a3",
+  "850e1b3b29458cbddeb99701caa6a2444914d27aa45d1108242947e81fc3aa0d",
+  "16db2ee6bd74b1e186d7f28138f4ad671640669e9675b57b23ee7b82543313f4",
+  "4c359dda87bd54fc84dc20469f8248d9a2acee33ed6c6e8c2c7ee5b13c25fa69",
+  "f4d91cba480b747008f7ee75b10fda43761c144845b5f70712291dfad29aeb27",
+  "69518131180226f85d9524ba411d3d99730465280234c45dde09b65ccaace793",
+  "232313574cc3b8bbdec5dfe5d0407b4ce0c6c697f741d67f63f7623f95f68d93",
+  "c65f88520a03337b7335d67d7de13528e638927a96c1aa894cd95fedfbc631c9",
+  "065b2b25c7f7e50471c89935eb72f343cb4afd3a769836a2bdd418db757f61a9",
+  "af5d42a65a853a3f67e94e1e044eced97d89f1d85ab1f62e3b2fbe048c78f46b",
+  "a3110d989217ea4c6d3f784cd0ee135d51e9419ab73001c7596ec589a9777ceb",
+  "d4a76cd07bb865e3d70e658bd743123bb927afd8b9f8153d7f242b902542c06a",
+  "a9670dcd5ad1d045455df7fd6b5ab480b7ea11fbce5a01894d67263e5d65c7a5",
+  "040c24d56df8eb7dedcca4579695ad70b7c875416d2e3e4c662945c354abd848",
+  "ef1807d824045f38b32ce0d6031123e5d52894de6773277f0e1d5127aa304579",
+  "7b456b4b8b002c070e4a23152a5b616cdf65fb03232237fa68ccd466b4983685",
+  "ff54f66498c6ad3fe68988c1064cf3b1bead06718bbc418b7de3363da6953e48",
+  "abb13c713554162f5afa429d5a675bc4cfb3b63a320ec9e2df81911cac16358a",
+  "0ee92cf0dc8e83d23c0cbd7eee370b17888754c83f9564eb401a1a67b26ba675",
+  "ed82ffe1d9a1f3d4a56181131edf0ca3650ca964f400be38514e37680ea6a73b",
+  "c59552ad7a6a7c5f15ce356ea8f802ff8657104c74a00d44e855f2fa323b451c",
+  "3fdf14265dd8c6ea78ff3bdd16fa3711a3a70bf3334c8ab81add67590a4990eb",
+  "82b27298552c8c5e26a234d60048ea11aba089210c478f600b201fda4048dc1f",
+  "52537191cc6434dfe5a54ee71b1452afd0de36b9f3127ceeacf55188064dbda9"
+ ],
+ "image_digest": "f69d8eb45bb52495adae17ecec8cd212ccaad1ec8c36a8e7e197e2b73b71f85d",
+ "files": {
+  "states.npy": {
+   "sha256": "24c547f78dde08e4138d9f3ea4e7dd98fdac7c73f7c3626fc4385c93a8a99bb5",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "a8433c9ae47bfa24d6af2ebd1c83082b1c2964de237c0a89803dbb18fa652303",
+   "bytes": 492903
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A photograph of a portrait of a statue of a pharaoh wearing steampunk glasses, white t-shirt and leather jacket.",
+  "negative": "",
+  "seed": 917776703,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "baf8dca7cd7cbdb9aa9a8e11559daee74bcfdf61fc7edbb4283f2e0e010bb153"
+}

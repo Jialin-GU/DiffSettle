@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:16+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 267,
+  "text": "a whale breaching near a mountain"
+ },
+ "seed": 2942270891,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8625,
+  "decode_s": 0.0616,
+  "s_per_step": 0.02875
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "6f0f3e0d0568e84a9205c9ffe9327ae2d4c33f5bcd95c6629894d3131b627f06",
+  "2557b126878b50e2f35ddd19896909a7fb22860654bdef14eecde2e6ff71f918",
+  "293c0d0be692d52f51171ccb0085cba591736f323748c6608f1775ff687e27ec",
+  "6ac60b5f7ce03ededf58417cc58e661cabd0155a94ce227c0ae7aca58903958d",
+  "be3754209d2aff1d4f025df7dba541013eb81bd6723eeada443db8d00b84012b",
+  "e46add7c05c1cb994279afc2918f4798919723d794f47b5ae144868ef6d82bde",
+  "8a9b4dca5bd885640ef4002b74637310d2652bca8b8c03fe7f588514f735d7d8",
+  "2b9c64689d9eb1c2f168987baf48da9502be977174c03781cf337339282a4e9f",
+  "e96596a06434d3ea2d0d0f8c3791f8ae1ffd5f3e0bf6f86ba88a068bdfe94553",
+  "b2ebdcce6aecc6a371280d452330b3163048348fabe08a6c123905da0095b4dc",
+  "8d225b35b766c609d9b4cf0cf6c633b7b36ca2791c48d2fb2f544158d1e9f9a2",
+  "e5b53ca8e3b0a24cbeb8946d05fa68790193936bf5adc967e36c0e3183549ee1",
+  "8885d5b2c8bfba153c3e0923ebad2315ee49cda9ce14e2455de71e149a321442",
+  "44a90aad2ee513f62e6b61f80370a27dfd4cf803be04c2632c2341f867066d9c",
+  "4321ea27d38d06f3d24201df63f4f8bef92a1c62f894233d80adee1dabbccba8",
+  "fab24872aa5fb04a3462470480b7a169516d39f9e14b3e6e0b06a1b286bbcfc3",
+  "a897f59577d27b84b8a643339fbb22f9a064a68a2b5ccb953512e347f636ae54",
+  "57b09b8b77605a8bc716baec3b5c3267a565b34f51eca8ec92084510c64ce31b",
+  "90865e4645042bccf1c383cd8a0d5e3544fde038a08263412866c711e46dd6c9",
+  "5f621f0512632f3b008c34d0adf015765cbd9c4af712f5623060f660555f4186",
+  "07357280651011aa20099875a710dec72077d5933c83796a17146e9b250a2dd3",
+  "315889ce1ee8853132db075f67fd64f011d5dba9a4688aa8c0cb5ea81ce6a748",
+  "74b8657a04d63bc07b80bba4fe980eb53dc860bdb7ef5082d0a19d90e4df9630",
+  "6f2bd0564a571bd84907dd77bd19ea67744241a62c080973c1f5f27694b2c112",
+  "3b9d29c147dd372264eb17a6207bf680354a2366af3f1f64e642b5a5bed6ea5e",
+  "66dbe2b520ee5f248dd9f16699488d409986069fc72bfbf363ebce9b5216f5bf",
+  "1b0cd8198589afe8e0f645d954d1064c2355e2b5f40b19cfd38c6e748a557e2e",
+  "0e80992c3a3123f6d80d2f52c4b1d4bc9190746290c316235c6d0b4a876fad6e",
+  "f96b4b24788eef5ba441233cfb23d99dd59bc04bf1059b671feadcb9765fb3b1",
+  "fcd831848c478828e2b305de95cc9622789e7e19a31fac6c4267304ebbb037a1",
+  "feb71b80c58466886662bef74f9a91f2fb5d4777aba883ae9f560708b653faa0"
+ ],
+ "image_digest": "c81e3cc76058dc532347e89f8a691f68c95546abb833c981d8bf52428d2deb99",
+ "files": {
+  "states.npy": {
+   "sha256": "bd6b09a1d1fdf81daa3b0536089bffbcdd08f51c1e4c4a9941da9beef65fea0e",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "46b3504622e63bd3915dc2934e31f807259fe4be0aff8a7d28d3ad39c420d8ee",
+   "bytes": 446833
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a whale breaching near a mountain",
+  "negative": "",
+  "seed": 2942270891,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "95c6248d41e37c06275f7d9f5fb9c81da699a5c119394ba8686078d72fbb8243"
+}

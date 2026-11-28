@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T13:17:01+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "calib",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 125,
+  "text": "a Saint Bernard standing up with its paws in the air. A young girl is seated on the dog's shoulders."
+ },
+ "seed": 495744275,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": null,
+ "timing": {
+  "generate_s": 0.8319,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02773
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "8e472216172b3f65391f223e53364d502e359ac52a44641e7b8cf224e973d4f4",
+  "a8be7f39bf717007af56293ce5f1a493ff16b42fc740f9c6ee8fdfd22211bf96",
+  "2da8b42836bd7d9cc83812fb5a3f728138d1d5045c4d3399d1c23e7188d829ac",
+  "fe8087e2ee97cc0d0f1ca616411552ccd2bfc54ebf699e8b9c02b961347fbe0f",
+  "612ea09e86f993dd1519234b1150eaa5049eb1abeb90f04b86d0580240b0ef43",
+  "351dda65f604167caaeb723a7bff639421da48454392f9f2f03291e99a38101e",
+  "2e69e7fa08f8a20adb6b4806f6c729d8935238dc5496e861223ef8c5b3627d92",
+  "3511a8006c898b6f4b806cc3721ba726bb9eba623c6f6a354afd7206f63e6dfc",
+  "c356d9692281eee8ea2f359f503ec6abd9ecf9fd8f2d1ce71a8fe1edc045e98f",
+  "192b2df1caf286644829a6d0b9da2975065eabaec4ebf49c02b3bd505f270f3a",
+  "a3e1ea2d1898b89496bf560bf3a56a526444fbe43d475ece5f47dfc60f825569",
+  "c0e4f484b2bf16cb9f83e9cd473cadb4804ec47da7bba88bc5a6fdc4af51cb75",
+  "ac9be9ce8a216ee37f75a588903d5881ff8bddc05ab228a50f09241477b9dac6",
+  "f5fefc0353ccbc5d79eef149a07edd1478266af7e18058a4e77677ac6cb54626",
+  "6d674c16e0b4c83efdbfbbcd8e373e4f6bcd92f6bfc7adc4de1dd2037e8cab35",
+  "399f765a5ebb175531ddd3c18ea23bcc272b09701abdf09ec59402c4e2f2782c",
+  "2f543b73b35e42afe1b36a639ad63020e9a912fdc68cce7e420176d9b2e54dce",
+  "14c72536d55beb990538a499530c9ce8d3066e56bf1f64bdc3416c1b79c1dd24",
+  "3fa7714520542e82c0841f6cc0bfe9908c9955718cb31218577e7e7a54546d0b",
+  "b3159411bbcff20bd430106d4c9627bb3352d1ab4f7a74aab7c93428bc01733b",
+  "37c9140ab5a2cad42bd4da66ed5b7f08f9d30707fde092a1ea4637325e17fda0",
+  "38eb43586b91d37a39bf075c22351bcdadd61e28227964506807576995d5eca0",
+  "1143f7e90d94a482830f0c84ae8a3b4e27bd1ee24f47486fb6899218aa7f1876",
+  "e80a7f87eb3abe8d01ade6cb88a9e8e9783e8b6613403c0cbd4e5b41c426f3b0",
+  "9ad3befaa14ee2835e94b82bfb2efbdab037d0180ade7c303181fb6e64097586",
+  "d623b20fe493228b39c8e11abb0d6fc306a7a9a3e3ae68527c1fd3315bfd1d53",
+  "e67ae1edf9c15ddf801a9d0db398a0848fce9e8de9db9a6f580b9bf43fb0eedf",
+  "bd8c647a37898f25aadb1394157169e4c12c8ec85de29fb0d2e0a8470a5af256",
+  "dd45f4c7e43a4497188185facd8ebdcd7d77073bd91d3b451d977ede91450077",
+  "f2b335064d6f46e7da1630dda4353f458cdc40b27be4591ac950bb6b157d0669",
+  "507401d67530d0eb4582859f11b4f9b8839933ac89b57b2d1c59c509c680b95c"
+ ],
+ "image_digest": "d32c76970e9b130bcea8e4214b61881e7074317dc358c02c316dd288c5f7f4c8",
+ "files": {
+  "states.npy": {
+   "sha256": "14a083c7aecf5c1562f7bf1a153f8fca1f8349d2c15dca5b118993b5a8144e8b",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "19c1e284afb8cb94957378000058b078bcf8c489f69d59878745a54b79829520",
+   "bytes": 412102
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a Saint Bernard standing up with its paws in the air. A young girl is seated on the dog's shoulders.",
+  "negative": "",
+  "seed": 495744275,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "0f8c26ed45d989e926fb15cb106b021464251c2d0e5c794a1bd92c8e788102dc"
+}

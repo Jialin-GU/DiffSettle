@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:21+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 300,
+  "text": "a horse in a field in Minecraft style"
+ },
+ "seed": 48022253,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8807,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02936
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "f95621159994c44083def6111cc948b33368d6c310b4c330dc995814939d9538",
+  "ff77a4df85666855c97d58024001192b6e04daa3983735a4af3194c4c491c448",
+  "5110673f4224e277f15e105166f32f83a0274622549f420159b414826eb876e8",
+  "31714d1ebd62048cdfd4693db211a5f718d5ea09867cf966cbd7ecae512e9dd3",
+  "7d7f2772624ed07767ae8841554dd2788e2aeccad2b53cb6d4fb957afd317b6f",
+  "41484a0df8efd5dfee51ed9f9b20fc2a468ce8cddf8cbdd7b890697633477ff6",
+  "4772347ded52d22bdc08bae2335605c48787492b2e3d704f0332b6eac37520c1",
+  "040aa24f3cf4adbf1b3332c21841929a80383e6271eed06d9fc4866d462e6b15",
+  "9f6e066c494a8a6d861d66073129eb954a6f5baef9b18d6a93b008a251af6fcc",
+  "9ef496edf6aca2b3c8f9806475107d17bd659f7130852f5b7f8b041c75ab9321",
+  "95dbd696ee90ffc8a86e47893995270adf026085f7de2e67d31cd54382b9555b",
+  "41a493e305637fff0c0b72b7ac31dad3c4a636daa039d945335b1b41a6bcddac",
+  "b8c869e9b445e9e0a8e370f80cf61832fe8085f6da18fcb116f01c23cd570e6e",
+  "6e0a3b60702e3f5bac1ff6eeab203b49a44830cf9a217b9b71c221cbe2ac0dc4",
+  "8483b630c7504749f708b0a57144ee68bdc1e6e07cfb11dbe447e43f0799adec",
+  "ec8f1a543a1f0d05e1b333d50967d82ae1b650bff9dfb1f7f2224b3666144bc5",
+  "0d0183b3b7fd3da425ff4ea25426ea9708c9477c829f998f45dbb0f2c98c38b0",
+  "4b2b4ac1361f30a2271776811e361a76ee1687959fd9b4c4b0ecc078f7f9d28b",
+  "2441e57d18e3f131ddd2d9ba6ba38dc21c311e917548b92dba0af44c9418b209",
+  "8c3ae875282d9a3560f989c3fc3dee9bac42613cfb6006201a775ae2950b2012",
+  "06c48e598bde9d06b55ae6a8fcb6ab9a60186470d0fcd1f53b1ca09a91a04275",
+  "c0bd27b0ccbb64e9d0ce1225597c3033003f72d5e63b895edede53611f836d5f",
+  "6ee576f0d7e7f19ac59028307e4a4b38460e31f48ce716fe247d5aab993fcd78",
+  "f49ec99477eb625b5e3b2648d18980503ec6e150f25a65c0cc31cec85256986a",
+  "770bab2d09eede2df01aa151433e45d157a5c9d6717ad73a60affe939300e5b2",
+  "421ea91c309a55c442be837b8df895880d01e94fb8b4dd532d0f82f07bbe0f98",
+  "7eee2d1e2eaef9adf0a899a6cddf714aa19eaf00c8450ba9f1d837ca412f4f0d",
+  "e3fed3e77b72009348019885c0bba467d5b6e9f985a3771865da8dba81f44a4f",
+  "f0040ee4f86e764e5a81503906424ffe48d9eacfd3f6370213b4a2ad656abb00",
+  "0f26830f49158f18401d686e6ab699697a765ead42b95154eaea5142b24b1a91",
+  "e369dad6b8b3d62e41b03246f45c60816072aed09286c5adf9c03a44989ab6e4"
+ ],
+ "image_digest": "3abafc958bd3e2de6e0be60ed8c0b901afef432a5d0d2c12a3f9870c70ff032e",
+ "files": {
+  "states.npy": {
+   "sha256": "b25610b470e83d2838cf28afecb5f50d72550c858be90fc23cf27d63ca70f7a4",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "c2d8fd014d6a273168bc33ecf9ab57a495ba4ed0f50b09f31127f89af363a839",
+   "bytes": 401267
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a horse in a field in Minecraft style",
+  "negative": "",
+  "seed": 48022253,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "5064eb483cea05af94d34b0359a5958d31c907ceee1e74e73a37be3e6f7b9e89"
+}

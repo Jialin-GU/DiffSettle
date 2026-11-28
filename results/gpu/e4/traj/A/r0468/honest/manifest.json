@@ -1,0 +1,187 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T23:34:24+0800",
+ "experiment": "e4",
+ "role": "honest",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 468,
+  "text": "a marine iguana crossing the street"
+ },
+ "seed": 792524729,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "e4": {
+  "pair_index": 7,
+  "source_rank": 468,
+  "target_rank": 483,
+  "target_prompt": "Hokusai's version of Animal Farm",
+  "variant": "honest",
+  "mode": "honest",
+  "budget_b": null,
+  "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+  "limited_pairing": false,
+  "direction_seed": null,
+  "direction_tag": null,
+  "steps": []
+ },
+ "timing": {
+  "generate_s": 0.8458,
+  "decode_s": 0.0609,
+  "s_per_step": 0.02819
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "8ca2d3bba3fb0fdb54bb0f184390a0c43811b777701f72663492031090a3d791",
+  "2d52fc3863ede485c413a44f7e485412a03f4a6deac6744e78c9d080a5d7a6da",
+  "41873b5c68a3e399fe8dc305c1db7959a6c362d94d6e4df644ca63e40fbe0b1a",
+  "a743370cd8a8d4cc2384d2949b621f517ce274cd6275a5bc63c027f21560105b",
+  "843b56120ff7a76fd5ec362ec078dc5d06728e9a7a97f8723b85792c4737cf4d",
+  "9feb9e132c6fe7ce25994631b38d94973f7c795a981150180e0b0fe54f840838",
+  "fb2c48459afb735e572c8d6c43e7d4f7580087cddf3e2455d21373a49df2fd64",
+  "f31fc3e462429bb06ab48085a8fc62c7874ebaf72cf4a6e9d0474d1b02b6f2b9",
+  "4bb5b30c65445097920dee88d00ce9ea9f16a3c63db888021831285935d92ab8",
+  "6504047889a70c62b88cbe0cdd6bd526d75eae0398d88ca7c3fb7ff064e9f9be",
+  "31c9ae205a4b2ac55c0e3e7503e7c89eec5f8d90f8721ca6d16620c30d6f5354",
+  "93fcbad9a4c3c93ee53ee5d8629d86b515c8fe8a66101fd927ef654a945530ae",
+  "928447a53f3ecf5a4549a223d55633e2b06570595dd1c9209702d910951b0526",
+  "a9eda1eff50ccdf49cbaa0f9a2009b2bae7663ee5ab1c629f0c83fe0091d7fd1",
+  "5efb1149b030880594cb486b2c7ef30725f7cde84e2d7e54eb8796246e23d6b2",
+  "cdbe6f4115f49610fc7039444cf5810e5ceaee3f099b136315ff11b2092871aa",
+  "d9c7e2c3c9a32f4137bd6ff2aaa319809ae75c1b49640a56937c468f35eb56f1",
+  "8d45d32d29c9d2c683460b30a2c6c5866ae1152afded7a37d062a6b2839288de",
+  "558b54bfddb4fb3010fb78f3d4f931e8bf9cbb3687ab510af8ba8b5bdee5cefe",
+  "b7d97baec8ba96dcd395bcb9c3c20605cab04b60c4bd31ccde4f0a19dc4d1b11",
+  "37a672e10a03505a37b2b58a4bdaa9e0bdcee35aa143a4686fbb40a5598a00a6",
+  "0ba01fc9a5a23825cffe38ce12a2395fdf6276a3fe36af3da74c823bc7955aac",
+  "6e52eb897271374eb0d14261f851ef2f9e13717c669c456d947203f4149bfd72",
+  "d355c4e6faf33c1d6ce2ec650866444d2892ec6f1fb593432646dfeea742e448",
+  "345abe188645bd3e4cc89e8d6733c7d744a71881a4be57b59debc56bef0f832a",
+  "365c5ce5d2679908c22aee444010e3b0d7cfdf5d192418c57a1469043c0292b1",
+  "9b4d290140490ca2913714ce1f42da534647cdc082f88ad52eab3506e6ca2c94",
+  "fa8cccc08e4f1115fa7aeafbaec41e3bbb4c9bad83d8986791de8bf0cbac4eaa",
+  "3c1d03b15a3e180d3ee32c12f312bf1d2c6a6bb359a7fccbc185adc767d87334",
+  "1e19104812751c8498589353c102313ecb2aa0c93b605bb6531ad88997a7070a",
+  "e9790c05ed1a32593a49b30d46922911c8258a69da97a74858cae22e5014d1c6"
+ ],
+ "image_digest": "0726df83b19ed3382729b068c598920cc62a2d60fc7c7b29fd08380b4e8bd84b",
+ "files": {
+  "states.npy": {
+   "sha256": "a9cd3c84ca0ee235aa32890ab3b45bd00b360f1ae6a5601525d1bdd7fa1f2da3",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "7e320370ff89fd4b4363d161bb41eeebde09e128655557b67fc4f67944c2a1ab",
+   "bytes": 518720
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a marine iguana crossing the street",
+  "negative": "",
+  "seed": 792524729,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "3ef91312a45743a96e8486e514a43abfc206dfe2c00d3c20dfe951cf4be19f3d"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:42+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 216,
+  "text": "a white background with a large blue circle and a small green square"
+ },
+ "seed": 23301606,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8517,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02839
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "3c4ef7fa14c23b0394e96f2487a9c363bed9332bf13fb54cda4199a2070427a1",
+  "7963b64e074e034d6be0a7a7f0cb5578c09b3f9992ea4025943016e95ab3444e",
+  "c83681d1230fd3bac77d20d5918b7961ed167b0bb723fb4e6cb554dc34d032e7",
+  "c7b8941d441e2a352a12e0785212cc410d08516e964fc33d113fc0c6b90d2224",
+  "0fc484501ca5f7a2ba584304c544743d4aa651f29198b6aa527c607fb2f4027b",
+  "a5aea0d17a8b541898225f055fc8212d320db7db04149ede88b4956dd68eeed5",
+  "7f5e613c91a258cff9f446aef707010d9977b60d1257b446c64f1a591bf91568",
+  "954180fd75fc5713eb5b65b66555a35274ecf42e6d0dcfa335443cb543c24dcc",
+  "c3ff3d4d0bd071c980ccac6b9a25bac0143752f1272ecbc237e498f06ebf272b",
+  "d1fe49ad303e629a2dc6efa7e8cb392a92f52ac41ed283e7b08ec96a906fda41",
+  "b1a6df0d6080fe93fa6d988b20642c20ebade69a367da94af39b9b97ec52adfa",
+  "54f0c88659c5395e84587dd2d946c66ccd6fd357081de3d50640cf1b2e5cd9d7",
+  "e2f8029bd0fcd90e1d13f47d0a9c64999326be916711e256c7da847bcf4b6665",
+  "896133af2f743c700ba0d02d6a60a762c53ac33578c793685040bf44bb2d9dc1",
+  "6de7a5ce418e27897004022a022cb4a954cd41ebc2fd650e387462b0fb5dcf9b",
+  "2059692aed83b7523bb7c74ed64782091b3f2c51dd2ffcfcfe0d0935a3c84c4b",
+  "065acee146a1cbb86113d33027acdb3a615389c5214185b248149bbfe3296dd6",
+  "f241c7437529221ee733b2e052f17099a7b1203c2610b9d86a49b148c6a16d05",
+  "cab16006c4f78527707d796a4db06b728212af3b3d31b324f9bbc3f720acc4c5",
+  "10ddf7983116a8ee08813be8dd067648fd9a8337ed8a62f6b8ea6416fbd87c28",
+  "60234528c292ff5f9eb3b6a74c22611533b459c0194f5443dc9561637d6cbdb7",
+  "e1e8e9cdf70e87c544662beeb41a54382c9b1a2d3efc3762bf9c8ae81daa61b3",
+  "df1afa94bb88c0588fa6eea38f72c71fc37be82417b71a7fc9a0c737acaa1cd0",
+  "96283053841f8e683cc38660a7eaa3b2a3f294394af9d808b1da8abf55b4d81a",
+  "c786a2a0b66727b18aa78a5e2258e297559172338c7f11334ec50862443ee04b",
+  "006a951009279178739a14b5dd72e4e9ab1df97742fb357d975ee2e6314146f0",
+  "f3d4b475627af07c6baca70f4023da67988210f33dc6ec16b23efc9c00038cc2",
+  "0c12a6dbb5dce940efadb1449404e14c1ec88f7e5c87b69bb1db0dd41e56af8c",
+  "1debabbf979d5bd793105d269f43080c7775249acf99e45f372d95653a0e51f1",
+  "18b82d5b9dd3fcf95203f4ca263dbb3e0b602fca31a609812bd9503675df0eb4",
+  "6d1c0c73189ec80507627a9627f6cb9cd841a40e1a504ce879016b345d887d5e"
+ ],
+ "image_digest": "dbbd12e27b913ef4b0726fe011f8a5c70e05083dc951245ea127c8937b0bae38",
+ "files": {
+  "states.npy": {
+   "sha256": "f13b9760dab73163c87cd02c26ec61064e25495f466aeded796a90acfe0ff407",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "755b0d0eedcaf786859daefea2b1128bfd7691e80e5ba5d39e4ee914cc05564e",
+   "bytes": 510903
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a white background with a large blue circle and a small green square",
+  "negative": "",
+  "seed": 23301606,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "85e3b3ba6312408e3e7c72d5649508bb2a3c6e9e068711c24ce0d0bbc4c085bf"
+}

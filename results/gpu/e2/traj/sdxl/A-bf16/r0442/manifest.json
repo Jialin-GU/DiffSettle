@@ -1,0 +1,173 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T21:10:08+0800",
+ "experiment": "e2",
+ "role": "honest",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sdxl",
+  "repo": "stabilityai/stable-diffusion-xl-base-1.0",
+  "rev": "462165984030d82259a11f4367a4eed129e94a7b",
+  "variant": "fp16",
+  "mode": "real",
+  "stand_in": false,
+  "label": "stabilityai/stable-diffusion-xl-base-1.0@462165984030d82259a11f4367a4eed129e94a7b",
+  "res": 1024,
+  "steps": 30,
+  "cfg": 5.0,
+  "latent_scale": 0.13025
+ },
+ "config": {
+  "name": "A-bf16",
+  "settings": {
+   "dtype": "bfloat16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "bfloat16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 442,
+  "text": "a cat reading a comic book"
+ },
+ "seed": 2650114019,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 5.0,
+ "shape": [
+  1,
+  4,
+  128,
+  128
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "timing": {
+  "generate_s": 3.5586,
+  "decode_s": 0.2666,
+  "s_per_step": 0.11862
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  128,
+  128
+ ],
+ "finite": true,
+ "state_digests": [
+  "8adc07f15bad3d5891e22e913d6c4b63e47ca0139f7d441eb1f8e1b43b3187a6",
+  "e06e6a6c9edac92ff44717a3e10fb80af253b85933339c068127744b1d419cee",
+  "e68c868d4f5fdd519b9ac72362ababc0f2da7912093531e73ac00a67802bd7b3",
+  "eb0e361605afb7bdbdc7a89476592b0d44f66db28a3ee49721d00252214e005f",
+  "a2d2b1397a90215307ee2679bf41a479fa84399f0a5dc224c5b1e02163ea8e4c",
+  "65e7ddfc8c07200c8358c7ed7323b5f3cf7a17565fcecb4905cfb0a968f61305",
+  "aa9156ef14026fa8febc6c3e5c02b04fbf9eefea567524e8e77239059d61526a",
+  "4113327b6e317cf21aba0124b76fffedc3b1441fc0ceb94872fd797943930a9c",
+  "528b17a793817996868244689c40f0aee25a1b881d834507cebaedafa40e0f68",
+  "54b1869ab0eac25db994459a6411d5f368608e3bc691d8fcc0560b1701a62a07",
+  "33ce70d802312822a965a914d4e456254e9e38a225becb6ca9fd514be6282af0",
+  "4bf3f147ec5654e5c74167971dcdba6d004aa5669c9bacb2fd463ed9cc83b8c2",
+  "cc6f792c80f879e1274c5e61472b7502f0db3af6f954de1d448ab57a36c83fb9",
+  "66759b23baddbe5d866692ab333ab3a76bf148dd7c4205f90d1602d38f6145ed",
+  "d8facae449bc8bac383f16db4b464cf9461f5e527f5bf6297f60e2d467bc7c38",
+  "101bc505cfaea7b3a2af74dbc1102cfe4d4f930fe3f2e8a2cf078f5ad3764038",
+  "2f272681ec7b84ed009c4f6c67d11f7dfe27ff66ce931e3a65c337cbc1270377",
+  "55fefdb303f29ea1db1a02d1de0fed19de7ee053798037811cfe8ab9616f381e",
+  "ad7ac5df3cd4795dca89fbe5f7c972d5fc1efc923a397816b869fcdd41136e2a",
+  "c77151030f497b495e32f38a0e49be74186bee6e95c6cf7fabcfe07fc287d8a1",
+  "04f26122e53176f76899aaa2b3d8ac76fc87bd8bb68532b57438e8835a16e160",
+  "cb64d0c7f2eb649ac82a49adb3bd08ddb6826ea1232a9e931ed8bd7409e9687f",
+  "5305d75657135f6244e5dfd21422da09a1ac1cd81b241e0c383af1511f508019",
+  "16ce595bac487cf3935ee5a8729901d0a4a9c27c493f374c1cf1ba186453c5c6",
+  "a8c7b8d9fac156a88c8fdbb984b87c43d5fa3725da32a5df874d9029c4df50a1",
+  "44350faf48a6369bc001c2cab5e612bbed0f5c034d082db76c2964a6953a1b9b",
+  "c0876d91a007fa4ddb5064f7d24bbade00f3d7bcf6e969b0811ef65c104acf65",
+  "92cc087ee7955898fc967601810ee9cc568815c02b44e699f59c0466486b17d4",
+  "e61eb9d5e49c41a0974ffde0ce101aa4bd08c68fc5f07542626e1709ae4f791f",
+  "f4cc0a227fca3c949050cc3b4f085f424f3f5c3ded3b015240e93bd38db52cb8",
+  "9a096e853cca2e0146aab06ec367e90c76f969d0448fae6422a76d9659067e49"
+ ],
+ "image_digest": "0b9c248c69ba2bbe9ffa4d0fa3fe73f5eaeacb986f2880017d733116b4273821",
+ "files": {
+  "states.npy": {
+   "sha256": "141dc3e5f6dfd0d106d572e08413eb439ce6be8b1be4239b42f9c292d5f6c4eb",
+   "bytes": 8126592
+  },
+  "image.png": {
+   "sha256": "12fb0940bf12dcd1e9766e56fc378029777b31846144dd9e38c355915b17062a",
+   "bytes": 1287171
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stabilityai/stable-diffusion-xl-base-1.0@462165984030d82259a11f4367a4eed129e94a7b",
+  "unet_variant": "fp16",
+  "prompt": "a cat reading a comic book",
+  "negative": "",
+  "seed": 2650114019,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 5.0,
+  "shape": [
+   1,
+   4,
+   128,
+   128
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "efe3318eeee36ddd25871661550ca377a114a4cf0d8ba7185aec89f125623ce0"
+}

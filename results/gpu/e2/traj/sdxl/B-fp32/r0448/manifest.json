@@ -1,0 +1,173 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T13:24:23+0800",
+ "experiment": "e2",
+ "role": "honest",
+ "split": null,
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sdxl",
+  "repo": "stabilityai/stable-diffusion-xl-base-1.0",
+  "rev": "462165984030d82259a11f4367a4eed129e94a7b",
+  "variant": "fp16",
+  "mode": "real",
+  "stand_in": false,
+  "label": "stabilityai/stable-diffusion-xl-base-1.0@462165984030d82259a11f4367a4eed129e94a7b",
+  "res": 1024,
+  "steps": 30,
+  "cfg": 5.0,
+  "latent_scale": 0.13025
+ },
+ "config": {
+  "name": "B-fp32",
+  "settings": {
+   "dtype": "float32",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float32",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 448,
+  "text": "a tennis court with tennis balls scattered all over it"
+ },
+ "seed": 3027659648,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 5.0,
+ "shape": [
+  1,
+  4,
+  128,
+  128
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "timing": {
+  "generate_s": 20.8285,
+  "decode_s": 0.4051,
+  "s_per_step": 0.69428
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  128,
+  128
+ ],
+ "finite": true,
+ "state_digests": [
+  "41b83d43fd7d90e68fff36e8202f5bc69a93c443d701253efe2dee53ce627879",
+  "35a0236a3b3eb601295c36988a962892674614b1394771a9b8a1f3b22eaba881",
+  "58f8463424671fda3e53e05d7f683798d4212f438b6a68f51050094802a609a4",
+  "01d0969babbc6275a9cb30dcfb0e40e262876f6c0818df5cbd286cc91e833f64",
+  "3b3819a487a5febcbc454544fd36b186b3d14d8314bd25b9aa92aeddfc3aaf15",
+  "258c41d10b7f39fe72350d4954496a03017969539b2be166fc921cfc5699f737",
+  "284c249d046d3a9f154a6f18a5488d50c82f3e7a8bef362e0efa54c0cb9d11d2",
+  "d9cf13b1dc8f58c358b47adcb86f18f9a8ad703c73f30ac3e05d2ab7ca5db312",
+  "b82e4a9b06496a9f9f45286320ebfab14dece60087039d951fe2687b0d2ab7fb",
+  "ce47c1ad7621e6a920cb1068040f7eac2efa60192e1fcafa99c916f91a29f6de",
+  "ecd55021175312d166cd08fa57dc84bcc4dac596bc6b64156e79f31c38a87104",
+  "44dc7a6da7ec4077f7b44a685a85e88c933e3edd1a4426aee71296b840b744eb",
+  "e80afc15f92a29f58da107e21fc23f4352312b7a503180a2b1f449d96651549b",
+  "9b51c16a35d92eab0063547e353d8979c61fffeda6d8158fa906517f16b239ae",
+  "54a6aff02b0eb8d585bef00c09762a87144a07fb2db9e6d6240fd256251e3e49",
+  "a5987b9cf9c145f1f5db3ae57b3706bae6a56f91d62df38a7fb6c07ff1089290",
+  "fcad3c3a618ad31331e6bf6f8714db906d285790641702c7f3c109db9bec1518",
+  "545cf9a0369e83329d00157455945cc7eccaa8077e07f8f27c69a7673a376dd5",
+  "b1130f5176f8782c0daedc4fc77febd118ff5e7ad4ae1d9346feb1a4470003bb",
+  "72237b6ddf667a5970aae774cbc16e2468bb077d71c98c7d1febdd463aee8ae6",
+  "da16cbfabc56ffcc6621022428b5af17ecc56f6357ac39754bff1b7f87cf5ccf",
+  "0e9673dcad7d2dbf772092a53d91b8e3b3f4651dbbd0718ac700a2d87d03fe72",
+  "f48213d59f05e27a1192f8cad2981439ce8833020bfd19ec2d4046ba6f823ce0",
+  "9ff5a7429c4eaf3c00d79ca8d5479c61c86ec0a6a248be77290994bb43cc382b",
+  "c53dc4f3612b81176296df088782412bfe4417aea48e825913235b32ac41c45e",
+  "9371ff7af6101eb4f6eee4a9a309e600ff738c70e6492a668a1b40a205083838",
+  "a549bca2dd9c85021255b5af36560f5c9a19c46dee118f9c8396beea6d374fa1",
+  "3bfa48bcef241b3d4c502f3c7125ee6f6cb7f79d7b30bab0f23c17ca2a6dd7b0",
+  "5a25c5f09cff3b69d5a412fde2eef24de27d0b6776fe5b3e68bb547301aff68f",
+  "e18cb3ccb0a8ecf5d4e1f87a8e568476f21156cc86121ae2ad8ccbacc70e9edc",
+  "1f189dd5d04999b7300e195cb77d0e4701d070a6d2b536906a03a438b6ca6318"
+ ],
+ "image_digest": "4569f1421f83e2fb6286e43a4c366c52ef81ab3c21795594b3139eef12e26932",
+ "files": {
+  "states.npy": {
+   "sha256": "9b9c4b246d8e41ed8ed1363b56234defee192cbbcf288c3844398cb54a243bb8",
+   "bytes": 8126592
+  },
+  "image.png": {
+   "sha256": "c34ccdcdf46f572c6b0c24e44949fb570d7dcc7f023e852b2726fda6149fd5f9",
+   "bytes": 887407
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stabilityai/stable-diffusion-xl-base-1.0@462165984030d82259a11f4367a4eed129e94a7b",
+  "unet_variant": "fp16",
+  "prompt": "a tennis court with tennis balls scattered all over it",
+  "negative": "",
+  "seed": 3027659648,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 5.0,
+  "shape": [
+   1,
+   4,
+   128,
+   128
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "70d65d238e614c9217611703ee71f634329041fe67ddd425042049e506a87ac6"
+}

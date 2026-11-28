@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:08+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 186,
+  "text": "A map of the United States made out of sushi on the table."
+ },
+ "seed": 525274705,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.855,
+  "decode_s": 0.101,
+  "s_per_step": 0.0285
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "815db9f849ed2abbdc039ace0741f7dc88eb628f258c781c34dc5e399fc8113c",
+  "e3c00e4fcb266ad8803d7ddff0fa1e9328b52840addcb614b6d9ae37a7665dc2",
+  "3461545efeca3c862cd1cb9cdb1981bca70b27a844029cc82a7efb01870d6af5",
+  "ed51d1d1cb6f1e6911c3ddddb98cc01aab19b6a9c02c85b0dc6d385bb29ad807",
+  "bf96185f66079098b6622ec90fcfcc7289d2da223b7daba7d3fef59e1c4abbcf",
+  "726953b85c831dbab60a24c85cbf98f4f6ee6a2038666f8c4a0b57a2571b0c28",
+  "f229201ac6d00a2b04ad2283dd347f809ac5fc6c14c91d9cf1a76d1d3295df29",
+  "bf329057327021327824389c36058b6343038ce33b5d67958d6afe55b515f509",
+  "28dc52a79317770454b30681ac347428e1be1ff331d97fb692a0e13ee842f58d",
+  "d8e0f8fdc9e00184acc9a9425f88c01a165b4b09efb847ab89b437f15fe0fca0",
+  "6bfa8c006b790590f8f673a28ee0d4bea467c5bb420400b1c1b69f399a17e50f",
+  "6d2d1b4579f44127aabc314628992b16be70b880f44f1626d576da91cbbca3af",
+  "f0b1520bb0fedc1cad3f725e8b0a1471071a12c9f282baec11c3f07b29d4ea37",
+  "e9b123c51694691228bfec11e7d7669f81cac9fc2f688af94f3aef6273d80369",
+  "959514d44fbda3ea594d2fcb5f2ea32911e71e0b449895134c2afb4d7623f64c",
+  "0589e094a731fb762f3e94e81adcc6005819f0dd24e60acef3ba61a694946f16",
+  "8d32b306517547a8988415bbe32298adfac1141aad57f6a436884253327eaa26",
+  "b547eb8d567de4b20a1fa3cc10aa7bb59f874a73bf10fc3b76018f9431d1d4b2",
+  "7268eeb87111267a02b3c8e9fc1510b1726b92181ae5bb6b039ccdeba22baf83",
+  "5150fbbf81c1f6d840c9bc33e64f1b89aa54e1d75272c943d707803adbc240ee",
+  "5b638c79564c45c057caecfa4aa3b87b3738d0bc24714c98809ccdf52aadd81f",
+  "e2bbe88e1ba386c91595a00a087854f13884bcb556d0f840222b019ab122ba40",
+  "a11697ec5a32f34bfabd6d4616bbd190d201dce81b4cb6a2d4ef641ed752afc6",
+  "a6e133fb5271562d2d60961e6e5635d1aeb7d00e3a41d80893cc2752bd698426",
+  "45e64dbdeb9df02a69e3ea4d62dbf813020f47de0f8ec769f81209863c3d3904",
+  "f6947e8f29c46e7e86de88ee7851ef4f2c455cf69065a5b2c063fccc6611fb0c",
+  "f69bc10f76b1ed9057e2150675392521b0041e8cb60979e58eccac9dbff798e1",
+  "134f76ecae6895d78e3665ffd423bdd5dbea041a8714fdae1ed36fb397029aab",
+  "c83ef71b9fe05cb5eb3676cf709d8d0c0b3c87bdb72deca3ca895a9cb1329be0",
+  "dcce05850b2e1aeaf133dd59e7a3fa23939b95edac3d5cedd722682c415cc1b1",
+  "48b7fc4b597a830e02ce5f51115d6b3e83c80de9237bcea4a2398201d2245850"
+ ],
+ "image_digest": "1f5450a7b76b4c8ce13bc6f01be7b114bade5c18bdad377e906feb40976f15ec",
+ "files": {
+  "states.npy": {
+   "sha256": "ce57b6323c6e8739ea02819aa7c9da51bdd225e93c854d924f9293b07c80d7df",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "e6ca40720a2f6049f868353c2cf39940c346c9b28b5e3c57390c834bce3ce790",
+   "bytes": 402563
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A map of the United States made out of sushi on the table.",
+  "negative": "",
+  "seed": 525274705,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "2185e84502c1740eb46f9fe7b6fab2ca1060fc1d8d145675127353f9da2b674b"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T20:58:48+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "calib",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 109,
+  "text": "A castle made of tortilla chips, in a river made of salsa. There are tiny burritos walking around the castle"
+ },
+ "seed": 741664510,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": null,
+ "timing": {
+  "generate_s": 0.8385,
+  "decode_s": 0.0609,
+  "s_per_step": 0.02795
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "fa236fb5e6b1e6e0f2173a2012b5fab18e24c0d9a63924d3507e1624b726568f",
+  "aaa75b85baf68c19493e2e80b8cc9a7e7b1633a92686283c993d1d0d34154c8a",
+  "f62a04e7d3f14521edd6ea3fb6527efe37efd22b19e148fd690cad1cb391bf96",
+  "6c1fbe6bf957fd0b92a376beafb52a973fcabee55f43d16143b72f0e31408381",
+  "e0b5eaf4c74b7872410416f8758b1da9a1d24483af112ca5c9cac02d90ad575c",
+  "9f2afc326feba1eebbd1f2cd3ffbce1f91830d259259bb9ab365c9bdfc1166f3",
+  "7d040e4db86e330207849cfcf46c5418668e5d56fbf79efb03fd47622b29da81",
+  "8f3d7331915baea06a7659901a54a9a7d26322b4dc9ba5866f3c31725be304c4",
+  "a359aef2fcc16ba1e336f8f4ad555cebefe81a8c2a5ef1fffef8a3f0cab20273",
+  "9582160fdddcc9562c6ec2edbb0c98b09a71b11cec46d68131068fb8bea0646d",
+  "b28add426d2dd7c3b865b05256ba2d24d9622ad69f3bb7f75946c8bf3a8decfd",
+  "1a45f780e4889738c7e52605348773b83e5862c27cd0356cd9199edaadaec035",
+  "ea0c9faa7c26feb5d5334d676a45fa097885fc502c99202cea6392c1ef7599b9",
+  "27bb4ba11d77f5489456a4a0e52b6c2774aa3b86d9220a45ada898ee45f4c962",
+  "d5aae409d631d480ee01d0b1d0331b3cf25b568b2186154db51e9cb9b4512846",
+  "ddfcc96a1525e8deac1048e3fed5061f4289d026ae36eaae082b6e9999f9d125",
+  "1ffa87eb02ae110d4e5906a7f06f6ce9b6a467a379a80b04ed9c37dd61dd99b4",
+  "e7cf3315b8e82705ac2e3e81ec53038ab15eccc3ae20431b4647f7b438740996",
+  "8c0f01fa73693e1f19323907742ed296888fe9c9e83aa52b7a7630d32beeee08",
+  "f9c68aa7ce22e69f0a7aeae32c666b388b090486f0adacebf38941fc9d8a2a0b",
+  "168c14efa4a1e324316540d79b9fb39e6940cfbade7b9b79b7b327e2cf24461d",
+  "df40da2d8612f70648fb3ffb1cdfb9436ded2c54b01e6b76939d48b10de103f2",
+  "01b68b46d1e62638bd52730fd902a3d337bdcbb0035cf4183c2aea9b80b3ea90",
+  "8b32d0541dec2d077b0eca22bf94b41cea3ac9839ad4ef5d261278c436bbffa5",
+  "1851ce9ee78550d6fd17bf1216d17cce7ccbba2cfa040c8ef3200ded317fee20",
+  "641740830b4d6978bedcc963339967232969aacf30b4d9c20c0eafdbf48d8564",
+  "272027d2e13002d5840460167040c74e5e331438f0896369eb0a031d8fc48924",
+  "f2e1077cc1243c22782b44b2e4fbd453d66fee9e14bc1800ff0b0f88d1a75ff2",
+  "3d01fb1eb950bb6f60c2cadaab43c914605ec77fa6fd0483d6cad6402772e83e",
+  "653670b2073723f449a32318abf0d039918eb237f4eb327e43edf377029cc829",
+  "4e563cc13446168d009a14bb2ec5480691456a7fdcf4f796138cad66c3d95a24"
+ ],
+ "image_digest": "05511e140bfd9847c7c4977837347690956c9055d9ed1aea5cae0a4e5cef8a6e",
+ "files": {
+  "states.npy": {
+   "sha256": "05e5b6464071ef514a798ef3325458ba1f25b156522866cb1b470dd6e256be98",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "e5a0e9048da8b9aad99edaff18b9b769f52b4208f2bbc1a89b7884bd0e4471f0",
+   "bytes": 504950
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A castle made of tortilla chips, in a river made of salsa. There are tiny burritos walking around the castle",
+  "negative": "",
+  "seed": 741664510,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "dcfcd639acef543fd5023f2f6fb6e1bc84d72af4fe658cfc661c2b63f956271a"
+}

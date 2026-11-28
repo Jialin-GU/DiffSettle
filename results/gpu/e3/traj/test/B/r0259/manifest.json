@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:32+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 259,
+  "text": "a robot cooking in the kitchen"
+ },
+ "seed": 271617294,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8792,
+  "decode_s": 0.1013,
+  "s_per_step": 0.02931
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "3a5ae06255e26920d14dcf759e8ad00ef9b1bbc788102057175522b0b9dce202",
+  "d1db38a248777a85e280103c2a375e4a73ed80a9d00822685757fe34c88034a5",
+  "5073d8466ab38c3612e9c82fa500c2ebe813266b77211d78e55a74b9e986f7d2",
+  "8d6408ceefa7625ff6fdc0a5a393062a14cbd2968528fa8f0e1bdddd09d52406",
+  "8a085cc74d8522820c60b0f6646bc9c7982473e32279a81c23e865be4d63bb47",
+  "687ab598e8187053fe71a281e9b13b9c0700ecf96969bfa954e2dd2e231dd36a",
+  "b55651befb2afc91d5d86122936f3b8728f9c9d93771e90b5f2545ade3cae085",
+  "b8e046595895b11f300cf8fe5cbc1161592cece1e51a4cd21498ab4d3438c604",
+  "0613c951a1fa3199432223924c7a38fedbfc9dc8383aca52bf49cd5383dcfe6d",
+  "c9a640e7060ca688803ec6acd44d5791e89034f04c01d27c9585d3e042b5d4f6",
+  "99c10257068526b7ec649dcbbaf3c19ae8304f6eee377ea88863e7cd0bc51162",
+  "dcb314565c0bc9f36cecadaceae7377b1c879d370b7358d6030222a819ef26f8",
+  "603feec7d480c8f882c732b9ca4ec6268cd4eec9ba4187dce24bcb73df7894ef",
+  "a33e683e935a0675cec1cbfaf6bb4876b083fa2063eef2078bcfc79e99e5de24",
+  "5b5ab2475b193d7869371020b84a6cc6f797dee96bea0ca8c090b1b18a48508f",
+  "b4298c56a3e7cf91846eb1d1fbc5b544224fd7025c28bbae347b1e3a5565c280",
+  "09f3ad3479e707438bcb4a7e447fd44a5a891fa33a2566d5887570be2d76235e",
+  "4885ae3b29a276ca68b911747bf465b7f9cffe9080416d2e6d411bfff63d1c7c",
+  "4cda30084e66453f82af416ded32aafaa9bb93392e77b75779137dcae4ab5726",
+  "00dcb032a7083386adb73f5dfc89bfa6d81d38e1a597533d8829b97a6da14207",
+  "0e5acef5fe7785d1d56bcdb4ba7f6a2e7e0d1e3eac33d4d2a0630e4bf50fee03",
+  "872c6ca578b05ab505b588417074978ae6b3040107719a0d0d6db6dc580ac768",
+  "090144a23c8d234b3bb4c568cb6979286e7a112348fa4eba21c08cef790e4d22",
+  "43c29b5cad93da9a6cf4de0fe6e5f8eee28cdc07106a91d88c25864267cd89d4",
+  "9e9bc047c693511ce53a2cbb8d2a2a545ca18cac02466fd79ba3a61ecf1bbe23",
+  "d03ab98271694c1bcdae6e50894bbec1406521a6e65c3863a751f87e56026713",
+  "242fea855577e0bf30a2c2dd40c0edea11e46ebd19c5ee5eb8da57bb80e38484",
+  "d6df2f3eae5dbc9dc13e7dd3363ede027d262e1e9126583a05541480d946a359",
+  "2090845885203139bf2d7ded3f788d3ab37b6dc54052cff28fac794a8106a788",
+  "f31af6327190ecfc037dbdddfa8b34a4864072e3e8f614065a62117421bf49ea",
+  "c40bed53adf1e4c9a5e8a046ae1eb883af4435707bd2b02bac7804f57a20e732"
+ ],
+ "image_digest": "3cc9c610c964619898e30005bfac9d6e2eaf823a11988dd1331df74cf9984451",
+ "files": {
+  "states.npy": {
+   "sha256": "89c92cd5c1f2759d707ab97a580c92bfde66769dce9a69601834cdbb642cb27f",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "9081da4d43709fa98170c3c0c8a0ccd104a5c036a6bb65113d353b9bfbc42c57",
+   "bytes": 306972
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a robot cooking in the kitchen",
+  "negative": "",
+  "seed": 271617294,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "823615fbc7c715f2045e137ea9a7ae35e0a36801811cc7f39a942b3a6c8f822b"
+}

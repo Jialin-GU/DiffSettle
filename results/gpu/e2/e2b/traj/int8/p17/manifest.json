@@ -1,0 +1,152 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T21:15:13+0800",
+ "experiment": "e2b",
+ "role": "cheat",
+ "cheat": "int8",
+ "gate_group": "other",
+ "gate_setting": "int8",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "regenerated": true,
+ "stand_in": null,
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "gate_dry": false
+ },
+ "config": {
+  "name": "A-R(gate)",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "gate_index": 17,
+  "rank": 18,
+  "text": "a pick-up truck rolling over a grassy field"
+ },
+ "seed": 50410691,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "gate_unit": "gate/sd15/units/other__euler_a__int8__17.json",
+ "gate_rel_final_latent": 0.1428918185788577,
+ "regen_rel_final_latent": 0.1428918185788577,
+ "gate_latent_exact": true,
+ "gate_rel_final_latent_reldiff": 0.0,
+ "gate_match_threshold": 0.0001,
+ "gate_image_sha256": "1f0665979e1bad770de976146c52c88f71cf0554f816014b395c25f412e219b4",
+ "regen_image_digest": "1f0665979e1bad770de976146c52c88f71cf0554f816014b395c25f412e219b4",
+ "gate_image_match": true,
+ "gate_vae_device": "cuda",
+ "gate_match": true,
+ "timing": {
+  "generate_s": 0.8718688488006592,
+  "decode_s": 0.09663701057434082
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "2bc97f2bc4400db8cd59a3b09ae444cdd56d63d1ee5e9d4e1dd9f5a95525fd2f",
+  "ebe84a6c88c37888949c81b232fd712d7e582dccc62821190d4e54cc12f389df",
+  "a649b591c6aada4d65afbbeeaa52e7c4911f9076eff6be0ec28921d7d6add66d",
+  "31853ee3b73689c94b3eb9938101b74651ef6c9c58e7b82e5aaa7391f5c8e93a",
+  "d2f9c885a994b67f7c419fe32b11fb1d906803f436c5a3f61f0ec77d1a0ca59a",
+  "61d0b8ff5b5aa23f81a53b8a68783f52bb425a92b7574f009bf75e0414784f9b",
+  "a12e96fbc7113ae5273769cba09001f450eb73708e7de8ef6eff7b6f50d8c8fa",
+  "56d33428afbd8c93581579f2ab36849a873cc2878b0a5454cb1b552afd115b61",
+  "e6cc4ad441df0172294bc44a0e656057993dc988646652e26073b53ed53876dd",
+  "4bfe7c0f655459a9927e47ff26b1d2ffc613f4b859224f8dea505d55b3384192",
+  "8043b2ed34a14459a7167c46d166b93f0e84b0ac0813809f773ce7305a0a827c",
+  "4d42981b57326bd5fed3c88758c2a960e004b3a123f6c37939a191dbee764d23",
+  "013b40242780eb595df004ec01457463ee87d2fa846a5d3242d61fd0d6c6e799",
+  "7f5b0df0166d838892aafb8e9b5921ddc5774eb05d6ed6b3992327966264aeac",
+  "f652cde25c8c8c852bcffa2ac2abfc88d2caa694017cb638a2bfbc075460c856",
+  "79cd9f62ba4a7b6fee391fa4b2abbbcd99fe12a579239f537cba70cc4c44ecb5",
+  "f465001d6f5d95062829785eba0427935d0f457314060a2c9d5af5906e3d8c42",
+  "b557b0d09e0286d10a1f9a0f78aeb08d2b0a7dd4e9e25b6e2b04f2071e7493e5",
+  "fa9622f73370827b1873ea24c9874974bad230bc44f8049473bc22420f880042",
+  "7ef42f4194f9ce74f46c0a358a93fbac2575ff5335f78a356630162a05b60769",
+  "cdf1b7c21e85dd03af3b4e886be9ec2ec07e5d73f62fdd07d8da5e9757f2a8f7",
+  "ac8a66100d70bec45892cc8429d331083d54b6e1c27f758884e8315919117b73",
+  "05676798b49e1837d22085edaec4325741ab70bae227447164303de3f2791f18",
+  "1996f8204859a5c060c804601d1d347fee7510e155a6b2cf7bfd665dc63e6072",
+  "79898dedfe2384d2e2e03d42bf14e9a795b027bd4a53bb71b700a21d2076fbf6",
+  "e72cefe858bbfa83df2b0ac53d630386ee43e03812b1a3b23c5a2c8d625c6854",
+  "0197419bfe9b595991ab63bc69b6edd1c0edce39562913a4474538c4b7648d77",
+  "754036c0ada5eabd4a55ab5dce8e233167f7c96cdc4fce0c7e3ae8dad0150b80",
+  "aa1dac23e293b0bf2623e5d3139d9c65fb650f2017579eaaf874f6cbe1fd001a",
+  "57afeea91b18a901e51b84ff8e305d52af1843d0757230ecf443ceab40a142fb",
+  "75f5d264b46ebf0fb80656ad637535dbea11d749f48b767decdfe35730109c0d"
+ ],
+ "image_digest": "1f0665979e1bad770de976146c52c88f71cf0554f816014b395c25f412e219b4",
+ "files": {
+  "states.npy": {
+   "sha256": "66f7f8b4f2cdb107366c7034a0c7327514a6f59f8a93cb6b7fb52366777be0ba",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "dde34e97e7907b572e4e1c3274d9999cc2126356c2f5c962e748750098c02642",
+   "bytes": 399029
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a pick-up truck rolling over a grassy field",
+  "negative": "",
+  "seed": 50410691,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "974979f212507d0d6f0cf782e9f714992449b302c911c5855fa28665a75097b0"
+}

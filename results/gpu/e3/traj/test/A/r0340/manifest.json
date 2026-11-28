@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:57:40+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 340,
+  "text": "a subway train coming out of a tunnel"
+ },
+ "seed": 1000159946,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8642,
+  "decode_s": 0.0619,
+  "s_per_step": 0.02881
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "71d6e3024eb17f0fb08ed082053341982efa42dda2660ae769162c753ebc63b4",
+  "af2bc8efae1b1bccf2b8d15c03f94d3f2e5a6beb75dc93820b6f6adf571c3c84",
+  "67163d2f93bf57cc079556f54f78ade5d71b409b0c416580a1d2c3a3be3802e3",
+  "e7a2533df8c423ffa781a39cd04b9a8b9ff2e1ca584bbd6a437ff763ac12243b",
+  "839b05123e8d92d8aacddbeae2fb9b81c212f89bf0abf3840e6a7301592a7bfd",
+  "032f40e29a2ee19ca8f6905f4b9d596a3f9026df07a98e8953fa9f1a7f8e5a8a",
+  "5dd8da201f44d86f991de8a3b3d817e0c898675e7e94403532cc3074952728f1",
+  "3eafd886d86f70881495602731a9eddf9a3fe5ea31ed1e37a105fe4146b058d3",
+  "8d1a828316321f227591c176f7afbdd5182adec289dd979ed1a31d7b33527db0",
+  "d96e7627e87d29c83ecb39781e454c5fdaa7660543c9b1140a4937c6870424d7",
+  "bd721d9620741a0a14b5127d3501bdbdde7323ec3d8b51ca5a7baa51d3337c1b",
+  "2b06bc090ab6a60b404d1aa27b692cdadeb626d2b7eb9c045e61e7936d24c60f",
+  "df122d7cd208a0e53f0f594e83f305371921a00461a0b85791dd192337ba59d4",
+  "f1dd8faa1849e37f316537e0ff3aafc425f449164f1893cc20bd5496cfb228bb",
+  "38b9a0f1ea676700e7c5fade667940011353b8ec24212cc552b7020e93013833",
+  "0ac1495ee8f220c8a4286a64f6fc6a9339a5eb21a2d71148205c90db1d9268e1",
+  "228a249b7bd182c6eb39fc0b274b8b7599223eb05efd12187a2438c317f2c1ab",
+  "3c15ecb727083dc896f25437fa7afe751d0d671207ff04958429e930dc8a9d45",
+  "e1c3b8e5fad0537c2f7914ac016b4befecea3159a87fa6dbdf631ce4839b37f4",
+  "877fa97b1405df83f444fa34a884b58f593aa3469582634a8162c27e036b2d16",
+  "c2000e61a484814b7242e40c3d5cbc36883de63e11088e1845d9d9d5dc1dddb7",
+  "58541f42ee1f3887671cb409062eb7ecc68df134422a0e007adea169b5b62f23",
+  "4d532f7c38564f642f42a69aeda327b1b210178b67575120102ff225dfb4f2ef",
+  "3c9be73e39b0aac5217485131e1b8e1f7125a29ce3dc0fc6703ab7241265055e",
+  "4bd9cc7a8f414f18b47221c2c9818b319289654e21439c70ad56cc5e890c5b81",
+  "d50de48c681349fcceca01adb45ec11d367880a1628950348c6cfb8c1ba0ea60",
+  "95703a23128df12aefd44a95e1960f698db0b1ba7d9a9c5c5effb8638bed2924",
+  "383cb55cdaa30100f5522384fa9650b49b7d66750105ed5edd5883e89ceae18c",
+  "aa30db8be1dbd62f28f72efa848c4f9add7b0bc3e2c4091345ec1cc227f7d5a0",
+  "3df6129b79bd8dfd39d4d751a55442f6b1fa3e5f6177999d35e84edd50c625f7",
+  "af40a4270e395d27d456f6557ac4ce454b175e2632896d107af66ba6738ae0b8"
+ ],
+ "image_digest": "27bf8ff4f5789c8e7e99e38a3577d587f97ed4051b0d5325452a23c93eae6f54",
+ "files": {
+  "states.npy": {
+   "sha256": "ef507cb7cd77b0f92f4f91fff2c79c21eec3cb389582f295ae3d2037f2b2bd60",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "33b456d42cffe4a0ec7082215dd0ab6a1d052d8b39997c74a93972649c95db30",
+   "bytes": 413875
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a subway train coming out of a tunnel",
+  "negative": "",
+  "seed": 1000159946,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "93cd82990bd3f36c29af1af38b1c41ba86d8e891827f337a3039e845469b4e5a"
+}

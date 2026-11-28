@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:25+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 275,
+  "text": "A tornado made of sharks crashing into a skyscraper. painting in the style of watercolor."
+ },
+ "seed": 4233664605,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8581,
+  "decode_s": 0.0619,
+  "s_per_step": 0.0286
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "93eb3b989c496cb83b8052e6d2865bf586389007635bdc85bda0290f93d088e0",
+  "2b4d9530921096485b3e6d7cdeb7489e619ea15311b0887e4521151eaf9e1820",
+  "d75af6eb262aef8bb6e7a5b52ca899806acd8492abcc6b1fae20606f2eaca888",
+  "787f8557e2b8092f73e2fcc039cf4fb56aa1290e6a87e7e9f2b0f4e4dfb53eb2",
+  "8d109a2c6c11bd1c686172ef3aff8c78feed124cde1ae121defdadcae20bf8d4",
+  "4d11e6b28c5df455374bce1715eeebddc2f0e702f0f55624e6735da7988d530b",
+  "da7c7b6fc7b8c373c8791c72f299ea2aec0e684b37a92b6f772fd9c6346fcc18",
+  "d54c8a4e3aa6beda6618ae73c8a85c9ede284d7838d6c636603fccac13352908",
+  "c68cdd618b7c3b096e11c27e5cf24fd3ccf4af1bbcb4dbbb26be40d7bca25e5a",
+  "f619eb86b81246f8e8925e4dac6c9a26bbf64d06bb960d0454518c2a7063ea5a",
+  "c28bb94053e6da8ca2af8bc752c448744564046408becf924438dbc36ebb601e",
+  "84f4e00016655af71103cdc8a2cdc9ad482b58242e5b2a1917f7edca8d2dda6d",
+  "ed53c3a6e9584eb884d6f6d4185aaa443081e6f5e49dc9f1a83446c2b628adc7",
+  "16ec7adf2ff525294a641119df0e5614eec883f34f7059bd4bb22417d3787da0",
+  "40cd7f707fb21ea209fd145c328187be8851350ad4f1fe7a928d91fd715f212f",
+  "82238f0a8ffaca809e86aa8da24aac5187efc347610562cfeb11af38baf8327e",
+  "00674c242bd4a771d528db73fc3611f9b56bf30ed9d8406756b76be8af430219",
+  "89c67cb66c4b9dabc7b47f7553d4de2b6f52ecc3b99cfc19aab23e3a98ab8c7b",
+  "5108d62b1014964ff41315585ddbe888cc33f61a8a1807374c53ec20573d8fea",
+  "ae4d95e09b5916e9105647a9ead48fd8b183b88784af3b5d23053e06b62b9e93",
+  "f8b4b48adb19aa2c161cc9651e4e80fc18e515f8575fdffdea2e96ea575e1c58",
+  "a8b5d38d6819addf613d1574beee779f52b5b0b534e5bb846e66187977a8ed20",
+  "d7e862c5884a7b17fb718d6df26d99ac46bc7220a819d85e40a963ee7ebd1f34",
+  "bf08dae727f5eae5271fea34b4423b9e65c23897535c8e3a7d2918c0417e494b",
+  "ca9e1eda45e26bcabf2c9d9fcbf48424f9496f16bf2b3cd9408a783a6152af00",
+  "07425ea416fe5e1912d16dcd641d2787530b408565955ed09ae94c61621900db",
+  "d68e4413b0b296185377adacdfc973cb2f8e19f5f872101d18c6ca9e825b4d50",
+  "984ef59173637042a7fee6533d9b64015a5d5f54db550ad48c2b80f39df94811",
+  "e3712a288cc497fdcb6c7cc5e1a27ef1acc36eed8d119c58bf65114cffcdf3bf",
+  "015851b5e2b49b095d0f562a651a7b4be2885cff92277ae1c27cd80dde463c35",
+  "17c7e0de377b4c0bb0a27088df04e4ef1e0e47fea42c83314fdc64196a3c3574"
+ ],
+ "image_digest": "c47bfd81085a0f87dc50288cffdd809de488f182129d1ee6da40508955f946d4",
+ "files": {
+  "states.npy": {
+   "sha256": "b90940826b2827509ad0d9ec9b18ca7cab60401f7a7cb633eef6727bee06615e",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "f6ddbf1729bfbd962bfee27a950fe29b1a8b4882d19673f739a9a289cd693c1e",
+   "bytes": 488218
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A tornado made of sharks crashing into a skyscraper. painting in the style of watercolor.",
+  "negative": "",
+  "seed": 4233664605,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "f68a018399c7f1154ae78335476a0046619a35694893ee8b91b65eef3948b55a"
+}

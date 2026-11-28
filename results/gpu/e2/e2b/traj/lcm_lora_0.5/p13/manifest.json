@@ -1,0 +1,152 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T21:14:42+0800",
+ "experiment": "e2b",
+ "role": "cheat",
+ "cheat": "lcm_lora_0.5",
+ "gate_group": "other",
+ "gate_setting": "lcm_lora_0.5",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "regenerated": true,
+ "stand_in": null,
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "gate_dry": false
+ },
+ "config": {
+  "name": "A-R(gate)",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "gate_index": 13,
+  "rank": 14,
+  "text": "a pickup truck missing its wheels"
+ },
+ "seed": 3631687116,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "gate_unit": "gate/sd15/units/other__euler_a__lcm_lora_0.5__13.json",
+ "gate_rel_final_latent": 1.0104112863778598,
+ "regen_rel_final_latent": 1.0104112863778598,
+ "gate_latent_exact": true,
+ "gate_rel_final_latent_reldiff": 0.0,
+ "gate_match_threshold": 0.0001,
+ "gate_image_sha256": "f888e9ed9fd22bb86daa9663343ba552b1e869888d0fbce306d56e7ee495b6e6",
+ "regen_image_digest": "f888e9ed9fd22bb86daa9663343ba552b1e869888d0fbce306d56e7ee495b6e6",
+ "gate_image_match": true,
+ "gate_vae_device": "cuda",
+ "gate_match": true,
+ "timing": {
+  "generate_s": 0.8563807010650635,
+  "decode_s": 0.0901341438293457
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "390ea9e8215f7f7c4b12fc133354286c2d489f68f1723050e6b902983dcc1f8c",
+  "447d0a1f98614c5dd5ebfa7ee2777894d05df6fe79fe36bc76b2ca0989e98318",
+  "1cd9c872d103ad41edd382abf94cb43c21968fcc42de5028d8432cf501cfd1e3",
+  "2d69646d9df4d97bae8c611f7c9784ac6143e15f3efc2fa9fade289b5ee528a3",
+  "191efeb5ad6bf95c558243898bd497da02ddb9b0611cd4a26895a158b0d96412",
+  "9bbff1e3f03f7d35aa241fd83f04bb5a19bf3dd22fbb22f995f04c283a8bed0a",
+  "cd09789709d292399eac94c3e0a88fe136ebc322739e04d0223571afc2482eda",
+  "e406e21d567ff736f3ef0da2ca836195fe33a7c25403e159a45f7fc1a87e418e",
+  "d75b3005c5bcfce70291162f955e0b782707019ac7ac23869ba0b075efb48f32",
+  "2c1bcc1057c68fdb5543c6f5f39424b9be4a4a97a75e7fdef3f389ade2c2f79d",
+  "de3b05faacc89a1b6b5eeb7754a695ddd432e3cde79c695c6b88c538fc17b9b9",
+  "9a0793d537e95fe975429006356dfccd594e683cc9e2b85087db54ff59a9f17c",
+  "a0b1e2be70e6eb3a6f95d920b2bb6fc80d77c7777a592333aabfac8e8bdb6d9a",
+  "1f9c1ea2cd865c187b9aea1cc09dcc9bf98a39add2c634ed4aae88ac73eb6ce0",
+  "881eac59b79b45a7bfadac375d8762122c6ff6dbdf8e76f8b24b51b4c6fe5a24",
+  "abaa5b7c4ae89621a380d2b15c16a0e0d462da730000dd397bf22140977f4a04",
+  "93ac304120e4c2632db307c37f7af3c0ee70911f41f1db8d104241b94396dfb6",
+  "7dfa7136f5ba9266c47f799a4f8ebf45c6422b5707e0c7cbf6add6cd8ebeaa1f",
+  "95153b44c2bafcd2d02704c927f79494f3b6cb97dde663311115708827d2eba3",
+  "61136cfef820b66239b1e614a0235bd4517c7ff6dc6a96db00d8302176b4bf7f",
+  "69c01c6c769bcc331a768f3fdcf2b1711f9cda9cec888dec84fc86f7c57c6b01",
+  "a4db9d18731877ff1ffd64434559b40cf0b4262b66a940452b5c7eaef66ce7e1",
+  "f31586e1e9d3209517296b02c2b07b4f15d8b0f6a938a948fdf6542cccd18abf",
+  "a40124aba0cc8e5f984f04b0731d0f14ec0c3904954c96dbff3a2f5366672b71",
+  "dcb524a469c87d3a3163d93039583c1f85c0dc5e1857bedc84d0e648fda3a98c",
+  "681228ca985ad8bb2baefa2f7ecc2b76e74cf98367450e11333ff57bfc1178a8",
+  "db3279a985944908aa42ca8fe737d850bd119fc6a7583fb106810ff302502d82",
+  "9a619d582adc58d6a1e59822bd0c7f5b2e0c495802d7ae2280bc922536411bab",
+  "afdd97c5fb4d098d2fb9790db2646537a6d310dfe9257a10efd34b3ebeb9e8f3",
+  "977b194588b40a256d6d189ae6a957afe4167b6f2830789800b0d2a9e80aa165",
+  "517dd0a5c5c40389053a0e5df1ae481dcfff5b60f2c53201c29c7ac418bac244"
+ ],
+ "image_digest": "f888e9ed9fd22bb86daa9663343ba552b1e869888d0fbce306d56e7ee495b6e6",
+ "files": {
+  "states.npy": {
+   "sha256": "ca4d432f53f31b3a3621867608a932fdf7a04ad3a35c317080bb0880667efcf0",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "3d9adfc3ce4ba340dda1463b02d95f5d69b5db45a4d288504edebce2488fede2",
+   "bytes": 543372
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a pickup truck missing its wheels",
+  "negative": "",
+  "seed": 3631687116,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "48c0373078c80b33bd6ec2e40d69fb82beb8b9d94c2ed6d4b901b6aae67dc165"
+}

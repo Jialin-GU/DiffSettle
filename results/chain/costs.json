@@ -1,0 +1,8363 @@
+{
+ "T": 30,
+ "params": {
+  "minProverBond": 1000000000000000000,
+  "challengeBond": 100000000000000000,
+  "disputeBond": 200000000000000000,
+  "bounty": 300000000000000000,
+  "arbiterFee": 50000000000000000,
+  "acceptWindow": 50,
+  "commitWindow": 50,
+  "challengeWindow": 20,
+  "revealWindow": 20,
+  "responseWindow": 50,
+  "disputeWindow": 20,
+  "appealWindow": 20,
+  "arbiterWindow": 20,
+  "retentionMargin": 13108
+ },
+ "escrow": 5000000000000000000,
+ "paths": {
+  "sd15": [
+   {
+    "job": "normal",
+    "path": "normal",
+    "k": 4,
+    "id": 1,
+    "outcome": "UNAUDITED_SETTLED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 217121,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 260,
+      "block": 6
+     },
+     {
+      "name": "accept",
+      "gas": 61492,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 7
+     },
+     {
+      "name": "commit",
+      "gas": 113671,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 8
+     },
+     {
+      "name": "finalize",
+      "gas": 113214,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 30
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 31
+     },
+     {
+      "name": "withdraw",
+      "gas": 32691,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 32
+     }
+    ],
+    "gas_total": 574252,
+    "gas_without_withdraw": 505498,
+    "blob_gas_total": 0,
+    "blobs_total": 0,
+    "blocks": 27
+   },
+   {
+    "job": "challenged_k4",
+    "path": "challenged",
+    "k": 4,
+    "id": 2,
+    "steps": [
+     25,
+     24,
+     12,
+     9
+    ],
+    "deliver_txs": 3,
+    "deliver_items": 11,
+    "delivered_objects": 10,
+    "outcome": "AUDIT_PASSED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 217121,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 260,
+      "block": 33
+     },
+     {
+      "name": "accept",
+      "gas": 61492,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 34
+     },
+     {
+      "name": "commit",
+      "gas": 113671,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 35
+     },
+     {
+      "name": "challenge",
+      "gas": 49330,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 36
+     },
+     {
+      "name": "reveal",
+      "gas": 113279,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 40
+     },
+     {
+      "name": "deliver[1/3]",
+      "gas": 177947,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 3748,
+      "block": 41,
+      "items": 6
+     },
+     {
+      "name": "deliver[2/3]",
+      "gas": 150291,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 2724,
+      "block": 42,
+      "items": 4
+     },
+     {
+      "name": "deliver[3/3]",
+      "gas": 77871,
+      "blob_gas": 524288,
+      "blobs": 4,
+      "calldata_bytes": 900,
+      "block": 43,
+      "items": 1
+     },
+     {
+      "name": "finalize",
+      "gas": 135435,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 65
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 66
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 67
+     },
+     {
+      "name": "withdraw",
+      "gas": 32691,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 68
+     }
+    ],
+    "gas_total": 1201254,
+    "gas_without_withdraw": 1096437,
+    "blob_gas_total": 2097152,
+    "blobs_total": 16,
+    "blocks": 36
+   },
+   {
+    "job": "appeal",
+    "path": "appeal",
+    "k": 4,
+    "id": 3,
+    "steps": [
+     17,
+     28,
+     21,
+     7
+    ],
+    "deliver_txs": 3,
+    "deliver_items": 12,
+    "delivered_objects": 11,
+    "outcome": "APPEAL_PASSED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 217121,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 260,
+      "block": 69
+     },
+     {
+      "name": "accept",
+      "gas": 61492,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 70
+     },
+     {
+      "name": "commit",
+      "gas": 113671,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 71
+     },
+     {
+      "name": "challenge",
+      "gas": 49330,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 72
+     },
+     {
+      "name": "reveal",
+      "gas": 113279,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 76
+     },
+     {
+      "name": "deliver[1/3]",
+      "gas": 177983,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 3748,
+      "block": 77,
+      "items": 6
+     },
+     {
+      "name": "deliver[2/3]",
+      "gas": 170146,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 3332,
+      "block": 78,
+      "items": 5
+     },
+     {
+      "name": "deliver[3/3]",
+      "gas": 78532,
+      "blob_gas": 655360,
+      "blobs": 5,
+      "calldata_bytes": 900,
+      "block": 79,
+      "items": 1
+     },
+     {
+      "name": "report",
+      "gas": 98955,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 100,
+      "block": 80
+     },
+     {
+      "name": "appeal",
+      "gas": 34195,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 81
+     },
+     {
+      "name": "arbitrate",
+      "gas": 196542,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 292,
+      "block": 82
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 83
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 84
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 85
+     },
+     {
+      "name": "withdraw",
+      "gas": 32691,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 86
+     }
+    ],
+    "gas_total": 1452126,
+    "gas_without_withdraw": 1311246,
+    "blob_gas_total": 2228224,
+    "blobs_total": 17,
+    "blocks": 18
+   },
+   {
+    "job": "grey",
+    "path": "grey",
+    "k": 4,
+    "id": 4,
+    "steps": [
+     13,
+     19,
+     1,
+     11
+    ],
+    "deliver_txs": 3,
+    "deliver_items": 11,
+    "delivered_objects": 10,
+    "outcome": "APPEAL_PASSED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 217121,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 260,
+      "block": 87
+     },
+     {
+      "name": "accept",
+      "gas": 61492,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 88
+     },
+     {
+      "name": "commit",
+      "gas": 113671,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 89
+     },
+     {
+      "name": "challenge",
+      "gas": 49330,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 90
+     },
+     {
+      "name": "reveal",
+      "gas": 113279,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 94
+     },
+     {
+      "name": "deliver[1/3]",
+      "gas": 177928,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 3748,
+      "block": 95,
+      "items": 6
+     },
+     {
+      "name": "deliver[2/3]",
+      "gas": 150286,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 2724,
+      "block": 96,
+      "items": 4
+     },
+     {
+      "name": "deliver[3/3]",
+      "gas": 77871,
+      "blob_gas": 524288,
+      "blobs": 4,
+      "calldata_bytes": 900,
+      "block": 97,
+      "items": 1
+     },
+     {
+      "name": "report",
+      "gas": 100777,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 100,
+      "block": 98
+     },
+     {
+      "name": "arbitrate",
+      "gas": 218784,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 292,
+      "block": 99
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 100
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 101
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 102
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 103
+     },
+     {
+      "name": "withdraw",
+      "gas": 32691,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 104
+     }
+    ],
+    "gas_total": 1457482,
+    "gas_without_withdraw": 1280539,
+    "blob_gas_total": 2097152,
+    "blobs_total": 16,
+    "blocks": 18
+   },
+   {
+    "job": "fail_accepted",
+    "path": "fail_accepted",
+    "k": 4,
+    "id": 5,
+    "steps": [
+     14,
+     11,
+     2,
+     16
+    ],
+    "deliver_txs": 3,
+    "deliver_items": 12,
+    "delivered_objects": 11,
+    "outcome": "SLASHED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 217121,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 260,
+      "block": 105
+     },
+     {
+      "name": "accept",
+      "gas": 61492,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 106
+     },
+     {
+      "name": "commit",
+      "gas": 113671,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 107
+     },
+     {
+      "name": "challenge",
+      "gas": 49330,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 108
+     },
+     {
+      "name": "reveal",
+      "gas": 114218,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 112
+     },
+     {
+      "name": "deliver[1/3]",
+      "gas": 177959,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 3748,
+      "block": 113,
+      "items": 6
+     },
+     {
+      "name": "deliver[2/3]",
+      "gas": 170179,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 3332,
+      "block": 114,
+      "items": 5
+     },
+     {
+      "name": "deliver[3/3]",
+      "gas": 78532,
+      "blob_gas": 655360,
+      "blobs": 5,
+      "calldata_bytes": 900,
+      "block": 115,
+      "items": 1
+     },
+     {
+      "name": "report",
+      "gas": 98955,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 100,
+      "block": 116
+     },
+     {
+      "name": "timeout",
+      "gas": 156780,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 138
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 139
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 140
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 141
+     },
+     {
+      "name": "withdraw",
+      "gas": 32691,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 142
+     }
+    ],
+    "gas_total": 1379117,
+    "gas_without_withdraw": 1238237,
+    "blob_gas_total": 2228224,
+    "blobs_total": 17,
+    "blocks": 38
+   },
+   {
+    "job": "response_timeout",
+    "path": "response_timeout",
+    "k": 4,
+    "id": 6,
+    "steps": [
+     27,
+     10,
+     28,
+     19
+    ],
+    "outcome": "SLASHED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 217121,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 260,
+      "block": 143
+     },
+     {
+      "name": "accept",
+      "gas": 61492,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 144
+     },
+     {
+      "name": "commit",
+      "gas": 113671,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 145
+     },
+     {
+      "name": "challenge",
+      "gas": 49330,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 146
+     },
+     {
+      "name": "reveal",
+      "gas": 114218,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 150
+     },
+     {
+      "name": "timeout",
+      "gas": 136152,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 202
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 203
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 204
+     },
+     {
+      "name": "withdraw",
+      "gas": 32691,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 205
+     }
+    ],
+    "gas_total": 796801,
+    "gas_without_withdraw": 691984,
+    "blob_gas_total": 0,
+    "blobs_total": 0,
+    "blocks": 63
+   },
+   {
+    "job": "unrevealed",
+    "path": "unrevealed",
+    "k": 4,
+    "id": 7,
+    "outcome": "SLASHED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 217121,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 260,
+      "block": 206
+     },
+     {
+      "name": "accept",
+      "gas": 61492,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 207
+     },
+     {
+      "name": "commit",
+      "gas": 113671,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 208
+     },
+     {
+      "name": "challenge",
+      "gas": 49330,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 209
+     },
+     {
+      "name": "timeout",
+      "gas": 136115,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 231
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 232
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 233
+     },
+     {
+      "name": "withdraw",
+      "gas": 32691,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 234
+     }
+    ],
+    "gas_total": 682546,
+    "gas_without_withdraw": 577729,
+    "blob_gas_total": 0,
+    "blobs_total": 0,
+    "blocks": 29
+   },
+   {
+    "job": "arbiter_timeout",
+    "path": "arbiter_timeout",
+    "k": 4,
+    "id": 8,
+    "steps": [
+     4,
+     8,
+     3,
+     21
+    ],
+    "deliver_txs": 3,
+    "deliver_items": 11,
+    "delivered_objects": 10,
+    "outcome": "VOIDED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 217121,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 260,
+      "block": 235
+     },
+     {
+      "name": "accept",
+      "gas": 61492,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 236
+     },
+     {
+      "name": "commit",
+      "gas": 113671,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 237
+     },
+     {
+      "name": "challenge",
+      "gas": 49330,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 238
+     },
+     {
+      "name": "reveal",
+      "gas": 114218,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 242
+     },
+     {
+      "name": "deliver[1/3]",
+      "gas": 178004,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 3748,
+      "block": 243,
+      "items": 6
+     },
+     {
+      "name": "deliver[2/3]",
+      "gas": 150279,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 2724,
+      "block": 244,
+      "items": 4
+     },
+     {
+      "name": "deliver[3/3]",
+      "gas": 77871,
+      "blob_gas": 524288,
+      "blobs": 4,
+      "calldata_bytes": 900,
+      "block": 245,
+      "items": 1
+     },
+     {
+      "name": "report",
+      "gas": 100677,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 100,
+      "block": 246
+     },
+     {
+      "name": "timeout",
+      "gas": 155937,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 268
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 269
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 270
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 271
+     },
+     {
+      "name": "withdraw",
+      "gas": 32691,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 272
+     }
+    ],
+    "gas_total": 1359480,
+    "gas_without_withdraw": 1218600,
+    "blob_gas_total": 2097152,
+    "blobs_total": 16,
+    "blocks": 38
+   },
+   {
+    "job": "challenged_k1",
+    "path": "challenged",
+    "k": 1,
+    "id": 9,
+    "steps": [
+     16
+    ],
+    "deliver_txs": 2,
+    "deliver_items": 6,
+    "delivered_objects": 5,
+    "outcome": "AUDIT_PASSED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 217121,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 260,
+      "block": 273
+     },
+     {
+      "name": "accept",
+      "gas": 61492,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 274
+     },
+     {
+      "name": "commit",
+      "gas": 113671,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 275
+     },
+     {
+      "name": "challenge",
+      "gas": 49330,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 276
+     },
+     {
+      "name": "reveal",
+      "gas": 107841,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 280
+     },
+     {
+      "name": "deliver[1/2]",
+      "gas": 187288,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 3332,
+      "block": 281,
+      "items": 5
+     },
+     {
+      "name": "deliver[2/2]",
+      "gas": 78532,
+      "blob_gas": 655360,
+      "blobs": 5,
+      "calldata_bytes": 900,
+      "block": 282,
+      "items": 1
+     },
+     {
+      "name": "finalize",
+      "gas": 135435,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 304
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 305
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 306
+     },
+     {
+      "name": "withdraw",
+      "gas": 32691,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 307
+     }
+    ],
+    "gas_total": 1055527,
+    "gas_without_withdraw": 950710,
+    "blob_gas_total": 1441792,
+    "blobs_total": 11,
+    "blocks": 35
+   },
+   {
+    "job": "challenged_k2",
+    "path": "challenged",
+    "k": 2,
+    "id": 10,
+    "steps": [
+     18,
+     7
+    ],
+    "deliver_txs": 3,
+    "deliver_items": 8,
+    "delivered_objects": 7,
+    "outcome": "AUDIT_PASSED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 217121,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 260,
+      "block": 308
+     },
+     {
+      "name": "accept",
+      "gas": 61492,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 309
+     },
+     {
+      "name": "commit",
+      "gas": 113671,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 310
+     },
+     {
+      "name": "challenge",
+      "gas": 49330,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 311
+     },
+     {
+      "name": "reveal",
+      "gas": 109653,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 315
+     },
+     {
+      "name": "deliver[1/3]",
+      "gas": 177998,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 3748,
+      "block": 316,
+      "items": 6
+     },
+     {
+      "name": "deliver[2/3]",
+      "gas": 85837,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 900,
+      "block": 317,
+      "items": 1
+     },
+     {
+      "name": "deliver[3/3]",
+      "gas": 75888,
+      "blob_gas": 131072,
+      "blobs": 1,
+      "calldata_bytes": 900,
+      "block": 318,
+      "items": 1
+     },
+     {
+      "name": "finalize",
+      "gas": 135435,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 340
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 341
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 342
+     },
+     {
+      "name": "withdraw",
+      "gas": 32691,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 343
+     }
+    ],
+    "gas_total": 1131242,
+    "gas_without_withdraw": 1026425,
+    "blob_gas_total": 1703936,
+    "blobs_total": 13,
+    "blocks": 36
+   },
+   {
+    "job": "challenged_k8",
+    "path": "challenged",
+    "k": 8,
+    "id": 11,
+    "steps": [
+     11,
+     13,
+     27,
+     3,
+     6,
+     16,
+     23,
+     26
+    ],
+    "deliver_txs": 4,
+    "deliver_items": 19,
+    "delivered_objects": 18,
+    "outcome": "AUDIT_PASSED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 217121,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 260,
+      "block": 344
+     },
+     {
+      "name": "accept",
+      "gas": 61492,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 345
+     },
+     {
+      "name": "commit",
+      "gas": 113671,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 346
+     },
+     {
+      "name": "challenge",
+      "gas": 49330,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 347
+     },
+     {
+      "name": "reveal",
+      "gas": 120531,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 351
+     },
+     {
+      "name": "deliver[1/4]",
+      "gas": 178031,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 3748,
+      "block": 352,
+      "items": 6
+     },
+     {
+      "name": "deliver[2/4]",
+      "gas": 160826,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 3748,
+      "block": 353,
+      "items": 6
+     },
+     {
+      "name": "deliver[3/4]",
+      "gas": 190055,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 3940,
+      "block": 354,
+      "items": 6
+     },
+     {
+      "name": "deliver[4/4]",
+      "gas": 79193,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 900,
+      "block": 355,
+      "items": 1
+     },
+     {
+      "name": "finalize",
+      "gas": 135435,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 377
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 378
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 379
+     },
+     {
+      "name": "withdraw",
+      "gas": 32691,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 380
+     }
+    ],
+    "gas_total": 1410502,
+    "gas_without_withdraw": 1305685,
+    "blob_gas_total": 3145728,
+    "blobs_total": 24,
+    "blocks": 37
+   },
+   {
+    "job": "normal_repeat",
+    "path": "normal",
+    "k": 4,
+    "id": 12,
+    "outcome": "UNAUDITED_SETTLED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 217121,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 260,
+      "block": 381
+     },
+     {
+      "name": "accept",
+      "gas": 61492,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 382
+     },
+     {
+      "name": "commit",
+      "gas": 113671,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 383
+     },
+     {
+      "name": "finalize",
+      "gas": 113214,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 405
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 406
+     },
+     {
+      "name": "withdraw",
+      "gas": 32691,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 407
+     }
+    ],
+    "gas_total": 574252,
+    "gas_without_withdraw": 505498,
+    "blob_gas_total": 0,
+    "blobs_total": 0,
+    "blocks": 27
+   },
+   {
+    "job": "challenged_k4_repeat",
+    "path": "challenged",
+    "k": 4,
+    "id": 13,
+    "steps": [
+     15,
+     12,
+     7,
+     5
+    ],
+    "deliver_txs": 3,
+    "deliver_items": 12,
+    "delivered_objects": 11,
+    "outcome": "AUDIT_PASSED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 217121,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 260,
+      "block": 408
+     },
+     {
+      "name": "accept",
+      "gas": 61492,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 409
+     },
+     {
+      "name": "commit",
+      "gas": 113671,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 410
+     },
+     {
+      "name": "challenge",
+      "gas": 49330,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 411
+     },
+     {
+      "name": "reveal",
+      "gas": 113279,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 415
+     },
+     {
+      "name": "deliver[1/3]",
+      "gas": 177978,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 3748,
+      "block": 416,
+      "items": 6
+     },
+     {
+      "name": "deliver[2/3]",
+      "gas": 170160,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 3332,
+      "block": 417,
+      "items": 5
+     },
+     {
+      "name": "deliver[3/3]",
+      "gas": 78532,
+      "blob_gas": 655360,
+      "blobs": 5,
+      "calldata_bytes": 900,
+      "block": 418,
+      "items": 1
+     },
+     {
+      "name": "finalize",
+      "gas": 135435,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 440
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 441
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 442
+     },
+     {
+      "name": "withdraw",
+      "gas": 32691,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 443
+     }
+    ],
+    "gas_total": 1221815,
+    "gas_without_withdraw": 1116998,
+    "blob_gas_total": 2228224,
+    "blobs_total": 17,
+    "blocks": 36
+   }
+  ],
+  "sdxl": [
+   {
+    "job": "normal",
+    "path": "normal",
+    "k": 4,
+    "id": 14,
+    "outcome": "UNAUDITED_SETTLED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 217121,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 260,
+      "block": 444
+     },
+     {
+      "name": "accept",
+      "gas": 61492,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 445
+     },
+     {
+      "name": "commit",
+      "gas": 113635,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 446
+     },
+     {
+      "name": "finalize",
+      "gas": 113214,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 468
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 469
+     },
+     {
+      "name": "withdraw",
+      "gas": 32691,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 470
+     }
+    ],
+    "gas_total": 574216,
+    "gas_without_withdraw": 505462,
+    "blob_gas_total": 0,
+    "blobs_total": 0,
+    "blocks": 27
+   },
+   {
+    "job": "challenged_k4",
+    "path": "challenged",
+    "k": 4,
+    "id": 15,
+    "steps": [
+     13,
+     25,
+     29,
+     20
+    ],
+    "deliver_txs": 10,
+    "deliver_items": 15,
+    "delivered_objects": 11,
+    "outcome": "AUDIT_PASSED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 217121,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 260,
+      "block": 471
+     },
+     {
+      "name": "accept",
+      "gas": 61492,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 472
+     },
+     {
+      "name": "commit",
+      "gas": 113635,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 473
+     },
+     {
+      "name": "challenge",
+      "gas": 49330,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 474
+     },
+     {
+      "name": "reveal",
+      "gas": 115158,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 478
+     },
+     {
+      "name": "deliver[1/10]",
+      "gas": 100532,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 479,
+      "items": 2
+     },
+     {
+      "name": "deliver[2/10]",
+      "gas": 83437,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 480,
+      "items": 2
+     },
+     {
+      "name": "deliver[3/10]",
+      "gas": 83466,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 481,
+      "items": 2
+     },
+     {
+      "name": "deliver[4/10]",
+      "gas": 83495,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 482,
+      "items": 2
+     },
+     {
+      "name": "deliver[5/10]",
+      "gas": 83505,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 483,
+      "items": 2
+     },
+     {
+      "name": "deliver[6/10]",
+      "gas": 95387,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 484,
+      "items": 1
+     },
+     {
+      "name": "deliver[7/10]",
+      "gas": 78299,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 485,
+      "items": 1
+     },
+     {
+      "name": "deliver[8/10]",
+      "gas": 78299,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 486,
+      "items": 1
+     },
+     {
+      "name": "deliver[9/10]",
+      "gas": 78299,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 487,
+      "items": 1
+     },
+     {
+      "name": "deliver[10/10]",
+      "gas": 85438,
+      "blob_gas": 131072,
+      "blobs": 1,
+      "calldata_bytes": 1476,
+      "block": 488,
+      "items": 1
+     },
+     {
+      "name": "finalize",
+      "gas": 135435,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 510
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 511
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 512
+     },
+     {
+      "name": "withdraw",
+      "gas": 32691,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 513
+     }
+    ],
+    "gas_total": 1647145,
+    "gas_without_withdraw": 1542328,
+    "blob_gas_total": 7208960,
+    "blobs_total": 55,
+    "blocks": 43
+   },
+   {
+    "job": "appeal",
+    "path": "appeal",
+    "k": 4,
+    "id": 16,
+    "steps": [
+     7,
+     10,
+     11,
+     14
+    ],
+    "deliver_txs": 9,
+    "deliver_items": 14,
+    "delivered_objects": 10,
+    "outcome": "APPEAL_PASSED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 217121,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 260,
+      "block": 514
+     },
+     {
+      "name": "accept",
+      "gas": 61492,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 515
+     },
+     {
+      "name": "commit",
+      "gas": 113635,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 516
+     },
+     {
+      "name": "challenge",
+      "gas": 49330,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 517
+     },
+     {
+      "name": "reveal",
+      "gas": 113279,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 521
+     },
+     {
+      "name": "deliver[1/9]",
+      "gas": 100520,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 522,
+      "items": 2
+     },
+     {
+      "name": "deliver[2/9]",
+      "gas": 83427,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 523,
+      "items": 2
+     },
+     {
+      "name": "deliver[3/9]",
+      "gas": 83437,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 524,
+      "items": 2
+     },
+     {
+      "name": "deliver[4/9]",
+      "gas": 83447,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 525,
+      "items": 2
+     },
+     {
+      "name": "deliver[5/9]",
+      "gas": 121151,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 2148,
+      "block": 526,
+      "items": 2
+     },
+     {
+      "name": "deliver[6/9]",
+      "gas": 78299,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 527,
+      "items": 1
+     },
+     {
+      "name": "deliver[7/9]",
+      "gas": 78299,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 528,
+      "items": 1
+     },
+     {
+      "name": "deliver[8/9]",
+      "gas": 78299,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 529,
+      "items": 1
+     },
+     {
+      "name": "deliver[9/9]",
+      "gas": 87421,
+      "blob_gas": 524288,
+      "blobs": 4,
+      "calldata_bytes": 1476,
+      "block": 530,
+      "items": 1
+     },
+     {
+      "name": "report",
+      "gas": 98955,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 100,
+      "block": 531
+     },
+     {
+      "name": "appeal",
+      "gas": 34195,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 532
+     },
+     {
+      "name": "arbitrate",
+      "gas": 196592,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 292,
+      "block": 533
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 534
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 535
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 536
+     },
+     {
+      "name": "withdraw",
+      "gas": 32691,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 537
+     }
+    ],
+    "gas_total": 1819779,
+    "gas_without_withdraw": 1678899,
+    "blob_gas_total": 6815744,
+    "blobs_total": 52,
+    "blocks": 24
+   },
+   {
+    "job": "grey",
+    "path": "grey",
+    "k": 4,
+    "id": 17,
+    "steps": [
+     19,
+     15,
+     16,
+     9
+    ],
+    "deliver_txs": 9,
+    "deliver_items": 14,
+    "delivered_objects": 10,
+    "outcome": "APPEAL_PASSED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 217121,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 260,
+      "block": 538
+     },
+     {
+      "name": "accept",
+      "gas": 61492,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 539
+     },
+     {
+      "name": "commit",
+      "gas": 113635,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 540
+     },
+     {
+      "name": "challenge",
+      "gas": 49330,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 541
+     },
+     {
+      "name": "reveal",
+      "gas": 113279,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 545
+     },
+     {
+      "name": "deliver[1/9]",
+      "gas": 100515,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 546,
+      "items": 2
+     },
+     {
+      "name": "deliver[2/9]",
+      "gas": 83442,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 547,
+      "items": 2
+     },
+     {
+      "name": "deliver[3/9]",
+      "gas": 83475,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 548,
+      "items": 2
+     },
+     {
+      "name": "deliver[4/9]",
+      "gas": 83449,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 549,
+      "items": 2
+     },
+     {
+      "name": "deliver[5/9]",
+      "gas": 121151,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 2148,
+      "block": 550,
+      "items": 2
+     },
+     {
+      "name": "deliver[6/9]",
+      "gas": 78299,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 551,
+      "items": 1
+     },
+     {
+      "name": "deliver[7/9]",
+      "gas": 78299,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 552,
+      "items": 1
+     },
+     {
+      "name": "deliver[8/9]",
+      "gas": 78299,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 553,
+      "items": 1
+     },
+     {
+      "name": "deliver[9/9]",
+      "gas": 87421,
+      "blob_gas": 524288,
+      "blobs": 4,
+      "calldata_bytes": 1476,
+      "block": 554,
+      "items": 1
+     },
+     {
+      "name": "report",
+      "gas": 100777,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 100,
+      "block": 555
+     },
+     {
+      "name": "arbitrate",
+      "gas": 218734,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 292,
+      "block": 556
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 557
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 558
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 559
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 560
+     },
+     {
+      "name": "withdraw",
+      "gas": 32691,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 561
+     }
+    ],
+    "gas_total": 1845661,
+    "gas_without_withdraw": 1668718,
+    "blob_gas_total": 6815744,
+    "blobs_total": 52,
+    "blocks": 24
+   },
+   {
+    "job": "fail_accepted",
+    "path": "fail_accepted",
+    "k": 4,
+    "id": 18,
+    "steps": [
+     13,
+     8,
+     7,
+     28
+    ],
+    "deliver_txs": 9,
+    "deliver_items": 14,
+    "delivered_objects": 10,
+    "outcome": "SLASHED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 217121,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 260,
+      "block": 562
+     },
+     {
+      "name": "accept",
+      "gas": 61492,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 563
+     },
+     {
+      "name": "commit",
+      "gas": 113635,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 564
+     },
+     {
+      "name": "challenge",
+      "gas": 49330,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 565
+     },
+     {
+      "name": "reveal",
+      "gas": 113279,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 569
+     },
+     {
+      "name": "deliver[1/9]",
+      "gas": 100520,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 570,
+      "items": 2
+     },
+     {
+      "name": "deliver[2/9]",
+      "gas": 83427,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 571,
+      "items": 2
+     },
+     {
+      "name": "deliver[3/9]",
+      "gas": 83454,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 572,
+      "items": 2
+     },
+     {
+      "name": "deliver[4/9]",
+      "gas": 83519,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 573,
+      "items": 2
+     },
+     {
+      "name": "deliver[5/9]",
+      "gas": 121151,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 2148,
+      "block": 574,
+      "items": 2
+     },
+     {
+      "name": "deliver[6/9]",
+      "gas": 78299,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 575,
+      "items": 1
+     },
+     {
+      "name": "deliver[7/9]",
+      "gas": 78299,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 576,
+      "items": 1
+     },
+     {
+      "name": "deliver[8/9]",
+      "gas": 78299,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 577,
+      "items": 1
+     },
+     {
+      "name": "deliver[9/9]",
+      "gas": 87421,
+      "blob_gas": 524288,
+      "blobs": 4,
+      "calldata_bytes": 1476,
+      "block": 578,
+      "items": 1
+     },
+     {
+      "name": "report",
+      "gas": 98955,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 100,
+      "block": 579
+     },
+     {
+      "name": "timeout",
+      "gas": 156780,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 601
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 602
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 603
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 604
+     },
+     {
+      "name": "withdraw",
+      "gas": 32691,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 605
+     }
+    ],
+    "gas_total": 1745861,
+    "gas_without_withdraw": 1604981,
+    "blob_gas_total": 6815744,
+    "blobs_total": 52,
+    "blocks": 44
+   },
+   {
+    "job": "response_timeout",
+    "path": "response_timeout",
+    "k": 4,
+    "id": 19,
+    "steps": [
+     28,
+     7,
+     24,
+     26
+    ],
+    "outcome": "SLASHED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 217121,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 260,
+      "block": 606
+     },
+     {
+      "name": "accept",
+      "gas": 61492,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 607
+     },
+     {
+      "name": "commit",
+      "gas": 113635,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 608
+     },
+     {
+      "name": "challenge",
+      "gas": 49330,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 609
+     },
+     {
+      "name": "reveal",
+      "gas": 113279,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 613
+     },
+     {
+      "name": "timeout",
+      "gas": 136152,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 665
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 666
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 667
+     },
+     {
+      "name": "withdraw",
+      "gas": 32691,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 668
+     }
+    ],
+    "gas_total": 795826,
+    "gas_without_withdraw": 691009,
+    "blob_gas_total": 0,
+    "blobs_total": 0,
+    "blocks": 63
+   },
+   {
+    "job": "unrevealed",
+    "path": "unrevealed",
+    "k": 4,
+    "id": 20,
+    "outcome": "SLASHED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 217121,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 260,
+      "block": 669
+     },
+     {
+      "name": "accept",
+      "gas": 61492,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 670
+     },
+     {
+      "name": "commit",
+      "gas": 113635,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 671
+     },
+     {
+      "name": "challenge",
+      "gas": 49330,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 672
+     },
+     {
+      "name": "timeout",
+      "gas": 136115,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 694
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 695
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 696
+     },
+     {
+      "name": "withdraw",
+      "gas": 32691,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 697
+     }
+    ],
+    "gas_total": 682510,
+    "gas_without_withdraw": 577693,
+    "blob_gas_total": 0,
+    "blobs_total": 0,
+    "blocks": 29
+   },
+   {
+    "job": "arbiter_timeout",
+    "path": "arbiter_timeout",
+    "k": 4,
+    "id": 21,
+    "steps": [
+     14,
+     19,
+     3,
+     18
+    ],
+    "deliver_txs": 9,
+    "deliver_items": 14,
+    "delivered_objects": 10,
+    "outcome": "VOIDED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 217121,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 260,
+      "block": 698
+     },
+     {
+      "name": "accept",
+      "gas": 61492,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 699
+     },
+     {
+      "name": "commit",
+      "gas": 113635,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 700
+     },
+     {
+      "name": "challenge",
+      "gas": 49330,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 701
+     },
+     {
+      "name": "reveal",
+      "gas": 113279,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 705
+     },
+     {
+      "name": "deliver[1/9]",
+      "gas": 100515,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 706,
+      "items": 2
+     },
+     {
+      "name": "deliver[2/9]",
+      "gas": 83408,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 707,
+      "items": 2
+     },
+     {
+      "name": "deliver[3/9]",
+      "gas": 83430,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 708,
+      "items": 2
+     },
+     {
+      "name": "deliver[4/9]",
+      "gas": 83449,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 709,
+      "items": 2
+     },
+     {
+      "name": "deliver[5/9]",
+      "gas": 121151,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 2148,
+      "block": 710,
+      "items": 2
+     },
+     {
+      "name": "deliver[6/9]",
+      "gas": 78299,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 711,
+      "items": 1
+     },
+     {
+      "name": "deliver[7/9]",
+      "gas": 78299,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 712,
+      "items": 1
+     },
+     {
+      "name": "deliver[8/9]",
+      "gas": 78299,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 713,
+      "items": 1
+     },
+     {
+      "name": "deliver[9/9]",
+      "gas": 87421,
+      "blob_gas": 524288,
+      "blobs": 4,
+      "calldata_bytes": 1476,
+      "block": 714,
+      "items": 1
+     },
+     {
+      "name": "report",
+      "gas": 100777,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 100,
+      "block": 715
+     },
+     {
+      "name": "timeout",
+      "gas": 155937,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 737
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 738
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 739
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 740
+     },
+     {
+      "name": "withdraw",
+      "gas": 32691,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 741
+     }
+    ],
+    "gas_total": 1746722,
+    "gas_without_withdraw": 1605842,
+    "blob_gas_total": 6815744,
+    "blobs_total": 52,
+    "blocks": 44
+   },
+   {
+    "job": "challenged_k1",
+    "path": "challenged",
+    "k": 1,
+    "id": 22,
+    "steps": [
+     9
+    ],
+    "deliver_txs": 7,
+    "deliver_items": 9,
+    "delivered_objects": 5,
+    "outcome": "AUDIT_PASSED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 217121,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 260,
+      "block": 742
+     },
+     {
+      "name": "accept",
+      "gas": 61492,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 743
+     },
+     {
+      "name": "commit",
+      "gas": 113635,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 744
+     },
+     {
+      "name": "challenge",
+      "gas": 49330,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 745
+     },
+     {
+      "name": "reveal",
+      "gas": 107841,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 749
+     },
+     {
+      "name": "deliver[1/7]",
+      "gas": 100515,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 750,
+      "items": 2
+     },
+     {
+      "name": "deliver[2/7]",
+      "gas": 83471,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 751,
+      "items": 2
+     },
+     {
+      "name": "deliver[3/7]",
+      "gas": 95387,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 752,
+      "items": 1
+     },
+     {
+      "name": "deliver[4/7]",
+      "gas": 78299,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 753,
+      "items": 1
+     },
+     {
+      "name": "deliver[5/7]",
+      "gas": 78299,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 754,
+      "items": 1
+     },
+     {
+      "name": "deliver[6/7]",
+      "gas": 78299,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 755,
+      "items": 1
+     },
+     {
+      "name": "deliver[7/7]",
+      "gas": 85438,
+      "blob_gas": 131072,
+      "blobs": 1,
+      "calldata_bytes": 1476,
+      "block": 756,
+      "items": 1
+     },
+     {
+      "name": "finalize",
+      "gas": 135435,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 778
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 779
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 780
+     },
+     {
+      "name": "withdraw",
+      "gas": 32691,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 781
+     }
+    ],
+    "gas_total": 1389379,
+    "gas_without_withdraw": 1284562,
+    "blob_gas_total": 4849664,
+    "blobs_total": 37,
+    "blocks": 40
+   },
+   {
+    "job": "challenged_k2",
+    "path": "challenged",
+    "k": 2,
+    "id": 23,
+    "steps": [
+     3,
+     4
+    ],
+    "deliver_txs": 7,
+    "deliver_items": 10,
+    "delivered_objects": 6,
+    "outcome": "AUDIT_PASSED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 217121,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 260,
+      "block": 782
+     },
+     {
+      "name": "accept",
+      "gas": 61492,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 783
+     },
+     {
+      "name": "commit",
+      "gas": 113635,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 784
+     },
+     {
+      "name": "challenge",
+      "gas": 49330,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 785
+     },
+     {
+      "name": "reveal",
+      "gas": 109653,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 789
+     },
+     {
+      "name": "deliver[1/7]",
+      "gas": 100515,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 790,
+      "items": 2
+     },
+     {
+      "name": "deliver[2/7]",
+      "gas": 83391,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 791,
+      "items": 2
+     },
+     {
+      "name": "deliver[3/7]",
+      "gas": 121151,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 2148,
+      "block": 792,
+      "items": 2
+     },
+     {
+      "name": "deliver[4/7]",
+      "gas": 78299,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 793,
+      "items": 1
+     },
+     {
+      "name": "deliver[5/7]",
+      "gas": 78299,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 794,
+      "items": 1
+     },
+     {
+      "name": "deliver[6/7]",
+      "gas": 78299,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 795,
+      "items": 1
+     },
+     {
+      "name": "deliver[7/7]",
+      "gas": 87421,
+      "blob_gas": 524288,
+      "blobs": 4,
+      "calldata_bytes": 1476,
+      "block": 796,
+      "items": 1
+     },
+     {
+      "name": "finalize",
+      "gas": 135435,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 818
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 819
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 820
+     },
+     {
+      "name": "withdraw",
+      "gas": 32691,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 821
+     }
+    ],
+    "gas_total": 1418858,
+    "gas_without_withdraw": 1314041,
+    "blob_gas_total": 5242880,
+    "blobs_total": 40,
+    "blocks": 40
+   },
+   {
+    "job": "challenged_k8",
+    "path": "challenged",
+    "k": 8,
+    "id": 24,
+    "steps": [
+     14,
+     30,
+     1,
+     21,
+     8,
+     28,
+     3,
+     20
+    ],
+    "deliver_txs": 12,
+    "deliver_items": 20,
+    "delivered_objects": 16,
+    "outcome": "AUDIT_PASSED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 217121,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 260,
+      "block": 822
+     },
+     {
+      "name": "accept",
+      "gas": 61492,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 823
+     },
+     {
+      "name": "commit",
+      "gas": 113635,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 824
+     },
+     {
+      "name": "challenge",
+      "gas": 49330,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 825
+     },
+     {
+      "name": "reveal",
+      "gas": 123354,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 829
+     },
+     {
+      "name": "deliver[1/12]",
+      "gas": 100510,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 830,
+      "items": 2
+     },
+     {
+      "name": "deliver[2/12]",
+      "gas": 83403,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 831,
+      "items": 2
+     },
+     {
+      "name": "deliver[3/12]",
+      "gas": 83427,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 832,
+      "items": 2
+     },
+     {
+      "name": "deliver[4/12]",
+      "gas": 83447,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 833,
+      "items": 2
+     },
+     {
+      "name": "deliver[5/12]",
+      "gas": 83437,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 834,
+      "items": 2
+     },
+     {
+      "name": "deliver[6/12]",
+      "gas": 83466,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 835,
+      "items": 2
+     },
+     {
+      "name": "deliver[7/12]",
+      "gas": 83512,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 836,
+      "items": 2
+     },
+     {
+      "name": "deliver[8/12]",
+      "gas": 121151,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 2148,
+      "block": 837,
+      "items": 2
+     },
+     {
+      "name": "deliver[9/12]",
+      "gas": 78299,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 838,
+      "items": 1
+     },
+     {
+      "name": "deliver[10/12]",
+      "gas": 78299,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 839,
+      "items": 1
+     },
+     {
+      "name": "deliver[11/12]",
+      "gas": 78299,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 840,
+      "items": 1
+     },
+     {
+      "name": "deliver[12/12]",
+      "gas": 87421,
+      "blob_gas": 524288,
+      "blobs": 4,
+      "calldata_bytes": 1476,
+      "block": 841,
+      "items": 1
+     },
+     {
+      "name": "finalize",
+      "gas": 135435,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 863
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 864
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 865
+     },
+     {
+      "name": "withdraw",
+      "gas": 32691,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 866
+     }
+    ],
+    "gas_total": 1849855,
+    "gas_without_withdraw": 1745038,
+    "blob_gas_total": 9175040,
+    "blobs_total": 70,
+    "blocks": 45
+   },
+   {
+    "job": "normal_repeat",
+    "path": "normal",
+    "k": 4,
+    "id": 25,
+    "outcome": "UNAUDITED_SETTLED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 217121,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 260,
+      "block": 867
+     },
+     {
+      "name": "accept",
+      "gas": 61492,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 868
+     },
+     {
+      "name": "commit",
+      "gas": 113635,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 869
+     },
+     {
+      "name": "finalize",
+      "gas": 113214,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 891
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 892
+     },
+     {
+      "name": "withdraw",
+      "gas": 32691,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 893
+     }
+    ],
+    "gas_total": 574216,
+    "gas_without_withdraw": 505462,
+    "blob_gas_total": 0,
+    "blobs_total": 0,
+    "blocks": 27
+   },
+   {
+    "job": "challenged_k4_repeat",
+    "path": "challenged",
+    "k": 4,
+    "id": 26,
+    "steps": [
+     18,
+     6,
+     5,
+     29
+    ],
+    "deliver_txs": 9,
+    "deliver_items": 14,
+    "delivered_objects": 10,
+    "outcome": "AUDIT_PASSED",
+    "txs": [
+     {
+      "name": "postJob",
+      "gas": 217121,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 260,
+      "block": 894
+     },
+     {
+      "name": "accept",
+      "gas": 61492,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 895
+     },
+     {
+      "name": "commit",
+      "gas": 113635,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 356,
+      "block": 896
+     },
+     {
+      "name": "challenge",
+      "gas": 49330,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 897
+     },
+     {
+      "name": "reveal",
+      "gas": 113279,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 901
+     },
+     {
+      "name": "deliver[1/9]",
+      "gas": 100503,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 902,
+      "items": 2
+     },
+     {
+      "name": "deliver[2/9]",
+      "gas": 83425,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 903,
+      "items": 2
+     },
+     {
+      "name": "deliver[3/9]",
+      "gas": 83437,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 904,
+      "items": 2
+     },
+     {
+      "name": "deliver[4/9]",
+      "gas": 83512,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1444,
+      "block": 905,
+      "items": 2
+     },
+     {
+      "name": "deliver[5/9]",
+      "gas": 121151,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 2148,
+      "block": 906,
+      "items": 2
+     },
+     {
+      "name": "deliver[6/9]",
+      "gas": 78299,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 907,
+      "items": 1
+     },
+     {
+      "name": "deliver[7/9]",
+      "gas": 78299,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 908,
+      "items": 1
+     },
+     {
+      "name": "deliver[8/9]",
+      "gas": 78299,
+      "blob_gas": 786432,
+      "blobs": 6,
+      "calldata_bytes": 1476,
+      "block": 909,
+      "items": 1
+     },
+     {
+      "name": "deliver[9/9]",
+      "gas": 87421,
+      "blob_gas": 524288,
+      "blobs": 4,
+      "calldata_bytes": 1476,
+      "block": 910,
+      "items": 1
+     },
+     {
+      "name": "finalize",
+      "gas": 135435,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 36,
+      "block": 932
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 933
+     },
+     {
+      "name": "withdraw",
+      "gas": 36063,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 934
+     },
+     {
+      "name": "withdraw",
+      "gas": 32691,
+      "blob_gas": 0,
+      "blobs": 0,
+      "calldata_bytes": 4,
+      "block": 935
+     }
+    ],
+    "gas_total": 1589455,
+    "gas_without_withdraw": 1484638,
+    "blob_gas_total": 6815744,
+    "blobs_total": 52,
+    "blocks": 42
+   }
+  ]
+ },
+ "commit_seconds": {
+  "sd15": 15.395082235336304,
+  "sdxl": 18.778095483779907
+ },
+ "deploy_gas": 4064190,
+ "profile_gas": 489555,
+ "blob_check": {
+  "anvil_verifies_kzg_proofs": true,
+  "note": "anvil rejects a tampered blob with 'invalid KZG proof' (probed during development); every bench blob tx was accepted and its versioned hashes matched vgen.blob's."
+ },
+ "env": {
+  "forge": "forge Version: 1.8.5",
+  "hardfork": "prague",
+  "date": "2026-11-21 20:41",
+  "kzg_backend": "foundry-cast",
+  "chain": "anvil (local)"
+ },
+ "costs": {
+  "sd15": {
+   "grid": [
+    {
+     "job": "normal",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.000574252,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "normal",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.000574252,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "normal",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.000574252,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "normal",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.00574252,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "normal",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.00574252,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "normal",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.00574252,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "normal",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.01722756,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "normal",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.01722756,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "normal",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.01722756,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k4",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.001201254002097152,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k4",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.003298406,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k4",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.022172774,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k4",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.012012540002097153,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k4",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.014109692,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k4",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.03298406,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k4",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.036037620002097155,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k4",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.038134772,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k4",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.05700914,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "appeal",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.001452126002228224,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "appeal",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.00368035,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "appeal",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.023734366,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "appeal",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.014521260002228224,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "appeal",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.016749484,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "appeal",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.0368035,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "appeal",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.04356378000222822,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "appeal",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.045792004,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "appeal",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.06584602,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "grey",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.001457482002097152,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "grey",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.003554634,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "grey",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.022429002,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "grey",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.014574820002097153,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "grey",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.016671972,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "grey",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.03554634,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "grey",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.04372446000209715,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "grey",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.045821612,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "grey",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.06469598,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "fail_accepted",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.001379117002228224,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "fail_accepted",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.003607341,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "fail_accepted",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.023661357,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "fail_accepted",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.013791170002228225,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "fail_accepted",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.016019394,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "fail_accepted",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.03607341,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "fail_accepted",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.04137351000222823,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "fail_accepted",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.043601734,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "fail_accepted",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.06365575,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "response_timeout",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.000796801,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "response_timeout",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.000796801,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "response_timeout",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.000796801,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "response_timeout",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.00796801,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "response_timeout",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.00796801,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "response_timeout",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.00796801,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "response_timeout",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.02390403,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "response_timeout",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.02390403,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "response_timeout",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.02390403,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "unrevealed",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.000682546,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "unrevealed",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.000682546,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "unrevealed",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.000682546,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "unrevealed",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.00682546,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "unrevealed",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.00682546,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "unrevealed",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.00682546,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "unrevealed",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.02047638,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "unrevealed",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.02047638,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "unrevealed",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.02047638,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "arbiter_timeout",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.001359480002097152,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "arbiter_timeout",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.003456632,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "arbiter_timeout",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.022331,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "arbiter_timeout",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.013594800002097151,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "arbiter_timeout",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.015691952,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "arbiter_timeout",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.03456632,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "arbiter_timeout",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.040784400002097154,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "arbiter_timeout",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.042881552,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "arbiter_timeout",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.06175592,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k1",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.001055527001441792,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k1",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.002497319,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k1",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.015473447,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k1",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.010555270001441791,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k1",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.011997062,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k1",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.02497319,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k1",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.031665810001441794,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k1",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.033107602,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k1",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.04608373,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k2",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.001131242001703936,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k2",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.002835178,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k2",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.018170602,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k2",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.011312420001703936,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k2",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.013016356,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k2",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.02835178,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k2",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.03393726000170394,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k2",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.035641196,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k2",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.05097662,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k8",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.001410502003145728,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k8",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.00455623,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k8",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.032867782,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k8",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.014105020003145728,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k8",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.017250748,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k8",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.0455623,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k8",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.04231506000314573,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k8",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.045460788,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k8",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.07377234,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "normal_repeat",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.000574252,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "normal_repeat",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.000574252,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "normal_repeat",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.000574252,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "normal_repeat",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.00574252,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "normal_repeat",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.00574252,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "normal_repeat",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.00574252,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "normal_repeat",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.01722756,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "normal_repeat",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.01722756,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "normal_repeat",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.01722756,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k4_repeat",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.001221815002228224,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k4_repeat",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.003450039,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k4_repeat",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.023504055,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k4_repeat",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.012218150002228223,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k4_repeat",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.014446374,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k4_repeat",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.03450039,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k4_repeat",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.03665445000222822,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k4_repeat",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.038882674,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k4_repeat",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.05893669,
+     "below_eip7918_floor": false
+    }
+   ],
+   "amortized": [
+    {
+     "N": 1,
+     "q": 0.01,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 580522.02,
+     "blob_gas_per_image": 20971.52,
+     "eth_per_image": 0.0005805220200209715,
+     "eth_per_image_with_attestation": 0.0005805220200209715,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.01,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 580522.02,
+     "blob_gas_per_image": 20971.52,
+     "eth_per_image": 0.00060149354,
+     "eth_per_image_with_attestation": 0.00060149354,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.01,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 580522.02,
+     "blob_gas_per_image": 20971.52,
+     "eth_per_image": 0.00079023722,
+     "eth_per_image_with_attestation": 0.00079023722,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.01,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 580522.02,
+     "blob_gas_per_image": 20971.52,
+     "eth_per_image": 0.005805220200020972,
+     "eth_per_image_with_attestation": 0.005805220200020972,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.01,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 580522.02,
+     "blob_gas_per_image": 20971.52,
+     "eth_per_image": 0.00582619172,
+     "eth_per_image_with_attestation": 0.00582619172,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.01,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 580522.02,
+     "blob_gas_per_image": 20971.52,
+     "eth_per_image": 0.0060149354,
+     "eth_per_image_with_attestation": 0.0060149354,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.01,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 580522.02,
+     "blob_gas_per_image": 20971.52,
+     "eth_per_image": 0.017415660600020973,
+     "eth_per_image_with_attestation": 0.017415660600020973,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.01,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 580522.02,
+     "blob_gas_per_image": 20971.52,
+     "eth_per_image": 0.017436632120000004,
+     "eth_per_image_with_attestation": 0.017436632120000004,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.01,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 580522.02,
+     "blob_gas_per_image": 20971.52,
+     "eth_per_image": 0.017625375800000002,
+     "eth_per_image_with_attestation": 0.017625375800000002,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.05,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 605602.1,
+     "blob_gas_per_image": 104857.6,
+     "eth_per_image": 0.0006056021001048577,
+     "eth_per_image_with_attestation": 0.0006056021001048577,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.05,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 605602.1,
+     "blob_gas_per_image": 104857.6,
+     "eth_per_image": 0.0007104597,
+     "eth_per_image_with_attestation": 0.0007104597,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.05,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 605602.1,
+     "blob_gas_per_image": 104857.6,
+     "eth_per_image": 0.0016541781,
+     "eth_per_image_with_attestation": 0.0016541781,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.05,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 605602.1,
+     "blob_gas_per_image": 104857.6,
+     "eth_per_image": 0.006056021000104858,
+     "eth_per_image_with_attestation": 0.006056021000104858,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.05,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 605602.1,
+     "blob_gas_per_image": 104857.6,
+     "eth_per_image": 0.0061608786,
+     "eth_per_image_with_attestation": 0.0061608786,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.05,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 605602.1,
+     "blob_gas_per_image": 104857.6,
+     "eth_per_image": 0.007104597,
+     "eth_per_image_with_attestation": 0.007104597,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.05,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 605602.1,
+     "blob_gas_per_image": 104857.6,
+     "eth_per_image": 0.018168063000104855,
+     "eth_per_image_with_attestation": 0.018168063000104855,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.05,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 605602.1,
+     "blob_gas_per_image": 104857.6,
+     "eth_per_image": 0.0182729206,
+     "eth_per_image_with_attestation": 0.0182729206,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.05,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 605602.1,
+     "blob_gas_per_image": 104857.6,
+     "eth_per_image": 0.019216639,
+     "eth_per_image_with_attestation": 0.019216639,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.1,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 636952.2,
+     "blob_gas_per_image": 209715.2,
+     "eth_per_image": 0.0006369522002097152,
+     "eth_per_image_with_attestation": 0.0006369522002097152,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.1,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 636952.2,
+     "blob_gas_per_image": 209715.2,
+     "eth_per_image": 0.0008466674,
+     "eth_per_image_with_attestation": 0.0008466674,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.1,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 636952.2,
+     "blob_gas_per_image": 209715.2,
+     "eth_per_image": 0.0027341042,
+     "eth_per_image_with_attestation": 0.0027341042,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.1,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 636952.2,
+     "blob_gas_per_image": 209715.2,
+     "eth_per_image": 0.006369522000209715,
+     "eth_per_image_with_attestation": 0.006369522000209715,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.1,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 636952.2,
+     "blob_gas_per_image": 209715.2,
+     "eth_per_image": 0.0065792372,
+     "eth_per_image_with_attestation": 0.0065792372,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.1,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 636952.2,
+     "blob_gas_per_image": 209715.2,
+     "eth_per_image": 0.008466674,
+     "eth_per_image_with_attestation": 0.008466674,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.1,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 636952.2,
+     "blob_gas_per_image": 209715.2,
+     "eth_per_image": 0.019108566000209715,
+     "eth_per_image_with_attestation": 0.019108566000209715,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.1,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 636952.2,
+     "blob_gas_per_image": 209715.2,
+     "eth_per_image": 0.0193182812,
+     "eth_per_image_with_attestation": 0.0193182812,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.1,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 636952.2,
+     "blob_gas_per_image": 209715.2,
+     "eth_per_image": 0.021205718,
+     "eth_per_image_with_attestation": 0.021205718,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.2,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 699652.4,
+     "blob_gas_per_image": 419430.4,
+     "eth_per_image": 0.0006996524004194304,
+     "eth_per_image_with_attestation": 0.0006996524004194304,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.2,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 699652.4,
+     "blob_gas_per_image": 419430.4,
+     "eth_per_image": 0.0011190828,
+     "eth_per_image_with_attestation": 0.0011190828,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.2,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 699652.4,
+     "blob_gas_per_image": 419430.4,
+     "eth_per_image": 0.0048939564,
+     "eth_per_image_with_attestation": 0.0048939564,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.2,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 699652.4,
+     "blob_gas_per_image": 419430.4,
+     "eth_per_image": 0.00699652400041943,
+     "eth_per_image_with_attestation": 0.00699652400041943,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.2,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 699652.4,
+     "blob_gas_per_image": 419430.4,
+     "eth_per_image": 0.0074159544,
+     "eth_per_image_with_attestation": 0.0074159544,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.2,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 699652.4,
+     "blob_gas_per_image": 419430.4,
+     "eth_per_image": 0.011190828,
+     "eth_per_image_with_attestation": 0.011190828,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.2,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 699652.4,
+     "blob_gas_per_image": 419430.4,
+     "eth_per_image": 0.020989572000419433,
+     "eth_per_image_with_attestation": 0.020989572000419433,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.2,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 699652.4,
+     "blob_gas_per_image": 419430.4,
+     "eth_per_image": 0.0214090024,
+     "eth_per_image_with_attestation": 0.0214090024,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.2,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 699652.4,
+     "blob_gas_per_image": 419430.4,
+     "eth_per_image": 0.025183876,
+     "eth_per_image_with_attestation": 0.025183876,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 1.0,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 1201254.0,
+     "blob_gas_per_image": 2097152.0,
+     "eth_per_image": 0.001201254002097152,
+     "eth_per_image_with_attestation": 0.001201254002097152,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 1.0,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 1201254.0,
+     "blob_gas_per_image": 2097152.0,
+     "eth_per_image": 0.003298406,
+     "eth_per_image_with_attestation": 0.003298406,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 1.0,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 1201254.0,
+     "blob_gas_per_image": 2097152.0,
+     "eth_per_image": 0.022172774,
+     "eth_per_image_with_attestation": 0.022172774,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 1.0,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 1201254.0,
+     "blob_gas_per_image": 2097152.0,
+     "eth_per_image": 0.012012540002097153,
+     "eth_per_image_with_attestation": 0.012012540002097153,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 1.0,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 1201254.0,
+     "blob_gas_per_image": 2097152.0,
+     "eth_per_image": 0.014109692,
+     "eth_per_image_with_attestation": 0.014109692,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 1.0,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 1201254.0,
+     "blob_gas_per_image": 2097152.0,
+     "eth_per_image": 0.03298406,
+     "eth_per_image_with_attestation": 0.03298406,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 1.0,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 1201254.0,
+     "blob_gas_per_image": 2097152.0,
+     "eth_per_image": 0.036037620002097155,
+     "eth_per_image_with_attestation": 0.036037620002097155,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 1.0,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 1201254.0,
+     "blob_gas_per_image": 2097152.0,
+     "eth_per_image": 0.038134772,
+     "eth_per_image_with_attestation": 0.038134772,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 1.0,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 1201254.0,
+     "blob_gas_per_image": 2097152.0,
+     "eth_per_image": 0.05700914,
+     "eth_per_image_with_attestation": 0.05700914,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 100,
+     "q": 0.01,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 12551.54,
+     "blob_gas_per_image": 20971.52,
+     "eth_per_image": 1.2551540020971519e-05,
+     "eth_per_image_with_attestation": 3.465154002097152e-05,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.01,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 12551.54,
+     "blob_gas_per_image": 20971.52,
+     "eth_per_image": 3.352306e-05,
+     "eth_per_image_with_attestation": 5.562306e-05,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.01,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 12551.54,
+     "blob_gas_per_image": 20971.52,
+     "eth_per_image": 0.00022226674,
+     "eth_per_image_with_attestation": 0.00024436674,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.01,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 12551.54,
+     "blob_gas_per_image": 20971.52,
+     "eth_per_image": 0.00012551540002097154,
+     "eth_per_image_with_attestation": 0.0003465154000209715,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.01,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 12551.54,
+     "blob_gas_per_image": 20971.52,
+     "eth_per_image": 0.00014648692,
+     "eth_per_image_with_attestation": 0.00036748692,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.01,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 12551.54,
+     "blob_gas_per_image": 20971.52,
+     "eth_per_image": 0.0003352306,
+     "eth_per_image_with_attestation": 0.0005562306,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.01,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 12551.54,
+     "blob_gas_per_image": 20971.52,
+     "eth_per_image": 0.0003765462000209715,
+     "eth_per_image_with_attestation": 0.0010395462000209717,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.01,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 12551.54,
+     "blob_gas_per_image": 20971.52,
+     "eth_per_image": 0.00039751772,
+     "eth_per_image_with_attestation": 0.0010605177200000001,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.01,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 12551.54,
+     "blob_gas_per_image": 20971.52,
+     "eth_per_image": 0.0005862614,
+     "eth_per_image_with_attestation": 0.0012492614,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.05,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 39787.619999999995,
+     "blob_gas_per_image": 104857.6,
+     "eth_per_image": 3.9787620104857596e-05,
+     "eth_per_image_with_attestation": 6.18876201048576e-05,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.05,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 39787.619999999995,
+     "blob_gas_per_image": 104857.6,
+     "eth_per_image": 0.00014464522,
+     "eth_per_image_with_attestation": 0.00016674522,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.05,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 39787.619999999995,
+     "blob_gas_per_image": 104857.6,
+     "eth_per_image": 0.00108836362,
+     "eth_per_image_with_attestation": 0.00111046362,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.05,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 39787.619999999995,
+     "blob_gas_per_image": 104857.6,
+     "eth_per_image": 0.00039787620010485757,
+     "eth_per_image_with_attestation": 0.0006188762001048576,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.05,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 39787.619999999995,
+     "blob_gas_per_image": 104857.6,
+     "eth_per_image": 0.0005027338,
+     "eth_per_image_with_attestation": 0.0007237338,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.05,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 39787.619999999995,
+     "blob_gas_per_image": 104857.6,
+     "eth_per_image": 0.0014464522,
+     "eth_per_image_with_attestation": 0.0016674522,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.05,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 39787.619999999995,
+     "blob_gas_per_image": 104857.6,
+     "eth_per_image": 0.0011936286001048573,
+     "eth_per_image_with_attestation": 0.0018566286001048572,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.05,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 39787.619999999995,
+     "blob_gas_per_image": 104857.6,
+     "eth_per_image": 0.0012984861999999998,
+     "eth_per_image_with_attestation": 0.0019614861999999998,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.05,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 39787.619999999995,
+     "blob_gas_per_image": 104857.6,
+     "eth_per_image": 0.0022422045999999996,
+     "eth_per_image_with_attestation": 0.0029052046,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.1,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 73832.72,
+     "blob_gas_per_image": 209715.2,
+     "eth_per_image": 7.38327202097152e-05,
+     "eth_per_image_with_attestation": 9.59327202097152e-05,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.1,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 73832.72,
+     "blob_gas_per_image": 209715.2,
+     "eth_per_image": 0.00028354792,
+     "eth_per_image_with_attestation": 0.00030564792,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.1,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 73832.72,
+     "blob_gas_per_image": 209715.2,
+     "eth_per_image": 0.00217098472,
+     "eth_per_image_with_attestation": 0.00219308472,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.1,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 73832.72,
+     "blob_gas_per_image": 209715.2,
+     "eth_per_image": 0.0007383272002097152,
+     "eth_per_image_with_attestation": 0.0009593272002097153,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.1,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 73832.72,
+     "blob_gas_per_image": 209715.2,
+     "eth_per_image": 0.0009480424,
+     "eth_per_image_with_attestation": 0.0011690424,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.1,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 73832.72,
+     "blob_gas_per_image": 209715.2,
+     "eth_per_image": 0.0028354792,
+     "eth_per_image_with_attestation": 0.0030564792,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.1,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 73832.72,
+     "blob_gas_per_image": 209715.2,
+     "eth_per_image": 0.0022149816002097152,
+     "eth_per_image_with_attestation": 0.002877981600209715,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.1,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 73832.72,
+     "blob_gas_per_image": 209715.2,
+     "eth_per_image": 0.0024246968,
+     "eth_per_image_with_attestation": 0.0030876968,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.1,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 73832.72,
+     "blob_gas_per_image": 209715.2,
+     "eth_per_image": 0.0043121336,
+     "eth_per_image_with_attestation": 0.0049751336,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.2,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 141922.91999999998,
+     "blob_gas_per_image": 419430.4,
+     "eth_per_image": 0.00014192292041943037,
+     "eth_per_image_with_attestation": 0.00016402292041943037,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.2,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 141922.91999999998,
+     "blob_gas_per_image": 419430.4,
+     "eth_per_image": 0.00056135332,
+     "eth_per_image_with_attestation": 0.00058345332,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.2,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 141922.91999999998,
+     "blob_gas_per_image": 419430.4,
+     "eth_per_image": 0.00433622692,
+     "eth_per_image_with_attestation": 0.00435832692,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.2,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 141922.91999999998,
+     "blob_gas_per_image": 419430.4,
+     "eth_per_image": 0.0014192292004194303,
+     "eth_per_image_with_attestation": 0.0016402292004194302,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.2,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 141922.91999999998,
+     "blob_gas_per_image": 419430.4,
+     "eth_per_image": 0.0018386595999999999,
+     "eth_per_image_with_attestation": 0.0020596596,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.2,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 141922.91999999998,
+     "blob_gas_per_image": 419430.4,
+     "eth_per_image": 0.0056135332,
+     "eth_per_image_with_attestation": 0.0058345332,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.2,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 141922.91999999998,
+     "blob_gas_per_image": 419430.4,
+     "eth_per_image": 0.00425768760041943,
+     "eth_per_image_with_attestation": 0.00492068760041943,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.2,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 141922.91999999998,
+     "blob_gas_per_image": 419430.4,
+     "eth_per_image": 0.004677118,
+     "eth_per_image_with_attestation": 0.005340118,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.2,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 141922.91999999998,
+     "blob_gas_per_image": 419430.4,
+     "eth_per_image": 0.0084519916,
+     "eth_per_image_with_attestation": 0.0091149916,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 1.0,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 686644.52,
+     "blob_gas_per_image": 2097152.0,
+     "eth_per_image": 0.000686644522097152,
+     "eth_per_image_with_attestation": 0.000708744522097152,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 1.0,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 686644.52,
+     "blob_gas_per_image": 2097152.0,
+     "eth_per_image": 0.00278379652,
+     "eth_per_image_with_attestation": 0.00280589652,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 1.0,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 686644.52,
+     "blob_gas_per_image": 2097152.0,
+     "eth_per_image": 0.02165816452,
+     "eth_per_image_with_attestation": 0.02168026452,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 1.0,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 686644.52,
+     "blob_gas_per_image": 2097152.0,
+     "eth_per_image": 0.006866445202097152,
+     "eth_per_image_with_attestation": 0.007087445202097152,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 1.0,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 686644.52,
+     "blob_gas_per_image": 2097152.0,
+     "eth_per_image": 0.0089635972,
+     "eth_per_image_with_attestation": 0.0091845972,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 1.0,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 686644.52,
+     "blob_gas_per_image": 2097152.0,
+     "eth_per_image": 0.0278379652,
+     "eth_per_image_with_attestation": 0.0280589652,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 1.0,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 686644.52,
+     "blob_gas_per_image": 2097152.0,
+     "eth_per_image": 0.020599335602097153,
+     "eth_per_image_with_attestation": 0.021262335602097154,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 1.0,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 686644.52,
+     "blob_gas_per_image": 2097152.0,
+     "eth_per_image": 0.0226964876,
+     "eth_per_image_with_attestation": 0.0233594876,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 1.0,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 686644.52,
+     "blob_gas_per_image": 2097152.0,
+     "eth_per_image": 0.0415708556,
+     "eth_per_image_with_attestation": 0.0422338556,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.01,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 7614.272000000001,
+     "blob_gas_per_image": 20971.52,
+     "eth_per_image": 7.61427202097152e-06,
+     "eth_per_image_with_attestation": 2.971427202097152e-05,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.01,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 7614.272000000001,
+     "blob_gas_per_image": 20971.52,
+     "eth_per_image": 2.8585792e-05,
+     "eth_per_image_with_attestation": 5.0685792e-05,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.01,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 7614.272000000001,
+     "blob_gas_per_image": 20971.52,
+     "eth_per_image": 0.000217329472,
+     "eth_per_image_with_attestation": 0.000239429472,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.01,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 7614.272000000001,
+     "blob_gas_per_image": 20971.52,
+     "eth_per_image": 7.614272002097152e-05,
+     "eth_per_image_with_attestation": 0.0002971427200209715,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.01,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 7614.272000000001,
+     "blob_gas_per_image": 20971.52,
+     "eth_per_image": 9.711424e-05,
+     "eth_per_image_with_attestation": 0.00031811424,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.01,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 7614.272000000001,
+     "blob_gas_per_image": 20971.52,
+     "eth_per_image": 0.00028585792,
+     "eth_per_image_with_attestation": 0.00050685792,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.01,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 7614.272000000001,
+     "blob_gas_per_image": 20971.52,
+     "eth_per_image": 0.00022842816002097157,
+     "eth_per_image_with_attestation": 0.0008914281600209715,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.01,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 7614.272000000001,
+     "blob_gas_per_image": 20971.52,
+     "eth_per_image": 0.00024939968,
+     "eth_per_image_with_attestation": 0.00091239968,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.01,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 7614.272000000001,
+     "blob_gas_per_image": 20971.52,
+     "eth_per_image": 0.00043814336,
+     "eth_per_image_with_attestation": 0.00110114336,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.05,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 35774.352,
+     "blob_gas_per_image": 104857.6,
+     "eth_per_image": 3.57743521048576e-05,
+     "eth_per_image_with_attestation": 5.78743521048576e-05,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.05,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 35774.352,
+     "blob_gas_per_image": 104857.6,
+     "eth_per_image": 0.000140631952,
+     "eth_per_image_with_attestation": 0.000162731952,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.05,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 35774.352,
+     "blob_gas_per_image": 104857.6,
+     "eth_per_image": 0.001084350352,
+     "eth_per_image_with_attestation": 0.001106450352,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.05,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 35774.352,
+     "blob_gas_per_image": 104857.6,
+     "eth_per_image": 0.0003577435201048576,
+     "eth_per_image_with_attestation": 0.0005787435201048577,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.05,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 35774.352,
+     "blob_gas_per_image": 104857.6,
+     "eth_per_image": 0.00046260112,
+     "eth_per_image_with_attestation": 0.00068360112,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.05,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 35774.352,
+     "blob_gas_per_image": 104857.6,
+     "eth_per_image": 0.00140631952,
+     "eth_per_image_with_attestation": 0.00162731952,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.05,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 35774.352,
+     "blob_gas_per_image": 104857.6,
+     "eth_per_image": 0.0010732305601048576,
+     "eth_per_image_with_attestation": 0.0017362305601048575,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.05,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 35774.352,
+     "blob_gas_per_image": 104857.6,
+     "eth_per_image": 0.00117808816,
+     "eth_per_image_with_attestation": 0.00184108816,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.05,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 35774.352,
+     "blob_gas_per_image": 104857.6,
+     "eth_per_image": 0.00212180656,
+     "eth_per_image_with_attestation": 0.00278480656,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.1,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 70974.45199999999,
+     "blob_gas_per_image": 209715.2,
+     "eth_per_image": 7.097445220971519e-05,
+     "eth_per_image_with_attestation": 9.307445220971519e-05,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.1,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 70974.45199999999,
+     "blob_gas_per_image": 209715.2,
+     "eth_per_image": 0.000280689652,
+     "eth_per_image_with_attestation": 0.000302789652,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.1,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 70974.45199999999,
+     "blob_gas_per_image": 209715.2,
+     "eth_per_image": 0.002168126452,
+     "eth_per_image_with_attestation": 0.002190226452,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.1,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 70974.45199999999,
+     "blob_gas_per_image": 209715.2,
+     "eth_per_image": 0.0007097445202097151,
+     "eth_per_image_with_attestation": 0.0009307445202097151,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.1,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 70974.45199999999,
+     "blob_gas_per_image": 209715.2,
+     "eth_per_image": 0.0009194597199999999,
+     "eth_per_image_with_attestation": 0.00114045972,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.1,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 70974.45199999999,
+     "blob_gas_per_image": 209715.2,
+     "eth_per_image": 0.00280689652,
+     "eth_per_image_with_attestation": 0.00302789652,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.1,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 70974.45199999999,
+     "blob_gas_per_image": 209715.2,
+     "eth_per_image": 0.002129233560209715,
+     "eth_per_image_with_attestation": 0.0027922335602097144,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.1,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 70974.45199999999,
+     "blob_gas_per_image": 209715.2,
+     "eth_per_image": 0.0023389487599999995,
+     "eth_per_image_with_attestation": 0.0030019487599999995,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.1,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 70974.45199999999,
+     "blob_gas_per_image": 209715.2,
+     "eth_per_image": 0.0042263855599999995,
+     "eth_per_image_with_attestation": 0.00488938556,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.2,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 141374.652,
+     "blob_gas_per_image": 419430.4,
+     "eth_per_image": 0.0001413746524194304,
+     "eth_per_image_with_attestation": 0.0001634746524194304,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.2,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 141374.652,
+     "blob_gas_per_image": 419430.4,
+     "eth_per_image": 0.000560805052,
+     "eth_per_image_with_attestation": 0.000582905052,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.2,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 141374.652,
+     "blob_gas_per_image": 419430.4,
+     "eth_per_image": 0.004335678652,
+     "eth_per_image_with_attestation": 0.004357778652,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.2,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 141374.652,
+     "blob_gas_per_image": 419430.4,
+     "eth_per_image": 0.0014137465204194304,
+     "eth_per_image_with_attestation": 0.0016347465204194305,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.2,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 141374.652,
+     "blob_gas_per_image": 419430.4,
+     "eth_per_image": 0.00183317692,
+     "eth_per_image_with_attestation": 0.00205417692,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.2,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 141374.652,
+     "blob_gas_per_image": 419430.4,
+     "eth_per_image": 0.00560805052,
+     "eth_per_image_with_attestation": 0.00582905052,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.2,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 141374.652,
+     "blob_gas_per_image": 419430.4,
+     "eth_per_image": 0.004241239560419431,
+     "eth_per_image_with_attestation": 0.004904239560419431,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.2,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 141374.652,
+     "blob_gas_per_image": 419430.4,
+     "eth_per_image": 0.00466066996,
+     "eth_per_image_with_attestation": 0.005323669960000001,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.2,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 141374.652,
+     "blob_gas_per_image": 419430.4,
+     "eth_per_image": 0.00843554356,
+     "eth_per_image_with_attestation": 0.00909854356,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 1.0,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 704576.252,
+     "blob_gas_per_image": 2097152.0,
+     "eth_per_image": 0.000704576254097152,
+     "eth_per_image_with_attestation": 0.000726676254097152,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 1.0,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 704576.252,
+     "blob_gas_per_image": 2097152.0,
+     "eth_per_image": 0.002801728252,
+     "eth_per_image_with_attestation": 0.002823828252,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 1.0,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 704576.252,
+     "blob_gas_per_image": 2097152.0,
+     "eth_per_image": 0.021676096252,
+     "eth_per_image_with_attestation": 0.021698196252,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 1.0,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 704576.252,
+     "blob_gas_per_image": 2097152.0,
+     "eth_per_image": 0.007045762522097152,
+     "eth_per_image_with_attestation": 0.007266762522097152,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 1.0,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 704576.252,
+     "blob_gas_per_image": 2097152.0,
+     "eth_per_image": 0.00914291452,
+     "eth_per_image_with_attestation": 0.00936391452,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 1.0,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 704576.252,
+     "blob_gas_per_image": 2097152.0,
+     "eth_per_image": 0.02801728252,
+     "eth_per_image_with_attestation": 0.02823828252,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 1.0,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 704576.252,
+     "blob_gas_per_image": 2097152.0,
+     "eth_per_image": 0.02113728756209715,
+     "eth_per_image_with_attestation": 0.02180028756209715,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 1.0,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 704576.252,
+     "blob_gas_per_image": 2097152.0,
+     "eth_per_image": 0.02323443956,
+     "eth_per_image_with_attestation": 0.02389743956,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 1.0,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 704576.252,
+     "blob_gas_per_image": 2097152.0,
+     "eth_per_image": 0.04210880756,
+     "eth_per_image_with_attestation": 0.04277180756,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    }
+   ]
+  },
+  "sdxl": {
+   "grid": [
+    {
+     "job": "normal",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.000574216,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "normal",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.000574216,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "normal",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.000574216,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "normal",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.00574216,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "normal",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.00574216,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "normal",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.00574216,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "normal",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.01722648,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "normal",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.01722648,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "normal",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.01722648,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k4",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.00164714500720896,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k4",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.008856105,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k4",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.073736745,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k4",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.01647145000720896,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k4",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.02368041,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k4",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.08856105,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k4",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.04941435000720896,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k4",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.05662331,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k4",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.12150395,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "appeal",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.001819779006815744,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "appeal",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.008635523,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "appeal",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.069977219,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "appeal",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.018197790006815744,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "appeal",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.025013534,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "appeal",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.08635523,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "appeal",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.054593370006815745,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "appeal",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.061409114,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "appeal",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.12275081,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "grey",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.001845661006815744,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "grey",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.008661405,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "grey",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.070003101,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "grey",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.018456610006815744,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "grey",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.025272354,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "grey",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.08661405,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "grey",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.055369830006815744,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "grey",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.062185574,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "grey",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.12352727,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "fail_accepted",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.001745861006815744,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "fail_accepted",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.008561605,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "fail_accepted",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.069903301,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "fail_accepted",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.017458610006815745,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "fail_accepted",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.024274354,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "fail_accepted",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.08561605,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "fail_accepted",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.05237583000681574,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "fail_accepted",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.059191574,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "fail_accepted",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.12053327,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "response_timeout",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.000795826,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "response_timeout",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.000795826,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "response_timeout",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.000795826,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "response_timeout",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.00795826,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "response_timeout",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.00795826,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "response_timeout",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.00795826,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "response_timeout",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.02387478,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "response_timeout",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.02387478,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "response_timeout",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.02387478,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "unrevealed",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.00068251,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "unrevealed",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.00068251,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "unrevealed",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.00068251,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "unrevealed",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.0068251,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "unrevealed",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.0068251,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "unrevealed",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.0068251,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "unrevealed",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.0204753,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "unrevealed",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.0204753,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "unrevealed",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.0204753,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "arbiter_timeout",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.001746722006815744,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "arbiter_timeout",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.008562466,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "arbiter_timeout",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.069904162,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "arbiter_timeout",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.017467220006815744,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "arbiter_timeout",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.024282964,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "arbiter_timeout",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.08562466,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "arbiter_timeout",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.052401660006815745,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "arbiter_timeout",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.059217404,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "arbiter_timeout",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.1205591,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k1",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.001389379004849664,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k1",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.006239043,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k1",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.049886019,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k1",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.013893790004849664,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k1",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.018743454,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k1",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.06239043,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k1",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.041681370004849665,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k1",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.046531034,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k1",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.09017801,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k2",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.00141885800524288,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k2",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.006661738,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k2",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.053847658,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k2",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.01418858000524288,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k2",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.01943146,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k2",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.06661738,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k2",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.04256574000524288,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k2",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.04780862,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k2",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.09499454,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k8",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.00184985500917504,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k8",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.011024895,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k8",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.093600255,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k8",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.01849855000917504,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k8",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.02767359,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k8",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.11024895,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k8",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.05549565000917504,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k8",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.06467069,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k8",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.14724605,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "normal_repeat",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.000574216,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "normal_repeat",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.000574216,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "normal_repeat",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.000574216,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "normal_repeat",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.00574216,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "normal_repeat",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.00574216,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "normal_repeat",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.00574216,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "normal_repeat",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.01722648,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "normal_repeat",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.01722648,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "normal_repeat",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.01722648,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k4_repeat",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "eth": 0.001589455006815744,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k4_repeat",
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.008405199,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k4_repeat",
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.069746895,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k4_repeat",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "eth": 0.015894550006815743,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k4_repeat",
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.022710294,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k4_repeat",
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.08405199,
+     "below_eip7918_floor": false
+    },
+    {
+     "job": "challenged_k4_repeat",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "eth": 0.04768365000681574,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k4_repeat",
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "eth": 0.054499394,
+     "below_eip7918_floor": true
+    },
+    {
+     "job": "challenged_k4_repeat",
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "eth": 0.11584109,
+     "below_eip7918_floor": false
+    }
+   ],
+   "amortized": [
+    {
+     "N": 1,
+     "q": 0.01,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 584945.29,
+     "blob_gas_per_image": 72089.6,
+     "eth_per_image": 0.0005849452900720896,
+     "eth_per_image_with_attestation": 0.0005849452900720896,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.01,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 584945.29,
+     "blob_gas_per_image": 72089.6,
+     "eth_per_image": 0.00065703489,
+     "eth_per_image_with_attestation": 0.00065703489,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.01,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 584945.29,
+     "blob_gas_per_image": 72089.6,
+     "eth_per_image": 0.00130584129,
+     "eth_per_image_with_attestation": 0.00130584129,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.01,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 584945.29,
+     "blob_gas_per_image": 72089.6,
+     "eth_per_image": 0.00584945290007209,
+     "eth_per_image_with_attestation": 0.00584945290007209,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.01,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 584945.29,
+     "blob_gas_per_image": 72089.6,
+     "eth_per_image": 0.0059215425,
+     "eth_per_image_with_attestation": 0.0059215425,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.01,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 584945.29,
+     "blob_gas_per_image": 72089.6,
+     "eth_per_image": 0.0065703489,
+     "eth_per_image_with_attestation": 0.0065703489,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.01,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 584945.29,
+     "blob_gas_per_image": 72089.6,
+     "eth_per_image": 0.01754835870007209,
+     "eth_per_image_with_attestation": 0.01754835870007209,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.01,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 584945.29,
+     "blob_gas_per_image": 72089.6,
+     "eth_per_image": 0.0176204483,
+     "eth_per_image_with_attestation": 0.0176204483,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.01,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 584945.29,
+     "blob_gas_per_image": 72089.6,
+     "eth_per_image": 0.0182692547,
+     "eth_per_image_with_attestation": 0.0182692547,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.05,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 627862.45,
+     "blob_gas_per_image": 360448.0,
+     "eth_per_image": 0.000627862450360448,
+     "eth_per_image_with_attestation": 0.000627862450360448,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.05,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 627862.45,
+     "blob_gas_per_image": 360448.0,
+     "eth_per_image": 0.00098831045,
+     "eth_per_image_with_attestation": 0.00098831045,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.05,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 627862.45,
+     "blob_gas_per_image": 360448.0,
+     "eth_per_image": 0.00423234245,
+     "eth_per_image_with_attestation": 0.00423234245,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.05,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 627862.45,
+     "blob_gas_per_image": 360448.0,
+     "eth_per_image": 0.006278624500360448,
+     "eth_per_image_with_attestation": 0.006278624500360448,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.05,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 627862.45,
+     "blob_gas_per_image": 360448.0,
+     "eth_per_image": 0.0066390725,
+     "eth_per_image_with_attestation": 0.0066390725,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.05,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 627862.45,
+     "blob_gas_per_image": 360448.0,
+     "eth_per_image": 0.0098831045,
+     "eth_per_image_with_attestation": 0.0098831045,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.05,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 627862.45,
+     "blob_gas_per_image": 360448.0,
+     "eth_per_image": 0.018835873500360447,
+     "eth_per_image_with_attestation": 0.018835873500360447,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.05,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 627862.45,
+     "blob_gas_per_image": 360448.0,
+     "eth_per_image": 0.0191963215,
+     "eth_per_image_with_attestation": 0.0191963215,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.05,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 627862.45,
+     "blob_gas_per_image": 360448.0,
+     "eth_per_image": 0.0224403535,
+     "eth_per_image_with_attestation": 0.0224403535,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.1,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 681508.9,
+     "blob_gas_per_image": 720896.0,
+     "eth_per_image": 0.000681508900720896,
+     "eth_per_image_with_attestation": 0.000681508900720896,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.1,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 681508.9,
+     "blob_gas_per_image": 720896.0,
+     "eth_per_image": 0.0014024049,
+     "eth_per_image_with_attestation": 0.0014024049,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.1,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 681508.9,
+     "blob_gas_per_image": 720896.0,
+     "eth_per_image": 0.0078904689,
+     "eth_per_image_with_attestation": 0.0078904689,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.1,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 681508.9,
+     "blob_gas_per_image": 720896.0,
+     "eth_per_image": 0.006815089000720896,
+     "eth_per_image_with_attestation": 0.006815089000720896,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.1,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 681508.9,
+     "blob_gas_per_image": 720896.0,
+     "eth_per_image": 0.007535985,
+     "eth_per_image_with_attestation": 0.007535985,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.1,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 681508.9,
+     "blob_gas_per_image": 720896.0,
+     "eth_per_image": 0.014024049,
+     "eth_per_image_with_attestation": 0.014024049,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.1,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 681508.9,
+     "blob_gas_per_image": 720896.0,
+     "eth_per_image": 0.020445267000720895,
+     "eth_per_image_with_attestation": 0.020445267000720895,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.1,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 681508.9,
+     "blob_gas_per_image": 720896.0,
+     "eth_per_image": 0.021166163,
+     "eth_per_image_with_attestation": 0.021166163,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.1,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 681508.9,
+     "blob_gas_per_image": 720896.0,
+     "eth_per_image": 0.027654227,
+     "eth_per_image_with_attestation": 0.027654227,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.2,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 788801.8,
+     "blob_gas_per_image": 1441792.0,
+     "eth_per_image": 0.000788801801441792,
+     "eth_per_image_with_attestation": 0.000788801801441792,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.2,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 788801.8,
+     "blob_gas_per_image": 1441792.0,
+     "eth_per_image": 0.0022305938,
+     "eth_per_image_with_attestation": 0.0022305938,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.2,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 788801.8,
+     "blob_gas_per_image": 1441792.0,
+     "eth_per_image": 0.0152067218,
+     "eth_per_image_with_attestation": 0.0152067218,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.2,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 788801.8,
+     "blob_gas_per_image": 1441792.0,
+     "eth_per_image": 0.007888018001441791,
+     "eth_per_image_with_attestation": 0.007888018001441791,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.2,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 788801.8,
+     "blob_gas_per_image": 1441792.0,
+     "eth_per_image": 0.00932981,
+     "eth_per_image_with_attestation": 0.00932981,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.2,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 788801.8,
+     "blob_gas_per_image": 1441792.0,
+     "eth_per_image": 0.022305938,
+     "eth_per_image_with_attestation": 0.022305938,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.2,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 788801.8,
+     "blob_gas_per_image": 1441792.0,
+     "eth_per_image": 0.02366405400144179,
+     "eth_per_image_with_attestation": 0.02366405400144179,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.2,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 788801.8,
+     "blob_gas_per_image": 1441792.0,
+     "eth_per_image": 0.025105846,
+     "eth_per_image_with_attestation": 0.025105846,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 0.2,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 788801.8,
+     "blob_gas_per_image": 1441792.0,
+     "eth_per_image": 0.038081974,
+     "eth_per_image_with_attestation": 0.038081974,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 1.0,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 1647145.0,
+     "blob_gas_per_image": 7208960.0,
+     "eth_per_image": 0.00164714500720896,
+     "eth_per_image_with_attestation": 0.00164714500720896,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 1.0,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 1647145.0,
+     "blob_gas_per_image": 7208960.0,
+     "eth_per_image": 0.008856105,
+     "eth_per_image_with_attestation": 0.008856105,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 1.0,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 1647145.0,
+     "blob_gas_per_image": 7208960.0,
+     "eth_per_image": 0.073736745,
+     "eth_per_image_with_attestation": 0.073736745,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 1.0,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 1647145.0,
+     "blob_gas_per_image": 7208960.0,
+     "eth_per_image": 0.01647145000720896,
+     "eth_per_image_with_attestation": 0.01647145000720896,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 1.0,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 1647145.0,
+     "blob_gas_per_image": 7208960.0,
+     "eth_per_image": 0.02368041,
+     "eth_per_image_with_attestation": 0.02368041,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 1.0,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 1647145.0,
+     "blob_gas_per_image": 7208960.0,
+     "eth_per_image": 0.08856105,
+     "eth_per_image_with_attestation": 0.08856105,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 1.0,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 1647145.0,
+     "blob_gas_per_image": 7208960.0,
+     "eth_per_image": 0.04941435000720896,
+     "eth_per_image_with_attestation": 0.04941435000720896,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 1.0,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 1647145.0,
+     "blob_gas_per_image": 7208960.0,
+     "eth_per_image": 0.05662331,
+     "eth_per_image_with_attestation": 0.05662331,
+     "below_eip7918_floor": true,
+     "basis": "measured"
+    },
+    {
+     "N": 1,
+     "q": 1.0,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 1647145.0,
+     "blob_gas_per_image": 7208960.0,
+     "eth_per_image": 0.12150395,
+     "eth_per_image_with_attestation": 0.12150395,
+     "below_eip7918_floor": false,
+     "basis": "measured"
+    },
+    {
+     "N": 100,
+     "q": 0.01,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 17206.45,
+     "blob_gas_per_image": 72089.6,
+     "eth_per_image": 1.72064500720896e-05,
+     "eth_per_image_with_attestation": 3.93064500720896e-05,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.01,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 17206.45,
+     "blob_gas_per_image": 72089.6,
+     "eth_per_image": 8.929605e-05,
+     "eth_per_image_with_attestation": 0.00011139605,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.01,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 17206.45,
+     "blob_gas_per_image": 72089.6,
+     "eth_per_image": 0.00073810245,
+     "eth_per_image_with_attestation": 0.00076020245,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.01,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 17206.45,
+     "blob_gas_per_image": 72089.6,
+     "eth_per_image": 0.0001720645000720896,
+     "eth_per_image_with_attestation": 0.00039306450007208963,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.01,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 17206.45,
+     "blob_gas_per_image": 72089.6,
+     "eth_per_image": 0.0002441541,
+     "eth_per_image_with_attestation": 0.0004651541,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.01,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 17206.45,
+     "blob_gas_per_image": 72089.6,
+     "eth_per_image": 0.0008929605,
+     "eth_per_image_with_attestation": 0.0011139605,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.01,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 17206.45,
+     "blob_gas_per_image": 72089.6,
+     "eth_per_image": 0.0005161935000720896,
+     "eth_per_image_with_attestation": 0.0011791935000720895,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.01,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 17206.45,
+     "blob_gas_per_image": 72089.6,
+     "eth_per_image": 0.0005882831,
+     "eth_per_image_with_attestation": 0.0012512831,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.01,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 17206.45,
+     "blob_gas_per_image": 72089.6,
+     "eth_per_image": 0.0012370895,
+     "eth_per_image_with_attestation": 0.0019000895,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.05,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 63063.61,
+     "blob_gas_per_image": 360448.0,
+     "eth_per_image": 6.3063610360448e-05,
+     "eth_per_image_with_attestation": 8.5163610360448e-05,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.05,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 63063.61,
+     "blob_gas_per_image": 360448.0,
+     "eth_per_image": 0.00042351161,
+     "eth_per_image_with_attestation": 0.00044561161,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.05,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 63063.61,
+     "blob_gas_per_image": 360448.0,
+     "eth_per_image": 0.00366754361,
+     "eth_per_image_with_attestation": 0.00368964361,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.05,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 63063.61,
+     "blob_gas_per_image": 360448.0,
+     "eth_per_image": 0.000630636100360448,
+     "eth_per_image_with_attestation": 0.000851636100360448,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.05,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 63063.61,
+     "blob_gas_per_image": 360448.0,
+     "eth_per_image": 0.0009910841,
+     "eth_per_image_with_attestation": 0.0012120841,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.05,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 63063.61,
+     "blob_gas_per_image": 360448.0,
+     "eth_per_image": 0.0042351161,
+     "eth_per_image_with_attestation": 0.0044561161,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.05,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 63063.61,
+     "blob_gas_per_image": 360448.0,
+     "eth_per_image": 0.001891908300360448,
+     "eth_per_image_with_attestation": 0.002554908300360448,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.05,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 63063.61,
+     "blob_gas_per_image": 360448.0,
+     "eth_per_image": 0.0022523563,
+     "eth_per_image_with_attestation": 0.0029153563,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.05,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 63063.61,
+     "blob_gas_per_image": 360448.0,
+     "eth_per_image": 0.0054963883,
+     "eth_per_image_with_attestation": 0.0061593883,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.1,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 120385.06000000001,
+     "blob_gas_per_image": 720896.0,
+     "eth_per_image": 0.00012038506072089601,
+     "eth_per_image_with_attestation": 0.000142485060720896,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.1,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 120385.06000000001,
+     "blob_gas_per_image": 720896.0,
+     "eth_per_image": 0.00084128106,
+     "eth_per_image_with_attestation": 0.00086338106,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.1,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 120385.06000000001,
+     "blob_gas_per_image": 720896.0,
+     "eth_per_image": 0.00732934506,
+     "eth_per_image_with_attestation": 0.00735144506,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.1,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 120385.06000000001,
+     "blob_gas_per_image": 720896.0,
+     "eth_per_image": 0.001203850600720896,
+     "eth_per_image_with_attestation": 0.001424850600720896,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.1,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 120385.06000000001,
+     "blob_gas_per_image": 720896.0,
+     "eth_per_image": 0.0019247466,
+     "eth_per_image_with_attestation": 0.0021457466,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.1,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 120385.06000000001,
+     "blob_gas_per_image": 720896.0,
+     "eth_per_image": 0.0084128106,
+     "eth_per_image_with_attestation": 0.0086338106,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.1,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 120385.06000000001,
+     "blob_gas_per_image": 720896.0,
+     "eth_per_image": 0.0036115518007208964,
+     "eth_per_image_with_attestation": 0.004274551800720896,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.1,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 120385.06000000001,
+     "blob_gas_per_image": 720896.0,
+     "eth_per_image": 0.004332447800000001,
+     "eth_per_image_with_attestation": 0.0049954478,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.1,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 120385.06000000001,
+     "blob_gas_per_image": 720896.0,
+     "eth_per_image": 0.0108205118,
+     "eth_per_image_with_attestation": 0.0114835118,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.2,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 235027.96000000002,
+     "blob_gas_per_image": 1441792.0,
+     "eth_per_image": 0.00023502796144179202,
+     "eth_per_image_with_attestation": 0.000257127961441792,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.2,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 235027.96000000002,
+     "blob_gas_per_image": 1441792.0,
+     "eth_per_image": 0.00167681996,
+     "eth_per_image_with_attestation": 0.00169891996,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.2,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 235027.96000000002,
+     "blob_gas_per_image": 1441792.0,
+     "eth_per_image": 0.01465294796,
+     "eth_per_image_with_attestation": 0.01467504796,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.2,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 235027.96000000002,
+     "blob_gas_per_image": 1441792.0,
+     "eth_per_image": 0.002350279601441792,
+     "eth_per_image_with_attestation": 0.002571279601441792,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.2,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 235027.96000000002,
+     "blob_gas_per_image": 1441792.0,
+     "eth_per_image": 0.0037920716,
+     "eth_per_image_with_attestation": 0.0040130716,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.2,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 235027.96000000002,
+     "blob_gas_per_image": 1441792.0,
+     "eth_per_image": 0.0167681996,
+     "eth_per_image_with_attestation": 0.0169891996,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.2,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 235027.96000000002,
+     "blob_gas_per_image": 1441792.0,
+     "eth_per_image": 0.007050838801441793,
+     "eth_per_image_with_attestation": 0.007713838801441793,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.2,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 235027.96000000002,
+     "blob_gas_per_image": 1441792.0,
+     "eth_per_image": 0.008492630800000001,
+     "eth_per_image_with_attestation": 0.0091556308,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 0.2,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 235027.96000000002,
+     "blob_gas_per_image": 1441792.0,
+     "eth_per_image": 0.0214687588,
+     "eth_per_image_with_attestation": 0.0221317588,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 1.0,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 1152171.16,
+     "blob_gas_per_image": 7208960.0,
+     "eth_per_image": 0.00115217116720896,
+     "eth_per_image_with_attestation": 0.00117427116720896,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 1.0,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 1152171.16,
+     "blob_gas_per_image": 7208960.0,
+     "eth_per_image": 0.00836113116,
+     "eth_per_image_with_attestation": 0.00838323116,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 1.0,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 1152171.16,
+     "blob_gas_per_image": 7208960.0,
+     "eth_per_image": 0.07324177116,
+     "eth_per_image_with_attestation": 0.07326387116,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 1.0,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 1152171.16,
+     "blob_gas_per_image": 7208960.0,
+     "eth_per_image": 0.01152171160720896,
+     "eth_per_image_with_attestation": 0.01174271160720896,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 1.0,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 1152171.16,
+     "blob_gas_per_image": 7208960.0,
+     "eth_per_image": 0.0187306716,
+     "eth_per_image_with_attestation": 0.0189516716,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 1.0,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 1152171.16,
+     "blob_gas_per_image": 7208960.0,
+     "eth_per_image": 0.0836113116,
+     "eth_per_image_with_attestation": 0.0838323116,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 1.0,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 1152171.16,
+     "blob_gas_per_image": 7208960.0,
+     "eth_per_image": 0.03456513480720896,
+     "eth_per_image_with_attestation": 0.035228134807208954,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 1.0,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 1152171.16,
+     "blob_gas_per_image": 7208960.0,
+     "eth_per_image": 0.0417740948,
+     "eth_per_image_with_attestation": 0.0424370948,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 100,
+     "q": 1.0,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 1152171.16,
+     "blob_gas_per_image": 7208960.0,
+     "eth_per_image": 0.1066547348,
+     "eth_per_image_with_attestation": 0.1073177348,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.01,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 12353.506000000001,
+     "blob_gas_per_image": 72089.6,
+     "eth_per_image": 1.2353506072089601e-05,
+     "eth_per_image_with_attestation": 3.44535060720896e-05,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.01,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 12353.506000000001,
+     "blob_gas_per_image": 72089.6,
+     "eth_per_image": 8.4443106e-05,
+     "eth_per_image_with_attestation": 0.000106543106,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.01,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 12353.506000000001,
+     "blob_gas_per_image": 72089.6,
+     "eth_per_image": 0.000733249506,
+     "eth_per_image_with_attestation": 0.000755349506,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.01,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 12353.506000000001,
+     "blob_gas_per_image": 72089.6,
+     "eth_per_image": 0.0001235350600720896,
+     "eth_per_image_with_attestation": 0.00034453506007208964,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.01,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 12353.506000000001,
+     "blob_gas_per_image": 72089.6,
+     "eth_per_image": 0.00019562466,
+     "eth_per_image_with_attestation": 0.00041662466,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.01,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 12353.506000000001,
+     "blob_gas_per_image": 72089.6,
+     "eth_per_image": 0.00084443106,
+     "eth_per_image_with_attestation": 0.00106543106,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.01,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 12353.506000000001,
+     "blob_gas_per_image": 72089.6,
+     "eth_per_image": 0.0003706051800720897,
+     "eth_per_image_with_attestation": 0.0010336051800720896,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.01,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 12353.506000000001,
+     "blob_gas_per_image": 72089.6,
+     "eth_per_image": 0.00044269478000000007,
+     "eth_per_image_with_attestation": 0.00110569478,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.01,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 12353.506000000001,
+     "blob_gas_per_image": 72089.6,
+     "eth_per_image": 0.00109150118,
+     "eth_per_image_with_attestation": 0.00175450118,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.05,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 59470.666000000005,
+     "blob_gas_per_image": 360448.0,
+     "eth_per_image": 5.9470666360448006e-05,
+     "eth_per_image_with_attestation": 8.1570666360448e-05,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.05,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 59470.666000000005,
+     "blob_gas_per_image": 360448.0,
+     "eth_per_image": 0.000419918666,
+     "eth_per_image_with_attestation": 0.000442018666,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.05,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 59470.666000000005,
+     "blob_gas_per_image": 360448.0,
+     "eth_per_image": 0.003663950666,
+     "eth_per_image_with_attestation": 0.003686050666,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.05,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 59470.666000000005,
+     "blob_gas_per_image": 360448.0,
+     "eth_per_image": 0.000594706660360448,
+     "eth_per_image_with_attestation": 0.0008157066603604479,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.05,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 59470.666000000005,
+     "blob_gas_per_image": 360448.0,
+     "eth_per_image": 0.00095515466,
+     "eth_per_image_with_attestation": 0.00117615466,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.05,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 59470.666000000005,
+     "blob_gas_per_image": 360448.0,
+     "eth_per_image": 0.00419918666,
+     "eth_per_image_with_attestation": 0.00442018666,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.05,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 59470.666000000005,
+     "blob_gas_per_image": 360448.0,
+     "eth_per_image": 0.0017841199803604482,
+     "eth_per_image_with_attestation": 0.002447119980360448,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.05,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 59470.666000000005,
+     "blob_gas_per_image": 360448.0,
+     "eth_per_image": 0.0021445679800000004,
+     "eth_per_image_with_attestation": 0.00280756798,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.05,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 59470.666000000005,
+     "blob_gas_per_image": 360448.0,
+     "eth_per_image": 0.00538859998,
+     "eth_per_image_with_attestation": 0.00605159998,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.1,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 118367.11600000001,
+     "blob_gas_per_image": 720896.0,
+     "eth_per_image": 0.00011836711672089601,
+     "eth_per_image_with_attestation": 0.00014046711672089602,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.1,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 118367.11600000001,
+     "blob_gas_per_image": 720896.0,
+     "eth_per_image": 0.000839263116,
+     "eth_per_image_with_attestation": 0.000861363116,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.1,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 118367.11600000001,
+     "blob_gas_per_image": 720896.0,
+     "eth_per_image": 0.007327327116,
+     "eth_per_image_with_attestation": 0.007349427116,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.1,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 118367.11600000001,
+     "blob_gas_per_image": 720896.0,
+     "eth_per_image": 0.0011836711607208963,
+     "eth_per_image_with_attestation": 0.0014046711607208961,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.1,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 118367.11600000001,
+     "blob_gas_per_image": 720896.0,
+     "eth_per_image": 0.0019045671600000003,
+     "eth_per_image_with_attestation": 0.0021255671600000003,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.1,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 118367.11600000001,
+     "blob_gas_per_image": 720896.0,
+     "eth_per_image": 0.00839263116,
+     "eth_per_image_with_attestation": 0.00861363116,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.1,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 118367.11600000001,
+     "blob_gas_per_image": 720896.0,
+     "eth_per_image": 0.0035510134807208967,
+     "eth_per_image_with_attestation": 0.004214013480720896,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.1,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 118367.11600000001,
+     "blob_gas_per_image": 720896.0,
+     "eth_per_image": 0.004271909480000001,
+     "eth_per_image_with_attestation": 0.00493490948,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.1,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 118367.11600000001,
+     "blob_gas_per_image": 720896.0,
+     "eth_per_image": 0.01075997348,
+     "eth_per_image_with_attestation": 0.01142297348,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.2,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 236160.016,
+     "blob_gas_per_image": 1441792.0,
+     "eth_per_image": 0.000236160017441792,
+     "eth_per_image_with_attestation": 0.000258260017441792,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.2,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 236160.016,
+     "blob_gas_per_image": 1441792.0,
+     "eth_per_image": 0.001677952016,
+     "eth_per_image_with_attestation": 0.001700052016,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.2,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 236160.016,
+     "blob_gas_per_image": 1441792.0,
+     "eth_per_image": 0.014654080016,
+     "eth_per_image_with_attestation": 0.014676180016,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.2,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 236160.016,
+     "blob_gas_per_image": 1441792.0,
+     "eth_per_image": 0.002361600161441792,
+     "eth_per_image_with_attestation": 0.002582600161441792,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.2,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 236160.016,
+     "blob_gas_per_image": 1441792.0,
+     "eth_per_image": 0.00380339216,
+     "eth_per_image_with_attestation": 0.00402439216,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.2,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 236160.016,
+     "blob_gas_per_image": 1441792.0,
+     "eth_per_image": 0.01677952016,
+     "eth_per_image_with_attestation": 0.01700052016,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.2,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 236160.016,
+     "blob_gas_per_image": 1441792.0,
+     "eth_per_image": 0.007084800481441792,
+     "eth_per_image_with_attestation": 0.007747800481441792,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.2,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 236160.016,
+     "blob_gas_per_image": 1441792.0,
+     "eth_per_image": 0.00852659248,
+     "eth_per_image_with_attestation": 0.00918959248,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 0.2,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 236160.016,
+     "blob_gas_per_image": 1441792.0,
+     "eth_per_image": 0.02150272048,
+     "eth_per_image_with_attestation": 0.02216572048,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 1.0,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1,
+     "gas_per_image": 1178503.216,
+     "blob_gas_per_image": 7208960.0,
+     "eth_per_image": 0.00117850322320896,
+     "eth_per_image_with_attestation": 0.00120060322320896,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 1.0,
+     "exec_gwei": 1,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 1178503.216,
+     "blob_gas_per_image": 7208960.0,
+     "eth_per_image": 0.008387463216,
+     "eth_per_image_with_attestation": 0.008409563216,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 1.0,
+     "exec_gwei": 1,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 1178503.216,
+     "blob_gas_per_image": 7208960.0,
+     "eth_per_image": 0.073268103216,
+     "eth_per_image_with_attestation": 0.073290203216,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 1.0,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1,
+     "gas_per_image": 1178503.216,
+     "blob_gas_per_image": 7208960.0,
+     "eth_per_image": 0.01178503216720896,
+     "eth_per_image_with_attestation": 0.01200603216720896,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 1.0,
+     "exec_gwei": 10,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 1178503.216,
+     "blob_gas_per_image": 7208960.0,
+     "eth_per_image": 0.01899399216,
+     "eth_per_image_with_attestation": 0.01921499216,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 1.0,
+     "exec_gwei": 10,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 1178503.216,
+     "blob_gas_per_image": 7208960.0,
+     "eth_per_image": 0.08387463216,
+     "eth_per_image_with_attestation": 0.08409563216,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 1.0,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1,
+     "gas_per_image": 1178503.216,
+     "blob_gas_per_image": 7208960.0,
+     "eth_per_image": 0.03535509648720896,
+     "eth_per_image_with_attestation": 0.03601809648720897,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 1.0,
+     "exec_gwei": 30,
+     "blob_fee_wei": 1000000000,
+     "gas_per_image": 1178503.216,
+     "blob_gas_per_image": 7208960.0,
+     "eth_per_image": 0.04256405648,
+     "eth_per_image_with_attestation": 0.04322705648,
+     "below_eip7918_floor": true,
+     "basis": "lower-bound projection"
+    },
+    {
+     "N": 1000,
+     "q": 1.0,
+     "exec_gwei": 30,
+     "blob_fee_wei": 10000000000,
+     "gas_per_image": 1178503.216,
+     "blob_gas_per_image": 7208960.0,
+     "eth_per_image": 0.10744469648,
+     "eth_per_image_with_attestation": 0.10810769648,
+     "below_eip7918_floor": false,
+     "basis": "lower-bound projection"
+    }
+   ]
+  }
+ }
+}

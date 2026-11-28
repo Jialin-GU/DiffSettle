@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:40+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 265,
+  "text": "a painting of street in Paris"
+ },
+ "seed": 1901090840,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.873,
+  "decode_s": 0.1013,
+  "s_per_step": 0.0291
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "55fba773fcfdd186b8be4524c094e755c6d32a3f5e87a00e037104d3edeb3f4d",
+  "14a7eea5c8f5bd1cdf7c3c7c11233ca015a0e3c76cd66739fbddb87c43dc2205",
+  "662e94855c4a69f9b196f2c05e19b2002430fd28fc7bc01995820a7c583117f2",
+  "5eb406cccc9e12abe88fabe71b8bd310ca08caf982be2e6688fea7f2a8aaabf4",
+  "d4f18f42048c31766bb47106a0dcaf457adb4f6b47549173a9a5f815968d422e",
+  "0189bca9543624883bfe32dfff6ba52e9db2a003e3bb1e18dd509421482ba85d",
+  "60f68ebb6380d9349dc77ee1cd3fa39f1c135130d15c7f4abbe8956200063cbb",
+  "c96ab0c9fd890a5f44c6b24e347a09e98ad94950144ae5678858cdbdfc96dfc9",
+  "cd42401941cffa94da8f0ed836a5cf6a401e0761cac30c1d9a1844db721118e4",
+  "095e9fe3a2bfae2005656ef83b42cde2caa3fcba4686ca63eeea4675407a3232",
+  "29b9830560fd5a81598b8b2e08868f5acc4dd3f72be45988d50d935f79d4b8ad",
+  "7b93864a5aeecd19447383e3f9a5d5e2cd700fd372c15ebd687c4671af71b07d",
+  "4aaf9d5b67304872925928c4b332232ccfcb4f5ad727c6a0576192f655ed0652",
+  "78e9cff4b0ca1e873ff5e37149d77e5448074da478aa8ad99e5ddfcaa338fac0",
+  "745b2cf8440eebb340eab6484f77150fb7acd3bf42b30efd2443ce6d75beede3",
+  "5df28b27d04be38c1607ea2a0e4befe066b049cb2be001085c26516a033af391",
+  "bab1d2b91cfd4314f0743b50c3d518d1b43ece64dc3dde77d19c24e6be930134",
+  "baa35c24b5320bb5112d41d5c7fa23c7cbe52400dfb59073b7727ce4591b5870",
+  "b136b1115edfc6e942f9b3027e0b99d118ef66ed9d3545363c1ade325834eddf",
+  "90cd06fba24882a3e2ef56ee698a232d30777439646aa3d2582a22943e10988b",
+  "60f33b23466020b08f66b6dbeba3f41864029aaad61059cfc1979420cb1af5c1",
+  "a3cfb75557681796b49658e0ee33d73a11ab77f6fd66f2e68aa5d784e94fb07c",
+  "b3adaf6e7572415a4b4cef0c46b999268d170076da4bbaf1c060f0fa17baac7d",
+  "6949c49c6653949537282ad6e768d59ddfab8c5f876531b9cd9b93788eeb4a69",
+  "3eaabc632463ffc181305c2288486aed9c4c04fb407be660a22c18f827386a69",
+  "6894821174d7e8c50bf69a35892c24f0a2c72b87c0e5db8dc7b8bebf5883c364",
+  "c6f04e2f9aaebd146d0efa2170ade9f188d8fc87664ee57164dfdd79cd2a04ab",
+  "16df24b3f8fa5c69af8af72c3532cf2cc2f5c3ba35f8ffcb7e372c954522c72a",
+  "a26ad4573181242b7b179bcdfd32838481d3fbd866037301af6c92bbdea83d9d",
+  "ef4ebd1801bb6c6236fb2a41fecebcbb731d79dc14cac95b8cc0fb9664b37c3a",
+  "30bf8ca1f5491742ab77de019eb8c32d033c37685f0f41c5536b4464b42a26d1"
+ ],
+ "image_digest": "c93772506e9ec5fcfc0a65b638eb8244973a50a02d2eb9544cea99bcf515e2ac",
+ "files": {
+  "states.npy": {
+   "sha256": "86fa23ee9d619aa2e52ea8cef57409fcd007b2ab46fba0d21f4fec019b6b12c5",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "44cef27fb32aa50aba95cec9774fba53b513026a0eeba54cd73a7f9e979884df",
+   "bytes": 599132
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a painting of street in Paris",
+  "negative": "",
+  "seed": 1901090840,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "ec0ce093c6751f6761182fc8dd77b940cc87a903625b88909aff589ad1453cce"
+}

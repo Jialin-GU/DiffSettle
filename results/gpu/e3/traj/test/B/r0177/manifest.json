@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:53:57+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 177,
+  "text": "a painting of the Mona Lisa with New York City behind her"
+ },
+ "seed": 1786892053,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8538,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02846
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "5cbfbd030b77bb78a20fde060dd907c1500a36540cde825732a8ec4f115eab5f",
+  "87d128add6095639c265fee204726d434b8878949bf01e29594b8adcd72c2b63",
+  "87f61449238cbc8089f78cfded4e843e09bd322172797ddab8c1ee3eb4c68811",
+  "7b07ed3d6c28812882653673453b2ed2d2ed11d0882e5111725da401cff140cd",
+  "d5784cd5811e3d87415988d2b70a95b25d5512c49e6349b89b981384a7d95353",
+  "16cde338dbbc7afe2a8b19d40c27ae3ce0af721728549ee4199054a889a488bf",
+  "27cb9c4a773da200234bb553715131933f9a04dd150e3d35dd3d28613ef85953",
+  "a51e0eda2c36d6b6d84e66eb9ad8651da9618283f46446873f61fae6efc16409",
+  "f44cad95ca780b59ef7125c433c626da10e181276408f74f200868e2c8867c91",
+  "70a5c84b927742dd4d4764c390307d0a2e25c8aec2a7c62e93bca9df67d0ee9f",
+  "33c4feaafe484cb1c0f25ebbbcda63a95c7935a16e8afc9021e95baa206faf66",
+  "7c1c30450ab1e5bf9ee8f887511492540cae8786c8ccd559bc3b77d9151907ad",
+  "60ac857e65ee3e9dfcfe762dbaf1ea50300d7b935d00c062383797197355abf7",
+  "ee7d079264c46b202cca9930b3226b99a36a1957fe6c77c8e6bbbcf77b63a8fe",
+  "cb92dfe937d0ca3b10294fe5b99df97b7cd370fd3aa819877b1717d159e98324",
+  "63c7b970420fda2ef9602ebfc9b9970f84c7c22c284890c1d5fa4a0358fa6fdd",
+  "a9d9517b5cc0be863704ba48c489e5326cd84b80edfded40037f673f276254f7",
+  "6ef477c9ec82a3620dae76ce4910d96bb0c9725315883b2ddfa823adb905a5e6",
+  "4ec59ec06f85ae3e5ddcb3f345fde83c8e2d549822fb22fa207bbaa9c8a51df6",
+  "4fbc53c51d3aa931d95c0a1260e7e02647812f5fa75941ee6810ae647d276963",
+  "f41bd3e8c7e397f2b90557ce5898ea79f5754b1deb31debba3112b1f81b30935",
+  "91ca61620ed219cf593e11a0dd411a9d59bfe9647e0e19fbb4d27c5af4af2d41",
+  "b227dd5c9479bc64f3c4592906ed2ee97f09eea6c17a4a1776d00fcd8f2d9b5a",
+  "ba1c6a7e6cfe7d06a9d475dadab55e22c265ad2b8f6c21437ece28a62ed5e0d6",
+  "bfed1abe671ce7b1b411e9dfe1b9dde397033b1432d4d1b7a3948e6c94daec08",
+  "8ce37924c132e9e0b8cf2096dcb29e8b97f2c38e29c55377c4720ac0747ae4e1",
+  "1a3f9208ef348b73b5473b8fb81ba389fa7a04dfdda96382366a0689eb2489fc",
+  "6c71f37e703f7bfbe7aa27e78eca647835a209396030e7667a576ad5dd850f4a",
+  "06387cf15dd137c5fc382b962277f65d9acf1c7a0a98b37dfe1f68cb252a3d13",
+  "817175fda27cb20335bfabf6c850d0499dabc7d44bb7e807cf2bdc8e9be75c3e",
+  "8edc1281823647d7d6b586f98938559ca8ac3be9365f85a35c6d7792678e23e4"
+ ],
+ "image_digest": "61005892dc8e0e88e51d2783bf0e8f7042d2f201d0b53ce1dfc0eaa1b603e73c",
+ "files": {
+  "states.npy": {
+   "sha256": "2b58cb793f15c3c51af51e3fd177c3d6865c478849eca38e32a317c38760a1b5",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "f33ccb19556451a8ac044595fa19dd5faac4261e5c883eb5bff83e3d2520b7d7",
+   "bytes": 415966
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a painting of the Mona Lisa with New York City behind her",
+  "negative": "",
+  "seed": 1786892053,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "ad8b64b797bf156db020a6fd1aa37099f39f0985077a0a34cdfa3ae23fe3b05c"
+}

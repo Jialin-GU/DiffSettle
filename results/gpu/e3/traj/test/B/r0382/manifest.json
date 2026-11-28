@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:57:55+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 382,
+  "text": "a lavender backpack with a triceratops stuffed animal head on top"
+ },
+ "seed": 4022970143,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8625,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02875
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "fc09206fdfb38ea25a10e336a03df7c6ba87a33a0f788700123373ee90919d0b",
+  "b6b9b384f9758c81f1b6925f527b805cd9317dd1b5bab8fa027de20c3585a6e0",
+  "0ea59a262124857a4b4188fd4eeb01c0e3569b2e6d8235c2a84cf247a51ffa57",
+  "24d75d1dfa8dfe5bb0f940b29aaa1bd91d39d626592817d8cabf8e1af6d00775",
+  "cdcd5745826b865d9938c178e84eaa52787e9b45e700c2c8cbe6aa43a19c4e4a",
+  "3664d69c82fc8edb9bef18856d811d4c88076bb710b8f871db34bf9f218e0215",
+  "2a24eb8614efea4668df7e4cdbfa64dc709581e7f26a20eca21df1535d82c89a",
+  "76bf0344b11dcd9c48d48331ce982e34dad4c7acbbfca4620b4a7a35b4e96981",
+  "8421e01f948275e209bc8e87ca72dc3070ae339f80fcb64b1dca3261ff255891",
+  "f987860d37804672979a96f8176eb9eee45ab64ffbc2560fc7770f6640904225",
+  "e13e2dcb8aa8337197c483692b28baccd669634856173ceb3de47b95c2a8c3f7",
+  "f6790574d57579201ae2cc16bbf5c541e48729547150d41790ce2a4dc5da7539",
+  "35cf076779d7b3abec93cb81c2cc6a914cc3b32453a94510523439900785e350",
+  "bae7186feaf65a654a8ab8cff2b37eda9234bc9c326fadeaea71127bc18c9bd4",
+  "5fae6611f5c2fa617ec5edc75d4bc56c692f16454720dc340d37b9498bdff341",
+  "45839fc79959139e7adfdf370436605cfbd7e8b169311713b0ddcebca29d2206",
+  "bec9295a331d8db0c0a82d4a45759e00dfc4eaffcd02043d1b366d4ef611a7dd",
+  "22135f55bb482b915d22f13fdcab2e577422d5ed119726d5a462999397126818",
+  "6930b4f404e786d59c25183e96d460436b513c3f40d8cc7de0f672a6e5930895",
+  "ff1579cc19dce068e5369029f23936e333daea92951f56544c20fee99cc773ba",
+  "51dd5ec47718a39951b8708eb580987f54973b59f06a78897c70afdf197f23d2",
+  "d4e9edb5e731079de0030526e5253cb14884f6420cf501edbbdcc3d04a333b36",
+  "b35ed70d30038d123309ea0b878938b4293136cc550fb0646d017ff7024f74f8",
+  "3b594e44c327091d5bcd83ed5449de00bc8eebfbbaba87af300995b3fa0e1313",
+  "3d8d81567b6deb95ea5f326a44ede7469b5cd7eeb9d6711914cc589c6a98c216",
+  "332b2e48d360736e2d2555aec11b60e4b79b15a2e89e1aedf61c142b696d40cf",
+  "e0c633effac0b2354d2ed708386c3ffeab6304435937a33fa313b7c8058536ba",
+  "38043523e5cf029c5d327c97c08169746b0a041d4e6ef1b69d281a8701ada0b4",
+  "23ed56b7ff43a7546c96c2fc141d4aece55659db57943c8324a14a163ad3b7ca",
+  "7ef5b8516c6875b0ac6954f62de84b7ca3f891f8c249e755bff777054d1986d3",
+  "c8ddce90365decb5d9b7b48060eb8e557344b9418511af67cfade6210a387658"
+ ],
+ "image_digest": "eb538504a681285c2a1c3fefa77dda9e8dae7db4fb4f61572044800b7e05ed5c",
+ "files": {
+  "states.npy": {
+   "sha256": "751cb9161032fffb710e9fe316fbd9d7722dde9ad7fa6d83b7eb5bfa6d940489",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "009492d86a0aa80687a2095f5487c45e56fbcd98282788465adf7bec8f2af7bd",
+   "bytes": 496809
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a lavender backpack with a triceratops stuffed animal head on top",
+  "negative": "",
+  "seed": 4022970143,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "630f4b875e5b487b787cc7d472ca7b4f57531f1aa15c6cd9f2c62b0bfa1cfa3c"
+}

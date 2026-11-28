@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:15+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 164,
+  "text": "a corgi wearing a red bowtie and a purple party hat"
+ },
+ "seed": 2292379476,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8604,
+  "decode_s": 0.0609,
+  "s_per_step": 0.02868
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "ae193a88e48910e381a193a8c5f4f34f468cec4195d86a8c8b003af5a77a2f66",
+  "33913d0a9ed1b40cfd58b57b3d52d7f36f640f47c82ab3617e30f2ad475c5f8b",
+  "4c99a7255edd3a65f40d709c4d78a05737179a41adcab6f814d22a10f763cbd2",
+  "adef145f7a80883b3089421aea22c6f408134af50d1b7ba8fd659de779fe740d",
+  "dd8214ba2dfe3f688204a4abfbeb75638ed1c1de820c43540c8e4ffcdfa9a7eb",
+  "e48c4aacbce170614a8b40976ca0401371517a267dbc8a2a78b0fdbd2ef42285",
+  "6e8be19c15c01df3c496f9346f66bacf9fe2859c565f60ab17b9e7f3a93fba6e",
+  "38c9e272201c97a510db566a3bb8167b71a8e564a6ce69787915e59e75dc5929",
+  "dcaeda7a22e2771d05936c499347e905e5817a0a7fcfef82b52dd50c0c9319de",
+  "a45eae4a69c36a16097af9d242367e9ddee823263bfac91c3ac0dab5e0523fa8",
+  "71311639b8c3480d434a03bff5c61f0ebd94c11daaab913c1739a79bb858f4f8",
+  "0aed681a47f278b2149da3645cc826e9646f03941bf388195f4cd4b7511987fd",
+  "1828e3007f9f77a2f73d8537b79157aa8a870f2bd6ffa9784d64e280d2f2ce35",
+  "d327f1c241c3b4297b606a27f7da7a0e63ff7de64115b467f3f0088a5422fed0",
+  "37d6fd6b9f85cdc8c9a2a5777ecb5f393344a6d81f4be388d389fa0aa61bc5ee",
+  "52c47fe9163902e25e265f151600a929f546fc3f4ae3539375b3aa37c5dfcab5",
+  "5bda2bf93bf1c3813e09460254df0395758a8a3a931765d00d659c25ccad03c7",
+  "f9c425aa04a4730f47f77052499e7af29b17e254d8af98a8bfa47fd61bb4e517",
+  "91c12cf58c14d637e47d8e33831a25b5703e39fa20e77d51bfb0842896cf07bf",
+  "e7364d6d3e7d0f5111fa48089a337cbcd1c3d364a98d8fc8541c98e3165f812d",
+  "ce2bb5fe8d3e2cac5a1d1282f7f0e546d50a141606746637021b1be404433c72",
+  "5ed21b834c1b5ac37941d60d53e98479bb101a455bad888d9390746c249ed1a2",
+  "d00174e3f1787452510493a38f1069c735a3003cda4c8c8ef84d3ceed5e49fac",
+  "59f5d6588872d00b62d3c7a405a1b9346d9dd4fb411eaa58417fcf801b06eee3",
+  "855c9d69397f9a12e8d0d5c5e28065ecbd671a9ac7002842966c09968181211c",
+  "ae48876f0531cc256af4ac3c4ee895e847f7871ec887599d857ac56a734836f0",
+  "406e7697ba2971d55740e0fff685980b236b310e2d55963a70c4b4e43a03f890",
+  "7b223300f42e2c6da2635c7820b0987ef6edeae4fab0f53169d487cc3dbe4a6f",
+  "ef18e136001465e0c7e0bf7d7db8166637debd3fe18c3226e918103b7dc41cb9",
+  "e911859a1cc52c52858957db44d87261a0b3dac45e29a60cab898ebe00f7bff5",
+  "f5f493ba8575c27ce313f063ed84ce3bb678bb2704cd7815dce66b3fc5cbbdef"
+ ],
+ "image_digest": "b3c6f538b33128906d25e4d3786e5e8a018c6d4cc9331ae23852a8ca6895c185",
+ "files": {
+  "states.npy": {
+   "sha256": "e98e3d56eeefe24dd4ae0a32f92a55df0e124e756ac8163d4784a24fb5eedcb3",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "a2324b6e6a336ed6d3b19896d57706cde0d887ae3df6ff8d67cc55da5931f4a1",
+   "bytes": 316406
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a corgi wearing a red bowtie and a purple party hat",
+  "negative": "",
+  "seed": 2292379476,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "e620de271a81c01b88e2967f2c0672b88aeff044a11e975c2fecc0fdb06d2be9"
+}

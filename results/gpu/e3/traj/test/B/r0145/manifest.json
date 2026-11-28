@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:53:21+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 145,
+  "text": "A shiny VW van in front of a cityscape. A smiling sloth stands on grass in front of the van and is wearing a leather jacket, a cowboy hat, a kilt and a bowtie. The sloth is holding a quarterstaff and a big book. High-contrast oil painting."
+ },
+ "seed": 4285343318,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8601,
+  "decode_s": 0.1013,
+  "s_per_step": 0.02867
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "5239902a57b245442bbe1c2a1fed8821567147d8362156d2200b2a3ce4e434be",
+  "c8d70277783e48c22e65b166d4df5a8a56cd9ac55c2cf9331388180fa346c9f7",
+  "0f4fc23138617af9ab14c9c78f018036ae5a957e427871f05b6b25c6767be7a2",
+  "7484e00c3fb56b14b62c401f6b46efdc42fb1a872528cb530dc4de6658360171",
+  "eeece59237dc700e0a24b4ae0ca95f15101e7ef1e9bf0bbab6f9bceee1af07d5",
+  "8a4fab4fb9f74572ebc044e1efb4fa3ab157e8755bf00aaf652796b4200a9953",
+  "2417836b0b99e8d048bf47012e56d41831d67edf2097d439a6ce8b526ff0fced",
+  "de518c55879ab4fa4cd23a0af5a0bda9cdcbfe11bca78363819ad784afdf7d41",
+  "56241b3949346c5c49941ff09642e35fc9a95cb33e35c29e55b1568a7f200db4",
+  "af4ce0d79ca052acec37044fb7549569f267f7080f64aa88ca52d31887994b24",
+  "f64c799cf9a5c05d8bfbbeb5a5cc8943837fa3ea16093d1a9fd5b9153c630136",
+  "fadbd19c094cb7ce1983b49fe96ab4934231b3aaec125f8c3edfe3a98e442cab",
+  "02ce4dffddd41a93e55204a79c663579352475c8a03ff0accf8ded196cbb6a4f",
+  "22c29dd7e3026f111d5797ae03274e1f179d3f2911cf31b23cd5244f6d2b5475",
+  "d52a50d822f620de1d5bddabb4536c74e6144066d5f095130dcde3babfaea5ae",
+  "6d49525ffc1bc8593bb5eb33eb5af27583ddc57f1cc9c682ac3bbbbba5fe3024",
+  "3c6111f1700584a1a4d496cda523626a13a196952482f7c98e9167401e7236f4",
+  "b9676ae787b568ae07edab0d002235537e46219dd09fd9a79cb42bd3552977fe",
+  "ddb469df380d03f947d3c7f5ced0b49fa86628b68e97145dfd7e1c63e8b6744f",
+  "377c3e97c2e3edec7654893dbc5873c6bca8e57f053967d0c9bb8358682b5b2a",
+  "c6197517f30859406c4b22332f93aee89ed43a37a96fe4aefa26918ec6540f21",
+  "375f4e11445d7393ccfb73413d42dddcf90b31b372730d3b61f64d15d7410cc8",
+  "bb3f14b15b4181e54ffe1b9bfed6c6f4b9581d5ca36cbe6c70dd8ec0c92c7729",
+  "bf1d43590b7658c4fc6b8222a2e15f979d6a66c3b0dea8a6355283b488765825",
+  "5cd39e61c7a68c3f1b3c98aaca4efd0446b9480b7286089be107da278783f06a",
+  "12c4ebe24d00a5c785219bb573d9962c2e2bc1c7a1c55fbd0031d47ff8d8fcc2",
+  "b508601c84a2ca4361ce30a01f1c63809d69fa6c23707e5a9e5ad605ae640a9b",
+  "2ca9146048c96ddc720102b9cb647c1741245f7e740b7c651787f4c2a9fc35f7",
+  "9c2cd173970dea56cf97b9b336aece1977489fff7c7c552ebc02afa658335695",
+  "59d875f0e8492eb1220a82e8b166aedf22b164d16b86bd7b98ca5072996082df",
+  "db14f340e320ce90937aca6b4b24c8232bc860a97135efe9bd93ed36265d318f"
+ ],
+ "image_digest": "f7a4ad5581410fdcdf5baaeb9375eb4772bcfa360a9e4c4733ca843a8ee9d777",
+ "files": {
+  "states.npy": {
+   "sha256": "caeb1d8445bd343d75015da70be6238040aaae96263700639ec12063f9d8e4f6",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "219148c871abffd4512f9ed070997996ed6b3594025bf40dd218575660768504",
+   "bytes": 472960
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A shiny VW van in front of a cityscape. A smiling sloth stands on grass in front of the van and is wearing a leather jacket, a cowboy hat, a kilt and a bowtie. The sloth is holding a quarterstaff and a big book. High-contrast oil painting.",
+  "negative": "",
+  "seed": 4285343318,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "bea329afaded8585d3fc6611d2f35ada38c0a9e7184436ed2b7bdd47b8f2cae5"
+}

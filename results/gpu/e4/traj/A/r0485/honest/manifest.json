@@ -1,0 +1,187 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T23:45:28+0800",
+ "experiment": "e4",
+ "role": "honest",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 485,
+  "text": "a red lego block"
+ },
+ "seed": 991591796,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "e4": {
+  "pair_index": 24,
+  "source_rank": 485,
+  "target_rank": 470,
+  "target_prompt": "a comic about two cats doing research",
+  "variant": "honest",
+  "mode": "honest",
+  "budget_b": null,
+  "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+  "limited_pairing": false,
+  "direction_seed": null,
+  "direction_tag": null,
+  "steps": []
+ },
+ "timing": {
+  "generate_s": 0.8238,
+  "decode_s": 0.0608,
+  "s_per_step": 0.02746
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "0878838c96a9f04c13ee55601c309bbfd538ec7f47fc265f1c1b34fca18512ac",
+  "6131adf3c56e9372816120dc53d5d580d6e5fc23389a582870ba138588e702c7",
+  "0c28922fe666edf2fbd551c9b65a856a13f5f79aefe02d0f6734c39143f51f9e",
+  "c70d2e325ab9d81439b082c7a6874d4c878674fbe7c1bbe8a3bf7663cf936de4",
+  "2c87942c62b2cb263eb1d92e4a18790fab1bd804817493f756b287eed8fe502f",
+  "5faff8cfb5c6f226d69669fcffdb87b1e8a56625ff3ad25ee6f87b6f2c78e208",
+  "6b7814a0af505ee9707d211aceb6d916d22493732e5b00dcff5904c3f6c53ec3",
+  "a1741214a954df6bfe99da087c6706508c4edfd04231bccd29102e2c9c185576",
+  "682a0a6bf1d28335a343e19296b04df9334d037e6e29aecc426c43c1b7730f50",
+  "3da99f8ad29e1d6fd649fb04c62a0ab5c10895fc44b07cf4bd1e6b494555f398",
+  "93ffbf434db093ac10299a35a493097127fcbf5fab13cae163ad0f714cdedb0f",
+  "53bce431379e84a2fcbc1ec2dc1638b0b84ab13656e93cbd161f6233555568cf",
+  "5dd04be63bd96eff5c81c184287b428f14dbc8b2fa79bbe2ecab389a192e6523",
+  "f3595fb1ae5379834f859070be76267ba6980d6a9c43104de975dd21c9e02b3f",
+  "a25cc32e342b97485f04a6ac9d5619da32d8b150b6aaf1171301b7110107988b",
+  "e12fb0fda734ff499bb1981818991440821fed36806b6cbb62a8037d921df33a",
+  "6ea914b7f2fce0d8576a65331f6bf4847f9d16c35f9324a9807cb359dc3e5a17",
+  "e58a1e7ee74c83285fe2cff36a60549a76a29b1f7645bab4a5c460c9d42147d2",
+  "b7cca0b05bd01582ae0dcc6ea586cb960d23ba4d84bfdd99092cd202210dcfd5",
+  "a3c2a936451e3a7fc4934b83fd6d06a75715f51aab31b6e14a908ebbd4fd100f",
+  "0ff657e20201dcaf6145fd4b1eb31df693fbb2a078a9f04863a66d91908f3364",
+  "2f107688743781b8048a6e619ddd6d4f944ac76e667f22da769381faa02a3148",
+  "5e1974efa757a957a9109f41735d6fa606d01420cb4dc32bc64ea573e915ce5e",
+  "bebe35a43f61e095dc6b987e25c3affe2b82f2c428b66ba3f189ff3bd54d35ab",
+  "ca9ea19e45fe307285c0235c313fe635f45fd435bff3d37d6afdbf9cc96392b1",
+  "dda5212f972c82e3be31add6b3f3b8b2071e279beeb2f577b45756ac7fc3ae58",
+  "15ac95e6ca0bdfcde727b2c9ba20859dd815fb5ff8fe7484dc68c5be64eca2d7",
+  "0b2b64936c4b47a6848b3b3c4e2c6aa8367d2545ef72fbb318a87d7725d32665",
+  "e9145b4b021a238a74482c711fb1db03f22d5fdeaa0d3ec3e82155e7882a2766",
+  "c0b884dbec366d2e260712c500b10cd665fc76bae390ce644fafac8fa29961c2",
+  "3a1243b5da236e856300a6d08ff5c22a5c6496726e6d265f2c461178e490e5f3"
+ ],
+ "image_digest": "d88dcaf9a8abab9fe16f582e8129091200a623541f3230182fecddd6d04ff963",
+ "files": {
+  "states.npy": {
+   "sha256": "59bad0234a7feabd0b304104285a57066cdcd638c43a02198d256f2124f68477",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "e21321e24cada116e63999af943326f05da3d36749dd8ed8d73240db523751c1",
+   "bytes": 379957
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a red lego block",
+  "negative": "",
+  "seed": 991591796,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "8150d6ae85e3ebefb9e7e878098052b6905f46bd83fcdeb41960e4c30a88004a"
+}

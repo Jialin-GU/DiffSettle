@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:53:49+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 170,
+  "text": "Anime illustration of a kangaroo holding a sign that says \"Starry Night\", in front of the Sydney Opera House sitting next to the Eiffel Tower under a blue night sky of roiling energy, exploding yellow stars, and radiating swirls of blu"
+ },
+ "seed": 2908303038,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8523,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02841
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "c217f4d747ee905d4f3a9a0e2637179529b658d9204c142441b7b3da17a69892",
+  "4b83da05f6989f6c0203a65fcca0c85347e90d0193de7d18c4495bcce4cdd929",
+  "140a3a3ef9ec589f48481e555563afaf9aaa5db8ad275a0d5dbf76abba9cdcb6",
+  "ff9f90260204886ed900ff0c11d2feb162d18aa6b6c82c759623c9fd415957fd",
+  "d87d524a861dd606dc8a2c8ade7a1bcc233a064a2358fd905c2c194445fa8bdd",
+  "bc6ccd6549c5386ceb18fca30c4caf4a0b6b2d28431e8d6ea7e4f4f9ef83b110",
+  "92f393635253ffd01305cae3225078cb82680381d72a353a8604b08e3979bd21",
+  "246301315053b1b5ee9a0b9f2567f530c63ade9851f67bd16d32f796cc6de1aa",
+  "b5db768929dea5b46ab9e7843b71f5b4df12462a67ee6a5fd4c7388685ae49ee",
+  "f36d7af2aafb66f2e823dab7ace09d7f8838850fae72367fce57a73f3286a75d",
+  "6d698371ed37e7826b66e2aea861ba38a51092bcb8defa0de6f5fdc3aa2245ba",
+  "e14e5c70b7272ac8cc55ee274574efabc944fc8b6f5d942c5db4d9cf81bf0ca4",
+  "0a8c3d72ac0570ae5e71b51638e9f9253d63de0ce29fa8fd17253b0a78cc4642",
+  "670c203f5692cc365a46bbebd9b16732b625e5fe6030fb49fccf38f492348583",
+  "aaca6a67a62e081e488c190fc04dc41da6394526df252d048252e5894b6fcbbc",
+  "26281d6c10faaf14ba57468ee2f6c674d6be6b585ecc03731c4584539946edb8",
+  "eed10ee0af9e1ef9c0231b722553b386a768dff6f549b3e250f86914a916475b",
+  "c648fe7b02ce41af375e2e332fd1522a6637b5dceae0f8374d7c993197d42305",
+  "37f8e53eb9539d86c762af9dde3f2a2c159ab72300cf77dbe4e46dc2b4a43632",
+  "170b12b5b35800973e337bbcf80d46c7752c1dce68a24fec473c997906b13c9d",
+  "fe8210bf60161148061aeb10026978f6908aa210f35e24f28c7e6ff88842c3ab",
+  "a7d2c3e4f8007d63eca4635eb2f4baf185d3849420bc9fd51c8101a5677c39f1",
+  "9784921adb602b606cb87edee3ce4ab81447591c77847e5376e82b5e7b4ee601",
+  "1980607799db4bfe1f21dbdecee63d3b62c2c12e1b17bd128b8feb1415af07a8",
+  "3c09fac94b75897573dc757ec049ed2e47d031020dcdfad40f411800d7194ce4",
+  "5dd7138717151247593406639de3c9dca6295edcc5e9bcbd1b817d58bf53edeb",
+  "2619cdc452838f7675648bb796f2171bbf78fdb1f81af5f76bdea6db4d0d6675",
+  "3bf731487027e8218d0c4a658aadd515a9e4649239e0369c407499342a715d1b",
+  "d16bd19bd0604c1e6133422ad253a0cb111c69a61f1ee5a9d570dfd2bee2e8be",
+  "21243fc07f9ed8718eab581b834138e2fb01bc91a7814d5a587c976371759b50",
+  "d9bbd4e92af97b087d20e3ddd737eea07ac5d4bafa56c6f99106b1c2fc3161c9"
+ ],
+ "image_digest": "543a42bf24bc9313a9fc3643742c899fa9eb0ae208634778ee2b53262fcddb34",
+ "files": {
+  "states.npy": {
+   "sha256": "2e8fb696d365488042168342ba248dfd0d1251852cd527c547c8bb3a46bf4915",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "f56e24eb87b40fca16622a4faea2031d7255f6d51558d9cf2b2cf2b4db3b4143",
+   "bytes": 500359
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "Anime illustration of a kangaroo holding a sign that says \"Starry Night\", in front of the Sydney Opera House sitting next to the Eiffel Tower under a blue night sky of roiling energy, exploding yellow stars, and radiating swirls of blu",
+  "negative": "",
+  "seed": 2908303038,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "318520a557601f43b7d45bd4fc30e97dc057f0de191a3473dbda5cc089ffbaea"
+}

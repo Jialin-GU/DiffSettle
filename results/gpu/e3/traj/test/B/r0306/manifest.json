@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:28+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 306,
+  "text": "a brown trash bin with a green compost bin on its left and a blue recycling bin on its right"
+ },
+ "seed": 835793391,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8792,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02931
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "d3e0d07474fea30f8bab4051f1aa9b1682be5fa9df7f8b3179417685ca9866b0",
+  "9028e6abb1cfdddae478f2744e2ffe980417baccafa7535021739f06a53acb21",
+  "d55496f121d1dfd66167d8ce07a512478eb7c87a229e2cd42ef2f1f3df142e11",
+  "6a5f002698ee7fc226cd3db6165448e0e2ff35fbc8c60c27fe95359b5c85ebef",
+  "752a98350e21b571f246c63d1ec93073a6e0e04562c931017ae727c2eba4985d",
+  "f3789896e5521e3b303fb1c7f83b761eabe611db7f859e9a19e5c58950c025e7",
+  "1f452add57f8062684173f6e4367e8384724b408e0e12b1e31691b62f8047e39",
+  "137ea2cd6c27cce6d9db147f912bc060e6489bf4df1d9733907dd585bea68bcf",
+  "09e110e5cf4a270c7c2e19bbdf537c8572467075849b6f57efa88f2de69072a5",
+  "e187822935a3674c2be21ed72feebe96ade2d75af5e5e3e5ee8c20ef03a607aa",
+  "80c31b379b8010dee3fae63749f436c66674de85c72945c39eced60236666614",
+  "d2302ecd4d2705d35273ba9e8ed4e8227e45bfc6ab1e352fae4570e90be083e3",
+  "2444a9ba572e49547a566eed4c562e84a85021fe3308c1087d6f4329ec97d0d5",
+  "52f62ec6b925254a7080bd30ffcb92c7f746bc07393387e755b3318e8affdc41",
+  "5f057278bf6855805e6ca18dd9a1cbae7b386591ca18ff05bf468ca22910a0d8",
+  "19bb436c763da34267e4b5ca929719bdc4b298d4178ce2e19a8f3616a590d15c",
+  "db36145ad6b196a9471c3973772675439373ec857d3406cd7128112bc265594b",
+  "c20dc1df53f67d6c501a914c891912e65289e38fc52f76a74be352c67301b46b",
+  "012012abb0ad0c155b26a2d1564c90c8e756f02eb282aad5db0325d29258096f",
+  "193d74ca057507c8f03a799851b7d1fa05535a31616f117deff8090ff773b959",
+  "5a695b47aae212ebdb2b25262039e4c1b37aa44a07d728e4d0c05400aba10d37",
+  "1cc1abb1ae371ab38cf300bc4bd86f2a180ac17e073d57481187d58684abbefb",
+  "f2c7af591a526be6c7a9a57725cb2ba024e385d7e20986b825814c2f72a602e3",
+  "56b77dfe3e5302fc6435e03cdf19adb0417b88552a9ad60ebf96ccfb09965480",
+  "d4395f45acc1a90186062015967bb8d1d2adcc71c333d02826b924ef98a5b575",
+  "91db616c74b986ca41d1c43edeaf25cdf59ce1c811251e5fbeccc4ea0f836ae3",
+  "2cdacb431b7a6cf06240c1093d9ae30bf39d34034ddeab7fc754141a610e8ed8",
+  "77a97ae2d0b61eff9681cd9127690be1786ec069b519de502fa2a5c477b23a87",
+  "6eedacd1621d737309b2f962f29f2ab02c212a738ecabd910f6b9251b6512d36",
+  "aa3c7a577899db2c6f9665830f5e1ead41fc34e3a0f37f2858f1e5957a1aa17f",
+  "94feda69703a2d67da1414c6c980f950162cda770d871dc64e7a341e416e713c"
+ ],
+ "image_digest": "a8456548f8e53fff3eb849b377f0a0598849baf726c88d593f267e7f7d5e3d34",
+ "files": {
+  "states.npy": {
+   "sha256": "b3a54309f665da4d2bc74d7c0df705253e932f0b3640976d98011657fd8c10fb",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "b4782925f5c8adfc116e35c446c5a7bb32d21c75c86019cf10fbd639ffa492db",
+   "bytes": 478304
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a brown trash bin with a green compost bin on its left and a blue recycling bin on its right",
+  "negative": "",
+  "seed": 835793391,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "f0fced847abae44d906f436f4d597e54b0e352143f6cc57ccd38cb17346b82a9"
+}

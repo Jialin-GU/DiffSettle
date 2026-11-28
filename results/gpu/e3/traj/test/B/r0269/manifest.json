@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:44+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 269,
+  "text": "a red block to the left of a blue pyramid"
+ },
+ "seed": 1741475897,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8733,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02911
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "3b99d8a452755f61452da8e8b1e17698aa3724cdead9da3b10e33ae34c755687",
+  "057c4fdb49fccc181ba74ecd6351b95fa0560a683ea0614960bdc6c2086e8e1d",
+  "47a8767341c3f359b42c422f2a64dece86273af0e0ad66e3c356b57b4f451503",
+  "150a6998f6d70a457b9069089d3fa8c73438209ea2a530616d08c6ed350cd64e",
+  "5201dd317369ab382216eab8f18ecede05db8b6263ddddfcd3b98646aa1feb92",
+  "abe5a4e8272e639b1f1e2824dd7fc921b09c2710d5b43b134973b469a6be1029",
+  "e3e7013ab753163427ce3fd48ec885f771431f167ee488fdbd1b0d6579e32871",
+  "9903de4028d9550944cc32895ffbeccfe54a454eb697486b8b15d1d43cd6b83d",
+  "b095614c04e57fcd27e19f8c027652bdbed73a2f7096adb37655b7f8bc7042b9",
+  "78682b091e9f5fb5092d8b8dd498713b1734a42b31ff1dbc6606dfafcc688520",
+  "3b36be9715818cec2d17be6385c551cdcdf44a1fda96266671faa8b22c898383",
+  "af4c3bee29b89fa7253ea9f7be8d58eb296e3712ccb1aafda765ac3603b86773",
+  "3cbbccb86f1c40d8ba5d7ad7d123150619e1d62825bfc7293251d939585dc60f",
+  "14bdcd6d2d8784e5f649552142541913442512ccaaca098a04686f8f5ac835b7",
+  "5cf94bffb912bbe82fe8f25cea571df9a3f607fdc63962bb9226820073fb24be",
+  "e11025edb83f2a59ab6588be8ae43cf4e4b66cf90cbee016b76cded5992e96b7",
+  "76459b9bb94573d8de50e7404546bf01a0d53718c0059fe39bff3357891c6a98",
+  "46f5dd9340d5c59b755ec7439298e2a00ece9c1d51ac9b14ac4bc22aef1b04c7",
+  "58d80583233825d2f6a6a6e09a4b1b38df075dad849b8e299f2730a22636c536",
+  "76127a6ca0a974c746d7a8abbbf8ed426ddfe717d99653b7ca3ae52c0347b30a",
+  "bc263f5d254456dd94165e930b72179e11b7d146b507fc4bff1b7ed6d8bf36b5",
+  "e4550e77ea8904c01f4df1e6d6533c3f7c4d64d91e9dd714fc34be528cf23536",
+  "5abc09ba7b06fc3b43e0eb8770ef16cfea47bf6060073736d0c6bf2965dbe907",
+  "f96261822036ee10e45b846a16002eedc483ecca13964fccc0752ca0404a468d",
+  "a5dbcd1593ae5fc4f00816ae3d7e510d5469dd20c8b683a1c1a2439a95609be5",
+  "9ca1096f7763d12bc1c5e3d7db2a4c929dbc93d0b1b8bcb5e3521efa381d95c2",
+  "28f462264931cc25e4ba8c0da151c5b3cfbd23095deb50c3fed0f22d75e8eebe",
+  "2bb163dde4f79e4560346b94a2b44bbc827f7078699f1425745a9d42596fd269",
+  "79f330018a2d7591ed9e86ce77c4238391ff90bd1f9121b4edb5ae275269b5be",
+  "5a93013f7076331b92fd1a49f4c825dd6fa9bf0e408f1a84e30cb1f519d6ef0c",
+  "b6c85da06b72bbbbbea9cef66d887b4f6f3e155d287ea3bfd315d4ce78b023e4"
+ ],
+ "image_digest": "6446a6ff04b0f74db61cf74bc27dbafbc53d28e708c3ebbe3b16840bf49bb187",
+ "files": {
+  "states.npy": {
+   "sha256": "707cc909858f3d25e414628a0272c98fbe4473dfa7c6148d847ce92aa5f8ed90",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "e79124bd52c379621f75de6cc470262fa67aceaa8c3c725d8476e85b8269bd7a",
+   "bytes": 396572
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a red block to the left of a blue pyramid",
+  "negative": "",
+  "seed": 1741475897,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "e0138789430fea8fc5ddc5e7193d4c60f232832dac74c1e4349b6869d470315c"
+}

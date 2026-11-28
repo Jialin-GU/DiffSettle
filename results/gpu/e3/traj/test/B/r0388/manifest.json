@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:02+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 388,
+  "text": "a cube made of porcupine"
+ },
+ "seed": 3181413991,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.861,
+  "decode_s": 0.1011,
+  "s_per_step": 0.0287
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "eaefe2f3505373a7cb012e0c0610e66e0736a8eb5009e8f49452f7dc4b1451b5",
+  "7571cddeffb247cfcbf09c8c000e6595d5b33a54305e7b0c41ea0260b71236e0",
+  "d5a51941de7fd9ad05896cad7c4b4b5561569a1a8cb923799bb8d1be23c65709",
+  "f965bf368ef43959a3c8ee9f24081f29646a5c8dc5f1d62ec44f19669a3c06a9",
+  "a22b93d129a47c00da1b0ae6ea5c98f130f98894e50023f49a86f9fb18345b6b",
+  "3dde3bd314b8e69f29ad9c49a8befc7daf413a9107f4d2cd63deab18a50590db",
+  "4cee0ea4c067c88d83034bf4387f26e999661512a8d4825a577ba590e7e980e6",
+  "b7e9769bbb50972b3d8286748bcffad23a1ad65b06db1f2b3471680e375f6e32",
+  "ec84f82e5f5bb2f237140494e645598daca87a14a227ee1eafb6d4ee82eb32bf",
+  "44e4a6025e84828c027e1241b522f48a745a0177887c4598441b5d8f8adeb0a7",
+  "246753f4240098c052bd3f33fa622ddb75f67c5be590d224e33bff6b28be82e2",
+  "8789f622125536d63f043e4b5f0e12ce8b1c9b1aa9969881f769361590f792f0",
+  "35b9c77e36f822ece73b617933403caabbc2f9f0f7ca3e116f8d06b0eca7cdec",
+  "9c7ae42e752b4f4fd35b13dddf5bdd4c207a3181a4cd3ff2dc2587ee63b5ecc2",
+  "2cc95de164d4a4999805f15e1806d855644edbfeb562ae6c9a7e3dad9b550523",
+  "cc96e88d5e9e21f85f612667719347b69da48402bca0c0597e49bf2dd24cd826",
+  "2b27278de5d529406817406e861b301ea582b6d496ed89e7af65f460673fc109",
+  "358015b44b89e5d68f4914197c7da21754843a428200f984746fb11f0e9afd0b",
+  "f7159be66122f43433fc80acf07f1f0106fdc42fb5a02b5f0d8641daa71c6998",
+  "c126a3c6d92999f37355f78ec1fb0764a00f1fb17784010d1caefccfddc60593",
+  "e7e6e6cc46dc196b498e0c3f33549a722438ffccdea2360cb2290cabcd484c2a",
+  "b1d9a31d2d6134df72d2b369d302a3d09a9bab60ef293ad2588ab0191e34f424",
+  "f8870f58ef4d7b65073e22b087a3de0aad31483512676976eed68cec07d3b835",
+  "c42882834872876ba8dbf376c04cf365032c773957dbb51192ef4a23497c668d",
+  "8d15ccfda97fe6921384a448ac232db9bfcacf016d695b5cc52bb1cee886835b",
+  "8f9b2271bf7b8faace0fe0b304a4c49da96d1bf8d60457cee31243dfa7749d1d",
+  "3187d3de14af94b2827e9c4396298ecd6e526e95fa86ad1989ec6a5c8623852c",
+  "ce7a29bcd7f5b9c4feffe1c085a880fd20c86bd4d9a9d35c92becec9af03bf4b",
+  "1f041fa3e13a8757e1da6b328035e4b9f0586915550483b278d874db94f67699",
+  "dcc9a20302d0f3763cc1f2e344cb9a883e0bbb5fa1042ebc08386aee173b170c",
+  "8aa1ebe6fbd93fc1ea27f7ba2c296aba40d89d3cff9ea1829867381e6271a592"
+ ],
+ "image_digest": "b057428ca63312054a9b52ced46c1b0e3f5bd948363254174631792f60d6fb30",
+ "files": {
+  "states.npy": {
+   "sha256": "900ddc3967c6fd98a3364a84db1aae83cf5deabfa88e0ebe68b2886459232d60",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "c7ea54246db48fc9c5bfbce14c9cdac1b7206b1c059f94edb1a8cb885bcf0b8e",
+   "bytes": 450718
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a cube made of porcupine",
+  "negative": "",
+  "seed": 3181413991,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "987317777f9b82261dea9f44ff20e2cf4e935ee199b868012fba0fa33b939d7d"
+}

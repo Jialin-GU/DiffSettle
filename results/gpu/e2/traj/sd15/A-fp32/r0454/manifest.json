@@ -1,0 +1,173 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T21:08:52+0800",
+ "experiment": "e2",
+ "role": "honest",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp32",
+  "settings": {
+   "dtype": "float32",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float32",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 454,
+  "text": "a cardboard spaceship"
+ },
+ "seed": 1304598890,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "timing": {
+  "generate_s": 1.9889,
+  "decode_s": 0.0621,
+  "s_per_step": 0.0663
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "9908ea6767c9887044097068b16ffa4511e8ef9049ec3ffe392ff96dca4cd4e8",
+  "b248d41a22396aaee8f601c057c8a2da97ee5a90e1092c99075fb097c27f1742",
+  "76d082da6282bff21630540e28c1a0feeb04826c8348c2e9cd11c565d7f82a15",
+  "c0342d2e453298f66c1cdda0b282b84b2558f25e5f9c311e45fb9eb865f5fcfd",
+  "3651a86439eeff44178c1721a81448a21c9384203a023f1f8cc7e6edd51ac283",
+  "6d45b295012bc40e0b3efea34a07d165cb7591c57e600874ce6cab6ab46e6142",
+  "4b273a63ca0f67b1ab257118ebd9b8d7d2c14ee756db08575eca1c5528668fb5",
+  "8e8ca6b71d897be24de8219f3b178f46f83f720387fd9e72d49c99e2032768ca",
+  "5b155abc0a454b420f049e8621e4328d0b325c25d81888b53aaeeba84d9f3d9d",
+  "e5d7298fcb2f804fb71819e823f222776a9a57c5901ce03ba027059587d63bec",
+  "14dfaa6fb0c251fba2f59e96dabddbed0086a6830bbe7a8337499bd43318dc80",
+  "6f4bd4bf3787fbdecee2920cecaef36715a44959d83cb95472c7619a2f72832a",
+  "b36a319cdeca4a616737e51f60f7986c02aa2ff273b0ef0829add511fd7abaeb",
+  "354fc65f86e1bd41ddb4adce0e367898e7c60cf82bd57d1d7a105954a711198a",
+  "517faa4f8acfb0020a4c342fb6998f6d3d88148dbf73eb11db1ff4bc2804414b",
+  "9314288c7bd98078f73ec97753cb60b93a832171baf0d25638066ba750fb88c8",
+  "c36b3ad0d7a5a065c4988ddd525d1c18ad9b4096f4f092008be08a468e5180ff",
+  "20ae130da6ee0458e6cbd1517b2cdbf54a42179594bd42c498ac43412b54debd",
+  "0ea8bba93f1b630aef3eb23f6068eeb59b6c3beb6512bf7e68c39f388592bb3f",
+  "889c467ad7f50b8a8f059df9dd5d01493bf6d7b34974a95d5a03932e0172ece1",
+  "8f0040704807c53bdc224e545816da558bd6ebbb5721e587fa5794c5eb1910e1",
+  "32a375dc5246c99fe8cc3f3553a48017481655ac410c7283c252ec5f3ad15ec0",
+  "00abd28fed1376967bbcbf9267c2c7e7ec1114110d63a132fc9c6031c5c60756",
+  "daaf233f5da8d3b2d81da12743c1930dc5f9f729d8e3a31a24db1b876fbfd207",
+  "3a5f6f7029db504fb95ea82372eedd87f02e4c1c4915334747a6db22caef3560",
+  "320e1fa745aca7e555c36d098471a8912e025172d832d325cc986e6cbc378224",
+  "ba1047b984671272972cb76dcc080a46aa42146ad298b967a82fcca2d70613f1",
+  "32364a76ab561c9d54b40bd475aab6263924d93556dd73d2b277d1becff434cc",
+  "954ee79c873d2f3c0b53753510eceaf1554433445ed669ea3bb0e10d6d1771c3",
+  "be8cbcf14b9566770f7dfecce6fd8510f1a22b92818bdbeabbcb5ae5eed2f5af",
+  "cbe44355f42a442f26a53243b969357a92c6a0edc47d74489aa9357ac1685623"
+ ],
+ "image_digest": "33bd1743fc19f7790900bc9d3b88e4b3796763391c5f1294a6f560ad43542ed2",
+ "files": {
+  "states.npy": {
+   "sha256": "39fd1f25b05f59f7af9d26193c1c030b7bbd6fe58520cd97c5c945521c8cf2ce",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "3247314aa25b6d52e74c5de4ff550ef54c44ca0584958c94b1c5c49621f23723",
+   "bytes": 371164
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a cardboard spaceship",
+  "negative": "",
+  "seed": 1304598890,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "d60e427a55b002666f73b9c281ae90232d1775ff933324e2b6bfe515e2760b0d"
+}

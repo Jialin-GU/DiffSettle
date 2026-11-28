@@ -1,0 +1,173 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T13:18:44+0800",
+ "experiment": "e2",
+ "role": "honest",
+ "split": null,
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-bf16",
+  "settings": {
+   "dtype": "bfloat16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "bfloat16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 460,
+  "text": "A van parked on grass"
+ },
+ "seed": 4138354660,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "timing": {
+  "generate_s": 0.8728,
+  "decode_s": 0.1024,
+  "s_per_step": 0.02909
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "3c518454345e65616f9fc438bf42009e1cd93f48b99816575d2ce7842f3ed432",
+  "bdf4cb3d888df0ac3a5b4621fd565feb0e760884babbca8d5b33baedf94f36af",
+  "5bad811543664c7146a57164887fc0c7a4e19a1aa6817f8ff2ce6cef355c9604",
+  "3a4abd2060fa1c40d4dd7a2b2f0d77b1e25ebc98a8d21a5cf9a8591bb778d8cc",
+  "cf9e419058098dc4992ea73fcb39ef381518cebf3a19a7ed80f984c8cc0165a2",
+  "637cc2a8013234b6edee47dcb0a5c8490f8f33585392012a7468c4d5d7b7cfb4",
+  "0ee137de220c331e2aff7b629cdf70f1378ad3390b04696f299528a80c233350",
+  "6c75af13838ce238d67db0514580a1dbe3083e91fc206e55a232f1c7384202f9",
+  "9b359d61f60c79e0e4bb808a7051ace99fb0c49e8cd8f90d627e11467320d42c",
+  "6ed4b7fcedd3493f9c09c10d9a2f0d8b39cea91d65e6596a3af7701fd10ce6ba",
+  "80687b0f55995d8c263b3448237655fb0e84480ff811aae6dede62a1a5ad2b5d",
+  "1a639bee3552705cc54139ca4583457c08243b291d100dc804abd7f667590146",
+  "eae3cf1830ec96bca0dfcd2d5331f6ec3fe5d176c507800541739c84c1d46b0e",
+  "0de1b9a830cc7e310cc531c6fa690050b9e7f0f02c9d3725089b7e71531141cf",
+  "f7bd80a0c08a7f12b92f95a66ab7fed2dd64ceda6788715ea04a4a3d8af23d88",
+  "77623cacf42fb60dce0dc2a2bd3577604eaefc50d57e26cc4c5e6d8966109a20",
+  "654ff95eb99579dbc742fe528534e51a06ea346778c8193eb4da77c8108eb10c",
+  "66950e745efe0ae4d4615fc2ac151ff2572e30d13398ddccdc08b8533d83623d",
+  "87b8136790bd4b57689310ec4db829a7a736ad66ac8fe2f6101cb1819e9ef1c4",
+  "85d0e8cf0384680310c5f1e1a41da4872616fc7c391c0f04406dd757886f65fd",
+  "1ad6d0346f85858cd29653bef80da953457e9faa62a8a3d917b4e026fefbfa5f",
+  "8a01297eb14b326b920a1481be0f98a08bdc3cc88baf84a241eb23f3dbfadf54",
+  "866590aac59676acfd5d7dfbc3f210f540a78bb7e580a9227ed656c368f2e582",
+  "4e5e899e240dfef42406ddecb62c3a54fc783049cc48d8fb8d6363089f820dd1",
+  "15026aed55115bfd5b7888bc947fa9032d8e258a9f49018425016728261b6dca",
+  "50340a3292514ce86eb5d6104fc45e78c1473802fee72b24be60bede49d36cdd",
+  "a5d956125374db05105745335171a2b48a0a4278341d0ce159a49fc042a839cb",
+  "311370128b7a56ff13ed5d46cbdca7bb0a55e6e8ec8888bfa600bb469ecb79c7",
+  "5719893964ae9aefef9e18033363d5b709c28b3492fd517c35b1b818860838d6",
+  "3f55f47707596a5db74dd71ad91c83863a16eca10f04e5548b5233bbcdd6dfd3",
+  "fb1b36b79bd19003ed9274480adaf2451acd643c6862394516eabca7eb3539e7"
+ ],
+ "image_digest": "e8e704f56553f9e5c262b78c0e200359d1e8337b19f02efeaa5bae75b9fec079",
+ "files": {
+  "states.npy": {
+   "sha256": "6b478beb82311febb1ef100cbf4ed2017379e3a2214d1ad547537a7fb36a30f0",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "da8ea582bec67c468ef9ce23b89612768d667a8ecb31720a510e5c9d7b2c6518",
+   "bytes": 468267
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A van parked on grass",
+  "negative": "",
+  "seed": 4138354660,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "fc159b0fef10a540704396b6f90195e851462a9265a52d6f5703e4b44a79db58"
+}

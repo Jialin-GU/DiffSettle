@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:57:14+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 346,
+  "text": "an impressionistic painting of tree and a building"
+ },
+ "seed": 1093131616,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8575,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02858
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "d44bc566f9a739cb1098796e68987b950fe89c4734975e88b20de3773bf0fe77",
+  "ea12b414b2f7a90d9af56b02d5a38e20c529347118ce65d7dd409b7e5201744a",
+  "4c3e3fb69f90d6e3db42915f525e6c385ef1f251a87cbc33bf71663f5eae0768",
+  "dfebb227ff63dce84a5d908e5dfc0d88ae532759715266dd72e6e34ceef7937d",
+  "40e4792bacd26aebf75605056db4e986c5fdd63091fd1559387d03a33b324c18",
+  "d1748c57180d2db900c068d51d7300519f84b413f73956b7d739db50a0e9a71d",
+  "29d2eeaf860d526118db5af1f6b311b1510a707fbcccf5428d470689e6aa1961",
+  "3e032636c9f51e82c894b7772436fbab4352348bf59ccc954507935cbb57f23b",
+  "add6ee3c443841606415f2e689b845b9b911ce8d3a5995ba70c8f56bb3f8c026",
+  "ef20781120044e5fa61fd634b5441b2eb51d27bb74d587a98e66dcd96d52d3a1",
+  "a00258c3e98bb89fde1eec56a22b418900f50f073fc5639493e9dfdbeeeee4a5",
+  "d23d55e18e68ad41b246b23b1dd24ffec5d062297ab33d8dd4d1db3abca121aa",
+  "a6e90db2a46fe954c3e7872ed68ca04b5eb121304a17e03738ded2c28161bb62",
+  "59834743f49fc231797c0b99d6d7e12332142b506668f2e8eaac09eda89c6c2b",
+  "8d333694c424b418adbaf78109b31c0947c0e13fcf8c6b4bf9c6a585145c1725",
+  "5780c1b73753dc81f5f0a3895e1843891ae39c9adeb884b8146d35c464ae1705",
+  "cbdc87b1ee61351451a7289949a850160c8646d9d6cda5c7da0922650be13378",
+  "0e2affcdefa1811847628d5a65a972b8f26b3d8d4c8d984eda62cde023af54be",
+  "b38b673d1f85fbb08e358cfd81db13b891f6a2a620f851133d98cd062ef75d0e",
+  "d02c0f3b9d800ecfde273c7fa5e0aae0a400cc176998a8b71aa206f8dba985d5",
+  "735c7f8f4cbb82951251a8da109c5d3d6873b3d77246c0fda4e7ceb3196512d8",
+  "e55348aca9e256886d56e836cc593fcb5a7b3bf8ec53dfd142c043a772c26a21",
+  "c6bef45eaf15d4c9ec84275d817443b29aab56a73ad00c6c0bb28b2a4f938b6c",
+  "c75c8bb5822b05d6344a39a3053a20e3248eb48975b32ee98aef65e0d961e415",
+  "98a6eb93c4f91a1ff139a7f76c36a948c5d816588d2b93483037a49bc32fdb64",
+  "acee1ef87c4a4b8671c5747bf280920fb4892bb99e8b06a07e66f4d88fa90717",
+  "e3af47ff9b4cb07113b462b0fa6b82be3a33b201a53771a2b9d1a79a6dc6be0c",
+  "663f44e8308b91297988c6d2401ab7553a5b191f6b62922d3029f06e5391dc14",
+  "e8cdc486492366070f183ea33281edc0e7070ab209c249ea0cf87e570919e6cc",
+  "f5f6d8226375d864ba66e60f440257e71c195a4ef4f5b55532f967fcd1a3e4ad",
+  "f2f3e9169407747998a1c08df384173e06e95c8c86cbf1ab9c700189e3f59fef"
+ ],
+ "image_digest": "e344ab6d677320e122ab5db317724ed6a133501add20c2664f94f2758d44bb9f",
+ "files": {
+  "states.npy": {
+   "sha256": "8f55497afa578fec7093f27b148b517873a8bacaebc404789ddf852f00cff2bb",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "b0ab3dfda84bd378ff14ed68bca41a060b56ebc218036c3eaec8f31a2d22665c",
+   "bytes": 544965
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "an impressionistic painting of tree and a building",
+  "negative": "",
+  "seed": 1093131616,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "1b739f7ce599218b1fcf30d7caf08d73707075323c5f2df4b1ae32b51a9837ac"
+}

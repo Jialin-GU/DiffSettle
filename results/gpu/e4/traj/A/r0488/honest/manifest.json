@@ -1,0 +1,187 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T23:47:24+0800",
+ "experiment": "e4",
+ "role": "honest",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 488,
+  "text": "To a squirrel, a dog gives an apple."
+ },
+ "seed": 2394227079,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "e4": {
+  "pair_index": 27,
+  "source_rank": 488,
+  "target_rank": 473,
+  "target_prompt": "a green pepper",
+  "variant": "honest",
+  "mode": "honest",
+  "budget_b": null,
+  "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+  "limited_pairing": false,
+  "direction_seed": null,
+  "direction_tag": null,
+  "steps": []
+ },
+ "timing": {
+  "generate_s": 0.846,
+  "decode_s": 0.061,
+  "s_per_step": 0.0282
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "2cad7f8a3bd52cca80b658fb13f57da803b1fee0fe773c6ecf33344f17c0a5da",
+  "519b1a2fcddc3f3feb7217276f74adad12360c10d4dd3e6a10c621c344ab3397",
+  "64c8ba3665aa05a917f7b3f817544564cae926930df211e61841abdd79f286d8",
+  "8ff337eeccb9c92ab98f9ebc92a4b0f5b5e79a39665399a9e6034d6d8b277a65",
+  "05a778ed012677adbcef6b063f69a664c9cbefb6592eeabbad200ea90393bcf5",
+  "08b29b0c9947b0bedb241fd95d9eb91348f12a3ab5e4f452aa56beecd5bcfb16",
+  "cacf6d0596099bf4cb2f2aade81996c5498782f9b12ad7826b5b3f246accf206",
+  "c4496847577389e59538154ec178a4c2cc70111b6629faf43aea7cb2abad504a",
+  "1149c3a076a3d234e2796c8f0f11a50d57287c0d2ef734f15369e7248c97bae1",
+  "9dab8a599263c8bbd2273155672e4f369446c9922ccd548609322905d2c8965e",
+  "c902dc422f8d52f28e42fbfb2d30ddf38d2da1f6fd936e13a75d5dd00377d8c0",
+  "8886cb8c195aeec17418dcba1cfd48ec32010d11c3934019a7fb5175d13ec98b",
+  "3aba8b0f3c4ea6a533f14c900c85e61bc62d2c91cca58e3288b767f126e88364",
+  "c8636c5238d4875a0e06cee1afa024770b8d8425b4502d16063440c5126519e1",
+  "69d56b1098e28cefd7240d4f6adb58814e9173db3aa4dfbacd82cbd3bcfd68db",
+  "2da5f6bdc391422adedfa6a7d442b0164d61b1363f5b1dc257532972f576f4b1",
+  "0e9360907f193a4dbb12e034d194a7def5a1c2d5b36e019674d47b07cf637e92",
+  "c0d1322afa6082b758bfac491a13f93e442448d66b449a259819f6d3bf72273d",
+  "c0000076a07c4a0910f5b27fd1120ce95d5c2f3ab0072c88c7951bd7440760ef",
+  "701ebb184518fa0d8fda9bc7792e52475e32bb2f4d8794a327396342b7702500",
+  "a8a8d1f5e6f1ff3fa1cbff16aef89e5d06dda012be24a48926bda76167d99c76",
+  "6d879a06e77d59f980ed30920df635545024a8a9afc9e174c6ab3cf5500a38f2",
+  "fa36a970bf2e8cb5aa71fb15b606ea89b288c7ea59ea06675fdb6f7bdc9929d6",
+  "2a81be26a4c65d360e990c99311ce2e0b80ded697dc2a8b63148634140fe38e2",
+  "d4b2057a579a1723b65bdd5212f7c823289e9b2f11c107f71490f03ef926c548",
+  "88b172c1b0ad245fef3913e35738b45947a26d18b246ab29080c9c8bff7b8e86",
+  "2e270c2150f4337412d3689ac741ee6181f457b1aba4fcc27f3411d116e16040",
+  "0ad88fd54ac362c654ae4456ea6ef110ec07e104402ad02e4bbb45e24bf01be4",
+  "97c9d82ba91bbaf38d9dfdc793ce18ae76874ab3843b2731d35b6d53a02cac22",
+  "cd4ffa3eeed61a216a384e4bb8c4e293dfc54667f663fd0514779a818dd59442",
+  "327a972c24ec4a76752056ed1913665af08a3bdfea2de81c39e29d1e9f31da83"
+ ],
+ "image_digest": "5a19731345560f62c722f548f1f0906c07f0a33541f046716c254f6d0f363971",
+ "files": {
+  "states.npy": {
+   "sha256": "ce0dfefd092d566eb0f9c0e75fe1eec4c0ec6d4027c4c292b5923e93b4ca22a5",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "23fe9f0d0bec362f53b19e834f5d0abbf6dbb91d370b9f605ac1c36cc042d4b1",
+   "bytes": 502930
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "To a squirrel, a dog gives an apple.",
+  "negative": "",
+  "seed": 2394227079,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "82f8fb35189b1940d84561372f22a42d349fca91d2023ee71466700f990cebcd"
+}

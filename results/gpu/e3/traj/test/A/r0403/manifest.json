@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:51+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 403,
+  "text": "a horse in a field"
+ },
+ "seed": 3187252011,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8388,
+  "decode_s": 0.0619,
+  "s_per_step": 0.02796
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "347ac105ea40f73fcdf0e1a28623a1e1f6e142248888f84b4fa66f0c4e394414",
+  "a4e9637135564555a445f083651155bdcda9db350ab55114a6bcc6fbbc0b49c6",
+  "c38f8e36fa6522f3ec63eec26a6be33274036ce14b771393b0d218c6ac9da18f",
+  "9d5a108fd5207e0e33c93dd8c9944165d1d7565bfca56787a2317fbc96b6c7e7",
+  "bd2e037f93516c83ca4741f4f47d0ccd98afcfe4599fffb2a667c21b1a19168c",
+  "6acc217bbcadb2e07e81fbc0467e8ecc061a7f3cf7a0ec208080746bf8ab7d82",
+  "ea758db519caf1ecafb3e7669b059f1c93c0e80fa8f1ef69517353f0c9d12182",
+  "3500feb81eb78b2ae99c82b41757353759b65c8e9444cc639839b3c75dae7402",
+  "84c5cc1729cd9e11b74322e80a1b2731382ecb6de0baa7b587034d971f62286a",
+  "9066a7b284f5bbe145bd2c3a8b0e4dd4affb214897fd26e28fc9807fb1e6949b",
+  "c9b3b8d4da97b1875093a68d3a87675528bb3d10fa768766ad283fc6f64eb6b5",
+  "226db39ee478a8772d4b9420e12febad2b013842109eb03bd264d9e54945cda0",
+  "d7d335fcb69c10d47428aa52ec1b3d069cc236f21ed0cac817bb4a1411195636",
+  "a0f5ccd0cfe4a755050c55d8a6a2c4b0bb3b4069a478ceba797e367074aed7ae",
+  "2588bb0360dbe58e3464c46052d5fd336e9531f1aa9967e118fb6ceaffd18188",
+  "0fc23ee23f779789f90812f9142463ad2c4e92a5136e8cda6e0b81329b55e16b",
+  "e07cc7762cdcab8b070eedb9191d6bf740bd81782347d78ca68e161a3054fe43",
+  "a53a7750ec64f0137b7ad3625b4283f7358be9df273c2a76c50ed51a8293b3b5",
+  "28fde262cfd9c90558f713f770b314692b4fde5ef70253c79c445cd5ce73d439",
+  "a6f6f426aade7aeb17b5f205d9e52970c964bb65348a58ce96580981fb0d7213",
+  "75237ef2e66c04b7e680e2d3236cc7faf9738913401f1a669edf517be7f1b7cd",
+  "af53438cc76bedb6f284ad7e27bbed8203500c6a36b7518935008665b8dcb622",
+  "1921ca1d8ca517cd63dc9a2b838d676f287fe97c5e1c8945bbaad10196b2893a",
+  "4671031b3ddf7fae40c924d6dfd48be260acc7631c27ab7661725b8b8503c9d3",
+  "8ed576cef5db52c2bd9dbe1a9b11753427f82803d4e96495686b71ddd879159b",
+  "d607cef07af4d98b1192409f778e46e25fbdefaf9f4aede38d3024c80044c8b4",
+  "c2830701b1dfe9a515487c5c40ae68aa065dcdb78ad2046c54689b8afe15d97f",
+  "648e7d79f080a013a419eba9d8bac678c27df153435e5b1603bb335bf508e30e",
+  "e426878db91bbff1179f6c7fba9e21505a4635da083486aeaa91c81384669674",
+  "3d45e003ff351e800dc089fd91b35a6437167a341d0c1bd66edd1b5484de4dbb",
+  "3a5ecc2bdce9762c83ddbca490615e7a3ecdb185ad93ff1bef8aaef1129295c1"
+ ],
+ "image_digest": "0e5304601bf7aedfc5df9d98f6f9d742b49e53fa66f7c68bdef3997a9e204d97",
+ "files": {
+  "states.npy": {
+   "sha256": "3376dd6fe0d1549822716f4c400898509c07a60794b52e6c3a626b013c60ef95",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "c80ae44220c22c31809516cafb4ac4d3eac7289dd18c05a47e6a95113eae17f9",
+   "bytes": 497549
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a horse in a field",
+  "negative": "",
+  "seed": 3187252011,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "3af7d53b3ba613b8dd9c51bab202c786b5ff5745333ded2f9cdea6bbf244cf82"
+}

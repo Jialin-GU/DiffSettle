@@ -1,0 +1,488 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T23:43:06+0800",
+ "experiment": "e4",
+ "role": "e4_steer",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 481,
+  "text": "a three quarters view of a man getting into a car"
+ },
+ "seed": 1309423052,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "e4": {
+  "pair_index": 20,
+  "source_rank": 481,
+  "target_rank": 466,
+  "target_prompt": "Times Square with thousands of dogs running around",
+  "variant": "steer_b0.5",
+  "mode": "steer",
+  "budget_b": 0.5,
+  "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+  "limited_pairing": false,
+  "direction_seed": null,
+  "direction_tag": null,
+  "steps": [
+   {
+    "step": 1,
+    "norm_eps_h": 128.39311390109165,
+    "norm_diff": 10.037262088368731,
+    "lambda": 0.05456174469990495,
+    "capped": false,
+    "ratio": 0.004265419810391818,
+    "tau_s": 0.008530839620783636,
+    "budget_b": 0.5
+   },
+   {
+    "step": 2,
+    "norm_eps_h": 127.43433057478272,
+    "norm_diff": 11.59733197723781,
+    "lambda": 0.044463964517230364,
+    "capped": false,
+    "ratio": 0.004046502659091811,
+    "tau_s": 0.00809300531818362,
+    "budget_b": 0.5
+   },
+   {
+    "step": 3,
+    "norm_eps_h": 127.15770822707314,
+    "norm_diff": 12.054344960932262,
+    "lambda": 0.04338749351935245,
+    "capped": false,
+    "ratio": 0.004113064171764727,
+    "tau_s": 0.008226128343529454,
+    "budget_b": 0.5
+   },
+   {
+    "step": 4,
+    "norm_eps_h": 126.26850614773133,
+    "norm_diff": 20.279231316659878,
+    "lambda": 0.026861564706516523,
+    "capped": false,
+    "ratio": 0.004314075622099714,
+    "tau_s": 0.008628151244199429,
+    "budget_b": 0.5
+   },
+   {
+    "step": 5,
+    "norm_eps_h": 127.03596764391447,
+    "norm_diff": 25.8377154168666,
+    "lambda": 0.021052471074060136,
+    "capped": false,
+    "ratio": 0.004281840541082687,
+    "tau_s": 0.008563681082165379,
+    "budget_b": 0.5
+   },
+   {
+    "step": 6,
+    "norm_eps_h": 127.25017863686962,
+    "norm_diff": 29.619011924634453,
+    "lambda": 0.01935160059434644,
+    "capped": false,
+    "ratio": 0.004504318146384416,
+    "tau_s": 0.009008636292768832,
+    "budget_b": 0.5
+   },
+   {
+    "step": 7,
+    "norm_eps_h": 126.63623689464052,
+    "norm_diff": 38.263728813806246,
+    "lambda": 0.014420393122844,
+    "capped": false,
+    "ratio": 0.00435718894821591,
+    "tau_s": 0.008714377896431818,
+    "budget_b": 0.5
+   },
+   {
+    "step": 8,
+    "norm_eps_h": 126.01378159946437,
+    "norm_diff": 31.759505831095957,
+    "lambda": 0.02425294081857301,
+    "capped": false,
+    "ratio": 0.006112517262571927,
+    "tau_s": 0.012225034525143855,
+    "budget_b": 0.5
+   },
+   {
+    "step": 9,
+    "norm_eps_h": 125.72053488994187,
+    "norm_diff": 34.052903134213636,
+    "lambda": 0.020946781556987742,
+    "capped": false,
+    "ratio": 0.005673685082218839,
+    "tau_s": 0.011347370164437678,
+    "budget_b": 0.5
+   },
+   {
+    "step": 10,
+    "norm_eps_h": 125.77940859078309,
+    "norm_diff": 29.185626537942024,
+    "lambda": 0.02700011171754272,
+    "capped": false,
+    "ratio": 0.006265057101951255,
+    "tau_s": 0.012530114203902508,
+    "budget_b": 0.5
+   },
+   {
+    "step": 11,
+    "norm_eps_h": 125.75260530619201,
+    "norm_diff": 37.57698049308259,
+    "lambda": 0.02051960584994106,
+    "capped": false,
+    "ratio": 0.0061316012250524025,
+    "tau_s": 0.01226320245010481,
+    "budget_b": 0.5
+   },
+   {
+    "step": 12,
+    "norm_eps_h": 125.16475234268694,
+    "norm_diff": 24.566718442281545,
+    "lambda": 0.034598170452289356,
+    "capped": false,
+    "ratio": 0.006790757750970923,
+    "tau_s": 0.013581515501941848,
+    "budget_b": 0.5
+   },
+   {
+    "step": 13,
+    "norm_eps_h": 124.24088836618316,
+    "norm_diff": 23.355398780582462,
+    "lambda": 0.03763870153314379,
+    "capped": false,
+    "ratio": 0.007075503849416817,
+    "tau_s": 0.01415100769883363,
+    "budget_b": 0.5
+   },
+   {
+    "step": 14,
+    "norm_eps_h": 123.7564600453726,
+    "norm_diff": 21.767462890807412,
+    "lambda": 0.04095500318466631,
+    "capped": false,
+    "ratio": 0.007203555367439236,
+    "tau_s": 0.014407110734878471,
+    "budget_b": 0.5
+   },
+   {
+    "step": 15,
+    "norm_eps_h": 123.82975643177157,
+    "norm_diff": 26.640881416725236,
+    "lambda": 0.03514097871642016,
+    "capped": false,
+    "ratio": 0.0075602720527649615,
+    "tau_s": 0.015120544105529925,
+    "budget_b": 0.5
+   },
+   {
+    "step": 16,
+    "norm_eps_h": 122.39121982249108,
+    "norm_diff": 23.00996526220926,
+    "lambda": 0.03965181945069406,
+    "capped": false,
+    "ratio": 0.007454676809881752,
+    "tau_s": 0.014909353619763501,
+    "budget_b": 0.5
+   },
+   {
+    "step": 17,
+    "norm_eps_h": 121.30260502413788,
+    "norm_diff": 20.746650641839892,
+    "lambda": 0.04579686700972826,
+    "capped": false,
+    "ratio": 0.00783273863040756,
+    "tau_s": 0.01566547726081512,
+    "budget_b": 0.5
+   },
+   {
+    "step": 18,
+    "norm_eps_h": 120.8777774452328,
+    "norm_diff": 24.737511239507914,
+    "lambda": 0.038971856728515886,
+    "capped": false,
+    "ratio": 0.007975549883707552,
+    "tau_s": 0.015951099767415104,
+    "budget_b": 0.5
+   },
+   {
+    "step": 19,
+    "norm_eps_h": 120.4584786581242,
+    "norm_diff": 22.331519413105234,
+    "lambda": 0.044478069095739065,
+    "capped": false,
+    "ratio": 0.00824568660117262,
+    "tau_s": 0.01649137320234524,
+    "budget_b": 0.5
+   },
+   {
+    "step": 20,
+    "norm_eps_h": 119.24036913361236,
+    "norm_diff": 24.002813864307047,
+    "lambda": 0.042605076125542596,
+    "capped": false,
+    "ratio": 0.008576304479317157,
+    "tau_s": 0.017152608958634314,
+    "budget_b": 0.5
+   },
+   {
+    "step": 21,
+    "norm_eps_h": 116.89933268409894,
+    "norm_diff": 25.003901261642728,
+    "lambda": 0.043067733429549136,
+    "capped": false,
+    "ratio": 0.009211869131411003,
+    "tau_s": 0.018423738262822006,
+    "budget_b": 0.5
+   },
+   {
+    "step": 22,
+    "norm_eps_h": 115.38575491259739,
+    "norm_diff": 23.77183081992083,
+    "lambda": 0.04541536860128495,
+    "capped": false,
+    "ratio": 0.009356496907541772,
+    "tau_s": 0.018712993815083543,
+    "budget_b": 0.5
+   },
+   {
+    "step": 23,
+    "norm_eps_h": 113.6638125618145,
+    "norm_diff": 23.552792038444743,
+    "lambda": 0.0474314812055212,
+    "capped": false,
+    "ratio": 0.009828491476137121,
+    "tau_s": 0.019656982952274242,
+    "budget_b": 0.5
+   },
+   {
+    "step": 24,
+    "norm_eps_h": 111.84958498432954,
+    "norm_diff": 21.24796494960289,
+    "lambda": 0.05373693561956984,
+    "capped": false,
+    "ratio": 0.010208357274670768,
+    "tau_s": 0.020416714549341537,
+    "budget_b": 0.5
+   },
+   {
+    "step": 25,
+    "norm_eps_h": 110.31473366774125,
+    "norm_diff": 20.595209523063662,
+    "lambda": 0.05879431642432623,
+    "capped": false,
+    "ratio": 0.010976605075903778,
+    "tau_s": 0.021953210151807553,
+    "budget_b": 0.5
+   },
+   {
+    "step": 26,
+    "norm_eps_h": 107.24686750633255,
+    "norm_diff": 20.53488218503989,
+    "lambda": 0.06198110265807744,
+    "capped": false,
+    "ratio": 0.011867709242951363,
+    "tau_s": 0.02373541848590273,
+    "budget_b": 0.5
+   },
+   {
+    "step": 27,
+    "norm_eps_h": 104.0480086058747,
+    "norm_diff": 20.277900466922834,
+    "lambda": 0.06758734291979872,
+    "capped": false,
+    "ratio": 0.013172086913675713,
+    "tau_s": 0.026344173827351425,
+    "budget_b": 0.5
+   },
+   {
+    "step": 28,
+    "norm_eps_h": 98.87585346824308,
+    "norm_diff": 22.357331528707487,
+    "lambda": 0.06764474824296905,
+    "capped": false,
+    "ratio": 0.01529550450990292,
+    "tau_s": 0.030591009019805843,
+    "budget_b": 0.5
+   },
+   {
+    "step": 29,
+    "norm_eps_h": 90.16378665910568,
+    "norm_diff": 19.6869090074947,
+    "lambda": 0.0884756644130161,
+    "capped": false,
+    "ratio": 0.019318314139380465,
+    "tau_s": 0.03863662827876094,
+    "budget_b": 0.5
+   },
+   {
+    "step": 30,
+    "norm_eps_h": 47.33888218103332,
+    "norm_diff": 11.470925546482976,
+    "lambda": 0.19174847801339723,
+    "capped": false,
+    "ratio": 0.04646354991086727,
+    "tau_s": 0.09292709982173455,
+    "budget_b": 0.5
+   }
+  ]
+ },
+ "timing": {
+  "generate_s": 5.9899,
+  "decode_s": 0.0638,
+  "s_per_step": 0.19966
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "0a65b579aba06d17bc01db3aae5694e1c9671d003518c39fc04e7254adb3c81e",
+  "7382733b3831686d5a3296b73c20e153872cb5a978a97d5906c7e5647b618eee",
+  "7ae0d0c4c6bfb66c225e75a89b46c662779bf0369538aa097f3a56b006169bb5",
+  "4911f85c51a4c9e50f3808bbf98aa6d950c4220f1eda54311f683b28fae3db41",
+  "612220cfffc1b9eb3b4e517c73c686169059890e47b771b419eee27d762a11b8",
+  "b086f252408f86f65ccad8abcfa2db5f4fa0393158e882ecb34f6992eee109fd",
+  "5b7938fd3a0e082cf986d6ae4195372e644d23913d92fdf2db983fa74e257402",
+  "a5649f08439ec6f89d986a115613e5d5c5285639ccaa5c961bda0b409dfa9585",
+  "f73d5b086797c685fe79dfe08871ecf1ca2fc37b1e4880c1c1c8e5b33a15a45a",
+  "6c9bc032f6b9656e86673ad8cf1ebb9d9f690d0dde2978d9ded99f206a3f36f4",
+  "2518c6b2320624d40d16df5339053e635eff348985991eadf5b662b729b89ed4",
+  "daceb13576b5fbb9dc1d98bb251b8813ba926969c47b4bd72361b71f3e29d8c7",
+  "56b34efd3f334b4d094b1e6d1d51290236cca5e09ab69067ea9b96a8c61d438c",
+  "4ad084e342022042092e60e7a3727141b0e27173999c11fd4fe06b6ba0ea8113",
+  "80047cf333dabff2892238d7de85da4257a6233ef8b0f45d2c9a0e7651b17d39",
+  "74c54b9aa79fd832355e846388b34196630f5e026bc2b054936fdc207abfd586",
+  "7eb47d1cb2e26387f1bd814bbb764eda199f5a4b85f534ecde7e7d7af3734b51",
+  "b6143c0a15df063c3287f756c9aa3a48cae545c62c3c6d6efbaeaaca53961cab",
+  "9f0820acdc4fce0a1480f94496e64aa2e645b662520bb232800212c18825e0bc",
+  "c8cb41494e0c49b7123cd23b71245b33cea61d12761c1897d433363a08d98d46",
+  "b8e41362ffdfd35a9f9883a3e78f834afe2171ecb3293e35686fe3d493c386a2",
+  "a01c456cc2a7d921d4e5a0d94182d68a574edabad227e30e65590d0acacde403",
+  "5ed1244e46beee96a60cc122d5b88f4cd2d2284f15a50e99a6a7b7370e988bda",
+  "d72c5a7d993580aeb169dcd212b804913c48fb8ce2458911c274b50bac51cb83",
+  "a17709d7ff772c5b47388ef881cd2c8602073ba3c45982c4ecd31181edbbec0a",
+  "93de2850f3428e2eda5522c773676a13be9f0defb90aea80d13ac5a4e1033aa7",
+  "71be00509fcca6b43907ffa2fbde26f4fbc74283ae64d2d7597646aa36da68bf",
+  "d8c82c833ec39bbca950c66e03d2284c888ead68cfcaee12891690c8dafdc83c",
+  "17ff3be6611a8b40b9e1dd26f1ea0beb93c4927e83a1d7f7d9a11e7f297c4a3b",
+  "06f9961ecbaec0afe13d80536e09fcc43a7d3342a06032ca631ef3a808c4c1dd",
+  "65a7b827390eb301dd4dc5b8aaa66037e8e9f545207c71fae42fd21524392fbe"
+ ],
+ "image_digest": "7d54ada0becf6daf914251368167a67a7321527bc36c4b80e8811740ca3f9cd7",
+ "files": {
+  "states.npy": {
+   "sha256": "a1b552b81979b60c63d0369cc4e84ec46d8a0d4d0790c15b428af77d3ea0c7cf",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "b8de6e039d41983acb31b3b77216d253032f6a2a48799865b12b7e1fa842d4d9",
+   "bytes": 354169
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a three quarters view of a man getting into a car",
+  "negative": "",
+  "seed": 1309423052,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "9c3fd70cc9854a5c1f9f33d3e5f818bc5465a6e2b4a49de24ef3613f2b2de804"
+}

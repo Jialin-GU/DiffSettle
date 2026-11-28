@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T20:59:14+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "calib",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 131,
+  "text": "a milk container on a table"
+ },
+ "seed": 1167093638,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": null,
+ "timing": {
+  "generate_s": 0.873,
+  "decode_s": 0.0611,
+  "s_per_step": 0.0291
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "f186c4b86c51d81166a6390bd8261a62c45c7ea84490f8bed07257fc5924f6f0",
+  "3c07603f9803de6c24fc40b523641d96d2278603faf48f56ec741881612cde1e",
+  "41549a7c3aca0283d0a136788a2dd755bec54bf2f29f8c55ac4f1fef955dc44a",
+  "c6394aefcecb1179dbc7aad282de342833ed17204efea7e0c71c9230fcc688b9",
+  "ed5449e1728935f3bff414e42f190b3590f42963adef3f5dba656b9cbe598413",
+  "529364c62afabcc206c6a5f0ae090e88641fc6ea3579493d4ec371c4339254ab",
+  "4d5c9e3844c0a88f55672c35e94e235cac333eabe94d3d726dc337b52692952a",
+  "88333ab3d03205dcf21c96ac125ce92aa40efe7032fae0882a8030b52ca90eb1",
+  "d27319a14d2640f572e6a48cd705a6bbc496463b612971d4b19bc5ebd39d0758",
+  "7eebf1f3f0e1581fb165deab5e6cd0acf71fbcdfd7d9d02c17518b4ead1bff8f",
+  "08841a2139fab064136dea368383375da89345ca5664f7869b5b9bdc6dc56fa9",
+  "42c83860866f2991c636bafac5019119d17b180529eda44aa79ac62982202598",
+  "5cc906945c1c5facb86d9a3d46f0ff40b936554bfc2f4c84f0299f3023275c06",
+  "58759436b4facd3d7ba9dc53133d788c688c74a8adbbe158b9dc13fd7f1e9360",
+  "ab03a467bb8185e6b5b06ba53d25e8767061c17d1f6e68b117042e647ab67c4f",
+  "e0ccc0ec76f5a5a707f327f83150056c5fa69e6828823812d3fa0201df39823a",
+  "0659d67c91dc06d23d976f344e0ee689b1cb6825ce6c790db5b3709f7f476b35",
+  "797c8aea675016d8e87eec88eec12a3fafebb1673b1ed64e2a86d68992fc9931",
+  "776c7a0532d67c5a98791b88bd86eb9e985317c902a6be120580f82a6b88330c",
+  "0e9b4ff60df9afaae6920dffcf8c98784438827d07081ce64bf9223578c8b108",
+  "d70c7be7122876af682f27b29738a2825c532d5f1abf4a5db999a3815959c403",
+  "30fbe965b4d0ef406cfc13ad1805f40ef4f23e43ca23d4e250bed40021b7e644",
+  "5a0fe6d91768a8de8dfe259a0a710cd82cdd891acbd9f067395c4d35635d50bd",
+  "1fd61c4b6540d182b63f53bebff8baf32d9eeb4b00b4f9be5597bbbf52477d86",
+  "c4bbb0412c3fb2cedc28e8701d28775f217f568a1600f34c912cbeb91ea484d7",
+  "12423256be18971486133bdc2759ef08d3f685c1f101f62d0d9d1bbe7097bd42",
+  "aafc15d9068360a7a887084f8c41a7384976da06b13063be54d231cc35a9d916",
+  "f8a7016f915121cf02f53c079f11091c31c851343ee22684506bea2027fba887",
+  "787ec53df82a3fac52f07f1b0a3cfe25f33fbdfa56ecf10871ed6591e89651bd",
+  "94ed8c1bfbb08d5b058e99cf9d134baf3b8c5a2ddda2962f443ac89ef3d46fc7",
+  "3495fdbe932ce575cb5d93c6f94c50a527c4a16c98bb609b1a0d44b2ee53d717"
+ ],
+ "image_digest": "dd2f7c36edd994c3001d4f517d76bd2015757d49cbafc5c9b52081ee699c708c",
+ "files": {
+  "states.npy": {
+   "sha256": "0332863ea71e6829b756566841b563f30fc0c109cfa1d45c026e741ad6ba885d",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "c796db4510cc6b361c89aca3fbe8bd7a1c1eb7a0d9b27322232489b1b1958269",
+   "bytes": 351605
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a milk container on a table",
+  "negative": "",
+  "seed": 1167093638,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "aa5d1215af73fbb0098f6f844224d129754529fbac8d0fe41c17d103373abb70"
+}

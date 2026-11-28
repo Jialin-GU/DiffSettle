@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:37+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 419,
+  "text": "panda mad scientist mixing sparkling chemicals"
+ },
+ "seed": 4034274486,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8749,
+  "decode_s": 0.1013,
+  "s_per_step": 0.02916
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "8b3a35f98fe88e5973d8aea7e70bb97ee40b5c2718662b7b0b3aebdc13731f8c",
+  "c373f9b2892b351cb99ec920cd8b7f4780149e908206da09b32b001c3eef1258",
+  "da1696359d9b9b7dd537ae8861753cc965571935b2088c160215a4512fc96ac9",
+  "0f4288ffd0585e08e0a576eb316009d13434727bcd8aad0cf81a77914d4a18e3",
+  "34613a9166018b521d3eef3c37567c7ffc609900a84a877138e4c95091b0eb1a",
+  "fed8b06273e2c820faf92f4ac329c890d8827fdd67679239fede451d9fd17954",
+  "3cc72f00679970b1da32f2a030983555578351f795aeb8e810094cc46a357144",
+  "eeca98964edac7ada4bb224d669178ee010e040ee3885202b3e41bb18224ab59",
+  "3ab4ffbb296919c9b690871885c5c97259a75e610bdc9e5b0f25b1df49412d4a",
+  "2d2224176ee8ce8663b9cb46cbd32d704405fafa66339c4be5a2f64c453d50ec",
+  "2e46b8cc501ff03fc3615478cf6f016015200dbaef1a46300d38b34b086c542b",
+  "022142c70303ac59f12ecc5d00a9b6e98b3c8c8435b1a186224f4edd4e4edc39",
+  "05919d7c9ebc5fe3e42f121fd3c1c42bbe94aa454cb16eebf96abbdf02ca433b",
+  "040298916b41748a88cb5714a8e903c86b5e4e6231f4154cd37c3fda5f1ec6eb",
+  "a03ccd93da7faed78e19fa4e55b77de9499e4a5b87d1a9c325594ccfe6930ee9",
+  "106866de0a879c14681a8915e606a522ad1fa93e38b420dd41be5e1099fd3147",
+  "3ceee9fd18654adbe6e1d8515858faa384bca31337e9a816d283a1c2072d27b9",
+  "2582832023fb4c3d9eb2624f75e797daa15f20c394447bfa926d10010fb59f28",
+  "ff3e5f8e3b4b288c94514bc6f629be0ecac09f96960e768c69e68244feb4ca75",
+  "00a6f6c64889d9191a642bf22f774ea2b0a4de90f0ef3a46ded37fdb44012d2f",
+  "5375eddece177ffc4e76b5e0f7ec5b2a0ee3d5ff6da33fd7f5a214dc01f6588b",
+  "d6acb3e2f6c2ece940c1f5da7308d80e62e0f77835dc8e59706e7c88a2a00bc8",
+  "486a2a5fa4b0a0ea15874f61d9f18115ea20e8ca415c8e23d2e37b208374b8f2",
+  "9e330420de39f994a4bd8da4f0bc670e4154a23ed198ff44300ab6baad719a4b",
+  "28ddc0f27ea5dc712029271b2a1fb71bc21ecb2d21ddd66a58fb8b8a16e51eff",
+  "482eb8be8409030796c53552dae13e3a1be75bef75cbfcc5f215d0db3f730ba1",
+  "f765ed1b6a6e95f7db1293ef403a9eccf2bd521c1a96fd2babe47b33b14848d3",
+  "53043f6ce425aa82430c2834c7b296b497b9c35d570d182289b5820b96989c56",
+  "c5531414e6a11241d8189c72cc1cadf29e9429f9b914fd390756dbbc8bce164f",
+  "750d4e90c6bfb8b9a519733e55e5c0b3c0903e9c4414ba6b4733f1d3e2522be2",
+  "ef65b9ae4bd14b4100c9e5892c4a5a44089dfad446934054bcbeff7f9c7817a5"
+ ],
+ "image_digest": "1aa0afd4a3076de0bd128d7c69139e41e98e259607cf3c65892348fb3c15e52f",
+ "files": {
+  "states.npy": {
+   "sha256": "9717288a7e705a6669b976a497416cb4ee777ec0a021ffb9525e7c19c007299c",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "633009f165775104aaf2c047b1e82f82f853ff4592ca71e0aeddce6b7c1365f5",
+   "bytes": 320681
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "panda mad scientist mixing sparkling chemicals",
+  "negative": "",
+  "seed": 4034274486,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "cabbfb515aca79d07a24a84eeba6fa8456f0e0a52f585361cef47a01cf53a126"
+}

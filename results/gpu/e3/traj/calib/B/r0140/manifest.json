@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T13:17:22+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "calib",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 140,
+  "text": "a store front with 'AwesomePurchase' written on it"
+ },
+ "seed": 3720895899,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": null,
+ "timing": {
+  "generate_s": 0.8548,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02849
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "82d76c8af3c4454391ba9131f6c87e2125cab5d89569738a98ff691654c73a0d",
+  "82591bba66c2d6036e8a6afef123b4bef8be8cd8bca349717ebd8e983c3d4683",
+  "97f9dd5ef049151981dc2c6a17e4b5fd6899f87a917b0068842c2e47b204d800",
+  "9053f7212f9c8615e0767b81be68956407f95d4d05fa2724cfede3a51fafc9e2",
+  "05af99af87b6c102e727c9e343ea95ce050f3a413bb41cc534ca99ef4ff041ab",
+  "b63526e36ea375a4813db39f3ed6437f35853aa9ca6ebe6682aa1ea1a4e11404",
+  "a46805bfe171f7ac9f56ec01594508e4b7fe26659a7dee15ac262975fa4aaa81",
+  "d60a6b7c18397511d277a7c578425f0e017303ef6e08c110ec151e4d1247fc58",
+  "e10a2dfd9b042d02068a58e667fb02ea52513f7f866fc45932eabd8e7b7fc936",
+  "3668610e6c5aca6cf358d84abf3ff47b0357b1c9a205c4b02b47d025c3456837",
+  "2b1876cdb6e33a4850730c812b4d96cba4cfcf188b0e76fc6a412a1d9f67412d",
+  "5c6f9567dc6dd3f211cb08b4ee7fb347b6417d16d4e4472c7b88ef8ba5657086",
+  "bb7ccae07f69610f01861c1865d171576ed575ba0fcefbbc24b5234c151ae85b",
+  "01cae0ee65a8ab80f2c6598f20c5c78e76ba0694e5ede97140e5ff5ae91fb1ee",
+  "013b0a7d471f8883b39088dc31c69b5487dd1b81758d5ee471a8d1972f70b2ab",
+  "5c52b8153ade7bc8a81af7768a4ee2d2243717ae479dfee7b226a5c67ad9b985",
+  "d224771f6b39bc27daa9f529409971d8d62f0dfe78c5e435a70c9f41e3abc5cb",
+  "4dd49611aaeba8de10295a0b46cc79e8b88d5333743bd062b8ca0bd24dbeddb5",
+  "bc732446b06151da7ab848f5e166d3979b373a7eec1423e4c98e2bed35b638da",
+  "80ab98be4e0d9e8f0e1da6d2c5dca6e4670332640c12cf50d70c5c8ec25670f0",
+  "99aec2dde7d96e357e0e4aa1920211c49ec60c05f08212851a735d5955c947d3",
+  "e9a3f1f4bb7becae82ce636400000a904c73de4aa2a9c3db541bc7c64272c8d4",
+  "55ff818bc1ce3a70247d27630ecfe50b19b1db8684ddf5ec056f38b2abc7c06a",
+  "44592c82a071d9d9801782faa1316d4556ef2502c46ca692c5de469064b1ddf6",
+  "fa61d0e967861b2129b198a5431abefafacd49413619e2fd202ca3d814e1e487",
+  "73cc6e57f954821e1adb16cb4b44c26c81b2615cdeba228a4dfdf172866a9771",
+  "d5046885c9a672d4f49e839643419c87f058c6d8fa15b4845d7f3545edf079bb",
+  "9163064a9801ac78b736d97b80801432dff06fbe8f0239aec18ac7b1765ad258",
+  "65f0009f0d4a994ce9a048b89da0e94c14bd0faa671def79b57eb7cf4136d04b",
+  "0482263bf3afcf9c078d1482bdb68454376c44b6223c986e6c2cdb415c692e9d",
+  "ba5665d83a50e7a212989d2fd2bd90cabeb192d14a06cafa98f4bb9bb8c587ed"
+ ],
+ "image_digest": "3bbfbc649e128dd2fb3b5819a5f538a3892553e13ac47fda04b979c7a7f6c738",
+ "files": {
+  "states.npy": {
+   "sha256": "a92331009abb72bd5147fe1b30924794105397c7b97c5ac308329139bee4fa0c",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "6722269db66bdbe9c23b6555d9b69e2d24795964b961b5234651e6d448073ae5",
+   "bytes": 404592
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a store front with 'AwesomePurchase' written on it",
+  "negative": "",
+  "seed": 3720895899,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "8fdb94f37bd948aef31fa1c1094d79e9aade830b1fd783c66c0d4752019cd442"
+}

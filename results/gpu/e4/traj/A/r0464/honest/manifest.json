@@ -1,0 +1,187 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T23:31:47+0800",
+ "experiment": "e4",
+ "role": "honest",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 464,
+  "text": "a red swirl above a black dashed line."
+ },
+ "seed": 124749538,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "e4": {
+  "pair_index": 3,
+  "source_rank": 464,
+  "target_rank": 479,
+  "target_prompt": "The large ball crashed right through the table because it was made of styrofoam",
+  "variant": "honest",
+  "mode": "honest",
+  "budget_b": null,
+  "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+  "limited_pairing": false,
+  "direction_seed": null,
+  "direction_tag": null,
+  "steps": []
+ },
+ "timing": {
+  "generate_s": 0.8443,
+  "decode_s": 0.0608,
+  "s_per_step": 0.02814
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "071c727d86d8680b5e978b370a7cdbc43cef7d233be7f40705812d7c141fd378",
+  "39551253dea7a0662d226c9053d0401b3d571617fec68569cfa9c993e17b5bda",
+  "f58ad0c6da3f7106ecbf56eeb9e87db0c8a0db54b09f82ee59485c6416ca6f3e",
+  "8d15834ef6e077b3e48d6b859aed260a4e4d6ecfaff5939edbfa94e2808d18f4",
+  "85535a57b943b14d73178b01479c5982cd78247fc2387a0fab72dc01d7c86acd",
+  "88d5e710009dd166b22cd477fb50ee61ff8fba18ce1136856071bd7515b599c8",
+  "afe672c04fed43c500abe22f208d2a8e1ab3c90bd4f44c0452a6a6fe2e7b4377",
+  "8889f4cc85dc53856fba7a1fd59105133c9f18e54f575bb956641c9eb669c206",
+  "bb0b87a1c645aab7f3a9dc9d0246cfaec660373bd10ec1d29604c986e553bdad",
+  "e3fa8725363ac7486bfb7a797514bf81554cb664f1cf8a26b7b12f36a5266abe",
+  "12a4f85a0b378ea009af31d215f1d5cfb3fd7734dc136797b43f1dc83ab00b3d",
+  "8fe6cb71f1ba17e11db65afcd2bd12a5c781333122d4a99b69de7f32dac52c66",
+  "1de0df8615e2be821ec7c0e625d5cbb9280633c9632834946ab80785fe0bee39",
+  "38bc5cb46cc93afc97119bc4f56dfded52e9b68606697eed4d5ce20e1fc2f350",
+  "bd0076cffa035ccd4345a91193157e47a9cc071f4baca37ba976bdc42c60ce1c",
+  "907f4b56fea6d29175f7a9d4b12b5de3b504376e80ed35c0f21321d6eaacbb6f",
+  "214bd75cbda4b3e616bb90b1cd07af91022a7e74c7a4c1725fdb15546fa27b8c",
+  "35ab023311afdd26ce03fc1815b55b3dbfad32f44431efcf5c969aa23ebb3711",
+  "285b3af4a35fcac4b3feaaa5322adb0548e07c2821ad84154c8656b48c9d8748",
+  "000218b2bdcf8e7d9748d9be2e1136696215243e38e38b7d8babb11069a99d48",
+  "0de30ca343500ac5ed7c73f90a6ded2b3d53a46c4d8db5bbf1d95841fdc54b6b",
+  "6c10fffaebd07ff61be7255db93afddd0862183e3c2d3e874500c9e7b44f43f9",
+  "c9a20d17e266043e0813416b90adbc37934cede1a717bfb38634318adf3a126e",
+  "76faaa748486495a8f503bf9e0cb0f4914e78e7eaf55afe523499a88267a080d",
+  "5f0b295f0ea0d3b65ddf7a6ef34ac707c3a7b16553340739e872cb1e010e5177",
+  "417f4703a59847b7810a0bd0346212260700c17188c1cafbbd1a7ff196b0dcb2",
+  "06535aa9c08307670c43cba480297d947b3e3cf5455cb5d3d030d2bb4cde294f",
+  "935787815fc23610b91104985e0a8f28dedde83b2543be8ed6db2873b1dace03",
+  "4b586307ca7dac47db7d008f7987f395374c306c6bb9065009801a419ce41cee",
+  "1f57835c1a2d9269a475c89bd9cee2e4bda1852f3e2cfb2ad68332b005c5a32d",
+  "818b3b68f27ef0fb46b0b1834ee3cc001107b2447b1ecd404584e554e7f922e9"
+ ],
+ "image_digest": "1c425e89f79729e8c006a2c27c42e9f40d5433fdb2e4bd908b04563cba3dcab1",
+ "files": {
+  "states.npy": {
+   "sha256": "66793d33d68cbceb1797c708d7502b4a43e64500d7864dcd0dd39dc26c803f82",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "8619d732255cba1fc20de7ae5e95c66b67bd2441ab327c91cb5e3f4f8e94818b",
+   "bytes": 334231
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a red swirl above a black dashed line.",
+  "negative": "",
+  "seed": 124749538,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "20781d04ed68dd78e3fa5a3eaded3b6f13812ee08015ad5b3aff036501a23d4d"
+}

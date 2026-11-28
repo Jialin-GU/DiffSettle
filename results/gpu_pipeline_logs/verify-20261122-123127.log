@@ -1,0 +1,39 @@
+[job verify] machine=B host=autodl-container-bp79n9ktxr-f2f7f16d start=2026-11-22 12:31:27 +0800
+[job verify] cmd: python deploy/verify_env.py --machine B --all-dtypes
+/root/vgen/deploy/verify_env.py:175: UserWarning: Memory efficient kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:776.)
+  F.scaled_dot_product_attention(q, q, q)
+/root/vgen/deploy/verify_env.py:175: UserWarning: Memory Efficient attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:551.)
+  F.scaled_dot_product_attention(q, q, q)
+/root/vgen/deploy/verify_env.py:175: UserWarning: Flash attention kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:778.)
+  F.scaled_dot_product_attention(q, q, q)
+/root/vgen/deploy/verify_env.py:175: UserWarning: Flash attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:539.)
+  F.scaled_dot_product_attention(q, q, q)
+/root/vgen/deploy/verify_env.py:175: UserWarning: CuDNN attention kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:780.)
+  F.scaled_dot_product_attention(q, q, q)
+/root/vgen/deploy/verify_env.py:175: UserWarning: head_dim should be no more than 128 (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:375.)
+  F.scaled_dot_product_attention(q, q, q)
+/root/vgen/deploy/verify_env.py:175: UserWarning: Expected query, key and value to all be of dtype: {Half, BFloat16}. Got Query dtype: float, Key dtype: float, and Value dtype: float instead. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:93.)
+  F.scaled_dot_product_attention(q, q, q)
+/root/vgen/deploy/verify_env.py:175: UserWarning: CuDNN attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:528.)
+  F.scaled_dot_product_attention(q, q, q)
+host autodl-container-bp79n9ktxr-f2f7f16d  machine B  python 3.12.3
+torch 2.6.0+cu124  cuda 12.4  cudnn 90100  driver 580.126.09 (driver max CUDA 13.0)
+gpu 0: NVIDIA A800-SXM4-80GB  cc 8.0  79.25 GiB
+packages: torch 2.6.0, diffusers 0.36.0, transformers 4.57.1, accelerate 1.12.0, peft 0.18.1, huggingface_hub 0.36.2, safetensors 0.8.0, tokenizers 0.22.2, numpy 2.3.5, pillow 13.0.0, hf-xet 1.8.0
+RAM 1007.5 GB (available 878.2), cpu quota 18.0
+disk /: 26.3 GB free of 32.2
+disk /root/autodl-tmp: 53.7 GB free of 53.7
+disk /root/autodl-fs: 182.2 GB free of 214.7
+disk /root/vgen: 26.3 GB free of 32.2
+timing sd15 512px fp16 (R): median 26.0 ms/CFG step, peak 1.75 GiB
+timing sd15 512px bf16 (B4): median 25.8 ms/CFG step, peak 1.75 GiB
+timing sd15 512px fp32 TF32 off (B5): median 99.4 ms/CFG step, peak 3.6 GiB
+timing sd15 512px fp32 TF32 on (B6): median 48.4 ms/CFG step, peak 3.48 GiB
+   (sprint-plan assumption for an RTX 4090, fp16: [0.025, 0.035] s)
+timing sdxl 1024px fp16 (R): median 100.8 ms/CFG step, peak 5.21 GiB
+timing sdxl 1024px bf16 (B4): median 100.2 ms/CFG step, peak 5.21 GiB
+timing sdxl 1024px fp32 TF32 off (B5): median 690.8 ms/CFG step, peak 10.28 GiB
+timing sdxl 1024px fp32 TF32 on (B6): median 225.0 ms/CFG step, peak 10.28 GiB
+   (sprint-plan assumption for an RTX 4090, fp16: [0.15, 0.2] s)
+wrote /root/vgen/env/verify.json
+[job verify] end=2026-11-22 12:32:00 +0800 exit=0

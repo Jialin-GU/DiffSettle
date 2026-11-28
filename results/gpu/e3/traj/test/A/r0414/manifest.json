@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:59:04+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 414,
+  "text": "a view of the Earth from the moon"
+ },
+ "seed": 3520265360,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.895,
+  "decode_s": 0.062,
+  "s_per_step": 0.02983
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "22dc901436a47d12a4a80df9438e9e0f9cb43eb8d7e5423d6238dcf9be040e44",
+  "c59c3dfe033e666c3276820af0f6c522e25e0326464dc7916c100b9805acb600",
+  "c2dbbc0d78c5f119ebd2976517f8ba748b727a2bbb267f6cb747585995116838",
+  "d87e3f236f328cb475076751e721a8ad79906f771059cf343f3693cd76c13f8c",
+  "1b6bcf8a86102c8824c4351f5aba1cb8b7247e17f4c22d836e7e84c0e2e5f6c9",
+  "a3f4d2bb2181ace7e1ee799628d0b672e66f2811a5155ceb13ac75a6cc3d8c7f",
+  "4244da0b58feb9c9d45515c1f5c2be72f7af5129f8cb3871b9eaaf32af5214c7",
+  "669cde2dffec341be5a2f6aa3c35c7ca7d342a4c4c950d2c29d94d9ec1f87925",
+  "e2864d375e53d3ca9d817e77b63eb62e82a8e6411af44a949922275793fd5d46",
+  "085c65f6b833ab9d583f98c0268cbe81ae7ae1895a29dbaf4bfad8588672b955",
+  "8fea833bbf64f2937a2b801b3ba4fcbec8a83deaca2d8d2f338c49fb49a3f2d6",
+  "abb4ecdca7cae7892529ff8c5087693134e81ecd36bd06fb2ea1f81b95a0bf17",
+  "eea087fdfa59a03b0acafd99418e3a56842d758002d09462ceab2a364a0325b8",
+  "f14391db69c72e2478040dda87369a9dd0684535681b2907dfb0e66b265ca41f",
+  "893a89e830ce26b1f8a8da10caef983e344c6d6cdba17c1cf6062b1cc4d3fc01",
+  "5c5e3a95fc86b9e43e820f57a405786345a6cb1a7505e07911841bd30a415ea4",
+  "aebfa8f98ef1951236aa30da8cf34ca7a2a2a288d0f7a61cb9ba1cb985a70dcf",
+  "c6218fd32522a568a196fcf907b6bc21e7bd09eee9ecdadd4e69bfc968fbbe07",
+  "4fff0d43b8c180744879f30c10941aff3d32ecd41e244f969cb83bccc3714d9f",
+  "9511abdd0af045149c9c593b536e1ba9335e645a4a6613d047fd54ef84ddc3c3",
+  "10ed967ab46bb2b89bea4bed71a853b98ef6b060a69dae9bf3597573f693f5a1",
+  "f30298b756a74c848de3744348a9537038c7b95197a39634794afed7ca6ca10c",
+  "b3296807edf3e91a6c7a3d754b79ca6024578e7306a0c5f1278645045953e0a2",
+  "733c340f1a1a5e434fe61b27b61e8923e9c209b61156663423adcc96239d23f8",
+  "b6daf9ddf31977c043036ace5ae309c238a7a48f090edd1db368b9e01760e1a4",
+  "a131977a230dbfb5a51c09fab87d9c22acab7733371f50960037ebefe76675d4",
+  "8dd760dac94577aef829e4dcd3544ceb3e905a1c2c81ceacab61ff5a4f6af2e5",
+  "1a1a3ddf56c0bf0fde495e003bfc6e99b1327ae3ce08f11256da6ab7431ae715",
+  "945b8ba0ce5fbd904d6c758d80ed8efeaa3f8f5b466eba0eea1c7e3be058e115",
+  "2201e64e789c8879f50ec8cc4e6602cd7dde4fb3eee9cf04272833e7a5f8a73c",
+  "ac7835ab614b6c8f814b954db4200e85f706a4eccb8ea86ccfd55bb19138b87c"
+ ],
+ "image_digest": "fadec59b8df15b745afeb20996b7d1463aec2ec621ca1a3f824583a3647077c4",
+ "files": {
+  "states.npy": {
+   "sha256": "dd8e574ba4e9d69659ad30d5b435b597d98e5a0e93f4f350d7ca24cc9ce3dd69",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "d21251d270c562ec1650de4c0dc4ab3fa9c15e084a8e07e101f74a80fb2cb54d",
+   "bytes": 548877
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a view of the Earth from the moon",
+  "negative": "",
+  "seed": 3520265360,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "c92e6f9d3b1561b73e5ee097dcdffe5ef3ce4a3f001d262deec02bee90d2192d"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T20:58:56+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "calib",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 116,
+  "text": "a flag with a dinosaur on it"
+ },
+ "seed": 323648724,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": null,
+ "timing": {
+  "generate_s": 0.8241,
+  "decode_s": 0.061,
+  "s_per_step": 0.02747
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "9dfae6a73494e491eabc29697ac7eef73f7f085a311e0e78ee994459197ebde1",
+  "48f264d786a131fb983f2792fd9c20c07f0f3135f2926eea2b467da1d38fd6b4",
+  "f8f2597e683ca78ea7a019a716b3bcf2727a31e3821e4576fbab2962e565351a",
+  "124ae9a08f0abe8e9c2cd909d842a21037f01385923832643d38566dd709e1dd",
+  "9830627e8bad9cd524aaea343cdc4f83d19537aa924951e1b5a72054cd31738b",
+  "e0d157ce5b887f333b7ec03d5abc40ce66def3817b057a725206438708213806",
+  "7da12fd5bcfa4f9adfd549ea750caf00a997cf2029bf61fe73e21d7a7a979f97",
+  "ca09a14ed3aab7e24d81d9ec538bfcbc9ea80b96ebef6f9cd7e0ad4647ac4c07",
+  "81a7f84b7167e8de559801b460d61f2d63d13681adf0b695c9976530a6d84869",
+  "ba931e5a252e86f9cf3b9059ec7cb1751b25d1e9ba29f91338aef17b854dd9ed",
+  "790fae672e023a0f4c9bb08bfdc10d3f1861ccad64910f25e8d70202fef60289",
+  "6814401de8c8a995fdf94dae7e9f0fca16008744999252f49e7eea9c1b231118",
+  "4b3457d64279440f3fed608c412deb29e3d234f60e7d90436001f8b222e72027",
+  "76145a59272e1241c26ca98b7071e48c2003e7443af10592e17d325864459b99",
+  "14aa4a87a4172d8df7d21d242c82cd41ec2cd39c6b284817feaebfbb9bc235dd",
+  "86890f9b21177bef50246e3d1874ee5b6d74bc5fb29a9cdcc31797585dc1a173",
+  "380bdd547c03b53cc57976840646ced845a6a45d6d18ce133bb1136e8f0d1586",
+  "09150a73e8cb8c5559841f9dd5b8532ba75a12b8995ad15c80c0f745b172998b",
+  "d2759cc55e780fb0e08ffb98c22097f440645b073f6494d645190e32ec537cce",
+  "bcd956eb788b36950cf251372e821dca712f8e756f8d3ec7e8935fc87b1ee0a4",
+  "ed5c422d2d993e6ae4417bb70f12a1788c4a074d6c79c2773233b8366b9d7414",
+  "4f7fc918a05eb7aa6f5750415efe4ea57cc0e3a43cff8ba770ffa5b1c414f571",
+  "88f5050780f0ea23ff0a3b76d12bd8108693cc3947f6c5453efcbe87a780ff8c",
+  "6a0b8cc12022e5fd5da6d2453cf458a28faba55030d78af2a5f09a96464256b5",
+  "63276e6c67f89f8d4fc11f5d1dac66df298a8b373f838e37b1297699b844cec4",
+  "e22debe5bb840d5f33edbc84d0d35c91402a3531bcc13e506607fafd13117990",
+  "b6a0428fdc7efa06623001e82ab65dc04ae5cbf41164ba0ee16a8e0a2c52d195",
+  "5976be19f0e8c5d99edf6b9994739d6b920113637d86b677ba4a7ecc454cab83",
+  "ff7a428936f1403006421ffea00c8862d4ec8e92c2d256b009b322cd03310736",
+  "4918720afd40d19fbf6cab09a8f3b58dfa9193bf305335e10c6068dceae72411",
+  "5c64c38065fd62901ec23b22b369022b849be32bb46f1f803e91c056dcf82141"
+ ],
+ "image_digest": "19c80dd18a0bb3c1692b3a110e08a786f5630c8d11cf57a88ac7f9a173dab2a4",
+ "files": {
+  "states.npy": {
+   "sha256": "b2956a1f51d8d6a33a6e3c42af7b2375541f807e0c7df7c44ceb6329193da9ea",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "5e404cbdffb724f01624cadba70dad4ec4a09f078903ddc2c9e43ca47e959756",
+   "bytes": 385673
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a flag with a dinosaur on it",
+  "negative": "",
+  "seed": 323648724,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "aea94ea03e334c895430cc0446f2ec1fc310064febb401576f35d5b344336283"
+}

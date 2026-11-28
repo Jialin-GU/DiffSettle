@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T20:58:45+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "calib",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 106,
+  "text": "a small tree covered in white blossoms"
+ },
+ "seed": 968318064,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": null,
+ "timing": {
+  "generate_s": 0.8325,
+  "decode_s": 0.0608,
+  "s_per_step": 0.02775
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "81e585e7bdd2bfe755bfa521ca57862ea13930e3b5501e862349b5b5df8f0eb0",
+  "261662e82d11528f66c5a2817b11590db87656be3a4bc2bd78e98c539740662b",
+  "33cd4e36c1c82fd1215ce69a916e4896b083f73f3557a95363a1c43c78536c10",
+  "dba8346beaed25c73397ae277a7595aa4b973933223e00d5397248f472ec2c36",
+  "16eeb1ff0824faca02cb9af0fb5d17d772d75390e632cedc964d8de43ceb5543",
+  "841fba2b43a893d18312eaa415ce69c31946af708a22bc821349a84084815fd1",
+  "03f2423f87972e49619c533dd94b3307f9b909cc656b00bce63b160874805ceb",
+  "4c027b6ac7fd31aaeda4ffc3fb0e79678059d3878debf14945077892d4a328d5",
+  "ca6a5bd034a056684634fb278c6b1cda0357228fa9bd4022ddd63a7b6887a22e",
+  "9b4469d881e0dbbc134384c310a33b4d089eb3bc5d7a3c7c39456e91bd8ac5be",
+  "90bd7cde99b7544554aeb990faf526cb44557e787d1389fa3e5b296608a01989",
+  "18a150c7e369648e29efa3822a3572d2182c00ebb2f61686d4e10ce1f3bf0d1e",
+  "e78d07ddbbd8143452150e1d91266c2992c91d9eafa4703fee2aa312b756867b",
+  "a82e7a1d9cecb4ff1469ae25ee2da0f0b5d5264f6befcce1b558585421440329",
+  "a3e9802c839e297e73dca860f8f0e9c6fd0976a531f8edef10974bb3b84d940c",
+  "38e52b25e86c79127e55b4b678c4302b9d77e6dd91db3d893cba093995250602",
+  "a358ce9be5dcc607965e8fcfa4c8f5e1fcf1c402abe08fe73185815d1ec1ee6a",
+  "1a03ae32ff0283b8c1ea280b736c7c062daa2c7bc125044006dc131b6f532dea",
+  "2f8f10add92ebe34c409726bb34eb29d06112f2115832aab94c0784e03441059",
+  "a3744407875af501db2d4c31b71b82a92efe046009207c21da6264c9f3a227cf",
+  "e16289f70f52470244d4ed1017e4238375edd3b370f132ed55333dda834852bd",
+  "9ec10b8e10c1b7f842c6bc21296de40385e94a3ec9e907d4b110aaba4d211e94",
+  "01628037c1c04536d3982aa3cc5248fe57f22e6f1a9550a622380943fc994f34",
+  "92eb51091ce434912a11303bde005fd4112a5d9474dfeb56f44fcb1f2ed6ed53",
+  "cd95180a650bcc8950453b455a7e407bc5caebf6e739162310292f856413f896",
+  "60f4aa49ab8a56ae4159a185b1fbe046ab2c486994ca5ce5f51001dfa2790f2f",
+  "a92980c39c0c17dfd5364ae9f276c82269f65906c6e01e9fae5cc4bc470465ee",
+  "42623aee9bcac84c5fc6711bed2f6e1d54a26359697a645b7a031410828d8bfe",
+  "300d85bcebba409636275a820a1aaba784460085cc8d61285a61539e6c96646f",
+  "67f597c51e02e28fef3002f6021c33dca49fe646b933f0a1d42fb96d4f836994",
+  "a8a6d935426f63d161f0e48e6f3b57580ddd71b127092e1f27317010b29c224f"
+ ],
+ "image_digest": "71d97d159f61c572e534d5c32c2351f3f947bcc1e6991bf25acfa7195e1f81df",
+ "files": {
+  "states.npy": {
+   "sha256": "b0e9db301a26ec1664615458e756432598e5f46ac19d2b68b5a576f8c98c74d1",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "e1e7556fb00d0e11e7f231295b11043dc83a0f88fdf466502aefb54d246fe688",
+   "bytes": 603223
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a small tree covered in white blossoms",
+  "negative": "",
+  "seed": 968318064,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "47d0931cc32e16e43bed60b24e731da7153fcece6d75812842d6bcf03841fe48"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:53:59+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 179,
+  "text": "An empty fireplace with a television above it. The TV shows a lion hugging a giraffe."
+ },
+ "seed": 1640319683,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8585,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02862
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "228aa4bafb273e41813d69367427d5b93ab9ebad3ae47b4790a41c1fa733af5f",
+  "a9ba84404818d6e5c037a00fa1e84c53a68a9e3a90ef2fff2b6415eaa5a51c92",
+  "296286052ce1edee8a332459c4452b6ad67f1f9c0fea946c1408d5762fb17bbe",
+  "96247970f31305438ef6c11325234322dac1d2667abf456b4ac403393078007d",
+  "5a9594ade6a62d1c17efed6f92c413326b52a9323c9d52733a6eae7feb06fb65",
+  "3ce6aa2585a84f13828470f3d3b79b6699f6ff02a34d5e360835fdc51265552d",
+  "ac883c2cc8465f20280b92fa13f4384960764ac94de7cd36dca068d94929a2fc",
+  "8c704dbedd32d058f17dab5805e108e0cd591f318d0dcc78a8b0bf61461d787b",
+  "a16a33ad089da7298c770835b1539ab4ce7ae1fecaf6cb7d5087d71a585c93b1",
+  "f04e110dae2b421f80f2af2ec171fcbd83daa0e23fd200fb74b7529e4e50e589",
+  "3ef98283d1883dc807ca7d8a451a9020f058e9e98566158878685897a3ae082d",
+  "cb72a1c901685ba51059673f67e7ec1b47c72ff5a73d946a7285bcc053f15145",
+  "a4eb5a1801156e803ca5792d25bfe4c6485394a60864626667c17610c7990c29",
+  "369bf5b363a8e14cbfdfc1f37ff16df2da23c3a432c6856c7faa55fe830f62d9",
+  "252c6c287736e581316033f22f142d00ea690d5fcacd7f10ed4ea051eac5e9e1",
+  "e111c5382994234abff842de8a6432b5ab3edc310f0809b8963448011fdf6ace",
+  "cda781a69a5a3e9ad4bb1f84337a374cf149a9a981ffd6c4a8935daf8efe11a0",
+  "71a83dbfec3dca5ffbe77c32ee5f56aab9229812e57af6e1a5dc05ec7d029577",
+  "c453cd4dea5f36c8d00cc3cea31a501d3ee23b577ab7f71eb92db80700675bc2",
+  "81c6f25de5a273d69cfa317b96aab376fded019dd727b93ec6fface7809560a8",
+  "c7e810be8f00faa42b6ff275c6fcaed34d56501954f139c5f68fd816dfc6960b",
+  "536230b109f277cc876c0133eb9779b0e679e83be2b7ba7909d4cb93eaff30a0",
+  "79903608e52b3c6861970382b9dabe46966ec87180e422d4e39c990b0ab197f2",
+  "23dd49eab2402da837d80923919c080768e2f6c6255ad2a2f9dab636af78bc70",
+  "87becb7416163a8e5fbde34c69bfc41cf253696a7f0181e7d6a9fa82f6fb8f0f",
+  "c1742b0f18ac07b4f6ff062dff1ab75a5f0a37f2cd07a0676cfd3ebb18cd4a7e",
+  "c1c53ccaa70d6f072035ad39c308ee42f847a0717f9dbdca4335f7cf2eee4cd2",
+  "0cd718fbca0f51a2251ef5995edb80223da0d0d035b21e32027eac6c80b02ab1",
+  "87dcc83d34b8280cf37545264f6307a06dc1a4f1808dc112b9ab4d2a1680dfa8",
+  "d4883355fe6cb9da02ae411521ddc869dac2f5d29f0d5dc276be55cdde8bd479",
+  "fe67aa434e14fe867e421ca0aa0545b5631bf02a3d58b4dd0898acbcfe362478"
+ ],
+ "image_digest": "171506a51bc5bb1fe2f1db6ad3a628c80669196757b054790114215aca3d00bf",
+ "files": {
+  "states.npy": {
+   "sha256": "2b324b607940da9f3b767179b469bd48885175060b0a57716c9d6c7a964c3793",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "d83ba2de0f53767426448b362fc482f3f2c7a856b84a98f48ad58f1f3ae84eeb",
+   "bytes": 370420
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "An empty fireplace with a television above it. The TV shows a lion hugging a giraffe.",
+  "negative": "",
+  "seed": 1640319683,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "7bccb19d76bf916e02337b1d6c35c427ee44e39da748e96c158105a76926a6f0"
+}

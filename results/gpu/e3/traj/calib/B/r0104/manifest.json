@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T13:16:34+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "calib",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 104,
+  "text": "a man eating a glazed donut and a woman eating a chocolate cake"
+ },
+ "seed": 80734387,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": null,
+ "timing": {
+  "generate_s": 0.8356,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02785
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "2fb328e4577366e10f2de6482a23c6b2d2b52c4dcb8c5668e05c66048e69dc1e",
+  "64fd7722cbfa57b4701618737bcf077cf519ae4727a07ba4f5d698cf5c8604a7",
+  "d0f73b40b029a01073543953fd3d521d9def6f21295d1c8df7648b9b25b8985b",
+  "349a6fcaa0b37aada47a80a299e5ec55d58a680137256eb18521628052b7df7e",
+  "c55fc292d614443c9b0d0cdcf6bfddd8da9e599ac94a8d8bec6f55471b0d23dc",
+  "4d34904116333ba54aa0a41f44093fe5b8f6fb10bbd23d78996190b53bf87fe9",
+  "664c6cfbe4780fd98f1f78c9180ba480ae020f829d648605e781aa8861ca77b6",
+  "3ce8b411a0e19e958c2b96de434c5853731ddaa8064c46658f3ff61cc9db9da3",
+  "e44f68c1c6a1c2048fc90e680fe2ade2ab2a6164a090addc60080595c67b61fc",
+  "077e010a5f1f8f8b54b5836daa74d5f42fa0417167597a72bc0d307ba68535a2",
+  "25de868bf87f6e37ca3998e60c678f62066ac9a54d342015f4bfa97ac14bd425",
+  "76c1fad96c3225d1e131d642f1ea20b11cf1baba94b7019dff29422154e6e52d",
+  "f7011571196355607dbabb4a418ea8fcce0116d57cf504397087021c5ddb6f3d",
+  "df7bfbcb7fe90ee572c7de6b9a1a74ba49597be2d5486be28f83f2796e3cce76",
+  "b305be06af5e3a7c97e00db5832ded8a72e2e8aff7121ffc454d5c243a0e9c4e",
+  "b6e2b0a66d46afc7b6839f0848231b1481f262affda812dfb3ee4f0ce4073aca",
+  "a829cf13ecc90b949d8187f85ae87320e884f2f2778ea3076e34aef917ab4a11",
+  "10ab44d571a9153c9e839e6e084f59fa02a5d1da11758ee64fef2adc71557b84",
+  "b0779213d2a866a9f4178580e758a17450a1a8c18d7234e3a07bc78061bc1259",
+  "a7fead44ae45dbc69b06114445f1d9fbe242b772201528ac57bdf37bd831133e",
+  "e6e317f3e45db02183cdcc82b5bc5df2bcff527e19457a1d54ec86092fb88a04",
+  "6807d854a0ede4ecf62a8594e51821aa89b6be88d4dddf847de8dbc4a42138f2",
+  "5bbf4ffa2c7e2bd77fdfad578d875b748696c5b0d18d639a1eda659fa7a3155e",
+  "21286ce8251b607c2f5e180ba1674c72aed5b8e36bc569ee1c42bf4587bec346",
+  "f0cbe6526439905f5910c3736cd09fc3a522e0c3654645940789f7db8c6a1724",
+  "d52b485a1b62ad185b5431b2961103bce34f990bf48e8e562bbbd612f188909a",
+  "828dd1006505434ae1547afc170f1e5b943aa6e2188e1b42685a6e91595b66d9",
+  "4852d0bb2c926e6f51709207c39ec81960d90f79608dfeb3dbb604e1e9ee036a",
+  "88a611738d0af67ff547f8d7fd6f21cd44713dc52b8a41bfb26a3855f1f49f2d",
+  "63484a0f30abe7f8fee1cf5d79a92b6044b6970b1b1e53bee4b67cfcc725e193",
+  "a7e663be535b2bd0ca230a51128eb003d497daad879ba2eaef55cfbb54adf534"
+ ],
+ "image_digest": "054eccc96d2add514fdbf8127836d292c5c09273aa89b4ca4b27a70412aad699",
+ "files": {
+  "states.npy": {
+   "sha256": "6d85ff5b2e172b390223f7486dde1bbc69c6ef4e6f0f3df45883fd9f14f9353c",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "ccbd826e56484db1cd9452dd43ceae846cd3823a093ad3bdcc44007108921131",
+   "bytes": 411589
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a man eating a glazed donut and a woman eating a chocolate cake",
+  "negative": "",
+  "seed": 80734387,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "f589618d39006b0da2b2f562fc21eb333ba2741a346028eff1492bdc08ada10d"
+}

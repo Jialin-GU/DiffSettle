@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:53:44+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 165,
+  "text": "a yellow wall with two framed sketches"
+ },
+ "seed": 3398454632,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8755,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02918
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "a1cd7412bb857f77a0a67fcef0e83c93022178c1ad9c40d1900d55ebe218e912",
+  "353ae4187174ab9a63b0dcc5266c2cfaa197f663e854fb8d78e103e7c15b6a68",
+  "8e3fbf39d751d55f6d36417b22622b1ee757cab9bb655a1ca08640a7c92c9fe8",
+  "7597d6b0aa61d4fb6d61f68d69dfb5d86abbc4e8ba9d9c19cfeadc10752622c3",
+  "4e0df5cb0ff6ce8b7850897dda7d7bcc9478eb97c564bf169225bf13141e4abf",
+  "bb158f1bd52f26a98680c56e16cf4682f8e11d8ac8eb3013703564071d3e67e8",
+  "6ba841a72b4d9c1113b7ee22522cc6c00dc31b5299e57aa1f1b855638c235bbb",
+  "25ce6dbda799052d176da677861f0dca002d3718ef3b5ddbf4d50f107317919c",
+  "48d4515eaeafb7bfa7eddaab4da0cf3cee00d66706200eb18fcfd24b4b3961a7",
+  "730ab533f59a9ad6727457578278c791367ad9a98898ed1999645df63c7df0a6",
+  "a141528ebb196aa7e70f59c89f9fd4f020b56254f183ea51442a753ed4658058",
+  "2715ea2dc479bb6916b54e9e55a3fd443990bad9343188db59c3e1ad2979c2a6",
+  "544de141cb3624b2add9746ed3b720505b1e59d745bc08176ff3ff46f3a17ffb",
+  "01a111bc5b4727013f46ec1057ad68addc49cacbfe03ffb658b0406c82b8d757",
+  "7662fd1559af780f7c15c7948a65b8ff42a32185bc52e433cf941bd6c2f6b391",
+  "bd567cc8739ec3d41bb18ae202fb43bb88a5bad94b0906b4177c334c8c96dd51",
+  "edb1ec36114090f0d9aed2be886edb31b239853cba4b90dee90134a61271c9f6",
+  "5e04e137e4a0d79ca684393f61fbd5fefe0472da6b1af45a11ade05b0dbe5a86",
+  "8f23d3e4ec52bdbd54c3fb2acb54d5f03de2096944fb452818b7b1c605af0286",
+  "96a45384b4a1d0c9c27ef05bb24263e76b1a94236fb6d56d4aea70c1667fe23b",
+  "26ec991311398434e45db7905e74ce8498ece146876623995d6519be1a385e8c",
+  "88e092ded8dc9aefbfba2a31844fbf3d92f2eda879766932773d725732a4f318",
+  "ccd5c2b12cbff822b013a3a32baa870934caace10282dc6d72eee70f3a19e243",
+  "fd7e6f658940c5f61ad1cbeff772057a2636ba5cdb1811306bbb2836f4146a19",
+  "887e81ae073021dd0a07c6c8c28c31dcd073db004431ce679d7566c2dcd644d9",
+  "c12a9ab75e37f6716e5b9186d657c0d207ddea4fb63f209754b74650c6021ab5",
+  "89028c55cdfc42f45ed75301f45f1d3965f9a9a9543644848a8b45eb1f2a7346",
+  "4784828b9e7c787d56ab1512fd554d37118ecf2eba56d3075dc0c17be4006477",
+  "d09cbb4a8991cdf365784abb3e657300305a6f89302a0fac0900806bc3ee5901",
+  "5922be6e3809543c45df27487b30be433a6325fcdb260973bbb608417a68f14f",
+  "ba85c232bd9ff354368697f1b371429277ecaba9c4bf32294597532b7d079dfd"
+ ],
+ "image_digest": "6ce88ca94fd725b34d74a39ba1dd27cc0a76ec4daafcbc177a4d4814e52f0119",
+ "files": {
+  "states.npy": {
+   "sha256": "2960ba5413367edf3b578ff84da75e234292a1bba940cca98e090dc3c08efacd",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "39dcd2d48b00fd78c35dea66c47d37de8b4e8aefe2e24bbef80ba93c943592f4",
+   "bytes": 283221
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a yellow wall with two framed sketches",
+  "negative": "",
+  "seed": 3398454632,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "9dcf291390b7cb2989e2e8f05c0e5331b8b09ae15f816a09179fa932bc3f0c7a"
+}

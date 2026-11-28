@@ -1,0 +1,187 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T23:39:38+0800",
+ "experiment": "e4",
+ "role": "honest",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 476,
+  "text": "a flag furling in the wind"
+ },
+ "seed": 2952759002,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "e4": {
+  "pair_index": 15,
+  "source_rank": 476,
+  "target_rank": 461,
+  "target_prompt": "a tornado passing over a corn field",
+  "variant": "honest",
+  "mode": "honest",
+  "budget_b": null,
+  "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+  "limited_pairing": false,
+  "direction_seed": null,
+  "direction_tag": null,
+  "steps": []
+ },
+ "timing": {
+  "generate_s": 0.8209,
+  "decode_s": 0.0606,
+  "s_per_step": 0.02736
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "4c791fd8ac218f986d38d975a602bb0ce92904e9d7297f86457e4e707b4ae94a",
+  "3ec9a3a626f7f9526b9ada381e15aabfb8291c8b5d057f8fa22517a4ce736948",
+  "ef74bade889d3655e4fc9ccb112f6a51698f209046553c86a056a22a047c2bbe",
+  "057584c1e8f7588979f43613aea3d90c6a569d7886fa76147cfbf20aee09156b",
+  "bc41321682806a5c533cc80e29102710c763da2cda1f4bec43c9097e5007ef35",
+  "fdf3ee5a42a501a793843728a4b978888d9e262b55a5f539c55c7208cd546052",
+  "e710beba9f02205f45b3ecf24653d970f7436f3708c7d9bdddb4f7e99d4dbc6a",
+  "92addf9213a18502feb4265b5014e9f5cc8d067985dcbcba02217948a4088d5e",
+  "8f6b172c6ae996e3bcaad24df2fcc9c944531badc2f988d979c5458b8deee443",
+  "1f2fbece2304da6b34f9bf3c3a9a20887681f3c1cffb52768111f291b3292c52",
+  "20d0313b26701beca708f748f91520740ad5730929f01e69711ee40090208a58",
+  "6458623165ab375a85d0286d6d15ce9fbf88f69b70f24636f410064b0b24100b",
+  "f0084e05a06936c648160ea3d586871d3be22a9d8d97310b28cc9faf1358ce69",
+  "ba56c1a7152760c56e8ac408957344aa36dd399f4b346c0009a472fc5b650fd8",
+  "7de4037c4da82a86f5454e1402c83bd7d37161ee861d4379c887621d4f1402ad",
+  "e0e1287663e74a2e082c3601d8de541858ef1e4e8be8875b8453cf80cd453889",
+  "cafae059ea0ccc92a68475e645c974b6d218220438791ef2d1a6bc0f157c833e",
+  "3d56e5e9c2ea8471dab2506479dc2756142986174846c9df00eb345881b2ec69",
+  "8fc0416a4071017da48d616d5df6671933c21160a85198ffac4926814472db06",
+  "bbacd59448d5f81d97459ca36a2aca5dbdce041653d7929885238088ce54b67b",
+  "98dd502380f888baf48097475bece93bef445f9aff94794a5b0818adb4ae707c",
+  "4e41fe9f3622afce1563c64fdc61eb34975aa45b80bce8a7c363cb324c294b54",
+  "c881ffb4e0d8c1923de6b1f4d731f6a66feed8dce7b3985e63f5a03f74f95d1b",
+  "466e5b94bbb57b7914c5ab0568a06be9d042585b11151a26b6cc36a5252edea0",
+  "0635cf468bfebb7a7a2196f8607ca40d2ba25e1b08618ce76ff130f467d25ed4",
+  "0ebd962714bfc3fd3868182291a15ce1cd681d5ed55b5703a1d3c7c02b564ab3",
+  "a126e3f0f722f3cb71e5e91d61c7ab2844ba3ef3bfac0ce1abdcba9339cd2ba1",
+  "0ed371b05b657c298bfe5fdedadbe4bdc8f59424165a4b78dc9fe98c3a35a39f",
+  "1d9f4dd3b87aeaac629752bcd2d753792f32de6a0a17ed325611c5d0f3fea299",
+  "7c2b395793d88007c56904ab53cb1f11ed3cba8f7a790a3ee482453dd9d848ff",
+  "16b5d31c9cf20427ae04b127fa4b025fe0c5b48c38ef49440a8e63547a41e18b"
+ ],
+ "image_digest": "629cf337c28c5ab1ad87e5169317051789fb2312fa7e3711315e0fa5a35c9674",
+ "files": {
+  "states.npy": {
+   "sha256": "75cff270c6d06d3c000dd0afcce7ce77dad2d04bffe513a1cc197607d28c2d3a",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "ebc48a812aeccd218f0c602be82aa0c742863bdb72faf98f575d558ea78dc668",
+   "bytes": 500182
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a flag furling in the wind",
+  "negative": "",
+  "seed": 2952759002,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "04861c3aaace0eca3f7ea588460e23653955e2986ec35d513b1db4e6860d3684"
+}

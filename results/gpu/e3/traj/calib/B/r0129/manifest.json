@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T13:17:06+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "calib",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 129,
+  "text": "the Taj Mahal at sunrise"
+ },
+ "seed": 51459919,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": null,
+ "timing": {
+  "generate_s": 0.831,
+  "decode_s": 0.1013,
+  "s_per_step": 0.0277
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "4d61b715c6dab67c19937ca876aae7477a6f3c9fcb824149becef4ab30d7ec45",
+  "b6fddb032c3e9d6794682de6ce4ce1f22df746859d0745687abae5ad3296e692",
+  "ea545922a56f6c4fe43d4e1b7bc1a032be20978bc2b81495d2452569b291e08c",
+  "6d8ab4ee97bf532844cd83d4cd894d809d7e29abaad2579010bd6a118be797f6",
+  "1af3c9cdbc9b6845a3e49294a5f6a5b049d8ca20ade1a83885205d07628a7304",
+  "f3444e495bc317e32fb4949cb9e696dc4d1f3a153acbe252a446be3476e8de01",
+  "c3d0fb31e5d71e4f98040d1012340875df839421c06cb3b2dfa6ab3232c9dcae",
+  "eb5319a6e62f6555db1192f2d78eac7408d33ca2f207ac2a3bc2a9fd865a7aa9",
+  "a33ac4ca3ae9de56a2e1e495a237b31cbb9605f2f4256916829ffef27b2f7023",
+  "2bb5bc41ba575ef6f035b1ab35222900f83af7e45151b33409540cc63422ec48",
+  "cd7034eaed528f292519846df04eb9269d3fab7a546abb7a789cdada48abf44b",
+  "e48f38e0aa8574f3e63ae0d776511f8620edd9b76109a3d8de1b591de4dd2f74",
+  "f9029fde49db58e9dc65e89ec7b3f11de13a4fd7456cae6970699b08b46451ee",
+  "f0dacfd1146ed73528745ff36e173da371d8fcb5cf9eeb491b72a9d12259775e",
+  "cc0fd5063599fa04dab3e2130f37e313869371fc15925d8b24026e6a48964503",
+  "7a9c4ef5f79b5c3dc86486ac9649911922bcb7b6a0b02b56ea71c88e172fcbe4",
+  "87d9df538cb55a5e70cc5a8da3c5631aadf52547556da35a32fccb8ad7dacc98",
+  "abfca65a564bf4eee83a8f06cd9ea4e33adbcd9e431fc941fbf0a48093ac9f68",
+  "9867348c0efce9f61d7816d80d7013bda7ffc9ccbcba3cf3de44eb3d2ef7a51b",
+  "96de616abcba1e8cb9eb722b5ed2e4fe360a7932e0820f466a9ebfb2a0e82b3f",
+  "1abee86e4cdb692418631fc5799928a2acb2597dc7b67734309dc79f382916dd",
+  "314d9e6353e1495ccdd1b600bd31305588b5ed9a74a1ceabe8365f57ba664cba",
+  "ea760f87031ec04cdf15b888f680580f4286fdecf7238d62d978b14c09a38b78",
+  "9bc67023c4568ca14617321b4ecb39d81bc2a4b4282c13c8f94e39015bf78d8b",
+  "b114919ae4dda2e9057020245d43891dc3c184cf8764bfd0e0023b1f4e36a35b",
+  "a9af526243c881d3ef08476af47f7a13e63364f1485a538956dcb6030de89d3b",
+  "4084e00c6d0dc128ce57aaa87cd63a9d547b1b98b5864bba2f9297965ccc7208",
+  "f37981e72797a8a9c2854096647de16e3e2260db9f6515ff65cb8994498b9045",
+  "89a50cb5185b16277e151d2bb986ebcbffb9130339febb9ca39f809814321856",
+  "d405e81e850695f9928ab41897079d0d47ef6016ff96df4a306ff01f613b74ed",
+  "2cec39bc85dd88a97c81d8f997ec2987db413b8cf57451a661fce642479b7807"
+ ],
+ "image_digest": "9c4142aaf6feb2bdd124b3bb09bd313bffca0dd440b742ca5131d14a49904df4",
+ "files": {
+  "states.npy": {
+   "sha256": "7636ac1d3b8a25a117dfb2342b858796760daff715f9d364162aa8311074ad25",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "300fa8fa1c1d1917a289396c7b6d499759cd8a9f1a1cee0b722d3588c28d8b9b",
+   "bytes": 337041
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "the Taj Mahal at sunrise",
+  "negative": "",
+  "seed": 51459919,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "50b9931cf2bc9ef90ecdd627089b984a2a45db62805c3ec5fedee76dbae0ecee"
+}

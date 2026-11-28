@@ -1,0 +1,187 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T23:32:27+0800",
+ "experiment": "e4",
+ "role": "honest",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 465,
+  "text": "three yellow balls and two red boxes on a table"
+ },
+ "seed": 4002811372,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "e4": {
+  "pair_index": 4,
+  "source_rank": 465,
+  "target_rank": 480,
+  "target_prompt": "Times Square at night",
+  "variant": "honest",
+  "mode": "honest",
+  "budget_b": null,
+  "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+  "limited_pairing": false,
+  "direction_seed": null,
+  "direction_tag": null,
+  "steps": []
+ },
+ "timing": {
+  "generate_s": 0.8636,
+  "decode_s": 0.0608,
+  "s_per_step": 0.02879
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "0cf21bc62e82fd37b039ba31e0021be9407340dd134eff74d6452cd2e824757d",
+  "9db4459ee0ff0fe172f56e0c2e58d2dbb6667cf19cf3f31812d081a9bceb2503",
+  "1152b23561ca3bcc44986064b96fcb3453b0d0a950eecce0b0f9bb045e9919dd",
+  "9d1b61e959c8d6eddf042b3f0fa2afb3fa4074550c8577c0a7d6df41716ac19d",
+  "e5216da0e3a5531c030f01d3db09988bea4606f8ab02b43bbbcccfae311537f9",
+  "0052898a835ee232581adfc60597785cd0d6d2c611d92f74d6a84ce5dc62f42c",
+  "e4181af77c4fbfed206a6337ecbd01f58a97b949c5c2c6b2a0e1f046b5d5a0c0",
+  "b453a3badb5053077cddcb878a27c6b336c7cbee3dcfeb4559240fa7aaa05cb1",
+  "7d4d07d8db4a6208d929b6eb214469674e982b9b1532bb8c2f7da7d446208252",
+  "38083fc197e63fa1bc0ddb86f5205090fcbdc0198b1f82bf8e13322eaec2bae7",
+  "ba9f2d0c9e0aa8b8526c792c2020ac35a484b779bdf961a8ad6bcd40d941bf2d",
+  "586d533a0c06f78e7462ee45cd757d63c68278da2786c1d7ad7c249457b2fe81",
+  "56f68f71a43863bb4cb955ee1c04fea4c90ac8f42bbaff8cbef52ccf2646937e",
+  "d1c02ad65082dff4de10a0ee3e28a71410d83010474990191102cf26fa95c522",
+  "264f1ceb87b79a465a63754df3147bb35c8a837a68f4adbdfa1449ea19c812c1",
+  "53ecabb422367ea2e074061453d178219179da1d388ff130f387341da2684268",
+  "ba0af85af77b3c9dac4e2dad9d4bc581875a14233fcd2bca2911beb5548c107a",
+  "add8880d5cb63764fcbb324db971dcafd3988b8b6389d19b572d193a3ce69f06",
+  "e94a2913e8ea212605f5ecba0e0f4073a9a5eec3a8946a9e945c0f0e64c9fc9f",
+  "9de374c9e6efc6d72ce6e30881b4fa38ff65d99a04cb7a4477cc9c36febff9f2",
+  "b86d6429bbbe31ba74cc1f471d92f8a03acca653e80d8be251164b4d33529105",
+  "d7ce84f8e299b0bb4a1900e9433cf6042f92e3880c1bc63590fd6f74971cde21",
+  "50e1cc8ac79b894b544d2616f35876c7bb7ef598b1e1f678e7fca37eb93b605f",
+  "94d030f2b9e7c3bb9befb35e2f4bd5a12745a0a05b60123db48c4ad299c4dbe2",
+  "1516b5314b44d92dd512ac5bcbea3ad7d4f019092c9bab013a95593065c7348a",
+  "b848336def28a460668ce7233b0ad45b3f279773266949ff8291e680ce6f5aca",
+  "25b5abdc004bb5766fa1637b0bbe5c344e1e6ef5344e03c9378ad5d3e9ce54b1",
+  "3ca8eb8d369434b439516c9e247cbf0a812576dac5edcfcf7211b6604860ddfb",
+  "12fa088a17b1d3ea7deba1b2f7a8009b7872e00b56e8dac4af347ae33194f1e2",
+  "eb682bf86b848ce9b0eaf5a3b5d612d0a87b3d510ec60606c7a28146dacf7568",
+  "f97bd6b09a38db21811a70009dd7dbfdb6d5900f8d142fe4f9c008647eca0822"
+ ],
+ "image_digest": "b88a4b326f4a80809e4e3a36e8e2811ddbeb6db1d80e2052230b31f01e318fea",
+ "files": {
+  "states.npy": {
+   "sha256": "68a7373386926850306f1ad72744aab1b215c18771261c6b193b9534b5299c08",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "4b872864d88b443fc8cf07167c90596867abecaf8c081168cc1c571bb50926b6",
+   "bytes": 317723
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "three yellow balls and two red boxes on a table",
+  "negative": "",
+  "seed": 4002811372,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "351467340ccb3cf13f1f3dcb224fdda41ab6f513da23794e163e95e33d83ab16"
+}

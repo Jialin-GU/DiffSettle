@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:31+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 207,
+  "text": "a series of musical notes on a computer screen"
+ },
+ "seed": 1399858135,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8533,
+  "decode_s": 0.1009,
+  "s_per_step": 0.02844
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "b62df5ffca9db64a585156a08e8ef34c0260516fa1147667fbb62620ef2a9efc",
+  "a86faa01b882cffe6dbb6deba61d06844c81fff1609b7fd403ddfc9afb0df2f6",
+  "90842b84984267fc786bbbecba3f4b7fce16365892cf9e7ca7dc587c76468747",
+  "ff2ead96fd661162e9eef2a351b46b0228817db5af2a00d6e921f82690fdb8a7",
+  "9545621edcdd3962f86b93eca0de2e8aa390bd41f255ac26dfec37578b09b09c",
+  "1ad19eb0a480363778ff5e8c4668019c69f8f4c72af8a9019c045a3bc2c0db14",
+  "b3f0ede65c204156543766677764af76edb594d2901bc0189da0a3ce7cce9966",
+  "b921f0e418468d7681ccdbb39389b80ede2b25361d22c88f0d1c8cabe29bca05",
+  "efb1de12e9122f906e623916fbad3b0687362ecd53e6fd18ee92e02f8df1ddfb",
+  "5d8eedd5dfd5bd6dbd562de8779a9188d24b76c1689d63523edb2969462f47d3",
+  "ca871dc9ba986a0de8ecf165529a0fe3834a07edb5ee7ef43e44ea604c77cb9e",
+  "3098827602fa193b7843ed1231530e0622b3c27dd6a929080864a8e1065c33a4",
+  "453836706123423e651529806c16ce2b5af03c9fc975c1eea005975f9062d96d",
+  "ad63c700d223b2b32313e7199aa208b51e28d2b5f21fd118597bdd859a09a5ac",
+  "82577e3c09c442c9b54f25420ba7e8d15e56acebb6a94b443fb6cb33d2740bdf",
+  "63e16696f918dbc664d60c43c7887c8feb38f199a4d99dce23999958c912b0ac",
+  "b88fccac4b4ee8ace351dc104fa17784131a49953b5a9cf6a8728428113f028d",
+  "83eae90057dc7b11420c4f907342b10133b0736aa918d90e67a859b29dd3938f",
+  "6d6752509e4d0cf6b485bf13898cb6d4a4d351babf3332e5991622cff6b631ea",
+  "03fc43c14bcbd77129bf4aaa3df772b3213bfaa64f79bd018837fa2e0f346350",
+  "7e740ac8a45313402fc75537346de2efadcd703e95eeabb45a83ba2599a82b17",
+  "a80d9e1bd7c367fd88921ea97b4aebe94c40123d0e797a174619bb19c19246e4",
+  "da62afb84a5b4309478f0c4f665a18350b80779feafc6252482d9e969db457c2",
+  "ce2b641087b565a023fef6ebb062d09a72550fbc4e04c60e1bc68fae1d119b92",
+  "e6e69732dc9715d33c87f5b580f66fbd674ee3b528c45d8caae505f9cac74580",
+  "c665370de2bf62fb6c110bba957d9b6f30896d692455cad2b5dfeee96dee373c",
+  "61226077bb0e1f76251cc74738d8fe020b064bfa7e0d0526bce49a70a7ba82d2",
+  "a2b5eac0d86e0f0793a99ee434ae01cc93d1ed48290ed2a2ec9b2f1b33cdcc26",
+  "684b87764a76089a5384505c0f48b0a2871d30c7c7ada2b45ddee579d52adab8",
+  "7294c1905ace10a744bcfd7410676eb8be4c7934ab1d476051d9700ec2fcb534",
+  "249783126d201884791447b93f51f7dc062bf0e04ebe77afb3d4ce3f9b11a51b"
+ ],
+ "image_digest": "23ede1b66047fd89b95ff661c16328d509eabfbe0a6837a0d8fb5b2dc812b493",
+ "files": {
+  "states.npy": {
+   "sha256": "7fc8e2211655e51d6418e1f64bb966c0ba164a9fcdfb3df97a80e094dcff8b78",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "f53e416d1d3dad3e05d1542032443ead8a90b11d88008b0838ad1b6b6adf8dc3",
+   "bytes": 269932
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a series of musical notes on a computer screen",
+  "negative": "",
+  "seed": 1399858135,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "e6045b53b0027ed9994bb09137a478ce4d2e80b377aca625290eaf50958f369a"
+}

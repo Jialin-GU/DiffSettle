@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T13:16:42+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "calib",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 111,
+  "text": "several lily pads without frogs"
+ },
+ "seed": 83002661,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": null,
+ "timing": {
+  "generate_s": 0.8284,
+  "decode_s": 0.101,
+  "s_per_step": 0.02761
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "f0b13964857e842c010b7f49456de1ed4191367c7addff8a08d1b95ae7dd2e46",
+  "d53b61eac59415570a534323ff15b6f17377bb2ccd79ecf3eb60b2d014ad598f",
+  "bf8f704ab1cbc1017d7bcd455ac861c86a1c4246b8fc598b044de249a5dd2e03",
+  "a29039cbac0ba6ef741262069d9b6ea1cb715867bca116fc562e5f5f6658ce5e",
+  "3f6f4d84571e9793331edca4e633662801046739cee1464b79b2d811f51c46ce",
+  "61c78df4083dbf0d5a588e07f9011e4ab4e6e770d9f2d983eb7c42dc92dd9fbc",
+  "5b8c14a59b48a196f9b6ddf8488235448c5c4b71da48da15ea03cb973352d4ea",
+  "67724cb7b6667332299a2298a4844b31d19ca33ba0c0a884ba78f30d5984b64a",
+  "e8a0295875b20d455a530344b55e6a87b7ce292c654b34b26097557feb604dda",
+  "d8bf6b132910e36ece7638d54d13c7ed524e0cbd0ceb17c3ba33b9627fbfb2dc",
+  "b173a7b08e5f754ce5cfcd7d3b303df7f624dac22fd33ff952605ea948e8883b",
+  "07f29082518ba50218d6cf42c946c5e0194fd3098f73d5234e2c49160aa4ac51",
+  "f9defaf3d7705be6f35ba1365a91d49356e212872734a6b6131906df9b633c81",
+  "b2a6f1371ecd1f6ccba38d5a29f86de59e6605ae28efc967e2752b37bc7525b3",
+  "8d5bb6f36242cc12df8a5483f783b68558c58b4c02add355f40c59db074aac12",
+  "9c235f53568f45940176f66be8a56377ae431ef5f108858f97842452f9d53ea3",
+  "46329fdd873bb837fd836291d6536657e47abfc6006db5c2ce98337512a6c314",
+  "90fb51772cda7aca4ac0cc83c18156f490602c836776952daa32b22958e89dd5",
+  "632be15226642c88676a1ea87d44d0189f4e875a4db903bb354fe6ef75e1a80c",
+  "c321346ab18d7b77536295a7b5dfcc776367ba54d6c52d734be79d6488918ebd",
+  "c1c2ebf74ad50e10b56b6539cda398468f39a06cba5952cda3eda774ffc3221c",
+  "bbc06abf8b473e8683db1c2f8157c7e5374faaca3baaca3703c455b1163f0747",
+  "417e6967bd98dfaf2e901f210753368db6082add667c53598be6247ea746c3e7",
+  "bf0e09fd48963e5c70c342ad0939f915e5183c3414d20009adff37b97050fe22",
+  "2523d46733571fb02806008ef142513f3fbdf3277878cf70e219b35269c1010d",
+  "6ca640136ef11f6c230f788f02d80a6c6d1486ea7b9bfd3605644a43b8799df1",
+  "56ed36a6efda2b8de7b8e4af360e448961149ee3a77296ede58dffb9333df7df",
+  "fab928c5a03fb357050837bc709bc86b55882ef3a5b6f68e3a7970284d5e8102",
+  "026baa82730f917b8a78567ca9f5b3d4e2a2c360595413ef08f03bcc70fcc795",
+  "be3b05c0bb19e3540c159f7167b7f5018d830f605fe243766297a709b30e1aaf",
+  "92a96348c946452ace0ab6fcdf28b685ab7ea04709c55fc7df8e776a75203ad6"
+ ],
+ "image_digest": "e0afcda3cbef97e745239afeeb5255acc5f8e82d4a7ea6981af5fe2e46387585",
+ "files": {
+  "states.npy": {
+   "sha256": "caf40adcb1f83884adfedeeeb95e1cb8c4e11f48dea9c5c5f7f56ec448c418d6",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "7f566c76e3fe57bd3dde3ad0d0c4eea7073e3956e8983021944f0b1bcd88fddc",
+   "bytes": 417749
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "several lily pads without frogs",
+  "negative": "",
+  "seed": 83002661,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "b2b93f8927a85be60b68ef72a90d315923cf7d26a463fa646fdad872e1af4aef"
+}

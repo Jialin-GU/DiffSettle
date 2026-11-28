@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:50+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 194,
+  "text": "A tornado made of bees crashing into a skyscraper. painting in the style of watercolor."
+ },
+ "seed": 1943171261,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8903,
+  "decode_s": 0.0613,
+  "s_per_step": 0.02968
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "665a9968e4eefdc4b906d6cb3e6259b0cafabd7c166cdb6f8838678997e85534",
+  "389dd03c807fde54d2e3b16c923f4abab53b06f7b4c8298308e9eedc38e29e51",
+  "66a53ec0ea75a0e9a28c6ae8a2350b8948fb7a0ccc60b291ce12cad7565b3a20",
+  "17902cbc8d33acca5a4bf1453daeb67bf35bf14c8c619c70b408b80c00f70c59",
+  "15548d4abe3ef629796b9327fd9b77af45fad20a9028c68257751a6d5515176a",
+  "99c522d05bb24af447db4051024dfd8f5d55f34da1f8d03ce107d6ccfaa3a760",
+  "91cc3c925932386a8101e0ad009e263ceb94ff9579b1390d731e9adb4543da38",
+  "5812c51026cddd29441512aae80eabf28d40ba42a09af0d2efdad57716bd0ccd",
+  "0c502d96fd9d6c51f0f0bf41d9e8fe3eabe4a0e9681ca4ded5745efb5a42499f",
+  "7053eb7ec72e25ca12de1792c3df25ea3f9bfcdaf65bccc1a774ed3d1bdaa1ba",
+  "4d58610aed0084cc4270a38fb56650be888b8314e27fbe2ce63e147b331e7cf9",
+  "fa3910fe5f5d67fa9297b47797b2dc37ca3bd4c3620023ff5dcf326ff6ea2dd3",
+  "f1271574e26359a56d42fefdbe9635057b4f761c42349716b82af2c300821c3b",
+  "41cb91c015b9e8443ba84a71992a9dd63ca222ea0d45b9bf0989f2f2fa064ebd",
+  "e1b06e91b3a5c519a49952b3b4b9c57e1d0a8109c65e484475e685b0cfd28714",
+  "bf8bf3376cf6a264194a28b01945be3eb286f75bc06b31059115338f38a8f65d",
+  "e1fbe7a3ab9b0424a4ae28a7ba4ca625381825c144af227167a0181a66bd231f",
+  "9827d641a8fb3ffde6a399d036d4b51ed451fb5290d064bf7cab0cf2788a8714",
+  "27d893619fd660397eaa29c9ae34f94333c0e897a1ba52511142f0002c2b4a6c",
+  "a15c2af188fd603bb3bd88f2dd7b9519f77a9cefed68bbcaaac474d46f9b3edd",
+  "42e098ab931e67b0aab2be93f22edfa310d094a12a22e60c3aeef01b3942816a",
+  "a1002172fda7eb557e79a1c27fe67538e3380b39cd931227712fbbe7b827e9c4",
+  "d4e1ee6b757b84b2629841b7b681624cb1f9d3b5b8645602ed3c88b0209c64b7",
+  "b8aaa178208d6ba1341beccdf29d859e580fd93d664114a32b2cb83f31efa248",
+  "f7d9f17dcae70593426d91688df3ddb3e851bbd8970b7ffe22df2d82d20a436b",
+  "6c5ee103037589c44ff605cd76b87e809bf7ad773c828604cf5abcb1189f0411",
+  "ea7a25d5d0b360b8dc802583c8de75257c32189e3c2688edf9d494dd72ff0f74",
+  "55ec07fd968df44aaa9f8ba8fe79eb1120935affac1461c1a5d149b2d880f64d",
+  "d9f464c059f185b83bf87248bd52ae809d6d173520fc82f1e8c56f8187e4c708",
+  "6c95819b4d3958236ccbbd1c184ce485b7a1ff117fbd0747ec164a3b9f8f84b4",
+  "42cbe18546ed8472e77351ed0e1eb67bb1f99aa9fcff9152d67cb9e376d98fa0"
+ ],
+ "image_digest": "1795fae86da29f8ac7e2f1f248284ffcb47f092fa925846a1d80126e13e1c397",
+ "files": {
+  "states.npy": {
+   "sha256": "24e3c4a4cdbb11f751bb56eaa307e1874da8e4cc716ea147907d316860d03727",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "dc81a76010718dadf79a79e019d030d73893f6da01d3974782f82c413a617e3e",
+   "bytes": 599742
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A tornado made of bees crashing into a skyscraper. painting in the style of watercolor.",
+  "negative": "",
+  "seed": 1943171261,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "27f7a758ed349eba389ab84654bd1f13c3ef16ac3b6663d3d30e8b43344e18f3"
+}

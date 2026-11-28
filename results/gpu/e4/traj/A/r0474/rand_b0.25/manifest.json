@@ -1,0 +1,488 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T23:38:45+0800",
+ "experiment": "e4",
+ "role": "e4_rand",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 474,
+  "text": "a portrait of a man wearing sunglasses and a business suit, painting in pop art style"
+ },
+ "seed": 936066586,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "e4": {
+  "pair_index": 13,
+  "source_rank": 474,
+  "target_rank": 489,
+  "target_prompt": "a dolphin in an astronaut suit on saturn",
+  "variant": "rand_b0.25",
+  "mode": "rand",
+  "budget_b": 0.25,
+  "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+  "limited_pairing": false,
+  "direction_seed": 3485138024,
+  "direction_tag": "e4-randdir",
+  "steps": [
+   {
+    "step": 1,
+    "norm_eps_h": 127.015644035147,
+    "norm_diff": 8.573814929406083,
+    "lambda": 0.03159474800645835,
+    "capped": false,
+    "ratio": 0.002132709905195909,
+    "tau_s": 0.008530839620783636,
+    "budget_b": 0.25
+   },
+   {
+    "step": 2,
+    "norm_eps_h": 127.96729998549256,
+    "norm_diff": 18.316832556818174,
+    "lambda": 0.014135086349177333,
+    "capped": false,
+    "ratio": 0.0020232513295459055,
+    "tau_s": 0.00809300531818362,
+    "budget_b": 0.25
+   },
+   {
+    "step": 3,
+    "norm_eps_h": 127.86878609453714,
+    "norm_diff": 32.913413366103356,
+    "lambda": 0.007989638098644189,
+    "capped": false,
+    "ratio": 0.002056532085882363,
+    "tau_s": 0.008226128343529454,
+    "budget_b": 0.25
+   },
+   {
+    "step": 4,
+    "norm_eps_h": 128.73283373756396,
+    "norm_diff": 31.92814433699974,
+    "lambda": 0.00869707888327636,
+    "capped": false,
+    "ratio": 0.002157037811049857,
+    "tau_s": 0.008628151244199429,
+    "budget_b": 0.25
+   },
+   {
+    "step": 5,
+    "norm_eps_h": 129.43473310581672,
+    "norm_diff": 30.50071055870812,
+    "lambda": 0.00908534387370971,
+    "capped": false,
+    "ratio": 0.0021409202705413447,
+    "tau_s": 0.008563681082165379,
+    "budget_b": 0.25
+   },
+   {
+    "step": 6,
+    "norm_eps_h": 128.46545621404124,
+    "norm_diff": 34.72418684140882,
+    "lambda": 0.008332078275169507,
+    "capped": false,
+    "ratio": 0.002252159073192208,
+    "tau_s": 0.009008636292768832,
+    "budget_b": 0.25
+   },
+   {
+    "step": 7,
+    "norm_eps_h": 126.98738184639379,
+    "norm_diff": 31.427681223514057,
+    "lambda": 0.00880287687801157,
+    "capped": false,
+    "ratio": 0.0021785944741079546,
+    "tau_s": 0.008714377896431818,
+    "budget_b": 0.25
+   },
+   {
+    "step": 8,
+    "norm_eps_h": 126.26295464766635,
+    "norm_diff": 26.34427344293051,
+    "lambda": 0.014648050392794291,
+    "capped": false,
+    "ratio": 0.0030562586312859632,
+    "tau_s": 0.012225034525143855,
+    "budget_b": 0.25
+   },
+   {
+    "step": 9,
+    "norm_eps_h": 127.11778143054042,
+    "norm_diff": 28.56061238739271,
+    "lambda": 0.012626239423801316,
+    "capped": false,
+    "ratio": 0.0028368425411094194,
+    "tau_s": 0.011347370164437678,
+    "budget_b": 0.25
+   },
+   {
+    "step": 10,
+    "norm_eps_h": 126.88435908588006,
+    "norm_diff": 30.468431334962215,
+    "lambda": 0.013045268827235997,
+    "capped": false,
+    "ratio": 0.0031325285509756265,
+    "tau_s": 0.012530114203902508,
+    "budget_b": 0.25
+   },
+   {
+    "step": 11,
+    "norm_eps_h": 127.03959841583183,
+    "norm_diff": 31.760062645708466,
+    "lambda": 0.012263139496387854,
+    "capped": false,
+    "ratio": 0.0030658006125262025,
+    "tau_s": 0.01226320245010481,
+    "budget_b": 0.25
+   },
+   {
+    "step": 12,
+    "norm_eps_h": 126.33759545494641,
+    "norm_diff": 29.213095872990348,
+    "lambda": 0.014683962447949991,
+    "capped": false,
+    "ratio": 0.003395378875485462,
+    "tau_s": 0.013581515501941848,
+    "budget_b": 0.25
+   },
+   {
+    "step": 13,
+    "norm_eps_h": 126.50511716780214,
+    "norm_diff": 29.676031618896165,
+    "lambda": 0.015080982777390015,
+    "capped": false,
+    "ratio": 0.0035377519247084075,
+    "tau_s": 0.01415100769883363,
+    "budget_b": 0.25
+   },
+   {
+    "step": 14,
+    "norm_eps_h": 126.11438745011411,
+    "norm_diff": 29.13085841539637,
+    "lambda": 0.015592948887277403,
+    "capped": false,
+    "ratio": 0.0036017776837196187,
+    "tau_s": 0.014407110734878471,
+    "budget_b": 0.25
+   },
+   {
+    "step": 15,
+    "norm_eps_h": 125.76139048907311,
+    "norm_diff": 31.026578782384767,
+    "lambda": 0.015322190894782262,
+    "capped": false,
+    "ratio": 0.0037801360263824825,
+    "tau_s": 0.015120544105529925,
+    "budget_b": 0.25
+   },
+   {
+    "step": 16,
+    "norm_eps_h": 124.98986861306152,
+    "norm_diff": 23.97369330891716,
+    "lambda": 0.019432948086338102,
+    "capped": false,
+    "ratio": 0.0037273384049408753,
+    "tau_s": 0.014909353619763501,
+    "budget_b": 0.25
+   },
+   {
+    "step": 17,
+    "norm_eps_h": 124.50400105158543,
+    "norm_diff": 22.634672692392638,
+    "lambda": 0.02154233268424547,
+    "capped": false,
+    "ratio": 0.00391636931520378,
+    "tau_s": 0.01566547726081512,
+    "budget_b": 0.25
+   },
+   {
+    "step": 18,
+    "norm_eps_h": 123.80824411905677,
+    "norm_diff": 24.44360975112446,
+    "lambda": 0.020198302072392458,
+    "capped": false,
+    "ratio": 0.003987774941853775,
+    "tau_s": 0.015951099767415104,
+    "budget_b": 0.25
+   },
+   {
+    "step": 19,
+    "norm_eps_h": 122.71837741073973,
+    "norm_diff": 21.009837733716463,
+    "lambda": 0.024081511079676134,
+    "capped": false,
+    "ratio": 0.00412284330058631,
+    "tau_s": 0.01649137320234524,
+    "budget_b": 0.25
+   },
+   {
+    "step": 20,
+    "norm_eps_h": 121.80889696199513,
+    "norm_diff": 17.864535987861434,
+    "lambda": 0.029238660028608403,
+    "capped": false,
+    "ratio": 0.0042881522396585785,
+    "tau_s": 0.017152608958634314,
+    "budget_b": 0.25
+   },
+   {
+    "step": 21,
+    "norm_eps_h": 120.72538407274992,
+    "norm_diff": 20.669161936551898,
+    "lambda": 0.026902552757855747,
+    "capped": false,
+    "ratio": 0.004605934565705505,
+    "tau_s": 0.018423738262822006,
+    "budget_b": 0.25
+   },
+   {
+    "step": 22,
+    "norm_eps_h": 120.29227011862541,
+    "norm_diff": 20.133843824625885,
+    "lambda": 0.027950804207328542,
+    "capped": false,
+    "ratio": 0.004678248453770886,
+    "tau_s": 0.018712993815083543,
+    "budget_b": 0.25
+   },
+   {
+    "step": 23,
+    "norm_eps_h": 119.71077817196601,
+    "norm_diff": 17.74723309330575,
+    "lambda": 0.03314816334126794,
+    "capped": false,
+    "ratio": 0.00491424573806856,
+    "tau_s": 0.019656982952274242,
+    "budget_b": 0.25
+   },
+   {
+    "step": 24,
+    "norm_eps_h": 119.08504037011772,
+    "norm_diff": 15.807929664544995,
+    "lambda": 0.0384510389394418,
+    "capped": false,
+    "ratio": 0.005104178637335382,
+    "tau_s": 0.020416714549341537,
+    "budget_b": 0.25
+   },
+   {
+    "step": 25,
+    "norm_eps_h": 117.44378332863289,
+    "norm_diff": 13.925068127896113,
+    "lambda": 0.046288248516209794,
+    "capped": false,
+    "ratio": 0.005488302537951888,
+    "tau_s": 0.021953210151807553,
+    "budget_b": 0.25
+   },
+   {
+    "step": 26,
+    "norm_eps_h": 116.3390029182155,
+    "norm_diff": 13.131062835641737,
+    "lambda": 0.05257295153978965,
+    "capped": false,
+    "ratio": 0.005933854621475683,
+    "tau_s": 0.02373541848590273,
+    "budget_b": 0.25
+   },
+   {
+    "step": 27,
+    "norm_eps_h": 115.24187064694473,
+    "norm_diff": 12.170375275342295,
+    "lambda": 0.06236356323915561,
+    "capped": false,
+    "ratio": 0.006586043456837856,
+    "tau_s": 0.026344173827351425,
+    "budget_b": 0.25
+   },
+   {
+    "step": 28,
+    "norm_eps_h": 112.31124216427243,
+    "norm_diff": 11.689190765462284,
+    "lambda": 0.0734805832800732,
+    "capped": false,
+    "ratio": 0.007647752254951461,
+    "tau_s": 0.030591009019805843,
+    "budget_b": 0.25
+   },
+   {
+    "step": 29,
+    "norm_eps_h": 108.29347123217936,
+    "norm_diff": 11.693520943150645,
+    "lambda": 0.08945326675677596,
+    "capped": false,
+    "ratio": 0.009659157069690234,
+    "tau_s": 0.03863662827876094,
+    "budget_b": 0.25
+   },
+   {
+    "step": 30,
+    "norm_eps_h": 78.0057893137728,
+    "norm_diff": 13.352515681529322,
+    "lambda": 0.13572071254448279,
+    "capped": false,
+    "ratio": 0.023231774955433635,
+    "tau_s": 0.09292709982173455,
+    "budget_b": 0.25
+   }
+  ]
+ },
+ "timing": {
+  "generate_s": 5.9009,
+  "decode_s": 0.0632,
+  "s_per_step": 0.1967
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "41222047490d197831ba217cb7dc1662d202456bc2bffd4bfc3594082191b4cf",
+  "29e25ec0ec6eef4d29ff2a1a7b8bf89aea74ea461178851ac07627f2b7f214f9",
+  "a22768fdc5802d47cae3ee3b1a9b4aa963b2f5df7cbc7b9f6f8afb5ec453d5ca",
+  "0779f136a9a20a9fc25f90845bd9883d11bf615ebc0abb5d5331400d524519af",
+  "bcc48f21bb022aff83dd9fbbe5f0f43c312370d1b3f2008f10ea1171df30dfee",
+  "6e4c3424a6b34d5033d0fb20ddfb9f97e40fcac47ec20443575e39c641cc5a47",
+  "ac238e4e42aac91a50b8e0f09e071b0b8d532371a4ddff30ae1eeee5be393365",
+  "85f21e2a88f972589c2010870cba479ef171ff25d30831fbe2ad762e0b5ec8ca",
+  "4778764058130dd510368883286ae9b1c1cf955769b6ecd3dfce50fd1035e5d0",
+  "4688ca24a6a17518235fe7aab5fd89db16c2f8ef2c730cd561296f7d1df8e821",
+  "13a3a9a0701e46e20be8d04cb50e2d1fe9e8964860652e054ee87b65e78fe4d0",
+  "3c23ba6613337dcc0afb64e7db89da56db1a5146285dfc1d4caab9e32dfae592",
+  "f13f2a67dad855ec378a09e9aa3f2222bf60009d450a198780d3e121aa5d0f56",
+  "9b2f740b3a97a42b1e27afc5021992bc2786607e2cc707bc0ee0051986cfb10a",
+  "f05231b130dbc117a54b338da71e65acc13d86287df2a96f454caafae571012f",
+  "395c910a3c0c5a99ed5be55e6c150b469b9d5029e82b846bd1a17c53aa88d454",
+  "b73557ec9ce96f3e7eac1c9d332cdbd22d28eab5f40aebf3f2b845139c9d4f0f",
+  "e4ff084fa7baece53cfe4c60d7e7fa014d666ac62afe8fb881bb8cd123e583d6",
+  "d15f4e24f323763657d5341960ae31984710ac1ec11877799af38f33b9894bc1",
+  "31b3ddd8c2db1661ac972a1162a47de4d6edc03b35758342f839eabf5fe5c779",
+  "da66221ea497bd1509313df38b46b4fdf2a5271dffc4afd73b7bf650b75954e9",
+  "07eb9becc1d8ec0963f83c4e68ca35bb773d5b5b68bfe5bedbe19e886f65b36a",
+  "8f76b5bca55d3dc2129f0d2ba2a1289ce83aa8fd6b6c4962715e529537ac7a6a",
+  "1e1f29ef5e9f998487f1977701bae335e4d8403a4a00f4a35352594f8272da83",
+  "399b6228575e62175bf3b8bc060c575c9b6f9c9ef8dbd8f04c309e3a025de9ed",
+  "08af056d173f79535896b5e3db06835918c1b7108ce866c8fdc561ce246fc7ea",
+  "c9029e5e05adb39776e605c6e9998454e6e5d1ef783363b1e3cf501113594fbd",
+  "3513784acf5d20652a11e9c5615a7afe0a649ed208f550d8e657051119f08a70",
+  "807fc65beb137e7882cd51d4a1c8d36c7755d17b50e678333426a6d803cea1ab",
+  "c968c30e0e2cc47f8e65d89a8e84a974b4cc7a628a889322ac787bd4fa6d5ac6",
+  "c315ffc78f70ba631816ed6ac0f62c8892cf65d3786b6caec4dde98c42b3d3fb"
+ ],
+ "image_digest": "e46468b45bb0361876404b25f8004e5c073fb848c8b94648dc258c9266ec5a2d",
+ "files": {
+  "states.npy": {
+   "sha256": "b0f3486c5c427f5a36a95e0f6623ed2f8804714048427153d2045faa8278f86f",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "9fd38105b415bb444448af4b3905fcbd4657ef4874711ab2fb5021aae83ead84",
+   "bytes": 485252
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a portrait of a man wearing sunglasses and a business suit, painting in pop art style",
+  "negative": "",
+  "seed": 936066586,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "5bc359b2fd2d46e5b48f7de10f2597c8b393ffaf32eeab82975d0f8c65c8374c"
+}

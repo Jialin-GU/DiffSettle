@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:13+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 191,
+  "text": "a man reading a book with a prism on its cover"
+ },
+ "seed": 161722309,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8564,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02855
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "1c78bf796d3d097e6ec0025446d3c970e9b740ba3377ddf6ff01e821a7910996",
+  "fe99aea7e6acf384f7ecd110ef0498ca5a837dc1e9a11862dd7d87a7b8051fde",
+  "16e5353319e10ee7d11ed1cb26f750af2d340ed907cbe73391818a925582548c",
+  "cf8f69a34a90ff85b9e2ef642cff909eac004cdc7baaa011b3f9de009019f1d7",
+  "ed51368c59e5d751368b9e2fd9dbad3d597c7fb2c374ff1566b9c5d995319c74",
+  "e6463ffe0b4753b29db915116a4dd98e0ad73855cc17d35fc64b2d7f6f64c388",
+  "843723338af20eced9a3c1a64a73a74d409e2f8a220bcd5dcb34f27ca7face21",
+  "4fd1ea327c7f482ee3db0b172d7efd18d1eb4ef122c323c4202c12b2fe914ea0",
+  "d6dbd151d662252357e78408112ca6bb4508a20c5f90350a6cfb884aca77791b",
+  "a012b068b27dc666afd986490c01cbb7e6993852ddbbbf7868c967eb17464d6e",
+  "0fae6c9da09677d6963e5f443bf201ed84c20456a0e4527d8cf0923742009d19",
+  "25135283fc4cbd7353d7035f1d8d2f07687ea35b0642b9fa099bfdfccafc4836",
+  "f786c91af59423d119ee32120e87f07e3d706767ee27d2a750be52536179aac1",
+  "09c18cf56f1037520f0f3a8c239db6558a7d5ba05a7bf57856c02498834b70cb",
+  "d44e24bdbcf09fd32ad34ffc1ced2f51258474e99d08263c38598f13790bc1fd",
+  "74e390624cb9635e904153176a1a8437be981adbceb6b2930cc4155b8c1954a7",
+  "d17488606b9eaeee10b1f31bbea3d33c6cbd075f62d071c344dde7859c58c908",
+  "509f0eeab656fd57cf88549e0248de34bd7b3514391009ea84038eb2d445a667",
+  "bb3e527a67cccef6c8c62398dde45ba41356ccc806a8121f30dfc921ada74706",
+  "c4638e6de31be66680f5b51d2f0bde804478d88e2aa7650845003cd0ace29d01",
+  "734465b9788bc898677a552926ed5076706aa14569707a1f6fb0e2f34c11ab2d",
+  "4a00abd9f5baccd57998b4232ec0b1deb03e2d62bce30c59bd534d05b54fed5a",
+  "e5d7f5b3088123ae0c5990d588639a5a6049d11f773b5ca5e393a013ba6b87ed",
+  "d02b9ab0921e06d1e644021764fb8b792a30b4b075f614ad81f431ebe5f418ff",
+  "dacc38aa460cbb85fb2174e7d37086201e00325e0e373c27f0dca05a1bfe303c",
+  "6089801feae94b1ea4a60feea6aad39111128188e98bbbc10e48549f42558ec6",
+  "ef3316b2e11795d9bb68bcd12849dabc42fb9b9df8eb4a777f83ea02cea2a4e3",
+  "7511fee57b53279d16aec4cd3267c3ec0c24dc7147097232243ca63793ecd2b8",
+  "36b4f0690d97f07fb133ba43d4b7928c0688468bed2bdfd0192f4fbf9519a31f",
+  "8bf13912c5f2d53c82e0ccbd48c3a490962e527562a88ee0c5b8541fa1133d0f",
+  "69683abdb746275dcef73d2fc80c9972ef48b8ace3fd6f0d08aab5b1b43d2af1"
+ ],
+ "image_digest": "e09319e35dc61306544687d91af7b7ffe6d3050fe4c8ca6bedd0b8f45bd2b3eb",
+ "files": {
+  "states.npy": {
+   "sha256": "3e1171b2ae1ee9ac151a14624b5b8a3454544fed345da71b6ae44be7d5bc5ab6",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "bdc7b745153e1cbb3f9a3eb3145b9d19b1fce2a8e9fc09bf4bb5edf1c0b1e751",
+   "bytes": 532562
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a man reading a book with a prism on its cover",
+  "negative": "",
+  "seed": 161722309,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "ed6252bb57fd6874e2b474e551105a2e97930f78b90f56dc97ca2c9dbd25b94e"
+}

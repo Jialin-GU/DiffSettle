@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:30+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 206,
+  "text": "a sport car melting into a clock, surrealist painting in the style of Salvador Dali"
+ },
+ "seed": 69739483,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8558,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02853
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "eab435db7a0f46259ef8d15b9a61bedc2b0d5433af06b71c5dc66603016f4487",
+  "a2fe68ce70a16d3e388412963f0008e6f51dd5baeac794f2a3392c0f4ed83cf3",
+  "c9aab382d755c06b69998a31331e4c66b582013588cf1cbc4879792ee96ba6c6",
+  "47fd03ed11bf41606c723146467ef7bee5232d2f29cf11badd902edae3ba3607",
+  "a5e9fd820693826e57d9b0adab90b52fbf4394a3cc87e94adf37657a05cbc0b7",
+  "84000556bed2192c8f803e66c474f5bbdddfa790bd1343b3a9dbe20dfd54d450",
+  "81d5b1d30a5bea8cf57c5258b6368795bc90d3a1ce5457486f76c6dd7b0d75c3",
+  "e84d3b208ba7205a5eec0964188a9a7d4be998c8a9e457cd4788fa72d1befed9",
+  "93e7db95849bdd98e9377d846c24b684bd27ba6c61a503302f7217314d693cd5",
+  "e0416d6578a5b0e46758c3f8b9299dd26d382e63ec07500a47e11dff1ebf21db",
+  "e9231f1629fef333ba7041e6f06688272473de6f8605cfcb5548be28664a7263",
+  "12877f2b28b85458405880745e14ff44669cc412a0a47bb878673f0d5a346bfd",
+  "eb42689e44bff38774173440038f2e902a785da99eafafc84b80e15e79036eb0",
+  "d365f4c84b282500afa1018a6bca99ad9a9624adebf99ebd96ce88c851ac1ac2",
+  "8f824eb3cbb1ce55cbddc93f18ab15cf7bf12070284e38732e1a8c68d95903d1",
+  "a483f24da417fd770d014c63cb01ad3767f6af5cbb5cdf066059505dfdf88938",
+  "8cc94b0e35cb7665650a0ca66873696cbae82debbf6b091296dfa372e6af9ff6",
+  "9a2512f5c71784e1a1f015e40daea9529a6d4248db722c719d776579b4b804af",
+  "a5ffab76c059e189e44a4659d9e6bad790fdfc4fbbc283bad21ff0bfea8c677f",
+  "e54c0931d2937c9bc3c929180a55fb40bb99dba26df5ca7357b66b929d226481",
+  "64c46d51b5e751f08701eccca85a54aac4045dc3f49c80ac42f6cb3e6f010488",
+  "148b1b4bcdf65b1135a636c9be64ebb802afe6c77242363df523c0e3746c8603",
+  "dfb420bf5564abeaeb57e91f5a38d1e8b4a48edfd67282ead91ad4e038b2e1c7",
+  "ecfe531f79dcead26b0560f81c2acd57d9d3e729a36519853a54e28b11cdd964",
+  "01562c093b8124f78519114bb5506e77944fadb55043d4e5ea7e1a193390710c",
+  "db29765db46a97f7ec9758daa0e1a0077f900039c75f9585e8f36c3de29621a4",
+  "858249975be61602ed0c384dced0afc64202c0abdd8883b6e57251d3bbbfcccb",
+  "0c172356a2b2e528091d93070cf229ec3936c1058d6b7b5aadcd79ed720cf441",
+  "8e6c67d90ebff486a07194b34c7e1ccdac510c3efbf00d384162325f419039fb",
+  "338872701927f22ec65e18ca0e4d3a8186b68b3fa8e72858611efff6347308f9",
+  "39c4df0d500ec0540bdc62a2f038b8882b2521e916971776a45289e757ee1155"
+ ],
+ "image_digest": "8b55ca8b15bff87a566138b5c2f9ff544fbc2d725a755272753b1014a56d97c2",
+ "files": {
+  "states.npy": {
+   "sha256": "79ea555d332ab09169de760dfa2084db640f36c98af22a0a99282677df24f040",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "099dc7e17d18667b4e66d6e3fdb448d4764f6d0380be1a36470a4c0fe595beb5",
+   "bytes": 525761
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a sport car melting into a clock, surrealist painting in the style of Salvador Dali",
+  "negative": "",
+  "seed": 69739483,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "58de500340950b7f0397d0cb428fb6eb593fdb17be7cf78fde4dcf3c86ac6f44"
+}

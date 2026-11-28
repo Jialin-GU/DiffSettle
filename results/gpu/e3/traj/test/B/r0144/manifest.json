@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:53:20+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 144,
+  "text": "A red bus is driving on the road"
+ },
+ "seed": 2492546281,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.859,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02863
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "91f5b9d45856fa143f23b1f2dce228dae6cc51b67a8bf8a7dc141dd5c0c3e04a",
+  "4c5b022e2a51290fa8edddaa6e5659fac3dba321d0f2da6385b7c126715911ae",
+  "3f7c325af96602923c686bfa2560d6cc36313415dad1617e798bea0f37934ade",
+  "51f03679f5dce53ede0be9288e7ae81e55e31ae52c3cf298422ec95231e4b39e",
+  "bc5274a147290ebbfb39fedcfcd46080fb200a3325f497792082301c19151cbd",
+  "41858c590cfcfeeb0512bf7e52ac45d0033dc41adb0d1d4aeed49292e939d3bf",
+  "913e4af431c1765edcd41ea676545430752dd4e8e997d7ac051ba9f01e9cd6b9",
+  "eee65be0fa7f38dfee84432b61dbf9491275a7150fc735e6f3b5d74b1dacdc13",
+  "500e709cbe6dfa5a62898905a64c1dd58ed9722c70ed859684d64128e00e239e",
+  "9745485c496829d337e7a84312cbbb4c44a98c7b24394016cba8c03753abba61",
+  "d578f427236b44ed167f32019c63e9ff8e2d617a70c30525ef3735d11990d6be",
+  "a729d2d1d5d53137365f61d9eb45c4ac2927a6b04b4d58f22b00f0b2612a2119",
+  "a6cc3d38701fda7cebe19f8301c357a025dd13780012358bfe6d3032659ee0c4",
+  "3e732a756addd23cff61b9774b7024e18e96c5991f7d8d993f6b55448b5ce0ff",
+  "6457f79c89931d485a44c4599cc9f4fa38572e2b6e5646c8ac4554a67050965e",
+  "9f5343f76865e4c1ee13af7ba11ab08d612cf0e3dcaa0ec773037b3fdace0612",
+  "86b2b70e73604a48443550efb20a622d2a74d6a9d23bca22580e136861c1290b",
+  "77dac3fecebabb94974dde50b9f5ec41ce3c757b8f39d012b163a0ed95fca8ec",
+  "b85627e58f4b0558dd67996148a44d8adb7c9a6988dfc116d3de26e51a432f15",
+  "260bb8cc15499f702c90eed0ac214725a9c06e4fa0fc5f79be0675147a0a1ad6",
+  "88e511c17fff3ffe48951a867892bc1f29197dd97634f61cdb5d257cffdfa174",
+  "e702e7a56a94ad901ea12be4fc299d2a054e355f530de84be6f9ee9a7f729d21",
+  "d99e483d849fd42fee7c1191b0f0bca43076a69df1f639e56fcf393ff3317054",
+  "1f0a78065cec082240e0af78fefc31850fd619ece55787f1d38a262eab9ae507",
+  "2ac50708d930809a12919fb2ac0cfcaefa11f9ff6b0a9f0c2dc38e2ff3ba5827",
+  "732f81b55761bebf4b84671efbe1b6f40200c40f826cd20531e17eba5fde3719",
+  "45ba223564a19a17e252f90ccd949a9e57be70da11845e36c3e08a33e460a48e",
+  "04ecc74ea856f53f29acb1108fea1f7ccf6c4f94ea7840e68b1b47bf4ac7a5aa",
+  "dfdf6f4c9995bd1c1b76a04198d67d93278e59c5e78c4e3d7798d2b45bcf03cb",
+  "f41d25477b65d36cf394a83515de4ae33743c2801d8019ed47ebd41ee798a1e1",
+  "a7651b2cfd6a2d278a7f4b3127eb030f4b7994ee0bd5f082c0466ed06e6e026e"
+ ],
+ "image_digest": "4fd25bf94874e42536a9725a611a911ccfb82c8aef9f314fb3b68fb64027485f",
+ "files": {
+  "states.npy": {
+   "sha256": "90cf50fc0b500c8cec38e01b4c883d8710d6a6c2f080e12b95118c04764f0bb0",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "cd5a6f5269faaa796bf5299ff209b82f9f5132cc13e0dd0330d7161a9990c3cd",
+   "bytes": 326563
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A red bus is driving on the road",
+  "negative": "",
+  "seed": 2492546281,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "cdd8ecccb6f63bcb52dcb3471bcb8475f06a8a851bff48a8952cb2922c69dfaf"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:50+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 430,
+  "text": "an old-fashioned cocktail next to a napkin"
+ },
+ "seed": 444608036,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.88,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02933
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "d63fdc7cc7468ef518d64f3fbb6d0a3a8b00d01d6c14c38e7ebad4f28a8bcaae",
+  "991acc7dca5d8404ac54fd4974207a9f2ef04d14b3d596190742027a03d9e9fd",
+  "fcda3e4b166097a3df02c12feb6ebdecb1e9ff9585242c32307bc0a7734e4e3c",
+  "4a36c74869dc2394eb14a2d67eedf952ce57fe40c5965eba84c70ca5224c486c",
+  "7896ca46e82218be8427da8da1317f19eb2a5fd388b8c1b9f380940f59d5ea20",
+  "10ca6b226b6c2a61e91a2fdd746cd3042f274bf4a932ba440b202f33e5bdeea8",
+  "6e49357bd3fc43b36083c5543b7a05e61236cb872dd2d68b615b33029de8b864",
+  "8e18d25e2e0c480ffa172c1066a4336fde17af6ae7bfe894c2f860bad46ff0fb",
+  "e5009003e359597e2e556f66295c0b71e91255c7c688d0d017aeca05860c220b",
+  "b854c9e86b628955490dec72ce43dd912482030f94d29d3bacd9c65225a2c8ff",
+  "9b693c37625449d0e908d0f789c04229457c18521223203956d76e4b4b237b48",
+  "182aac991023a359b82d995eeb516078bee7efa91c5c75aef92fed6723956fae",
+  "afbac4a78c68e71ec58536eb362c5fd96056c61ab1ee549938e3871817e9dee5",
+  "b4fb28ef4bd2af956f49e7546c35bd4412d9e6280429280ffa47d276928f535c",
+  "c413ea70c7af537e3a4c4af7279f49d07ea17c525f782e5bdad927543d082399",
+  "707b1a2304678bd6a0ace811aa9f9d1b281a5cbb4817bfae00199468cb75c1f5",
+  "afe8f006d5cccb4966ed7b2f694aa1bee205661099b43dd97281140cd87d5e85",
+  "091c3782f58b6be2235511cd79f0f077619ec8a16ea0a829a3f267870277e1a7",
+  "d71c4aed01e3d6a4f59fa4441401fa98b3a00d31f28dbf5328dae3a0eb583588",
+  "9c72452a5cb9e0cc2417e44e5c02b8f0bf07e7711881d4a3f6fea4caa9afecf2",
+  "2e497003fc58647c2737899cfc6c268a78d6a1142ad6c0fb7bea06af9b5cc45c",
+  "d027377fd2ce88b9baadb3655608fbdf21da8d4f28a9709aa22df58966cea511",
+  "1596da9bb139f142ee9dcc0801897a9440c269ca68965d64742aeecf80466318",
+  "1874e74cbdfce4b2b1e312611b6270bf3febb2e7d97fc3af7734201fe1ae572f",
+  "d426d6c47372333a64b0c925c87d427e80d40dfa4696fc3f2b18540da4c7c051",
+  "d5f832112b3ba7bb7ce8ca813799685133035595023027dfb0a7406437bb1cf0",
+  "48e0597c6f05a0405d0f413784b0c2c2084cfb6e3124ab34fcf2009a0816a957",
+  "8acbb1becb2ebb5370e9bc68ae94bd95efdd76a27d62105c5af7dd9bfe963b67",
+  "5e03b52627a34baa9e938760fb7138d781a3c70fcd889f2f441aef9128a7d292",
+  "517753dd73a867a694c4750ffd4b46abeff7aa3d475ca1869cddf4c88f271551",
+  "df2b1e706a06d21e4eebddfb662a17cc7a0d52287d8a47fb55be0cd279c2d2ec"
+ ],
+ "image_digest": "186bfc41968687ec8bae17d019bbf501ba38754c075795b04b35e1fde00a41a4",
+ "files": {
+  "states.npy": {
+   "sha256": "925195b51a84267379157e2f6db60b28618fc63fa45d7c566c3e3788f7ff0bff",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "f1704b630961d60de4d2cc668e7c653e08c34e32a7f396b53d5714d6dc56c617",
+   "bytes": 349635
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "an old-fashioned cocktail next to a napkin",
+  "negative": "",
+  "seed": 444608036,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "e3ad62e759848f24d67789ff9e7814afcc85c3ca11278bcbb24ad77e1c027c06"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:48+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 400,
+  "text": "a car and a truck on the road next to a traffic light"
+ },
+ "seed": 1278072284,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8341,
+  "decode_s": 0.0618,
+  "s_per_step": 0.0278
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "ee9fa3546301176b6035a5878fc372f90ca816ae7cc7367db9664a02f5da3759",
+  "da2fee6f0e3078fd55b73a03f421efb1f8a4b39eb783912f06fe6e9e2dc5a7a9",
+  "767e406d20e9b7f0cab0ca039748e326d8ca0b32d585bda950f26fc5228b1397",
+  "a7b0035f255d8aa840ffba36fc409248f3f84e0bda518f739eaec6b02f4e50ce",
+  "08109733f9f017d0862891e48a38799eaf106423d8ec54e8f0b0e2bff4aeb612",
+  "e7f0cb42a776fd32f50d3dfc8612085b63f8e2da2ca3d9bb32c8490d2eaf72d2",
+  "a5b50b6c186ce5881c5f779c1d6adcf94c0a0270afc89c26750016a09e1621f0",
+  "03ee19436c5885418c2c6255c4e46a397703c4dc951d68764c6cd54e8cd2171d",
+  "b75517a666f3df3c2d17c0eaabd837a811d032c663433736fa1947edcd8409f3",
+  "ac36e78982c8ebf3ae944770297d4adcc0d3eaf333d254e00b1d03342d20fa5b",
+  "e10c72b6bc9945e9e92e83551815e624172fe909a549582f2fd83c5c6dbb78ad",
+  "fe52d25744c8ca1045963485cc820a9322562d9792c4329b05a3259b5d618c44",
+  "36f6bb1c7a0a4e1eb6209f90cf16148249147f8755a0a55f0ce25d6ede201832",
+  "43e7f986da231cd8e6d614272751cd5c56e3a6dbfebeb5c43fbbe3cd6d50150f",
+  "7241b5cb42db271e38c4a00614cf68f05a2861567d2d8b84e27cd1d32cbf9ac4",
+  "969f53efd5e39b5ba7496e72a908b49edaa4dc4cdc68545663f463a10c495c2c",
+  "913087167a1408de9cc47ec126fede28d95bae9c919df0058a92e403438ea80f",
+  "fa5c562b8798a437c86b112f55f8fe5a5660a71c034c9cf38738b5c67fb1dc60",
+  "8bda847d9b2cd4edf10e024401243248d4e8fe02f5222689fc135b7bad18bfcd",
+  "c8e67228b76ae350ff8aaab209b73dd6f35b1d74ee2b48712fd7fe8a46850964",
+  "fc7442d03357ab9c83abb262a0a6c782d3f48f932b4402ea04d45caf2d358e6b",
+  "253f0e7a2d5d15b1c9f3e16bb2bf75d39e3ae31fb50a1909d942341f92feabde",
+  "e745ce064b00ac68a4785075987140ee60c260a4e835c33873ce573ca3d4a1dc",
+  "650d5fecf22f69525ea9d507e79d77bd0e3c61b4367362a4caf1611d2f939383",
+  "10377bcc9aa7d124f18453f383b7f1f08c2b45e05c957e5dd754c70a6499d152",
+  "b31a4526af4bb64dad1cb1c04b048188c0713e0d697ff9b9f982fde07013dfdb",
+  "8053dfc0f5995ba0c880593a2f6267976a5e3697adf0bff4f480b9172754d89c",
+  "1646b53153e7f50842129a64135514d5c8bd74d718f08e66fbd1245204a3bb38",
+  "1bec03f3134aea92b9f6f684ee6b85c5360aa9a1dabf5429e551b406dc4b9b14",
+  "508d7dbb094d88c52a2368dc33c4cc43bd98288d086fde960e50c3ca7da6b55e",
+  "cfea44053ae91b56e5c81455ab0d2f9666d989bda797b12ecfa918ad40c91821"
+ ],
+ "image_digest": "05e72fa6eb2f37bb1e10a2aaa24f5bd63f4da8996ebf39107dc4ef49588eb972",
+ "files": {
+  "states.npy": {
+   "sha256": "8b73e3a349a384d451f4e83fbe56a96db837dcac2940973691b405b69e4a9c25",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "d1a715b2ac92582b579fe47bc6b5f53a6398b107c40bce6ba9836cb2bbc1f7c0",
+   "bytes": 391199
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a car and a truck on the road next to a traffic light",
+  "negative": "",
+  "seed": 1278072284,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "77e800e7899827bf016d953790825490370b9bd6c5759056c8adfb9806d92243"
+}

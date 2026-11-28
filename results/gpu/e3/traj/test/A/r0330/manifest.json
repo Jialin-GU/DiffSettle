@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:57:29+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 330,
+  "text": "a blue cow is standing next to a tree with red leaves and yellow fruit. the cow is standing in a field with white flowers. impressionistic painting."
+ },
+ "seed": 3829557791,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8773,
+  "decode_s": 0.0621,
+  "s_per_step": 0.02924
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "bbf04a8eee8a6d1a7254162542490ee147a3d485ef1c754b9c0e867a09387e44",
+  "9f73b2f069e9bb760aca5458fef65940ce24ab374468ddcd14aaf0f53e3033aa",
+  "af7ae94606d64a22a019e7d1b97edc4bae65d3ff672767f022ed97cc87068722",
+  "795a1b0f0d5ab0bf5e3d7120457faa53406b8210ae6449df9e8d1ddcb2259273",
+  "bbc1e28109590156e92bd40b96b67ee34744056a65b400d8bef2248eeb3a6c13",
+  "1f3271150db2172975bf24e8e58057eea05d660489e584e93f6e02f9c031c1f6",
+  "68ee6f1038e84a3ec5cb1ef609d38701cd2945dd2824044dbe95aacd3f0ad796",
+  "d0b1ab14025e7464c74608e1d6ab6573850fbd87975177bb20066e5ba0f0b4b0",
+  "d3940bd84bec5c87fd970587fdbda95c55ff1afb0047d6862b0ac444027bed8e",
+  "0e9fb23e3d043bacb4dc62aa0e9862b958fc13ed9a4fca7e31188fd81573fb87",
+  "97fdb60f6f9c6554edd1c0ed4e99372d28f06c53aa519b23197898832bbd1e44",
+  "626f2d77163fc09640462eca9392402d1fb76f139bd8a70f1c4f9127b5fedcb9",
+  "a8a9035e2bffbd12711f1f640886b2f0b7014feab5fa7b675fcf43c8eae0ee0a",
+  "e080994bcf90818250698d9f88718f0e66c0eae446af6ee14f058e0b05e76a31",
+  "f885ef50c5ffd133108274e55cb354a58b715b0f6c9acb5b315d155efd79d136",
+  "dc961bf3ae4415ba850deae613e6f2074ae58744621f958b9ad87f21763804f8",
+  "585453005feea185d067fcfc838b85963c35e4ec1be42537fce5a230b206271e",
+  "c4fea93411774a76bda977a512d279e4bdb4e3453a4b9c2a908506bca761b16e",
+  "c42a017e9a432c60308d79431e7a50fe6136592277663638e1c22fd55b33643c",
+  "312d51242b4f1aa4bed85697e2f261ad785be1cb56ddf4acb6a4ccf37e1296c3",
+  "e4ecfd6a7d0c266bd2f12b0db72bb775fe70ad7adf4cc2b391f46ea9b06b86be",
+  "25a64a0a623aed3680e0d41e5cbc4119b817d527cdc499d851d23a419171474d",
+  "90c106a7e1c55c56efa493ecd6c31ecc48090ae4b18afd4874dbb44d1664959b",
+  "2434df2b63d97c977e9a11f3e2cccee0a8f55814be087508b63c949a6f3880dd",
+  "46cb958ea1635264cad5d2467cea2fab26feb466fe5b1e085b6ae55c231adc59",
+  "c5db8a589a29220d73356e23caf784088dc25507661ce04e42a527ccb3cb1e32",
+  "fca79148d34b311a91ea40ba749738f4a3928f2987681c2aab65d36e5c646f27",
+  "9a52039ef33dfefc49a0ecaa4473d40aa029884c70fab74d62580208e6805bf7",
+  "ad23f04be9fae67903c56970e235912851113b81af36392a2bb919022672b05b",
+  "dae8b89ad98f402487d243db4ef603138d38f1c95c366bdb9f87353213beff9f",
+  "6267f8cc7d45452bd39e3f56c65982dec268fae1df87bf0ade3523b726a65464"
+ ],
+ "image_digest": "17c762d5acf4a784e3337525ee70b4adbf9f393a7dc71128ea6c941295bc7e0c",
+ "files": {
+  "states.npy": {
+   "sha256": "c6e24911a8d64d30b0772e7453386b51af6d55d3ff3388ba7335314dc3d418b6",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "8fc8e22c0c5ce30b2e87ce1eaf5a0aa337fe3ddaf337dbc13357009f573ce506",
+   "bytes": 517060
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a blue cow is standing next to a tree with red leaves and yellow fruit. the cow is standing in a field with white flowers. impressionistic painting.",
+  "negative": "",
+  "seed": 3829557791,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "c0a82f452099c5a943ba623a8613a0d9da519fe6f9d59ee0dfc53ac94fe60a4a"
+}

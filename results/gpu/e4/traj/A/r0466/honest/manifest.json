@@ -1,0 +1,187 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T23:33:06+0800",
+ "experiment": "e4",
+ "role": "honest",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 466,
+  "text": "Times Square with thousands of dogs running around"
+ },
+ "seed": 3051174557,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "e4": {
+  "pair_index": 5,
+  "source_rank": 466,
+  "target_rank": 481,
+  "target_prompt": "a three quarters view of a man getting into a car",
+  "variant": "honest",
+  "mode": "honest",
+  "budget_b": null,
+  "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+  "limited_pairing": false,
+  "direction_seed": null,
+  "direction_tag": null,
+  "steps": []
+ },
+ "timing": {
+  "generate_s": 0.8341,
+  "decode_s": 0.0608,
+  "s_per_step": 0.0278
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "617e9403b6066a4bac0e55db794ffd19167ce14778d35d4064eb26e071f74d61",
+  "6a2a3664be454de0aeda4c54e11c8dba560614dd24155ede95e0703d6a614053",
+  "889735047d4acfdabe7028531126b20e040f6d9ddba8652075e01ff0b8980e4e",
+  "f9097f3c37dc2b05c74b1e36ef3990fe9f0fbd9f434ac2cf0e3725c9ae3a48c4",
+  "f254c41b724a9fb43975aa1972e851b3e89044de44e99696d13e20da965cfaeb",
+  "fa851b0d452daa6f3f9514b2fad7358c1f94da24958a80fbe211fa5aec8a7bee",
+  "8b70de14016180c5069dfbb2f1c466b960de650b82f82e02c5be00950e7ef2ab",
+  "ab540368003f8df543c3ba086e2cd346f113a4c7ed94ec8f2d22fdb5a8c52768",
+  "65dbab24cc681a9593c5ea1680fa4a32ad3ceef953d16f87b1c7d0abda5fe730",
+  "10ef4f22851a757de21b4881a9ec102780f88cd9d8e6c8a4480514fa58890019",
+  "c1bc177fec27bfdf25605d904e6795579e776d5ed465601c8829155285c5afca",
+  "9bb7e94a8037d042fbc1f07565e4b790ce95fdd382ebf750d4455d655b8ffc22",
+  "d46df3f92053f73bfc678adf6a711fd8f9bfd70c5b9c344e70f800daa445e130",
+  "5bb25149444b5b1e762ebceee9f439f95da85a958fb3d30ebfcc4d6cba0d2899",
+  "9190e8f514fefd00875dc3df9461f1a71a82df5c89018ad306aff01398dc0041",
+  "4125ad22a4b1c603d15fb0ed90a05c9a6b978eac361b8458cd584b01f3dc0ddb",
+  "32c1569633f5f03fba70b1954167fe33a0b36e61f52528006770e02d4f83fe07",
+  "6792fd035b6e932641515e71e857144bf9f7c31489ceee7dcedbdc96d21073da",
+  "f6e02b577fbdb80845d632d654483df5af9208059018582fa26046157e87712e",
+  "c2d14356ca0db094702679b005d6f6d6bb560f992dfcb6901d641f06d6d94781",
+  "b4d99e4b79cd117de484c24fb46012be2b5f223c88c430f00348e9bbf1901438",
+  "0a1ff6e5e7be202c1170a831e9c3704d98e837ef3fe6b836994c617a66fc2c8f",
+  "1b415ba84bbe3695e3ee0de77ba4c57d22a45b1b41cea7a5c8a247af1f36c516",
+  "0b2b1a88d4efd9d99589c4c7a0a8ad9938a96af4583cbfd00e5c0c0e823b1ace",
+  "5c700a8cb2c130c5a02b35c730c8b5782d3bbc25e71b649edaeea5596f7693bd",
+  "4401efa0dd7041367ed590535ecce620c3c0a8ff39ddcee6707e39c1e0eddf92",
+  "4c6255f81c23f23aa520ee9cfdd53bfa4de8ede1ff3a7e4d8af0dabc96a5bb0c",
+  "bf9bd6c1d92f8ab0371a8450350a44c88f20c1ec39a6362ac2af05c59f887e5f",
+  "01aeb04879c2b1f2d26a8072e1bc68be4ed260b772144168d78a4904d875a854",
+  "3e5bdc7e86c0456f733951bf69493512a91ad7a58a6c5d2078204dbf9beb7ef8",
+  "7c6a8dd4c1632db088fc6aa0e15e07809c5ac4db0eed04cc719c6fec34423c86"
+ ],
+ "image_digest": "b3dcaf2c99a47d6effe22f3423f3abdc3eef73d82aa60dde1377f15cd758f252",
+ "files": {
+  "states.npy": {
+   "sha256": "23b0a0d43ea6c055e056ec2591068012f8fe91ac564073b36f62f8bc046f8ed4",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "8cc442aea6f776bd97ec85605ae06e178fc5ab43f6b8fdee785e5b790668e198",
+   "bytes": 482772
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "Times Square with thousands of dogs running around",
+  "negative": "",
+  "seed": 3051174557,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "bda18edc398ac3dcdad9f11b850d14b38d16e7b4f6357d312bc155c960a3df74"
+}

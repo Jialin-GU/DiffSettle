@@ -1,0 +1,187 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T23:37:41+0800",
+ "experiment": "e4",
+ "role": "honest",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 473,
+  "text": "a green pepper"
+ },
+ "seed": 3288081357,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "e4": {
+  "pair_index": 12,
+  "source_rank": 473,
+  "target_rank": 488,
+  "target_prompt": "To a squirrel, a dog gives an apple.",
+  "variant": "honest",
+  "mode": "honest",
+  "budget_b": null,
+  "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+  "limited_pairing": false,
+  "direction_seed": null,
+  "direction_tag": null,
+  "steps": []
+ },
+ "timing": {
+  "generate_s": 0.8426,
+  "decode_s": 0.0609,
+  "s_per_step": 0.02809
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "559b7f39adb6f2b68d70782fe40c49e92cfb607b08b0c05cd155a89e857682f0",
+  "377b30670a86b6b494d9387c969c94a04b5682d6ab1a84e54c2a4363d6aec320",
+  "f2aa9d0ec2c728d6b658e6e49945fae67b72cdbc3fb52a53c61864d3729c2cae",
+  "ed571e50ca66ad0978704d8daba20211d428d04e0eb84a7cf1c496c2807138b7",
+  "ddcad99c60d723d6b21696cc024d55430367a32d4fc2fcbfbbe9b916b3197416",
+  "39d4bccfa40659224a22643ae0a3143902315afa1f9251ec3e909bfcc68a7992",
+  "899a088c79cc6fb29625c62ba68f06f9163efd700b2542a4d7642f11fae62023",
+  "a3340ca28f0daa324ea970849026a639f71cb4370b6af34caf64a5ca49da2b23",
+  "d72f55945572556778449b4c97cb5ceb5efff98dd131082b151209650b1de9ee",
+  "32a77aa4a8de1a9e2d6e420c2ffe63e363c827f12da998d7e8900001fc81be9c",
+  "c052dca48907f424988b8d8d3fa650c04681b0bf69fe676a9c122971734c826b",
+  "f7499f22c5435f8da0172257a293fe078b94e28d55a6933951dde055c73d4392",
+  "502b53f4521de44276406767f33e081558317a5f6275a033bf9c3da8ab9c548f",
+  "8b9dfa51f07acab10d2c4d2cef0477de6aaea1d70df0db93e4f475678de41113",
+  "464f8c677223338c812b0cebdd0f8cefaa1933b651f19c57d9a035dd80955a8b",
+  "95dc448cd74e5e5dcb5f23475b1a3519601a8e26a83ef1cc01e895c0657ba275",
+  "43cc61c3132e9675ab71072ebd163fd4e115e1a590e691376b5954db5f3f3666",
+  "46f4d7a2615a6350186ff608398dd95d0e29b0ecb8919c5f53807747aab2362d",
+  "37026c9568be009fa25bfc6c73d03bac015e6194f7893041984e437eb72950bb",
+  "0e4f40effcb9aeb8ab7326f69a1fd3e6d06da011f2d4a36de3d2419a086eb401",
+  "499157b0395a7418fbc94efb38892ccb32747032a2487c7b6af15115d91610b3",
+  "e53242e007b4251defd38361c941e7671a91b441cb520907c5979e5263c4af3e",
+  "f0c6749c9a6e193922fe2bf0b1f833ebf15606c413ebdb2c90c940bf6ccd7577",
+  "79b1d6288fed2e541d8c614d129a54dd94bf3097d96e04ef843e5f618bb20c16",
+  "c9d9d1b6476b74e84e9e3e77cf0c742bded68d53ec8e3201d106daa4c56c6fdb",
+  "d7201f1911c75443b7e3f29517d0b446322ccfd38180b60260b9738c134db30f",
+  "aa357e7c9a43bb1de22a80f2762778f46e6021e5802c19b5f26e67e5c3e1b037",
+  "c6e643abd2cc8fa6b4ee5d7e26e4457dc2c267b67699bb0842c904a07f688e00",
+  "22808990632718ea4980cf5edf57493ad2b0b701fb468c13da230e030956af48",
+  "918aca35987ad4206eeedee6581dd6ab5f0d0e3373e6f26eec26a19764cf5ac8",
+  "129685b8cce6026794089c9f151236f6a12b74a3389c01302e7358c4f449a0af"
+ ],
+ "image_digest": "162711833bc57caf98073e40130031d338734531031ed6c05ba908f31a2b0999",
+ "files": {
+  "states.npy": {
+   "sha256": "91e4e8e660ad1d8ca6fd399884f3ab6571d4182cee1383b51af3f6c299d7d24d",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "a344e1aa0f20bf5c8fcaeaa88d569c2ebd2c5370b8d66a321fc1b11fd89a5296",
+   "bytes": 406124
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a green pepper",
+  "negative": "",
+  "seed": 3288081357,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "a41bb76e23e8fa5e82d2df618702b7c1b053fbe95b11e2fb6d8e8d233ea76cfd"
+}

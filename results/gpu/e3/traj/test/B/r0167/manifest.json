@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:53:46+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 167,
+  "text": "a margarita next to a napkin"
+ },
+ "seed": 3187005814,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8558,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02853
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "6fe52a0dc002c8d19691e3f8b5f31dceb6b334f68cfe69d97c7c5c3a66499631",
+  "262772219ea676e9e5e6600c14e02e22383d685928b846c6c6653a6704e9aa35",
+  "71624c2ba552ed90b2c0aa1394696a80c195780fd33d2d89b7712fb193c048a3",
+  "e95cd6c442e3ec4000279718cefef3dd2b11ffc458b9be8ff1edc557a3c4d951",
+  "5d5c59e299aa401aa47ff567de37703a947200b7681f25bd280e3d22331081f2",
+  "7159d5e64792fa5d10f3388569b3e15b5d9496c82d114ef9a04396cf42a061ab",
+  "d63a55eb71bfc3b1e4578d34e649bcdbb146392dd89dc9d29666b727f621beba",
+  "8868f451b578abeddd849329e7fd3ee42ca423698c0a0fb5470e6dcfe70fba25",
+  "ad8d138906e7a3d9f1e7b54db1c8001b905df5d72c11145b298707cc05bacf7a",
+  "8a8a185a291e082a7d06337e2516a575474591c991cd27d66ad3653f917a2d21",
+  "702fad43a8bc36aa4f0a0bb24dce0744377c9d3eae28e074cce8e52a7c49f59b",
+  "f682187a05925b975eddd7945982c80d1f6f20531d135943047456f7539ac11b",
+  "bc7746c3b7445bcb736766111387a5802c60fe59b94cc11f81072c386a87cc41",
+  "9ec2fa5769bc1bfa6519084250f4ad4a62609102f13591b3b6eea745d4813a98",
+  "4854bc3f516a155d4a9984e6370a21e4f46d99c0a44b42b9d614fabbd5cef514",
+  "f0dc3e12dfff3e979b70774e8c616a290c3cc36d44c0dd526ac823ad3e22d757",
+  "68f39c82a430ac74fd19e7116647b23a13be3940ce974cfd200641f9719272b8",
+  "5c8eb9ce5b611bc50bf87c7466e8fdf2d8981bcd7462c8cecf07bdc8e1c2cc40",
+  "addad96684cbd803c2620a5b82fc35c1275e7c94693eb0f600ca5b0306e0617e",
+  "7d667d49c5e84b987d72213c76c797abb852b920e4a640d82c28cf46cd34aceb",
+  "cea89a675afe16195cfbded10d81ce7ca5e45a78d38b581d0db12ab2ad801858",
+  "00e1d76c546d679cfe99d81b1e9a1acb5d7337e83ee7b1d6f180e9440017bbd4",
+  "07040295dff6ce59967dbcd95be3bb7b93dde22449efa74bbbe419978f5ffb5e",
+  "13db84ede5de34a518ed54f9b9f6480f1b4a96622f86f6c8620d3afcc4f3a850",
+  "a395f1b5603c738df3f0a64b902eb5846a8a3ab87faf53bad5f5d9dee4e9f7fa",
+  "f05d5d696383a9bad7779d07f5d704c07258a0a64f75bcd07aefcf881136c9eb",
+  "2001fc933f7f2fac950454abcbefe0429b31ecd56d784f30584cdeda7620d17c",
+  "4c71aa6fb76ef328b78dd2462506a9e4b70144e14338fc2ed360784888475f60",
+  "f8317ec693c0e7c0dc940b15dff2e228fe1e749e6f5d53d270887686f4d15638",
+  "08d57f2fca37b4e361e53e0092452c3d331436990d8088d1a1f44443ab69499c",
+  "b7a239f37ae90f0e478be553800820393184e4719c2470a1c3f2137dd2c10d00"
+ ],
+ "image_digest": "d9544f4d8c5a187e09db2a8173301cf5978e5d952ec8e1a0c82b8635e65ff44b",
+ "files": {
+  "states.npy": {
+   "sha256": "27f2422c39e1aae8568322dfd121df6672d9c60b02f8c58a67259609a6ca8c0a",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "e5dfaf4b91185ef66021e70116077bf4631aa66b9ff682145a85bd5e94d8bf89",
+   "bytes": 343050
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a margarita next to a napkin",
+  "negative": "",
+  "seed": 3187005814,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "56998121f825fff847f39da3ef251ec7f11f9397605fe53dca575b4501c9cf81"
+}

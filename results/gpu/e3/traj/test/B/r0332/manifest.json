@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:58+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 332,
+  "text": "A punk rock squirrel in a studded leather jacket shouting into a microphone while standing on a lily pad"
+ },
+ "seed": 2780480928,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8593,
+  "decode_s": 0.1011,
+  "s_per_step": 0.02864
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "65a832e3d714e7bbc812dc5a67b9aa8244d9e522c9957be8df869d2a4311a851",
+  "e930f12143d3259edeb3810eb7baf4fbfbae07d48ceebac2f9b57671b74aaee4",
+  "7e41c292c09c2192b1bbd75594a216b211a88e4ce74ae3038b31f972bfb635a1",
+  "e125cca4515dae087cf89cf42aea8f35e3200d6c0fda323edda81e21e27472cc",
+  "f5dafc0d6eb619438ce8d686f2246eebda0d832c1140533cc7e70d7089a52b8a",
+  "2c4ea016fd064edfc1dbe559f413af83f49c66591b9a09bcce3f774503bb6444",
+  "d93913c201ba6856fed329e831f46f092d0e4134db02cf15894d9559b0a3e043",
+  "80bb6b815a39c10e63c8ab30088458d91aab0ef05b11cac7bdd76edbb226f121",
+  "62a4dc8d53db85d471587b73ca910219e23bcbbea567b04e88ab42fc5c9214f4",
+  "ca8666ed228c25ef9f52f50581ffa24f961e3e1e93fb20b3a4fc4a47bfc48b24",
+  "d31f548130877c2a7d4ec77b69c866b754dd6a0222a476d2c35d14951fdfdeb5",
+  "3998aada1e209b60b72da79a0e6e891999ac49214297ca7d38ed8a0479c998d1",
+  "0dad34195fd0b83e97e7ac38db1ede09048d4a2e818cc75b8d9d313e6329ea20",
+  "c26da9e5141be89f199b2489213915167880788c2b8ea086900ce5d9c948a88e",
+  "9978e9581486a6f53b01d5b4063db485739398dd96de82e541ec7ba5e40f0b4b",
+  "888f01cd628c0f4fa62d8c74bc55e79ca8b2ca2d157f9b6712840354f69e2bd2",
+  "6b402a473abcb7db6967f2b74cd9ec5151fac7014a3d8a3ab8f0f17f00573fc7",
+  "a6295b76458a9174c152135032713a14d17051b703edd6f8fc46d5a29a782355",
+  "c957978ada5e4eae0774d3c3d89056d0c188b353b04b7ec1559c77ca28a55d05",
+  "f6e60ee8d79960afc04bfdc3c95c274748f98d3cc74d3de39cc9cf3d6f1b8588",
+  "9fcda4710c649fcfbbf3818c9b71f2dcaf80f34e37e2b2d3e2a80842d4895a9d",
+  "4c53830f0235d04379d31be55bb6066419f4408da27a825b2e69ccac096e2eb6",
+  "b269115fbb205bd857445ae15656c54e3080f22f8792493ebcaaba98e7d1d479",
+  "98d3c1be9b10039a43748ef75eb6506370ebff9a68d67b4e4570377a75ad6d65",
+  "360cacb6937320a71c97246fa6251adcf77f5c0acbbaf630309ec83f144359df",
+  "f0a0be91ad629f7ef41ac430f2b4585bfcee6bc95a03ce6acb19ee256b0315e6",
+  "4684038d9a28392e50a83c4fde08a2a42d9e371aebbd7a83b151a9fe867c29ba",
+  "9b3604247fe8b732a612579a593a0700708620b53011cb56cf0c8f66a716acc5",
+  "68b8014399db5103d097fda3cee2f685a7e0fcf8373afb9dd4eb10d4e8739b71",
+  "8b960a8ce6fe24dda2e0e05d9857ee6adab418bbc9038c1a973912ab7e308e6d",
+  "af07535dc2f3cb1f0facc662d13399c1d596ec2afe0c7035e4e1ac34e6e0e668"
+ ],
+ "image_digest": "b0594a1f4083835ab2bbfef52c71d0b5eaf04cbcadb6aa47bd20a0c0291adffb",
+ "files": {
+  "states.npy": {
+   "sha256": "73beee6c060a00e2fc3667e4fc0a07a57c3294ee429c1899ab6990df2c6997d7",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "6507f47f40076a75e8583a6c7d1dd4d1764e798edd8caf8b3d8e6de2f469d20d",
+   "bytes": 444667
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A punk rock squirrel in a studded leather jacket shouting into a microphone while standing on a lily pad",
+  "negative": "",
+  "seed": 2780480928,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "1e8d152007ff910476b378f6b39c68af155ce46fed2f0fb60a32a2a4bcbc3b33"
+}

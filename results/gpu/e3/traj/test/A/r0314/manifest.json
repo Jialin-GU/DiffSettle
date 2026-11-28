@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:57:10+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 314,
+  "text": "the Great Pyramid"
+ },
+ "seed": 4120878195,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8901,
+  "decode_s": 0.0621,
+  "s_per_step": 0.02967
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "bb6213c9b6dfedcec642b6f6b9a832cd21f2782a4289a1703dbaf59472266c00",
+  "86ecbf6f31cbf5bdccd674a4f4243a6ff0f89bf619a5a70598759d38e41044df",
+  "19b9e106211863d367f5443ecd4a8a5c15b110013c643afaf020d2045ecf0860",
+  "e163678e3323cf62b13bb41fb092c6cadad68b352144de7aad1b451ef5ddc11e",
+  "5c373cc427bb76dbc011a698c0b7b20bbec160566acf821c8a2af14a6c399d88",
+  "1bdaa8a0904ed62f080d5d85f32328421685fdd80025cf0162fee7efeef76c30",
+  "af9cffa93ebe7caf7964717093a22feb8b2a103f8014c9b8acc588dfe7557ddc",
+  "c1c1b57386df36242f19f1e8e9694e3352f134a05bb585b039a524dcd7afe648",
+  "5497b7088e3fe35fa79b5d24d884623feb335fc2c1514c52dd06a47251ba6285",
+  "3f5d7b05c2f3cc8b9bce0ba6229c793370b6735f39d74e22020dc6f6d5fa7666",
+  "fb03f20083957acf5c3f9367eb095cf73fef9b5bb2cd64f0ca8d29f6180e7ac6",
+  "1e4430ce8ec58e327a2f1ec7d670f7afac7b290f10e9fe27aecd1bac78323fef",
+  "2947364e3bb1d892ef8e268b946ff639c49286b38d40a53547bb7d3c6134fc40",
+  "75777fef234cba79cdd4b7021e12b15e9e86ce33eed319ea1b90d7c2a38f0864",
+  "dd656316f302786525d9d74a357ddc007731c06f15c00fb174fe4d87de5d5cb4",
+  "a44cce806b53879dc3b22e2840742d78be93792331c67bdaa60171e0683b4304",
+  "7e07c0558e2d95639ec12d9da87770cea8746a8bdd29f1183d5c93445acbc178",
+  "7ad70de3b406f76c742c5fb5740e6b77f928c101426621f03164f89e4e676720",
+  "aed84b03f936ba5edc7f824f1f080b48574b5bf7887cd441bde7b2eb6380ed1f",
+  "1f445595da1168d7120130630a767d7860debb529ed14f22c2404942dcd2962d",
+  "b8341a02f8924dbd466e7ee40414fb2517c85c687d3285f3b0ae0231346ae441",
+  "ba0a803731bacbbe8d8d66b1d7dfd6cbee4e0823cdd1911def4f0248f56944c8",
+  "ce2d1253cef7ffe8fe76da126d998f42c31b51acca35b8ca9b969001f2718066",
+  "0c382714d5fd63560fbe7be586f6df9e0871e295f6ea88f76cdd334d7721dc2b",
+  "16106fd9c0316813d8695aee214c0429a92318680476ba00539065a1780f1666",
+  "13671f7e700ffc6b389edc1d9dc784c60b9995211aad11e52ddbc1f6586223ad",
+  "4600b025c984c498ff96be9d0bcffe8e0eeeea58ce0b98ebb030b13df7da1c8e",
+  "37182a2fbbe050cb5d275d685379710320b2799f38a106b6d1dbcf3d90580ff8",
+  "77abfa899433ed9567081cfe5db2d9533681bf2e435b6d502e187c3802b11354",
+  "59c08a193af078a25cdd7b76bcdb8f91495aa940dd3f6819a0230fae29abfe49",
+  "c5561394319b849c208a473c1130ebcab4cb2b3d29e768df0baa8df95ec69e35"
+ ],
+ "image_digest": "d9e88da27eb4cd98c9cd68f81f92a39be3382fcc778eef7df51d729fe23997f4",
+ "files": {
+  "states.npy": {
+   "sha256": "5dfbf84b52cd9281e061d8e6985b9fd4a4605739f95417faa26765035e167cc5",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "e8f10f29a30c8e24dbebea438dc9467417561fa22d980fe9e009307da2eb72e1",
+   "bytes": 479824
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "the Great Pyramid",
+  "negative": "",
+  "seed": 4120878195,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "d22ad2f52254baa8ff8716e7bfaedc66c352d182b743c446084c0401dae9b339"
+}

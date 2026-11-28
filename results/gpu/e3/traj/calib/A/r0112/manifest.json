@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T20:58:52+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "calib",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 112,
+  "text": "a futuristic city in synthwave style"
+ },
+ "seed": 1852356160,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": null,
+ "timing": {
+  "generate_s": 0.8304,
+  "decode_s": 0.061,
+  "s_per_step": 0.02768
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "0647910eddb87cb8fe7cb9f4600b6369ad7c4471d52878f8cbbef4720fcc3f8f",
+  "46c9041500f07c010f8873bed2bce65fafe8bf58f8a15f171d6a067aaf3d64de",
+  "040cbb62bddf393ff04812513a9e9e8d859c7ca15444a36d7ed18ada886a19f9",
+  "3379ade5f4f49eaf5af5d268c5473270938cf39c8070d7dba5d0eaca13034d7f",
+  "2318f46e519bd4e495a5b3d7390f7a17e94783ddaf834d5275a81f5426a6c294",
+  "3c1e4ea63b3a87a84fe397693e7165b6c05140b9f1ddbe369615f0e5d5061656",
+  "d301f76eb90912e8dd7089bf3581d4f8252dac04d4a7e6e8cd4d620536292090",
+  "92027ac357c467914e0ddfe5c1887fb48997f688ede553d5097cd8ce520b8754",
+  "5cb2282eb172d4cf345596f63aa85aa2d9e8ecf9d7221f5897aa59c17c3a56b6",
+  "691a9f077daf93e29f89f0638f107571c55e23c7921e229ac56acf3eb6c9d110",
+  "2fb3e6a6d4d2975c6b6de1a69fcfc7c2f3060b30b96b5e54805a32af826ac965",
+  "a0c78b016cfa01d901ce57f76fd09493cbdea2a79f999679cd584ee204aafd78",
+  "989cf0f85b1222a84570100a3ffad9821965909c09e32a7e936f55aaf50d5e36",
+  "f9680d0dacde0bbd5661896cc3d085b7aaa36e810f851e2a4641c5241177c912",
+  "254c687c2e28eb89d9fc70936be804014ddb5babf229513ba615a993e6feb5a6",
+  "8ea1edb951835012bec1ea395b5dea65cba8a5136dbbad4511aaefd712efa883",
+  "3699c44756c331c79116e0af8dcb492fb001c67b8d23182fafefa01ee6bea467",
+  "554505d028eb5510df4fa17915c591f177bfbd372e7349e738292f9c2d7d54b6",
+  "921986048b852e988bfb9f340049b4530fbcf660c13d4dc016444fa50cc3c34d",
+  "d8bc16244ad215fc4e8b0a2f76473a4bbc97e6dbbda1362189ec3f84d8d9e4d5",
+  "54e8f89e21e5d49e5e1d175238782514ad50408dfc19e8278d3556f8bec1bf1e",
+  "4ed0c532200e71a9c8df8b013443a46141b1c6cf295330e8cf870935bf471634",
+  "d6d1c53a412a4ab5b5185a14030b479dd1858024fd73058b940bd2104250a92f",
+  "b805dc83cb4e332be59b2934b02e719b02419622d947b3b0057de232b9054524",
+  "9acc383bfb7d86050b3cd75964937b0f8ed8acd859638f551fce6f0e52e11613",
+  "6111cdc435fa03d9fac06fe370e62ada292edd5f21ff22c9df7dedb65849ddef",
+  "7fe208a7a46762c21b1b721b9b9715c2d51aa0575ea9bc0c3e1227327090e416",
+  "062303a31d01e5143fbd684e2a6a0037311113b6a7d22afc0104a18a531c18d5",
+  "caaa394d06ea55dafed9a1495124b47ef0ae2f41d0a14f2b7497a3aefd0b927e",
+  "515aa7e1decf7de3726ffca1cd5ad4bca800c5484fea47d475722fbb1f5e4b40",
+  "e6161c68e1d9e8ca7f6f907ca511e1ccdf5e6b988d0a5920846f69271462bfbe"
+ ],
+ "image_digest": "bcdb0c5b7bde61fa5d6c775eb6acd406f66f8977c025220cfafcdedb57c5827d",
+ "files": {
+  "states.npy": {
+   "sha256": "cb206a71029f5524efe8dabbaece49f05c02bcdab43b58581be64a00a363b50c",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "30b76b0f3379deb2b1129aee0d1a01b0bc55d3f31a702a2d620b8dbc9a717dcc",
+   "bytes": 439659
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a futuristic city in synthwave style",
+  "negative": "",
+  "seed": 1852356160,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "3baed79d3cfb83e455d5941897af7f8e27897cb2a0d11cc044245bac655f8af7"
+}

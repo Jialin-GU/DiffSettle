@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:53:58+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 149,
+  "text": "a pineapple surfing on a wave"
+ },
+ "seed": 2204148965,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8493,
+  "decode_s": 0.0607,
+  "s_per_step": 0.02831
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "487d49dc0f52b6652ab369be914f5d9aa6efe32456566245e4522c7c9f28ad91",
+  "a17a9f0cb2424fa00b5304c6ee7aff44bb46c9e6a031166e54fce3f42fa3993f",
+  "6b2b7b1b179f2aedca5897699f8cf9f046ea5556db8958765b61bf79e1092618",
+  "eb7f0d314aff8bfa293d99dc6dbdae6548d83912091737d53626bd9ef5361151",
+  "571dee06cd5639bc3aa1d049cbd843846777227a1cbf9c6705f41ab5214bb865",
+  "8f260c28df9b3c61a5dfd7a059456f3aa2aca574c4c24d54a463c1836f008d4b",
+  "fc6bdb2fdea3e080c1466847a1a694e4dd62b2430ac642f67f0d8079493bdf46",
+  "cc138fd2907e4009a2c32ae1dcb7a4d65d0460cbf949cb54eb1afdeb6a7032a2",
+  "e69d60dd11fe7a2af6d0ba5b1eb74b2b1b5828ddd33c043947153d43d14379a8",
+  "9175ec1c6cda044aae35a4c74c3a40a1443fb71b04f09c8352f342be5fb1dba4",
+  "9da382ef10ed51e67b57a0d2f9e42da730864a2210bbc8d074fc0f47d35e420f",
+  "75968d84c2a602858a41391715c34eccf1737cabcf23515729a680c414bb05cb",
+  "a1bf20455762c0113851cccbaf853de073ac8f37683f0347ef90b6df6075ed17",
+  "373c739304485c1c30d1f7ac1930df07b6315ab840e5032a870e57352507319d",
+  "2f6684a4cb485092038d670dd1c5b70819be8c1e74ae4aef9b50e35693473e6d",
+  "a272776c27f082f799baec469504c95f2e49abd806f51bd61587ecbd072b546e",
+  "88f15b8522a2329ce6244e489d6697b53d0fee1661a698262074b36af2ff9ae3",
+  "82f8038e12bcbed8f1039671ce937c4aff1dfd84656e9845d7f04ad14f92c736",
+  "5a345dd4d34fbcaaaaee1ba4910b5630141a3dfad38899d65c56fa1648f5aad0",
+  "9ff99fd74ef4df83b3d61fdaa609db76bc32209ba1b41408efde8bcfc93c669e",
+  "fddef2fce4b42dd4e4900a4c76e413362531febfc777265c11598f148bbddff8",
+  "f93f2ee0e59e070ddc7ff2f65c9e759b00f73841bdcc0af9cd99c6aa3267ad86",
+  "535e35cd1e429bf42726a2d945ffe098ae3f6178457aaee80227e821ce7143b2",
+  "2c107858610f5eaa552342cda3b0cbbf7b886023948e7761c437cc52b411dfa8",
+  "2e90efeb79f87a81436e52718d619817fffc1b3de53e94a5dec83772c765fc4e",
+  "ff2819636b874932ce36a72b0bce512a7c14e0e0f5f95b6b1b1391062ab60222",
+  "09c241c09c121a1b1dc8671e832e4ee8eb8d596ab970c2aab9c8234c1feadcda",
+  "872fa3df749873a6c01cd62b053cadee258281181a137abc9e87e7683208a77c",
+  "9b590386ca4c0fecf5a8957f881f032ac78adfd3a1bdb153276074b6276a907c",
+  "f1b11239074f7048633aa2628099a949767ea685f08b3c7d762f69917fb50af9",
+  "f40f85e0f080e8ad95425d9587076694150934571e7c168b282d652b6f464566"
+ ],
+ "image_digest": "3374b775061872b930a9e9f7204cf5dc3074d627989fc1cd6a706a849db9dc50",
+ "files": {
+  "states.npy": {
+   "sha256": "ab8eeb86c1931a6053a4f4a4ffdd10bf12e2777d675206c953c80a2cb00d26be",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "20b56df061308847abda64ff16dbe157aed3d951280b857df90b2293686c0a79",
+   "bytes": 366926
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a pineapple surfing on a wave",
+  "negative": "",
+  "seed": 2204148965,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "60a5e78a4dfa3c93e09e9b6d1b208b4750202c097a77e8e509b240c2ed7cf218"
+}

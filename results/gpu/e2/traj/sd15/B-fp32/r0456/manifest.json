@@ -1,0 +1,173 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T13:19:39+0800",
+ "experiment": "e2",
+ "role": "honest",
+ "split": null,
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp32",
+  "settings": {
+   "dtype": "float32",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float32",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 456,
+  "text": "A cartoon house with red roof"
+ },
+ "seed": 4058167398,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "timing": {
+  "generate_s": 3.0097,
+  "decode_s": 0.1013,
+  "s_per_step": 0.10032
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "b2cf5033ceb791c5fe5a30eb9b71333fda59da63805362df0a0ab832355a91b5",
+  "cb8c6b20337dbb0e677f3b49cefd9b3f07101d8f97d490910fde42bdfbe02ed6",
+  "1aa38a57dc2dfb59df6edd1e6c749d8b6a75df3e744f7bce31a5a60d444243b2",
+  "30cb0002093617038269e5d12a119c009253646a69699bc7758e0f8b96265a7b",
+  "2d557130535b79ce7c3a17f7f23b50fb6ce3641e98388b170d6dd9d6258b90f0",
+  "25b859ff61d508297a8132e04062d2795b7773482db24e46841acfce123cb254",
+  "bdd6d316b328b163f0ebb70a0b606537bc43324f61d076f54087b4875e80cefb",
+  "922dd22ae21cb7fa34c7c91d36b35bda7c23b4a3186954bd934822eaf224334f",
+  "203da69c26cbb8d6a2e2ce3332c86eaa393a1037541bb24d3dd767e9657390fc",
+  "a53922bbb72142775ea42223eb2ac27045068dc30e3f503041e52a21819d34f3",
+  "f97953106951152b812c42682ba9e3dde9be608fcde7d7c9b5dbb585d735083d",
+  "b606d0133b2efd2a3630e21d886237e6e90203588ef5eb36e833ac2b67b15854",
+  "4a5387686e00deb2e771184b1853816343601499dc4744cca34bf9c00ae9092c",
+  "486e0ce51973af8c526e02f0c218632a598385246578f7283980c0c5b33f5d56",
+  "ac7be018009bff218feed8f9fb73c91d717e40dd3e137699d5fcce5a51263cd7",
+  "edb7a94e1968fd0d4043f21b7ecae1b2bd5165bd1909158278eccb568712175d",
+  "fd8688e0dd70442c2d0df0c28f573f9184f6c2667e5ef7cf0785a9f3c7f6179b",
+  "67f431e89ba80cfd878b969fff18f5f071144ed724e4d4e823727aa514ded16b",
+  "ee260d9b098d81280e10ab66e77cd47364b29c34275d3faa6c8cc430f4f2746b",
+  "b59e2143d9c83b787657efb2f4113015f95d27844a7448bfa973dda5c1d9919e",
+  "4b875771ee085aafc6698f68dbed49a702205a6b3faa8c3ebdaa5b51fb1e02c0",
+  "14b3c852d4235b7e7bbe1d6f4e471bc40e84557314ab878b93c1cc17d0656478",
+  "ffb8d7a16b803c24140d4dfd5460763ef72765886e95b095df1c5ffe4e94d1df",
+  "e3ed45e4c350b195a135d8a73a3f44244c13c4442614ca24096d78f353f1da38",
+  "08f2ead0971cf039b1d7d81ee811accd77000a83c7ce59702a644925153fa1ad",
+  "4e190e352c045a89b0d335ba6720fcd20794eb9b1244eb1e59fb7579dd3a3547",
+  "26dafe6ff46e60366c42f47cfd6f077f282a773a12bfdb5823fe2232b7f8d020",
+  "d31fa0a9d61775e881f6e80875231222013e3b35a1effb3bea086cfe71f48a16",
+  "0c4d77d4680bb12522d194ee6ae04187ece2ef8b4d16fa4eeda0a8c26f064c6a",
+  "e04ddd385ba9d4a235f58deaa0964f3aa2cd130203e3dbab53d986bf9e177330",
+  "b644e15577f24e14e5d632ac218e6417d545597a2382c3902e7d997748046cee"
+ ],
+ "image_digest": "fa308bcbbb2c1564edf5f7b776877bde66a2543c181da1d213c220387ad52bd9",
+ "files": {
+  "states.npy": {
+   "sha256": "442130a4e25a15fd9efc2b0b493b1506ce70df5e461aaf5702d862c7d6c0b777",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "e38f3bf36de9299e1730770728bbb5b505147c7559bdbd6f6e46f2273d01aba9",
+   "bytes": 406299
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "A cartoon house with red roof",
+  "negative": "",
+  "seed": 4058167398,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "b72f53bee214c935521e4e06bb2c89ecd7dace8d755681e635d84af87f06368f"
+}

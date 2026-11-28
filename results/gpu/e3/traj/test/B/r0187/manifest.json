@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:54:09+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 187,
+  "text": "a propaganda poster"
+ },
+ "seed": 354238653,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8511,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02837
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "0f62572e1ca612b5f19508c4364909fb4df239a36bfe7b247eb0fe3e16a96ab8",
+  "d5a615f8d41b7298333ba56f71794bdd289ff41382629389f8ebda56fc0d2fa8",
+  "62cfdcfab18b35015696f68d41be813e5a38cca38cdcfbdfb2cd4023ae9d92ff",
+  "b271cd3755ea1a8fec992bd0a0e9d25cebd0cbbc6d33c76b2bbefabdf1b8961e",
+  "8d65de6f7ecfa6596966647354a868e698f0e7b97acdecd89ec7a94fb086a0fa",
+  "647d7d718e342ae78acf87f61d3d920bf79d702863de2fb4d34ad9800b0f3528",
+  "17c3e1813a51b5cb305931c343e4ac8073a93632f7c0bf14fcbbedfe976561fd",
+  "b8e29440e0dc5f95633ddf5ca5c40d3b4b63f469ff2ab99a6ca673d669f0269a",
+  "0a1872f86e73854093de1ef08bb8e60a130f65e3aef62d610097548934d9e841",
+  "86930e4323711d08fffd6453c7e53de4cc665f8846d50ce93a396b43e6c30db3",
+  "e52b29df017ef3087039700d8bdd00fb719d57e6324884d20b0c606848a9c9eb",
+  "f9aad404f38fd3970a6a490881a415c59119225766fbae5fa0596f704dac6457",
+  "1b65d8cae6010c674e5c377fd240a6f4723b13ddc301b90f5ebaf99410012085",
+  "1ff0e278e89450501e14e558de5c813ffe0a2758c66df8e0087a7020115b3eb0",
+  "0f101dac4cdf4b254148292d1a0f5b2120ffebb02f022b3defb6bfa6679a0efd",
+  "a0b2d2166f142b332b1b41b13d064046bff610d0e85b52c3c704d6d741fee4cc",
+  "217dfd651bbc452c71dd6b3cd154b0b654aebf890ac5bf43abd2787a6ce18f61",
+  "8a7594b9d5a63fece8750adb79df9ba92c475169475dd1b89fa127076d5bf528",
+  "531822fe808f6c3ffe2ac292cc4fa13fe3bde3bb759bb481e443d9c69d8f0b4c",
+  "e3ac9c27f5e104d8d8a4e9d1f1fcaf2fc197e9c5aab1d9516a08a73623a91da1",
+  "714aaeae2440989bcabe3bb6375f352380aea566c8233657f4b6be084314dc22",
+  "b2dd9346585f178f600ca094f757c1e8de66c3fdef33064210a7e710cd6b32f0",
+  "4eed5c41892080971cee18151f3f41c710426a749bd0d704a463c30447d69353",
+  "3d36ce16879a82988fa8b0746b974a7a6838f49aa4d31679742f955896ad8ce1",
+  "992c5b3cb0c288f06ab63e4f23fdf17a3b3281b63bd47f74b8809a784eb5be50",
+  "d4c891f4a8917e4c2c0a715dbb2620ccc19f3f362491fddd46a8adaaea574982",
+  "742ff7db8a25626fc4d345d74bb5de409db9eb8c14568f336830e1cd8f3d0edf",
+  "b21742766b4448ec71f871bf85bb2db2ce5dc4ba71ff0cbaa8e66fc2a42a5ee5",
+  "971b9b036c889635a8817d44943076dd5d145aeeda03e1f53b01fe7c00a771b6",
+  "7ec0b095d8b333490db2a113e21bba4f03cf49f299377b3fef174a4a5ee8ef21",
+  "dbffd134736ac99fc7d906f17b52709f7f552ced06c6182d414b2afc5c1d9f3e"
+ ],
+ "image_digest": "4ed4175bb7355eccec65112471726b2d326f492c15b903f906d8441be6ab810e",
+ "files": {
+  "states.npy": {
+   "sha256": "63420066d842b2d45f9689a589b0c14798469ccf9b84670288244ff8dbda52d3",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "8970235e6f77b7e5b72aa6296e7f1a4ffa1aa13ed1a29224fcc7be55cc2c323f",
+   "bytes": 536034
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a propaganda poster",
+  "negative": "",
+  "seed": 354238653,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "33dd1812e2e8f78a3e0f57d253c431f742f8a4bda544ef6d404fe5f6b94f12b1"
+}

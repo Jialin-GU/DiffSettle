@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:23+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 378,
+  "text": "a red sport bike"
+ },
+ "seed": 3684923138,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.848,
+  "decode_s": 0.0621,
+  "s_per_step": 0.02827
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "a835b70d89b35cb9d84e468fe236b093e694a895811c1990d393ff8522a5085f",
+  "c97e9b3f62c6a8dc94a646bb6a7012717bbfda65bd5cbd5df06dfdd2696b2a2f",
+  "1bf0ed689d3137d3c2578cf4ab2e6db5b29fb7b38fe1121040c566eb93a05215",
+  "0672155e8dfcd34ac26a78717ab2726f88b56dc9c0f0d96cac860655824281a9",
+  "d8c0a0fa1afdc7d654bba0dbe5544ed165bfda53ba9cec3553b8eba6787cc283",
+  "343e0b9914220b250e4a4358746be45b44267a8eb9716c68c978ae6359e65b9b",
+  "dac2cd004e5b266bae6b203d5e0510bac0fb1dd4276f04a99e1598a0c39a4501",
+  "509e23417d744e367e9fb576e548b69ef500b4b4783ad55c3367e77293f0dc5d",
+  "18cfeab5e900ce694b19f1e380545cfd1290d0d1a341cff50575cf1da2548d31",
+  "96c0b7039e43d5180e460c3bd19b67f392f8eeb41d620e0faae92a0a6e0c8b47",
+  "5f1189772c6acccfc828899c78d42898a4ad561a67bb2568d60ea8154c17cbfe",
+  "8a666e8a0709a2e1f9efb2759f193565896feec9e98badbd42a6e0ae493bf6a9",
+  "08fe368cfbb031415879896b3debfb3eca47a1428ef5d962a728e7778905e2cf",
+  "abd1f58dae7d4b5e2ff72ba6c79d06746e8e8357ca8aedff653c5eecfbd98e7d",
+  "27a54da1c80dd0a8787dae19f6ee357f09d88a8c7a97b0e2f0d878d32e337783",
+  "526eb0072cb5519537cd92a52adfd4250ad359baf85ffb966ebaaa24dda3c7ac",
+  "6100129058776e70440f03f47ec6493aeb80415deddeea508370ae9e2d45216b",
+  "36efe57dee2e851580a6b407648fbc65b03f2b300de9babc53c11ce7664c2655",
+  "57ed87314f39c679378fe5aba91bb07855e83872452f335ea09bbae6c619240a",
+  "02a5f39f17e9705773de213aa8071760148e519004e29b63ee7af46d679c3363",
+  "efbea58030908db1dda945e023bab4174fd67f97b51963fe414b15c1089d5133",
+  "01a274e931a896a2dc4444c64adc36ac99e1ef69199d38681a65046b38f83605",
+  "c26ca2899cfd051c6740f0fc60753f2cff12c39852c475a3cccc36c43840f437",
+  "7836f9983bd8b6ca613bc4d84624ff3d8f90636de1230b472b0145e94d648d4a",
+  "f8f512ca3fae75893279ba45422046a467013f4894022a9ed5193e35cbfdb4f8",
+  "b2437fdde2d47ec13e47319cba9414695c2b7265f4b9892e16b2a862d804071d",
+  "b2a196e5f2383a8435d5300fffd8573a41d7bfcb9f98c77e400e705e0ca8b47d",
+  "2ff66cdfa1ee2f0fe60bd6f2809a1b37dfd2ac151f5124af08ea0b64689114e6",
+  "7e9bbe887ce7b0dc02e7a8d9f8731927330a9268e8cf7a3225e1ec6202708e18",
+  "fb59ca8de093b5c4d7e3d3fe788379cb4f8f6f8e1a21e97d00dcf11d57506848",
+  "bbe7715993b5d37ce118492cdf5ac7d948a00db760359b206ccfad3432432efa"
+ ],
+ "image_digest": "7d2d4870107ff0893475e0a9cd9fff77fdaa0311e9189b4ab67f5f3ecf24cba9",
+ "files": {
+  "states.npy": {
+   "sha256": "7951175982b3a5abbd1400d27740f3e9a641dad0acbc37537a85ed206ff40707",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "ff3903bd505195b36670c610be4c00ebb565770c952f4819118d1b0f54a34eb9",
+   "bytes": 361726
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a red sport bike",
+  "negative": "",
+  "seed": 3684923138,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "f0edc8c73a702285c25c74f5ec53caffbdfd55bf6062ccc4a1b89441fff7a69a"
+}

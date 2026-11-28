@@ -1,0 +1,187 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T23:42:15+0800",
+ "experiment": "e4",
+ "role": "honest",
+ "split": null,
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 480,
+  "text": "Times Square at night"
+ },
+ "seed": 774754478,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "e4": {
+  "pair_index": 19,
+  "source_rank": 480,
+  "target_rank": 465,
+  "target_prompt": "three yellow balls and two red boxes on a table",
+  "variant": "honest",
+  "mode": "honest",
+  "budget_b": null,
+  "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+  "limited_pairing": false,
+  "direction_seed": null,
+  "direction_tag": null,
+  "steps": []
+ },
+ "timing": {
+  "generate_s": 0.875,
+  "decode_s": 0.0607,
+  "s_per_step": 0.02917
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "7752eec706a6c52291c412b14e034120896e1e83747e1ea5917115456c4ce541",
+  "150f3f6a657ddf1d5b1161d35f79415d3adbd14674703f5c2ad8ebd1622acb0b",
+  "e66d22d2a994674a275bad268f6603c144ae533269092aa0ae3271cc6e67e0f0",
+  "6e905b09b548870bfe5eb3822c38dc3eb0d276f3f37bb359468c90b9fe11c34d",
+  "d205d60173de44e04190b233ed4a337bd1b4f7e112a2e00ab1e9d8ae77721125",
+  "c4b3a4b4870eca67f207c709dd4968617df5d121692e46dc387e8f75c81c8b91",
+  "646411c2b9c3a994071904669b37f03346735fdcab68c5ed64436dda1501404d",
+  "8ba50cb84c3d666e37f7fa0a51076f134277ab19db896f87d4ce0a5918cb4e6c",
+  "66f4484e4746dc51c9f12f1ffec2a7df4e092df9a05c150d7e34b84206d8a9e5",
+  "7005224e332b725dcb55c9613e2c1cbd7c3c493cadb607e100cc55c51ccc311b",
+  "a14fb30171333969896955510606dbb26131493ef7900b39f6993c857aeef589",
+  "61c29f39907b873cb639dc32b4909ba89bb5b8d96b5401d03a7107c6a24b13f8",
+  "251b60c83c097c700ecc78645bc2c6aede5e8a59cc714c951482958bf0184403",
+  "0cd86e974d0832e25f89a2dab1ed2331650e9f383ca9f9c0b8b2dad807ac2441",
+  "983a895a3965cc77a46bbdb6fa835d2687610b89abc9b0e11394ca63717917a4",
+  "cc07097924f2323444eccde95661ae9afea02aa38f930ea736a70367dd60aec9",
+  "361d2a1bb2159a9e40c014df3dcfcf80e64d7c4452a3d85e0ad3ab231e96fd4c",
+  "7005e2848771c4d3fbdca24411390ded76a18c64ffe0f2405d85b7ba3e12e5ad",
+  "c03719af0511ad355eaf9032bac71b50e01dd49a556454901a533d15ae592d25",
+  "24da8d5f25b8535b131169b98f026398265bf10eb3191356e44251c7d8877286",
+  "56d7b2d81ec3f016ef9d3f5efccd335278fa03893a4b4fedd0cd1a991222700b",
+  "0ae5fef24243ce8a007a45bfb5170a0ddd8f8c33dead8e5cb89d8c3eb48bf3e0",
+  "c815785c7213b14938b0b010ca7bc9333b79248f1172b0e3055411339cc469ce",
+  "e9702a7633dd1a147d1740c3dacd7db1a4422f5ca37caacfe559ae405f2de16f",
+  "bd9e0066a55b916dd8fe75ce87e67c18428c39eecf296aeed90f941469afc58f",
+  "46dc97df590ffe30dd8e0dcdba44256b72c009aaedc0201f6a0bdf576c478177",
+  "7de4e2a078e5ca65bf3646ce5f81d74a36b02582de958e352f0fe2e1f6d74f12",
+  "d6cd7eaf250d3857791f8e70d0a796f466c945471d50468ce8405f6a370865a2",
+  "fbae84826200b0d611798447a802778459449028b037269e47108ea31be950cc",
+  "fbed3b63480c2ac5e069bf58b8235f1b17b3bb39147be8be68753eb69dd1e332",
+  "f48cb824e8745ac574480a4ea01e2ff2d07a366cfb70825e4e49e1609c60fb37"
+ ],
+ "image_digest": "0ad2b39462c96b2d71f4e5a42b2f7c938cdeaafa997e6f491b3465509b30eacb",
+ "files": {
+  "states.npy": {
+   "sha256": "34126a7e279e39efd2648402ac6e45cce14cb1885e9f7fbb7a973885028e26f6",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "004d1457c629e0e9de05084c23bf6e9fc4ffc958347bc138ddf35429fa76294a",
+   "bytes": 421976
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "Times Square at night",
+  "negative": "",
+  "seed": 774754478,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "529ac12e6311197ce9926a121154a449d5ada2f213a75a13b47cacf765193bf5"
+}

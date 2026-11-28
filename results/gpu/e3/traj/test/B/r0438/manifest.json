@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:59:00+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 438,
+  "text": "a banana without its peel"
+ },
+ "seed": 2150899448,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8757,
+  "decode_s": 0.1013,
+  "s_per_step": 0.02919
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "6d9226cbbcafd1f8113b30e7ec001235bb2c8b7e1522a7d798091b8f8fa24908",
+  "0595cc67064db58f0e27d311859aef739b989a287db54856c64d446f833e0fea",
+  "dc0db1e63f273268de8b1a37a3b3e675661e209f6acf7c94079814748ed27d95",
+  "ad0e8e1f089a0dc96c92daacb10ef93d35b3531109d81ff41fefbea6153bab57",
+  "7b34a8b7fdb5fb4d8fec04bd696457c5a8c63b2ca10952f09058a5e7463739a9",
+  "d9cc54051859266aca74481a6119ba5a9c61eb10afe05d5ede02d53de4bd75ac",
+  "a64e7380c2668f6177efef94bc5c8bf50ac1b10afa9f6d6ee140ded7d55687eb",
+  "94c04d803d0e71862e8a8318b44177022ac3d064cebf7eadd8c5bd33817477da",
+  "93cda8540cd1cb17b3c897bde4afceb2a7c26aea28c17c1dd15680301b889983",
+  "067763ed516c615689191f6752debe1536295ffcdf0cd6478194bfe7d87332a8",
+  "73458f83fa62dceec3611ffc63ed7b5dfe387515924276822a054455c7a69344",
+  "41d8ca672aaceb9ae0d00931dfdd0cf82f5b922d6eaa48187418ffda1a683768",
+  "64de1123638929fc11a018ea3aa886941a09554e54ca632d45a58a7018bac6a7",
+  "fcac3245f489434f71aadc5e26c966ddfc8d129b66002e620bdfbf8e587a4d37",
+  "0af3f0b16803dffa1f086eb5d92e9b444ac45a00fa4e30837165f3b5b4e5f9f9",
+  "11e1c8d60e9f7094b898ba58cabf04e7e7d8a00d85cac46c738e1f579691b1e3",
+  "7020f43721c128e6568de3303a9589d14a76d544b7c665d1b1667c8e4b2c7901",
+  "8d7e9154fea2dbf538ede39ce33d12c58d2304f53d25958c6a9c4ccf630e0830",
+  "bbf6ee461e3893f3ead9e7c71bc215e4f288059c135f65d1838530510c46388f",
+  "e1a706e5ff8e245370a3cf14983dab3b1931888c6fa441311617bf816e192174",
+  "ceb18e507ec143c89330f77f40b9ea5fe3847d4615f765cb63d0f577d5ab066e",
+  "8a120b4b8fcdd86be95844d42246a93034cdb8475538267be7a68ed0e42f5486",
+  "57aa0ce10539c14a037681e17a7de971c96c89e2037c0b6d647b37148962cffd",
+  "2ee6739f0cc8012e54c927a58799bdbe44810469d11283e33992cf782a93e82d",
+  "a06e7fdd1a6cf4b3d7788e0879a7852be8ec65923a731284dcf44604fde463ec",
+  "65de9d191b3df601346742fb901894d4f38f8f713c23264866d02c6b44d9571f",
+  "ac2613d2e2694d913ca114cf7c91349835bf7f73fd0019f737fefc0b5d14f40a",
+  "0533f12f6088dfb0046899f922fde96b3127966e4b49238b435009cb752c167a",
+  "d6d306ed645a9a4072192be71da6dcc924579ce738d6c44aa7584f70f5b3d2b3",
+  "4ee145db56405d9d45bd00db536741a1e88c034b158c54666be1e764c4bfa3d4",
+  "06796d07a7b98436d01fd3c04c90787b1f2c001fab56c2b8e26dd148da55b537"
+ ],
+ "image_digest": "86998cf4bf2a4926686b1814546109004c412b9f05c04301ec0b9abd13d817f7",
+ "files": {
+  "states.npy": {
+   "sha256": "b6b3027296a697b29489d302f81555a214fc1c92e65b036b3a341af3d58e2009",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "7e669f186ef1d2511ac346c631886c8e272eba78b593f0dd8a9832cba716c7bb",
+   "bytes": 378305
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a banana without its peel",
+  "negative": "",
+  "seed": 2150899448,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "e1cc4ccdd6b0c18213da76d10ee2e8080ea15c538acc292d9a826749826c5b8e"
+}

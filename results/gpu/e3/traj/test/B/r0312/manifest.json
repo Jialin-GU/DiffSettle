@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:56:35+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 312,
+  "text": "a bowl with a cartoon dinosaur on it"
+ },
+ "seed": 2793378161,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.878,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02927
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "7296bc02ecdc95194d6eabf627832a608606d579e6beba1331a0aa8751de1916",
+  "8c7c57ac028ba5a0d2a61561a431c49811d36809c156890cc16db66337d59807",
+  "32b65bf90a2b0ab28e154e4f9645cf6520ad510784df9f5004d2f47fbc3841c7",
+  "25b4ce63bb3744c191496dc2f6489d125b962242080a66b0b51aeaedc1b86076",
+  "1e77080be2fecc85a4052aa68ad7fa92925d5d5d6366d0a3b7b71588b5e11fea",
+  "e0f1209a8a81f2f4c38d25867e540e973b03ccc3e8a7adbb824d75f8b1849bc7",
+  "4c13bbaac061290a157a7f147b770db12aec6f26c767693cdd5f83e55ce6bd2f",
+  "ba722a482dcc0ffd0f50a024550fe92f9da3e6f59e12cdfddaef575876cf5e33",
+  "27f287f6c209a17b7a0b91e9f9a8d09e58a3cfdc80d55bd715f98f972a25750a",
+  "cefeb9e51ccf266dcd7acedbedf6342ea844cc9eedd6a65ed2227ef8ba9e672a",
+  "f40cda38ee9589b7324a807788fb97c3a01d026a127504bf1caa9e3623937901",
+  "24d179a1a6f4dcf847dd7acfd644ed0da4f85ec5cf442c03afb432044576cb67",
+  "18f90e891bbc792ba834639c8be66077ebc9ec85d5b0db784d4d742bd9ed8348",
+  "7be3b6124f514519a6f4337e25320b4bfe2dfaec3f0998f14e51f2408354c704",
+  "a85817c0d87fc8f85868d7ef3b239ba6773eff0c8d779b2329961df8b4f6f803",
+  "3948799c894492e329abbefeea7552cd34d0ac5fb29c7660bbf7b2bb0632d8c1",
+  "bd9e2b1fe74fc096932720bd1aad9028782bf8e4cf1c575832b8add243609f8f",
+  "be982f05a084482e6be5c7a18f1c3a76061d1973ef31e3f094fc7fb6ce73aeba",
+  "85dd761916c7b07ce32b2e666ccecbaaa966d24637334b84d3f6d9774979b5a6",
+  "0dd53a02cb76dd727df22f86bf9e8648a5f297bba04d1ed06861cd1c1338afde",
+  "4c6192b271ecf01b7e9452442dff4f4b6e4cef393909ae00270bc131332dca10",
+  "0f50c0779f89d896cce84b611baa248beab1373aa2be744a7b2e1784e200c59f",
+  "5a196de7f8c3a69a07e3c34ec484cf86549cc633c99bbb9b9daf2b33fddf092c",
+  "e07b3bee4bfbda09270289dd055e5ea0c73ae776d6dd52f23867a7680568a8ef",
+  "a44863f3a582c1375d41dd89a9965dcae4bd89d6066a343ad6d35d17263c30ce",
+  "2958c93112e1cb458cd96e2d18e0db5a4271aebbe839fd4f18719c02bd5bce6b",
+  "c1ce4fa31ab18dbd67034118bcad0d9dc428234883a972096c103926cf5d74e7",
+  "aac6506d2b42018c661747c43ac854c62cd6b6873f0b7a85b01f5ef2486adcef",
+  "1f0f125ea52f7eca443e4ab1b0d9f84879feea855e369eb7275bcbf0f4e27a77",
+  "13b63027d70fe89ed2d3df8bab0d64eaf6a74145deb1dad1837eb67f057b6aae",
+  "6868ad33d190e3a29c669cd411b414d7bf16d437675dd95485fe4c11c85c5b27"
+ ],
+ "image_digest": "17a26d70a502b734fcff77c1031e6cdb57da6707ab577384d7ac5f2b2d31156d",
+ "files": {
+  "states.npy": {
+   "sha256": "8c89434a35f32adb1388d3c16e01f2e1e224fdfe08d8cb71c82023141235b48e",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "c390f874be47338ff7dcaffdd48165ca562ba27f4dd3a5a68e8dfc3feefc8922",
+   "bytes": 422875
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a bowl with a cartoon dinosaur on it",
+  "negative": "",
+  "seed": 2793378161,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "476aa78719b2bce9ec3c9e03736431a6e3de2a58738faae1d5c4cc521f2121a6"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:59:30+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "A",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "A-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 436,
+  "text": "a tiny football in front of three yellow tennis balls"
+ },
+ "seed": 1622830880,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8974,
+  "decode_s": 0.062,
+  "s_per_step": 0.02991
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "f696ba4ff6c2fc4793f9379d2182d6fe2faa773d9c70610b2e20d697b90798a9",
+  "3c42f6bd56e0fd7bcbd6f88305d4d59c889e84c1cf322b4d7d3d93bb1e97d12a",
+  "17c89c3fa1e8cd188cbc6b0177fb4a9ae4ace269d85fe1adc0b6211b3b8eece8",
+  "7526033dbba675de02cc5639ff0b362478b9e66472fa4cbd71e561cf7836826d",
+  "dbbc19ad857c1881fc8b187ea10f3a272a2cde35d09ac7a686896620cc4df130",
+  "38698c54d3e10ba86f564edb1097c6299b55867375625a22b21126f31cfcc911",
+  "d050245741425209f3a51443599e2c7c27b1d4638733eef7ee87e83255439608",
+  "595c68027e5378026c01b1081cadf63abdf7dc4c0f5e26290d722c16d1b89f93",
+  "af5be111e030a497e049cad8c892c14c2c24ae95013c15619acc5aa3559e2941",
+  "07a85d82ae8c3cdc2136a0c2e0233cec2e47ce47a73550ab2ff774c4797ef7d5",
+  "080e64a6149adb7823426c215fd13f109a02ced08b1e58bffb0b89bfb79d2d0f",
+  "0de43a27a1db581581358cd4885efad31b1a6a9c4b939fd8909be114417406f2",
+  "ee69eeafbabc83b5373171310968162e3edb5e54897881e1ff0f177692729999",
+  "ac57b20628189ee48a8000bace9e95ce17ac42a6aa9d32bff796e232fc8b79da",
+  "85faed0fab2fe8d081628dc05a79707fc5a018cc440c3c55233a6094fb149316",
+  "cf75d3b6da96ae67d04c484ad3ad186c9be436605aac9da26304d4d29183c3a2",
+  "f0910bd0cde59bce36116a63321734ee8de27c9abe4ed70bd66b12774e350021",
+  "402b43504201e5565407e85613ce1bb3834cad5897395684a42500e77d7e70b0",
+  "227fb89aa92389cfb49728596904f960728de7a27a91d6e32a3f8e955c26f637",
+  "1c90cf085999f62cde9e12ca4ffe44330235de70bf492cba720272a3ba197f6f",
+  "75c85df46b5afae3cbd4eaccfdd7f3fdda7241b6118425de0acf509597b8aa0a",
+  "0ec9323f89b950b544238b3b4286c8b8fd8c3728f392497f5ba6c300484d05f4",
+  "821e1dbc3d35d8b8891ccba016e1384ce43a729b03529d4afe50bf96d6eed285",
+  "5ec8bbf4bef2cbc51ee3fb31fe7841b8c273b64c83748c2dc1dc8c8bd6f4f03c",
+  "e1bb4b7bf79cfef1daa5c73076005586891350f2850436f6a5e4ab779e56b297",
+  "9bd0af3655f30d459014d93191a67fa360ae87ccf675fbea7cc46f1ef993a035",
+  "bb4935b1be4be793755e967896809a73145c1cdb0efc46f39fda446843430a1b",
+  "1c4069f16154cd7e96624a4e0fee769389ceef4584709e06f322e1bd3694ac01",
+  "12e6a2d244d83e936bbf5856b03e306980cf8ce0ad7175574f9493edd04ec969",
+  "38cdc5827ea18045e70c65893119230f082b778b526c14ef26aab05aa87f1274",
+  "08c9858f8c9e2ea5108d319b7e5b00594e6b8d392c072e7cf20b38c62008ddcf"
+ ],
+ "image_digest": "0cbcff82f37301612e4f455238cb47a87914ebbc3875c68abb6b26e60a2d9900",
+ "files": {
+  "states.npy": {
+   "sha256": "8e4fd3a16c9979d57b214b54510b390a76d3dafb283c0d1b5366c4306d6fee1a",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "e981b9c67d855efbab95fb287f3a39b8682499d15bd1b19927c7e0a79bbec669",
+   "bytes": 610544
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a tiny football in front of three yellow tennis balls",
+  "negative": "",
+  "seed": 1622830880,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "0fd610407714d91429fd1ce30a51553c46187f241a8afc301ac2b211adb013be"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:58:13+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 398,
+  "text": "fireworks above the Parthenon"
+ },
+ "seed": 685644712,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8589,
+  "decode_s": 0.101,
+  "s_per_step": 0.02863
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "feda78813f94ebfed66728e294aa1ad170db9e973c1ba69adaefced03087fcaa",
+  "78254a9355a3f9b8b8f90692cbcf555695b5cd021ca78cfde05972fbbea6c59f",
+  "e7b04a1783a3d44ea12b9ed0253ee6249501d7e12bede5e0dda77d2326a22f97",
+  "42136237f965674ff0a908a4142d6f9545f4beeb1caa1efd74119e46dbd34edc",
+  "0c982f12b27e264cc4bad589ba4725524afabe4bb97ee5c792730c62f0e0cc03",
+  "99e7d3c92aa0df12a77470a8c88db0371aa63e0317f44fedc9a440533ee095be",
+  "84658aca7ddbc3e93d54b46f2fe2533a44ae2dd4be6919015d1f996d23c42915",
+  "47fec2f2606ef73541ce9fc596258f2e1e622fad6265863c60fc6b8207afe2bf",
+  "38a94fa8c81adb49887ab7a52fda0f6ac7b8f7fae2b880f7280bb30389a85ffc",
+  "defd08581bb54aba28a3094247b97d6387d2a790405c7268ba5a5fe7445a9a23",
+  "14ff21e01941945ce7426851236a89bc34ad4b2710141b09d587a50eede0fee6",
+  "8b1b9ad68b14ef8ed04c1a30667c1ae309bf24b05c8daafba30bcf4a26d2b785",
+  "a79995f2e529865c5e104f44faa42380090d2c486091e3936978e918cafef2d8",
+  "878d892aaa59e070e0e4dcbdec43e12df889363b087ca977920dc77b340786d6",
+  "26016f8e044b88fedeaf8dd32c57862fd727826f2835bcd40c8cfcfe020563df",
+  "27f5a42a57f42c4a03e12c5bff0a4b60daa75b580651a987367b8b90a39929e0",
+  "2e9bdaa19d68bff4b274b0d5db28c9a3912abab8a71d10f8390334d7dd05af81",
+  "4a25c9f5174fed9906d56d285d9ce9c4a7bdfa89b862d8c4ebd689f8b49f8048",
+  "a711526972ccd96af9479b056a5ea283fc8c8cb0f3155d8291637cbf762fdaa9",
+  "82a3379e80d95e3ac2bf8828100bea891fdee12eed8c1005f5a5de3818758ad1",
+  "a8dd96b71967bb09e8ca3d7341ecb940837c15392dd14a582ecd179c7b5fd90e",
+  "0cadcef6e7df8e68abbeb3e736907587385481b738895ef54abc628a4e98c3b3",
+  "8fdb7375e3bc7c513ba6dd39f75e85116b945e206d2e58ef7bc9be84746536fe",
+  "42e1c3987a21ec8b087287e037d492fec66b56165ed197d1e21f5d04992eb8f8",
+  "662f1933b62b00e3afb63c171c36372475902007321d320766ea915ee4e3fcf3",
+  "fdfd21ab3155660b4b0b5f565788cca2656c6b0e295612ff8bfffd178af2c21e",
+  "ee2311665a033febf5a3b10ddde38b5a9da53bdafbd7c529604d7f9c4d25ec47",
+  "a09ef548ef278e86ebf64d5f1ed503f3449c3cf1c5d15b59fb25fbc930740959",
+  "0fbeb5dacc7d3ec34fd703bbe0d0409d3e5ef3fad3fa90038e76cafac19146f2",
+  "00701cd6a0c476f77323b56c291ffecb197c885d722e9777174b014fac9b0f28",
+  "7d0269c04e9cdd04219b832f1610768f579a2f081ad423da2c054232611336ea"
+ ],
+ "image_digest": "155c97285303392b74ae7c85bdebba28c067a020af3a729565f305a6926d0d10",
+ "files": {
+  "states.npy": {
+   "sha256": "e4124a4e3e42234c49235c7020a62c79c1522ea66494b4449a9087ab0328f27c",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "8c084f813d524291c3e3425088dfdf83149de299b40e2c69f39f868aa48f8c57",
+   "bytes": 443025
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "fireworks above the Parthenon",
+  "negative": "",
+  "seed": 685644712,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "c71e49d8269b1543743bd777f2d220e534bfb1859b9d1c88fd0aad0078e7a9af"
+}

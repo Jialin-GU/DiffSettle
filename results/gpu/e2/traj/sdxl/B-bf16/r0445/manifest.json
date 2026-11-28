@@ -1,0 +1,173 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T13:21:03+0800",
+ "experiment": "e2",
+ "role": "honest",
+ "split": null,
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sdxl",
+  "repo": "stabilityai/stable-diffusion-xl-base-1.0",
+  "rev": "462165984030d82259a11f4367a4eed129e94a7b",
+  "variant": "fp16",
+  "mode": "real",
+  "stand_in": false,
+  "label": "stabilityai/stable-diffusion-xl-base-1.0@462165984030d82259a11f4367a4eed129e94a7b",
+  "res": 1024,
+  "steps": 30,
+  "cfg": 5.0,
+  "latent_scale": 0.13025
+ },
+ "config": {
+  "name": "B-bf16",
+  "settings": {
+   "dtype": "bfloat16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "bfloat16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 445,
+  "text": "a car"
+ },
+ "seed": 4002286135,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 5.0,
+ "shape": [
+  1,
+  4,
+  128,
+  128
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "timing": {
+  "generate_s": 3.1139,
+  "decode_s": 0.4026,
+  "s_per_step": 0.1038
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  128,
+  128
+ ],
+ "finite": true,
+ "state_digests": [
+  "5d7798ba4e93f630d7876a5926ff51207b0e149f8fdeb8681a15b732a5bf4aef",
+  "cbf4dbd6b8f4f15cf28eee54bf38b027a9b494dece1d92338326d4dcbb0d77ea",
+  "a4d37ca640865f336e59dc72c3792c174b89e769ed916a018ee42f06729e07e5",
+  "cd04a1aaee0198f1ac470e740ba7c45bf9602c9cfc07bf10eba0b554911e61f3",
+  "78c4424e6b7d65fd6988728ccbf97698700d6af4cfc5ab7f200dd63277d1b8c2",
+  "6cbb379761eb8715579a82f55630db100b9aadeb2f4c9c5640ccdccba09b2c96",
+  "3e68d18056791ff21c9d913c01afeeee22c0cb3aef8770ed40b70fcbd6cca78a",
+  "10bed104b384f9e90a64b401737e314645b35c3ad5d463e0d9bb35dff5fa4b3a",
+  "be967cc5f16b74a7b013929d076f909579ede223a40ff3cf6a9453864bff104b",
+  "0f6ba6cdcc6e6344813829b3bdac5f2cce01e63347295b80db630e8b50283617",
+  "e763f11c4e5e387cf2a3541e6c7d9743790b2bff478617740c7b701895a8b95a",
+  "d5c24ccca51bca079dda06ec289cb3027fc9e52655c7398f1da183aeb550e50a",
+  "235d8aa3de02d91c4bc8d1b8142b9c83d7d92b57a1c4763f0724381508a3b66f",
+  "881cf6d25fcd631fdc44351b1e31d49862548143a876e99eb9773d8822d2e501",
+  "5d557eb2a2535c691271f5757d27e800dc05888109edc0f250c138df0bc43dcf",
+  "2df817d9ace582e00aef7d2b92fa2b081b555ecd9c2ec055d8a9a47fb1cc9a5a",
+  "de288a514b2592f24f60b17588c8ec3c84d9458ba211c4821059ba0adc4cc3c2",
+  "18ad51423cae98714a9d11b6ab34c75ec4379d63078f08316946977bac5d7702",
+  "35aaf7fec06ab3bf520b0e7ec6e974639feae7bbb25f70b478471652485ad83f",
+  "f3df9eb4716127e254a5dd3385bc27ef2d31036c9aa3f82a2037e97be1b4610f",
+  "7d64ae162a731919e4e6a0ba3c4157c85418f1414585fa529bb48eb89d0a7e17",
+  "54a60156f775f58e6af608c494b0b4981521b77d683750ee122f352502c2755c",
+  "c815c0df0a41e8f52cef81dfd485df406072f4484ff886b130504cafcb36242f",
+  "e08e38be97691a299ae627bc0031ce1b3a43c2a75a9418f634f2c1848de29ced",
+  "22ccc30a5231f80d6cae4f83ecaef90b6a74e49eb35a4c701740db6a99ef3324",
+  "181ba5633a10d6570a0208a8a6acad4db8be29779a70e70dcbd59074b12170ee",
+  "174908ab91d53dc79771a5ad05b924b560c617c71edbb46f5ab3d8ef9853fcde",
+  "4acd4f9ed9ad830b22f1f64e15318aeb6f66191196865d78548549e80f37d479",
+  "bd87f0a27439619c54f66a8874a00919bd0be387c3a5a95247779dc12fd118c1",
+  "3a0538303217bf59c594720d85a12fec95cd7b70791c97d25b9994bb316b77d5",
+  "182b0af0c428b4c852a1bc6b4c1ddfd551a89d86e8dfee20e3039edfe6070f61"
+ ],
+ "image_digest": "ccb12507471c52c81479c3351e92f2d08eb6f0be8c860fcf5610b9691e76cfbd",
+ "files": {
+  "states.npy": {
+   "sha256": "2a5d57bfe865c9e027e642bbe2502dc504b204dad70037218e6bf85e9c2999cb",
+   "bytes": 8126592
+  },
+  "image.png": {
+   "sha256": "826ea9deb57f32592c511656e64e70a45cb8355f0422451017ba2a7084b28203",
+   "bytes": 1159630
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stabilityai/stable-diffusion-xl-base-1.0@462165984030d82259a11f4367a4eed129e94a7b",
+  "unet_variant": "fp16",
+  "prompt": "a car",
+  "negative": "",
+  "seed": 4002286135,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 5.0,
+  "shape": [
+   1,
+   4,
+   128,
+   128
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "8048a7bd6aedbf55dda7cc762f9b1764df89f98b10c5052938b5fb1930dcc323"
+}

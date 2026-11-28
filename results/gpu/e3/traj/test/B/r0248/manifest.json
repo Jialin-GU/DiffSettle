@@ -1,0 +1,174 @@
+{
+ "schema": "vgen-w2-traj-v1",
+ "created": "2026-11-22T22:55:19+0800",
+ "experiment": "e3",
+ "role": "honest",
+ "split": "test",
+ "machine": "B",
+ "gpu": "NVIDIA A800-SXM4-80GB",
+ "mode": "real",
+ "model": {
+  "key": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "rev": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": null,
+  "mode": "real",
+  "stand_in": false,
+  "label": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "res": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "latent_scale": 0.18215
+ },
+ "config": {
+  "name": "B-fp16",
+  "settings": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  },
+  "runtime": {
+   "dtype": "float16",
+   "attn": "sdpa",
+   "cfg_batched": true,
+   "batch_pad": 0,
+   "threads": 8,
+   "tf32": false,
+   "device": "cuda"
+  }
+ },
+ "prompt": {
+  "rank": 248,
+  "text": "a hot air balloon floating by the Kremlin"
+ },
+ "seed": 2203947187,
+ "sampler": "euler_a",
+ "eta": 1.0,
+ "num_steps": 30,
+ "guidance": 7.5,
+ "shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "timesteps": [
+  958,
+  925,
+  892,
+  859,
+  826,
+  793,
+  760,
+  727,
+  694,
+  661,
+  628,
+  595,
+  562,
+  529,
+  496,
+  463,
+  430,
+  397,
+  364,
+  331,
+  298,
+  265,
+  232,
+  199,
+  166,
+  133,
+  100,
+  67,
+  34,
+  1
+ ],
+ "vae_decode": {
+  "dtype": "float32",
+  "device": "cuda"
+ },
+ "code_sha256": "2403c597e20144b1f788d50aeb5a0cb17931770f7dda5c1f02d9165a7aa1de97",
+ "tau_table_sha256": "d887e34e23add8becbfe2655b426b2700d4478839e52b62e2d345e92160be65a",
+ "timing": {
+  "generate_s": 0.8798,
+  "decode_s": 0.1012,
+  "s_per_step": 0.02933
+ },
+ "num_states": 31,
+ "state_shape": [
+  1,
+  4,
+  64,
+  64
+ ],
+ "finite": true,
+ "state_digests": [
+  "dcd810fb0c4a0762f347ea180a958047d4933b2d30907a6d32882042e810f466",
+  "5dd6df493ce8e3b866725a14d1015fa9a4dd5892c055a72f513aca93b82fad13",
+  "22b26a1f089c27472ffb27b491bfaf63be8377d31ac95d08cfe0b0d43be5e6a6",
+  "eac76137332b2a368c42d15b7a5dc9d56e129682defc0eef782b7bb904c7fcb4",
+  "58e345cedd78e892b2731c2b6710b2e7d467d7af7c2a01417b23eda5cbba6365",
+  "25754848d7208801c019a97c6f94657ebbd7773c2711f2d535dd3feee7122058",
+  "a0663398e162263a07c4fd0fe67c8c760d6de20582d08dcb1662f7806657d2af",
+  "20541b6ac0a774a68f0250216369426cafe31f4a12ff708aa0a1721931f1257d",
+  "c3fdfd5282ab383416432e588781ed3154ddaf6bf04c6b5e016ada9e9bf3ceb2",
+  "c56ce5ea572825271a349aeb46b562d363a05745e1220cb24eb59bbd967a92ae",
+  "1cb2d83b4252634cda4cac58d7e9a7aa9c2b05feeb112ced7e43e72d99bef9c0",
+  "23e248a61435729bf927ea7ab744a89f3d0af0608bf0dd9be996311f1702bece",
+  "3a114928c67c78474448b1b5b331a3d6dc96fe3794e3a689518245b1f751c4b9",
+  "ed52ed6fd7afd7494a1dc7a66beb2d48d845be6483beb91db528ece671060aa0",
+  "8b6ab3939d8f88b3a28c5b01cfe5544e1f6c47efcfef64387229f49f6e863b3a",
+  "8c38e77bfe8b95340da31dd6b4089e8eaef58ff148314fefe06c8ad5a5095cd3",
+  "51933e91da72d3101ec7d54e174037638c12bffe6d03e80a5a506adadc2c4845",
+  "3c49ae0a93dfe2112403717e3f875b4a9793c85eb06866aaa4986ef919676f40",
+  "b5c7d875f003840c9dbaa9072d26b92e8f49db54c97be193a665c36f3d3baa55",
+  "c69654c37fcf77c62650bc090f3899bfa725db196dfd997567b853e239cc42a7",
+  "e2b52c00f3c36979efa5dbafa08abfc497f7192f33d936326cea8b273def2fc2",
+  "4c7376683eafa1f52e5458f10eec4a1a09920a69e06c551860e2097763463be1",
+  "dbf201385b89feb1b3995a13c0a3b4ff8f693b9a215a87757a742677d444e9ac",
+  "8025a2cef71f2e64d9aaa17cf1d6d1fd70567e0f5b1836c3c83049aea3e93a93",
+  "bcbdd63e7078d7141893628f1fd8c2d401c5dfc1116fea9da84aa5511b4cfcc8",
+  "25756b489ed344784274c73471673da3266ab77a78e1c2b0da5232731f28b883",
+  "89915bb0cc6124fce4ab8b75609d15743203480f80e0de0d0ecf74913c30e66d",
+  "be2c451709cda87f6dedc4a75dbb12e28c2e6702b16ad571d922cc38f3a5ed8d",
+  "f2955df45a333e5de0704d3e2846848ade1b814257cfa20c28caec086bb8c8fc",
+  "96ec5c7d728237f175fd1d08367134d1f886e7042e75fbd7ba2c72659ad5152e",
+  "4bb54c7762ca67a1698425a9bed374fd84911febb4b4472c1db1e722b05e34a4"
+ ],
+ "image_digest": "5173fb817ba10cb24e8a36dc67b16075c4aac47c0ea3b233743187b09b34e516",
+ "files": {
+  "states.npy": {
+   "sha256": "8968bdce9f1b055fc66220f3e69fa906d3fe68d79001fad7924ca8dcf3b4aed0",
+   "bytes": 2031744
+  },
+  "image.png": {
+   "sha256": "2c8b80a5ddc8ca6764028001e4ced2fb12882d92629d86ed4c8effd863f8c3a8",
+   "bytes": 335862
+  }
+ },
+ "job": {
+  "protocol": "vgen-v1",
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5@451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "unet_variant": null,
+  "prompt": "a hot air balloon floating by the Kremlin",
+  "negative": "",
+  "seed": 2203947187,
+  "sampler": "euler_a",
+  "eta": 1.0,
+  "num_steps": 30,
+  "guidance": 7.5,
+  "shape": [
+   1,
+   4,
+   64,
+   64
+  ],
+  "vae_decode": "float32"
+ },
+ "merkle_root": "6bf3a96e9d65001e555c57556681fdc5c8747be177628756e00b928d7eeb133c"
+}
