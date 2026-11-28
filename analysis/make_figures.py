@@ -196,8 +196,8 @@ def fig_separation(R, out: Out):
             ax.axhspan(2, hi, color=ORANGE, alpha=0.08, lw=0, zorder=0)
             ax.set_ylim(lo, hi)
             # The early-step grey region has more clearance than its right edge.
-            for x, y, label in ((0.97, 0.75, r"pass ($<1$)"), (0.30, 1.30, "grey (1-2)"),
-                                (0.80, 3.0, r"fail ($>2$)")):
+            for x, y, label in ((0.97, 0.75, r"pass ($\leq 1$)"), (0.30, 1.30, "grey (1-2)"),
+                                (0.80, 3.0, r"fail ($\geq 2$)")):
                 ax.text(x, y, label, transform=ax.get_yaxis_transform(),
                         fontsize=6.5, color=INK, ha="right", va="center")
             ax.set_ylabel(r"residual $r_s/\tau_s$", labelpad=2)

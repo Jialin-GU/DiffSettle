@@ -62,7 +62,28 @@ def main() -> None:
     xl_b4_steps = sum(m >= w for m, w in zip(xl_b4, xl_swap))
     i8 = d["bond"]["detection"]["int8"]["directions"]
     i8_med = sorted(f"{v['d_median']:g}" for v in i8.values())
+
+    def gate_extremes(g: dict, exclude=()) -> tuple[float, float]:
+        """Largest benign (B1-B10) and smallest substitution residual over all steps, from the unrounded
+        per-step series (avoids the double rounding of the gate_run analyze strings)."""
+        ben = [s for s in g["settings"] if s["setting"].startswith("B") and s["setting"] not in exclude]
+        return max(max(s["per_step_max"]) for s in ben), min(g["separation"]["swap_min"])
+
+    def sci(x: float) -> str:
+        m, e = f"{x:.2e}".split("e")
+        return f"\\ensuremath{{{m}\\times10^{{{int(e)}}}}}"
+
+    sd_b, sd_s = gate_extremes(gate)
+    xl_b, xl_s = gate_extremes(xl)
+    sd_b_nobf, _ = gate_extremes(gate, ("B4",))
+    xl_b_nobf, _ = gate_extremes(xl, ("B4",))
+    vals_gate = {
+        "vgGateBenignMaxSD": sci(sd_b), "vgGateBenignMaxXL": sci(xl_b),
+        "vgGateSwapMinSD": sci(sd_s), "vgGateSwapMinXL": sci(xl_s),
+        "vgGateNoBfRatioSD": f"{sd_s / sd_b_nobf:.2f}", "vgGateNoBfRatioXL": f"{xl_s / xl_b_nobf:.2f}",
+    }
     vals = {
+        **vals_gate,
         "vgIntEightDMedian": "--".join(dict.fromkeys(i8_med)),
         "vgIntEightDMin": f"{min(v['d_min'] for v in i8.values())}",
         "vgXLOtherBenignOverSwapMax": up(xl_ratio),

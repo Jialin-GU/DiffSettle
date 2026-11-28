@@ -1,0 +1,143 @@
+# forge test, 2026-11-29 00:39:34 +0800, forge Version: 1.8.5
+Compiling 8 files with Solc 0.8.28
+Solc 0.8.28 finished in 3.38s
+Compiler run successful with warnings:
+Warning (5159): "selfdestruct" has been deprecated. Note that, starting from the Cancun hard fork, the underlying opcode no longer deletes the code and data associated with an account and only transfers its Ether to the beneficiary, unless executed in the same transaction in which the contract was created (see EIP-6780). Any use in newly deployed contracts is strongly discouraged even if the new behavior is taken into account. Future changes to the EVM might further reduce the functionality of the opcode.
+  --> test/DiffSettleBase.sol:58:9:
+   |
+58 |         selfdestruct(target);
+   |         ^^^^^^^^^^^^
+
+
+Ran 12 tests for test/SpotCheck.t.sol:SpotCheckTest
+[PASS] testChallengeWindow() (gas: 374018)
+[PASS] testCommitRejectsBadJobProofAndBond() (gas: 167545)
+[PASS] testDepth() (gas: 46642)
+[PASS] testDisputeResolvedAgainstProver() (gas: 730569)
+[PASS] testDisputeResolvedForProver() (gas: 712276)
+[PASS] testGoldenChallengeSteps() (gas: 34720)
+[PASS] testGoldenRootAndProofs() (gas: 739272)
+[PASS] testHonestFlowReturnsBonds() (gas: 698026)
+[PASS] testNoDoubleWithdrawByReentrancy() (gas: 1037527)
+[PASS] testRespondRejectsWrongOpening() (gas: 723431)
+[PASS] testTimeoutSlashesProver() (gas: 489043)
+[PASS] testUnchallengedFinalize() (gas: 344812)
+Suite result: ok. 12 passed; 0 failed; 0 skipped; finished in 36.73ms (44.71ms CPU time)
+
+Ran 37 tests for test/DiffSettle.t.sol:DiffSettleTest
+[PASS] testAliasSacrificialClaimCannotShieldCheat() (gas: 2120836)
+[PASS] testArbiterTimeoutVoids() (gas: 2150561)
+[PASS] testArbitrateNeedsEveryCheck() (gas: 2113444)
+[PASS] testAttestationIsMonotone() (gas: 6187285)
+[PASS] testChallengedPass() (gas: 2056879)
+[PASS] testClaimFailAcceptedSlashes() (gas: 2192187)
+[PASS] testClaimFailAppealOverturned() (gas: 2217962)
+[PASS] testClaimFailAppealUpheld() (gas: 2155368)
+[PASS] testCommitChecks() (gas: 702120)
+[PASS] testConstructorEnforcesRetentionBountyAndFees() (gas: 9382)
+[PASS] testDeliverRejectsForgedLeafFields() (gas: 1210270)
+[PASS] testDeliverRejectsUnrequestedLeafAndBadChunk() (gas: 1014277)
+[PASS] testDeliverRejectsWrongOrMissingBlob() (gas: 1377016)
+[PASS] testDrawIsFixedAfterTheChallenge() (gas: 795598)
+[PASS] testDuplicateSettlementAttempts() (gas: 2729957)
+[PASS] testExitsOfEarlyStages() (gas: 1387083)
+[PASS] testForcedEtherKeepsAccounting() (gas: 811285)
+[PASS] testFuzzChallengeStepsMatchesV1(bytes32,bytes32,uint32,uint8) (runs: 256, μ: 136899, ~: 42125)
+[PASS] testGasAtMaxStepsAndK() (gas: 6875906)
+[PASS] testGoldenV2AuditedLifecycle() (gas: 1600092)
+[PASS] testGoldenV2LeavesRootProfileSteps() (gas: 144683)
+[PASS] testGreyEscalationThenPaid() (gas: 2188578)
+[PASS] testGreyEscalationThenSlashed() (gas: 2055026)
+[PASS] testImageLeafMustMatchCommittedDigest() (gas: 777490)
+[PASS] testLowResolutionTrajectoryRejected() (gas: 1285282)
+[PASS] testMultiTxDeliveryOfLargeObject() (gas: 1739595)
+[PASS] testNormalUnchallengedSettles() (gas: 799372)
+[PASS] testPartialDeliveryCannotCloseAndTimesOut() (gas: 1975311)
+[PASS] testPostJobChecksLayoutAndK() (gas: 160707)
+[PASS] testProfileRegistry() (gas: 362086)
+[PASS] testRefusalToReceiveDoesNotBlockSettlement() (gas: 2092048)
+[PASS] testReportClassificationBoundaries() (gas: 7466234)
+[PASS] testResponseTimeoutSlashes() (gas: 982678)
+[PASS] testSelfChallengeByRelatedAddressIsUnprofitable() (gas: 1003499)
+[PASS] testUnconfirmedClaimEarnsNoBounty() (gas: 2112802)
+[PASS] testUnrevealedChallengeSlashes() (gas: 899433)
+[PASS] testWithdrawReentrancyHitsTheLock() (gas: 1086660)
+Suite result: ok. 37 passed; 0 failed; 0 skipped; finished in 36.77ms (241.06ms CPU time)
+
+Ran 1 test for test/DiffSettle.invariant.t.sol:DiffSettleHandlerCoverageTest
+[PASS] testHandlerReachesEveryPath() (gas: 786225141)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 1.67s (1.67s CPU time)
+
+Ran 1 test for test/DiffSettle.invariant.t.sol:DiffSettleInvariantTest
+[PASS]
+DiffSettleInvariantTest invariants:
+[PASS] invariant_conservation
+[PASS] invariant_exitsAfterDeadline
+[PASS] invariant_noCloseWithoutEvidence
+[PASS] invariant_roleSeparatedAccounting
+[PASS] invariant_selfChallengeUnprofitable
+[PASS] invariant_settledAtMostOnce
+ DiffSettleInvariantTest invariants (runs: 64, calls: 25600, reverts: 0)
+
+╭-----------+-------------------+-------+---------+----------╮
+| Contract  | Selector          | Calls | Reverts | Discards |
++============================================================+
+| DSHandler | accept            | 1122  | 0       | 0        |
+|-----------+-------------------+-------+---------+----------|
+| DSHandler | advance           | 1148  | 0       | 0        |
+|-----------+-------------------+-------+---------+----------|
+| DSHandler | appeal            | 1202  | 0       | 0        |
+|-----------+-------------------+-------+---------+----------|
+| DSHandler | arbitrate         | 1192  | 0       | 0        |
+|-----------+-------------------+-------+---------+----------|
+| DSHandler | cancel            | 1128  | 0       | 0        |
+|-----------+-------------------+-------+---------+----------|
+| DSHandler | challenge         | 1213  | 0       | 0        |
+|-----------+-------------------+-------+---------+----------|
+| DSHandler | commit            | 1166  | 0       | 0        |
+|-----------+-------------------+-------+---------+----------|
+| DSHandler | deliver           | 1158  | 0       | 0        |
+|-----------+-------------------+-------+---------+----------|
+| DSHandler | deliverBad        | 1187  | 0       | 0        |
+|-----------+-------------------+-------+---------+----------|
+| DSHandler | exitAfterDeadline | 1132  | 0       | 0        |
+|-----------+-------------------+-------+---------+----------|
+| DSHandler | finalize          | 1177  | 0       | 0        |
+|-----------+-------------------+-------+---------+----------|
+| DSHandler | forceSend         | 1157  | 0       | 0        |
+|-----------+-------------------+-------+---------+----------|
+| DSHandler | post              | 1146  | 0       | 0        |
+|-----------+-------------------+-------+---------+----------|
+| DSHandler | progress          | 1182  | 0       | 0        |
+|-----------+-------------------+-------+---------+----------|
+| DSHandler | progressAgain     | 1166  | 0       | 0        |
+|-----------+-------------------+-------+---------+----------|
+| DSHandler | progressMore      | 1146  | 0       | 0        |
+|-----------+-------------------+-------+---------+----------|
+| DSHandler | progressMost      | 1169  | 0       | 0        |
+|-----------+-------------------+-------+---------+----------|
+| DSHandler | report            | 1149  | 0       | 0        |
+|-----------+-------------------+-------+---------+----------|
+| DSHandler | resettle          | 1136  | 0       | 0        |
+|-----------+-------------------+-------+---------+----------|
+| DSHandler | reveal            | 1184  | 0       | 0        |
+|-----------+-------------------+-------+---------+----------|
+| DSHandler | timeout           | 1183  | 0       | 0        |
+|-----------+-------------------+-------+---------+----------|
+| DSHandler | withdraw          | 1157  | 0       | 0        |
+╰-----------+-------------------+-------+---------+----------╯
+
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 113.98s (113.97s CPU time)
+
+╭-------------------------------+--------+--------+---------╮
+| Test Suite                    | Passed | Failed | Skipped |
++===========================================================+
+| DiffSettleHandlerCoverageTest | 1      | 0      | 0       |
+|-------------------------------+--------+--------+---------|
+| DiffSettleInvariantTest       | 1      | 0      | 0       |
+|-------------------------------+--------+--------+---------|
+| DiffSettleTest                | 37     | 0      | 0       |
+|-------------------------------+--------+--------+---------|
+| SpotCheckTest                 | 12     | 0      | 0       |
+╰-------------------------------+--------+--------+---------╯
+
