@@ -645,11 +645,15 @@ def test_figures_render_lncs_width(R, tmp_path):
                            "fig_precision_matrix.pdf", "fig_bond_region.pdf", "fig_feasibility_map.pdf",
                            "fig_committee.pdf", "fig_steer_examples.pdf", "fig_steer_summary.pdf"])
     side = {"fig_precision_matrix.pdf": 5.4, "fig_feasibility_map.pdf": 6.6}  # side by side in Fig. 4 (2026-11-27)
-    assert sum(side.values()) <= 12.2  # together within the LNCS text width
+    assert sum(side.values()) <= 12.0  # combined final-size Fig. 4 width
     for p in pdfs:
         limit = side.get(p, 12.2)  # minipage / text width
         assert _pdf_width_cm(tmp_path / "figs" / p) <= limit + 1e-6, p
-    assert 3.8 <= _pdf_width_cm(tmp_path / "figs" / "fig_feasibility_map.pdf", axis=1) <= 4.2  # 4.0 cm tall
+    paper_sizes = {"fig_gate_residuals.pdf": (12.0, 4.18), "fig_precision_matrix.pdf": (5.4, 4.4),
+                   "fig_feasibility_map.pdf": (6.6, 4.0)}
+    for p, size in paper_sizes.items():
+        for axis, cm in enumerate(size):
+            assert _pdf_width_cm(tmp_path / "figs" / p, axis=axis) == pytest.approx(cm, abs=1e-6), p
 
 
 def _w2_tree(root):

@@ -22,12 +22,14 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 import numpy as np  # noqa: E402
-from matplotlib.colors import LinearSegmentedColormap, LogNorm, Normalize  # noqa: E402
+from matplotlib.colors import LinearSegmentedColormap, ListedColormap, LogNorm, Normalize  # noqa: E402
+from matplotlib.patches import Patch  # noqa: E402
 
 CM = 1 / 2.54
 FULL_W = 12.0 * CM  # LNCS text width is 12.2 cm
 MAX_W_CM = 12.2
 BLUE, ORANGE, AQUA = "#2a78d6", "#eb6834", "#1baf7a"  # validated categorical slots 1-3 (light, white surface)
+PURPLE, EMPTY = "#8b5ab5", "#eeeeee"
 INK, INK2, MUTED, GRID, NEUTRAL = "#0b0b0b", "#52514e", "#898781", "#e6e6e3", "#f0efec"
 RAMP = ["#cde2fb", "#9ec5f4", "#6da7ec", "#3987e5", "#256abf", "#184f95", "#0d366b"]  # blue 100..700
 CMAP = LinearSegmentedColormap.from_list("vg_blue", RAMP)
@@ -40,7 +42,7 @@ plt.rcParams.update({
     "font.size": 7, "axes.labelsize": 7, "axes.titlesize": 7,
     "xtick.labelsize": 6.5, "ytick.labelsize": 6.5, "legend.fontsize": 6.5, "legend.frameon": False,
     "pdf.fonttype": 42, "ps.fonttype": 42, "axes.spines.top": False, "axes.spines.right": False,
-    "axes.edgecolor": MUTED, "axes.labelcolor": INK2, "xtick.color": INK2, "ytick.color": INK2,
+    "axes.edgecolor": MUTED, "axes.labelcolor": INK, "xtick.color": INK, "ytick.color": INK,
     "axes.grid": True, "grid.color": GRID, "grid.linewidth": 0.5, "axes.axisbelow": True,
     "lines.linewidth": 1.2, "lines.markersize": 3.5, "figure.dpi": 150, "savefig.dpi": 300,
 })
@@ -160,11 +162,10 @@ def fig_separation(R, out: Out):
         out.skip(name, "SD1.5 E3 tolerance and honest cross-GPU profiles are required")
         return
     tau = arr(e3["tau"])
-    bf16_color = "#8b5ab5"  # same boundary colour as fig_overview.tex
     benign_settings = [f"B{i}" for i in range(1, 11) if i != 4]
-    fig, axes = plt.subplots(1, 2, figsize=(9.0 * CM, 4.18 * CM))
-    axes[0].set_position([1.05 / 9, 2.04 / 4.18, 3.18 / 9, 1.70 / 4.18])
-    axes[1].set_position([5.56 / 9, 2.04 / 4.18, 3.31 / 9, 1.70 / 4.18])
+    fig, axes = plt.subplots(1, 2, figsize=(12.0 * CM, 4.18 * CM))
+    axes[0].set_position([0.92 / 12, 1.44 / 4.18, 4.68 / 12, 2.29 / 4.18])
+    axes[1].set_position([7.05 / 12, 1.44 / 4.18, 4.79 / 12, 2.29 / 4.18])
     for ax, mk in zip(axes, ("sd15", "sdxl")):
         gate = figs[mk]
         rows = {row["setting"]: row for row in gate["settings"]}
@@ -173,26 +174,40 @@ def fig_separation(R, out: Out):
         s = np.arange(1, len(swap_min) + 1)
         if mk == "sd15":
             ax.plot(s, arr(e3["profiles"]["test_cross"]["max"]) / tau,
-                    color=BLUE, marker="o", ms=2.0, label="honest cross-GPU, max")
+                    color=BLUE, lw=1.05, marker="o", ms=2.8, mfc="white", mew=0.8,
+                    markevery=(0, 6), zorder=4, label="honest cross-GPU, max")
             other_max, swap_min = other_max / tau, swap_min / tau
             bf16 = arr(rows["B4"]["per_step_median"]) / tau
         else:
             bf16 = arr(rows["B4"]["per_step_max"])
-        ax.plot(s, other_max, color=AQUA, marker="D", ms=2.0, label="non-bf16 benign, max")
-        ax.plot(s, bf16, color=bf16_color, marker="^", ms=2.2,
-                label="bf16 (B4), median" if mk == "sd15" else "bf16 (B4), max")
-        ax.plot(s, swap_min, color=ORANGE, marker="s", ms=2.0, label="model swap (S), min")
+        # Staggered markers distinguish coincident curves without moving any data.
+        ax.plot(s, other_max, color=AQUA, ls=(0, (4, 2)), lw=1.1,
+                marker="D", ms=2.3, markevery=(3, 6), zorder=5, label="non-bf16 benign, max")
+        ax.plot(s, bf16, color=PURPLE, ls=(0, (2, 1)), lw=1.2,
+                label="bf16: SD1.5 median / SDXL max")
+        ax.plot(s, swap_min, color=ORANGE, lw=1.2, label="model swap (S), min")
+        ax.set_yscale("log")
         if mk == "sd15":
-            ax.axhline(1, color=INK2, ls="--", lw=0.65, label=r"thresholds: $\tau_s$, $2\tau_s$")
-            ax.axhline(2, color=INK2, ls="--", lw=0.65, label="_nolegend_")
+            ax.axhline(1, color=INK2, ls="--", lw=0.65)
+            ax.axhline(2, color=INK2, ls="--", lw=0.65)
+            lo, hi = ax.get_ylim()
+            ax.axhspan(lo, 1, color=AQUA, alpha=0.08, lw=0, zorder=0)
+            ax.axhspan(1, 2, color=EMPTY, lw=0, zorder=0)
+            ax.axhspan(2, hi, color=ORANGE, alpha=0.08, lw=0, zorder=0)
+            ax.set_ylim(lo, hi)
+            # The early-step grey region has more clearance than its right edge.
+            for x, y, label in ((0.97, 0.75, r"pass ($<1$)"), (0.30, 1.30, "grey (1-2)"),
+                                (0.80, 3.0, r"fail ($>2$)")):
+                ax.text(x, y, label, transform=ax.get_yaxis_transform(),
+                        fontsize=6.5, color=INK, ha="right", va="center")
             ax.set_ylabel(r"residual $r_s/\tau_s$", labelpad=2)
             ax.set_title("SD1.5: declared fp16 tier", loc="left", color=INK, pad=4)
         else:
-            ax.plot(s, 10 * arr(gate["separation"]["benign_max"]), color=INK2, ls="--", lw=0.65,
-                    label=r"gate bar: $10\times$ pooled max")
+            ax.plot(s, 10 * arr(gate["separation"]["benign_max"]), color=INK2, ls="--", lw=0.8)
+            ax.text(0.04, 0.88, r"gate bar: $10\times$ pooled max", transform=ax.transAxes,
+                    fontsize=6.5, color=INK, va="top")
             ax.set_ylabel(r"residual $r_s$", labelpad=2)
             ax.set_title("SDXL: no calibrated tier", loc="left", color=INK, pad=4)
-        ax.set_yscale("log")
         if mk == "sd15":
             ax.set_yticks([0.3, 1, 2, 6], [r"$0.3$", r"$1$", r"$2$", r"$6$"])
         ax.tick_params(axis="y", which="minor", labelleft=False)
@@ -200,9 +215,10 @@ def fig_separation(R, out: Out):
         ax.set_xlim(0.5, s[-1] + 0.5)
         ax.set_xticks([5, 10, 15, 20, 25, 30])
         ax.tick_params(pad=2, length=2.5)
-        h, lab = ax.get_legend_handles_labels()
-        fig.legend(h, lab, loc="upper left", bbox_to_anchor=(0.08 if mk == "sd15" else 0.57, 0.35),
-                   handlelength=1.8, handletextpad=0.6, labelspacing=0.28, borderaxespad=0)
+        ax.grid(axis="x", visible=False)
+    h, lab = axes[0].get_legend_handles_labels()
+    fig.legend(h, lab, loc="lower center", bbox_to_anchor=(0.5, 0.015), ncol=2,
+               handlelength=2.5, handletextpad=0.6, columnspacing=2.2, labelspacing=0.3, borderaxespad=0)
     out.save(fig, name, fixed_size=True)
 
 
@@ -236,6 +252,7 @@ def fig_matrix(R, out: Out, name="fig_acceptance_matrix.pdf", models=("sd15", "s
         out.skip(name, "no E2 data")
         return
     fig, axes = plt.subplots(1, len(panels), figsize=size, squeeze=False)
+    binary = False
     for ax, mk in zip(axes[0], panels):
         e = e2[mk]
         rows = {(r["producer"], r["verifier"]): r for r in e["pairs"]}
@@ -256,6 +273,33 @@ def fig_matrix(R, out: Out, name="fig_acceptance_matrix.pdf", models=("sd15", "s
                         annot[i][j] = str(a['accepted']) if counts_only else f"{a['accepted']}/{a['n_eval']}"
             title = (f"{MODEL_NAME[mk]}: honest jobs accepted\nunder $\\tau_s$ (of {next(iter(denominators))})"
                      if counts_only else f"{MODEL_NAME[mk]}: job acceptance under $\\tau_s$")
+            binary = counts_only and np.all(np.isin(M[np.isfinite(M)], [0, 1]))
+            if binary:
+                # Keep the count labels; colour is only a redundant binary key.
+                ax.imshow(M, cmap=ListedColormap([EMPTY, BLUE]), vmin=0, vmax=1, aspect="auto")
+                ax.grid(False)
+                ax.set_xticks(range(len(V)), [v.replace("_", "\n") for v in V])
+                ax.set_yticks(range(len(P)), [p.replace("_", " ") for p in P])
+                ax.set_xticks(np.arange(-0.5, len(V), 1), minor=True)
+                ax.set_yticks(np.arange(-0.5, len(P), 1), minor=True)
+                ax.grid(which="minor", color="white", linewidth=0.6)
+                ax.tick_params(which="both", length=0, pad=3)
+                for i, p in enumerate(P):
+                    for j, v in enumerate(V):
+                        ax.text(j, i, annot[i][j], ha="center", va="center", fontsize=6.5, color=INK)
+                for configs, line in ((P, ax.axhline), (V, ax.axvline)):
+                    for i in range(1, len(configs)):
+                        if configs[i].split("_")[0] != configs[i - 1].split("_")[0]:
+                            line(i - 0.5, color=INK, lw=0.8)
+                for sp in ax.spines.values():
+                    sp.set_visible(False)
+                n = next(iter(denominators))
+                fig.legend(handles=[Patch(facecolor=EMPTY, label=f"0/{n}"),
+                                    Patch(facecolor=BLUE, label=f"{n}/{n}")],
+                           loc="upper right", bbox_to_anchor=(0.98, 0.98), ncol=2,
+                           handlelength=1.0, handletextpad=0.4, columnspacing=1.0, borderaxespad=0)
+                fig.text(0.07, 0.955, "Accepted jobs", fontsize=7, va="top", color=INK)
+                continue
             im = _heat(ax, M, V, P, Normalize(0, 1), annot, title, fs=6.5 if paper_layout else 5.5)
             cb = fig.colorbar(im, ax=ax, fraction=0.046, pad=0.03)
             cb.set_label("accepted share", color=INK2)
@@ -275,7 +319,12 @@ def fig_matrix(R, out: Out, name="fig_acceptance_matrix.pdf", models=("sd15", "s
         cb.outline.set_visible(False)
         cb.ax.tick_params(labelsize=6)
     axes[0][0].set_ylabel("producer configuration")
-    if paper_layout:
+    if binary:
+        ax = axes[0][0]
+        ax.set_position([1.42 / 5.4, 0.94 / 4.4, 3.65 / 5.4, 2.96 / 4.4])
+        ax.set_xlabel("verifier", labelpad=3)
+        ax.set_ylabel("producer", labelpad=3)
+    elif paper_layout:
         ax = axes[0][0]
         ax.set_position([1.12 / 5.4, 1.20 / 4.40, 3.48 / 5.4, 2.42 / 4.40])
         ax.set_aspect("auto")
@@ -301,13 +350,22 @@ MARK = {"p_le_f": r"$\times$", "empty_interval": r"$\emptyset$", "honest_loss_bu
 
 
 def bond_label(v: float, compact: bool) -> str:
-    """Short cell label for a bond in C_job (never scientific notation; at most 4 characters when compact)."""
+    """Display-only rounding: compact bonds >=10 are integers, smaller ones use two significant digits."""
+    if compact:
+        if v == 0:
+            return "0"
+        if v >= 10:
+            return f"{v:.0f}"
+        # Keep the leading zero, and the decimal place in labels such as 1.0.
+        rounded = float(f"{v:.2g}")
+        label = np.format_float_positional(rounded, trim="-")
+        return label + ".0" if 1 <= rounded < 10 and rounded.is_integer() else label
     if v == 0:
         return "0"
     if v < 0.01:
-        return "<.01" if compact else "<0.01"
+        return "<0.01"
     if v < 1:
-        return f"{v:.2f}"[1:] if compact else f"{v:.2g}"
+        return f"{v:.2g}"
     if v < 10:
         return f"{v:.1f}"
     if v < 1000:
@@ -343,10 +401,20 @@ def fig_bond(R, out: Out, name="fig_bond_region.pdf", size=(FULL_W, 8.6 * CM), f
                     ax.text(j, i, lab, ha="center", va="center", fontsize=fs,
                             color="white" if norm(math.log10(1 + v)) > 0.55 else INK)
                 else:
-                    ax.add_patch(plt.Rectangle((j - 0.5, i - 0.5), 1, 1, facecolor=NEUTRAL, edgecolor="white",
-                                               lw=0.5 if compact else 1.2, hatch="////"))
-                    ax.text(j, i, MARK.get(c["reason"], "?"), ha="center", va="center",
-                            fontsize=fs if compact else fs + 1, color=INK2)
+                    ax.add_patch(plt.Rectangle((j - 0.5, i - 0.5), 1, 1,
+                                               facecolor=EMPTY if compact else NEUTRAL, edgecolor="white",
+                                               lw=0.5 if compact else 1.2, hatch=None if compact else "////"))
+                    if not compact or c["reason"] != "empty_interval":
+                        ax.text(j, i, MARK.get(c["reason"], "?"), ha="center", va="center",
+                                fontsize=fs if compact else fs + 1, color=INK)
+        if compact:
+            # A single label replaces repeated empty-set glyphs in wholly empty columns.
+            empty_cols = [j for j, q in enumerate(qs)
+                          if all((idx.get((k, q, P, LH)) or {}).get("reason") == "empty_interval" for k in ks)]
+            if len(empty_cols) > 1 and empty_cols == list(range(empty_cols[0], empty_cols[-1] + 1)):
+                ax.text(np.mean(empty_cols), 1.5, "no feasible\nbond", ha="center", va="center",
+                        fontsize=6.5, color=INK, linespacing=1.1,
+                        bbox=dict(facecolor=EMPTY, edgecolor="none", pad=1.5))
         ax.set_xlim(-0.5, len(qs) - 0.5)
         ax.set_ylim(-0.5, len(ks) - 0.5)
         ax.set_xticks(range(len(qs)), [f"{q:g}" for q in qs])
@@ -361,21 +429,20 @@ def fig_bond(R, out: Out, name="fig_bond_region.pdf", size=(FULL_W, 8.6 * CM), f
     if compact:
         for i, ax in enumerate(axes.ravel()):
             x = 0.60 if i % 2 == 0 else 3.76
-            y = 2.65 if i < 2 else 1.28
-            ax.set_position([x / 6.6, y / 4.0, 2.70 / 6.6, 1.02 / 4.0])
+            y = 2.58 if i < 2 else 1.17
+            ax.set_position([x / 6.6, y / 4.0, 2.70 / 6.6, 1.08 / 4.0])
             ax.tick_params(axis="both", which="both", length=1.5, pad=1.5)
             # Shared upper-row ticks are hidden, leaving a clear title gutter.
             ax.tick_params(axis="x", bottom=i >= 2, labelbottom=i >= 2)
             ax.set_xlabel("$q$" if i >= 2 else "", labelpad=0)
             if i % 2 == 0:
                 ax.set_ylabel("$k$", labelpad=1)
-        note = (r"Numbers: min. $B/C_{\mathrm{job}}$; $\emptyset$: empty interval" "\n"
-                r"L: loss budget ($L_H/(q f_U)<P$)" "\n"
+        note = (r"Min. $B/C_{\mathrm{job}}$; grey: infeasible; L: loss budget" "\n"
                 f"$f_U$ = {100 * num(b['f_U']):.2f}% (Bonferroni)")
         if any(not c["feasible"] and c["reason"] == "p_le_f"
                for (k, q, P, LH), c in idx.items() if k in ks and q in qs and (P, LH) in combos):
             note += r"; $\times$: $p_{a,L}\leq f_U$"
-        fig.text(0.02, 0.005, note, fontsize=6.5, color=INK2, ha="left", va="bottom", linespacing=1.1)
+        fig.text(0.02, 0.015, note, fontsize=6.5, color=INK, ha="left", va="bottom", linespacing=1.1)
     else:
         fig.tight_layout(h_pad=0.6, w_pad=0.6)
         note = (f"numbers: smallest feasible bond $B$ (units of $C_{{\\mathrm{{job}}}}$); "
